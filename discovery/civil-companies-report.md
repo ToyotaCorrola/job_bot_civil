@@ -1,8 +1,8 @@
 # Civil company list: what was added and what was dropped
 
-360 companies have a row in `companies.csv` that was run and read postings. 327 of them (90%) have an office in a tier 1 metro (New York City, New Jersey, Connecticut, Boston, Washington DC/Baltimore, the Bay Area, Los Angeles/Orange County/San Diego).
+400 companies have a row in `companies.csv` that was run and read postings. 366 of them (91%) have an office in a tier 1 metro (New York City, New Jersey, Connecticut, Boston, Washington DC/Baltimore, the Bay Area, Los Angeles/Orange County/San Diego).
 
-By sector: construction 82, public_agency 67, civil_design 53, water_env 36, transportation 26, geotech_materials 26, utility 16, structural 16, cm_program_mgmt 15, manufacturer 11, developer_owner 7, aec_software 5.
+By sector: construction 94, public_agency 70, civil_design 66, water_env 40, geotech_materials 31, transportation 26, structural 19, utility 16, cm_program_mgmt 15, manufacturer 11, developer_owner 7, aec_software 5.
 
 "Internships now" is what the row read on the day it was verified (December 2026, before most summer postings open), after the row's own `FILTER`. "Read" is the number of postings the row returns.
 
@@ -39,11 +39,15 @@ By sector: construction 82, public_agency 67, civil_design 53, water_env 36, tra
 | BART (Bay Area Rapid Transit) | top | public_agency | SF | neogov | 19 | 0 |  |
 | Barton & Loguidice | mid | civil_design | Syracuse, Albany, Rochester, Boston, Harrisburg | ukgready | 4 | 2 | Intern (Multiple Locations - Summer 2027); Intern (Transportation Construction Inspection - Summer 2027) |
 | Barton Malow | top | construction | Detroit, Baltimore, Atlanta, Columbus | successfactors | 1 | 1 | Risk Management Intern |
+| Battery Park City Authority | small | public_agency | NYC | StateJobsNY (html) | 1 | 0 |  |
 | Bechtel | top | construction | DC, Houston | phenom | 2 | 2 | Summer Intern 2027 IS&T Support / Summer Intern 2027 Soporte IS&T; 2027 - Summer Intern (AUS) - Engineering |
 | Benesch | top | transportation | Chicago, Boston, Hartford, Nashville, Charlotte | greenhouse | 40 | 40 | Bridge Design & Structural Engineering Internship; Bridge Design & Structural Engineering Internship; Bridge Design & Structural Engineering Internship |
 | Bentley Systems | top | aec_software | Philadelphia | workday | 2 | 2 | Intern; Software Quality Analyst, Intern |
+| Bertin Engineering | small | civil_design | NJ | html | 2 | 0 |  |
+| BETA Group | small | civil_design | Boston, Providence, Hartford | paylocity | 30 | 3 | 2027 Summer Internship – Drinking Water, Wastewater, and Stormwater Engineering; 2027 Summer Internship – Drinking Water, Wastewater, and Stormwater Engineering |
 | BKF Engineers | mid | civil_design | SF, LA, Sacramento | workable | 5 | 5 | 2027 Summer Civil Engineering Intern; 2027 Summer Civil Engineering Intern; 2027 Summer Civil Engineering Intern |
 | BL Companies | mid | civil_design | Hartford, NYC, Boston, Baltimore, Philadelphia | paycom | 0 | 0 |  |
+| Blach Construction | small | construction | SF, LA | bamboohr | 23 | 3 | Project Engineer Intern (SoCal); Project Engineer Intern (Bay Area); Carpenter Apprentice Intern |
 | Black & Veatch | top | water_env | NYC, Boston, DC, SF, LA, Kansas City | successfactors | 42 | 42 | Electrical Engineer Intern - Substation (Chattanooga); Mechanical Engineer Intern - Piping (Raleigh); Structural Engineer Intern, Transmission Line (Bloomington |
 | Bohler | top | civil_design | NYC, NJ, Boston, DC, Philadelphia | gem | 15 | 15 | Civil Engineering Intern - Land Development, Summer 2027; Civil Engineering Intern - Land Development, Summer 2027; Civil Engineering Intern - Land Development, |
 | Boston Water and Sewer Commission | mid | public_agency | Boston | icims | 14 | 0 |  |
@@ -51,22 +55,33 @@ By sector: construction 82, public_agency 67, civil_design 53, water_env 36, tra
 | Bowman Consulting | top | civil_design | NYC, NJ, DC, LA, Chicago | jibe | 28 | 28 | Mechanical (HVAC) Design Intern; Drafting Intern - Summer 2027; Traffic/Transportation Intern - Summer 2027 |
 | Bozzuto | mid | developer_owner | DC, Baltimore, Boston, NYC | greenhouse | 1 | 0 |  |
 | Branch Group | mid | construction | DC, Richmond, Roanoke, Raleigh | successfactors | 12 | 12 | 2027 Summer Intern - Heavy Civil Construction - Advance, NC; 2027 Summer Intern - Heavy Civil Construction - Fayetteville, NC; 2027 Summer Intern - Heavy Civil |
+| Brandow & Johnston | small | structural | LA | paylocity | 4 | 1 | Intern |
 | Brasfield & Gorrie | top | construction | Atlanta, Nashville, Charlotte, Dallas, Miami | jibe | 3 | 3 | Diesel Mechanic Intern - Summer 2026; Co-op / Intern Positions - Spring 2027; DOD SkillBridge Internship - Construction Operations - 2026 |
 | Braun Intertec | mid | geotech_materials | Minneapolis, Dallas, Houston, Austin | workday | 24 | 24 | Archaeology Internship; 2027 Geotechnical Engineering Internship; 2027 Civil Engineering and Construction Materials Testing 6-month Co-op (Bismarck) |
+| Brierley Associates | small | geotech_materials | Denver, SF, Chicago, Detroit, Minneapolis | html (own site, WP Job Openings plugin) | 7 | 1 | Civil Engineering Intern |
 | Brookfield Properties | top | developer_owner | NYC, DC, LA, SF | workday | 14 | 14 | Leasing Intern (Summer Internship 6/7/2027 - 8/13/2027); Intern, Logistics; Intern, Logistics |
 | Brown and Caldwell | top | water_env | SF, LA, NYC, NJ, Boston, DC, Seattle, Denver, Atlanta | ukg | 14 | 14 | Civil Engineering Intern - Summer 2027 (Portland, OR); Sales and Marketing Intern - Summer 2027 (West); Summer 2027 Intern - Construction Management Focus (Salt |
+| Bryant Associates | small | civil_design | Boston | adp | 15 | 0 |  |
+| BSC Group | small | civil_design | Boston, Worcester, Hartford | bamboohr | 2 | 0 |  |
 | Burgess & Niple | mid | civil_design | Columbus, Cincinnati, DC, Phoenix | greenhouse | 6 | 6 | Bridge Design Civil Engineer Co-Op; Civil Engineer Co-Op; Mechanical Engineering Intern |
 | Burns & McDonnell | top | civil_design | NYC, NJ, Boston, DC, SF, LA, Kansas City | directemployers | 188 | 188 | Transmission & Distribution Intern; Mechanical Engineering Intern (Raleigh); Mechanical Engineering Intern (Minneapolis) |
 | C&S Companies | mid | transportation | NYC, LA, San Diego, Syracuse | adp | 45 | 6 | Summer 2027 Intern - Civil Engineering (Aviation); Summer 2027 Intern - Construction Management; Intern - Transportation Construction Inspection (Field Based!) |
+| Cahill Contractors | small | construction | SF | greenhouse | 8 | 0 |  |
 | California Water Service (Cal Water) | mid | utility | SF, LA | workday | 22 | 0 |  |
 | Callahan Construction Managers | mid | construction | Boston, NYC | adp | 25 | 1 | INTERN (SUMMER 2027) |
+| Cannon | small | civil_design | LA, San Luis Obispo, Bakersfield | paylocity | 38 | 4 | Civil Engineering Intern - Land Development; Civil Engineering Intern; Civil Engineering Intern |
+| Capitol Paving of DC | small | construction | DC | html | 2 | 0 |  |
 | Carollo Engineers | top | water_env | Boston, DC, SF, LA | icims | 4 | 4 | Water/Wastewater Engineering Intern; EPIC Engineering Intern; Infrastructure Engineering Intern - Civil / Mechanical |
+| Cauldwell Wingate | small | construction | NYC | adp | 4 | 0 |  |
 | CBG Building Company | mid | construction | DC, Philadelphia, Boston, LA | html | 10 | 1 | INTERNSHIPS |
 | CDM Smith | top | water_env | NYC, NJ, Boston, DC, SF, LA | jibe | 45 | 45 | Masters Environmental Engineering Intern (Summer 2027!); Bachelors/Masters - Construction Intern (Summer 2027!); Management Specialist Intern - Program Services |
+| CDW Consultants | small | civil_design | Boston | html (own site) | 5 | 0 |  |
 | Cemex USA | top | manufacturer | Houston, LA, Miami | successfactors | 25 | 25 | Intern; PROFESSIONAL INTERNSHIP DEVELOPMENT AGGREGATES; PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX |
 | CHA Consulting | top | civil_design | NYC, NJ, Boston, DC, Albany | icims | 5 | 5 | Corporate Services Internships - Summer 2027; Digital & Information Technology Internships - Summer 2027; Architecture Internships - Summer 2027 |
 | Cianbro | top | construction | Baltimore, Hartford, Portland ME | html (own site, Webflow list) | 3 | 3 | Carpenter Pre-Apprentice; College Internship; Pipefitter Pre-Apprentice |
+| Citnalta Construction | small | construction | NYC | html (Miter job board) | 3 | 0 |  |
 | City and County of San Francisco (SFPUC, SFMTA, Public Works, Airport, Port) | top | public_agency | SF | smartrecruiters | 11 | 9 | Student Intern Program, Summer 2027 - Engineering, Architecture, Landscape Architecture, Construction Management, Project Management, and Land Surveying – Publi |
+| City of Berkeley | small | public_agency | SF | neogov | 18 | 1 | YouthWorks Intern |
 | City of Boston | top | public_agency | Boston | neogov | 1 | 1 | Community/Cultural Calendar Development Intern |
 | City of Cambridge MA | mid | public_agency | Boston | taleo | 48 | 1 | Police Cadet |
 | City of Irvine | mid | public_agency | LA | neogov | 7 | 1 | Part-Time Police Cadet |
@@ -79,23 +94,31 @@ By sector: construction 82, public_agency 67, civil_design 53, water_env 36, tra
 | City of San Diego | top | public_agency | LA | neogov | 40 | 0 |  |
 | City of San Jose | top | public_agency | SF | neogov | 44 | 3 | Student Intern (Unbenefited, Part-Time) - Council District 3 Office; Law Student Intern; Student Intern (Unbenefited, Part-Time) - Council District 2 Office |
 | City of Santa Monica | mid | public_agency | LA | neogov | 5 | 0 |  |
+| City of Stamford CT | small | public_agency | NYC, CT | neogov | 29 | 8 | League Director - Fall/ Winter 2026-2027; Assistant Aquatics Director - Fall / Winter 2026; Head Lifeguard- Fall / Winter 2026-2027 |
 | Civil & Environmental Consultants | mid | water_env | Boston, Philadelphia, Pittsburgh, Chicago | icims | 47 | 47 | Transportation Engineering Intern - Summer 2027; Environmental Intern - Summer 2027; Marketing Intern - Summer 2027 |
 | Clark Construction | top | construction | DC, SF, LA, San Diego, Seattle | workday | 27 | 27 | Safety Summer Associate (Summer 2027); Summer Associate - Water/Wastewater (Summer 2027); Summer Associate (Summer 2027) |
 | Clark Pacific | mid | manufacturer | Sacramento, SF, LA | ukg | 1 | 1 | Intern, Engineering |
 | Clune Construction | mid | construction | NYC, DC, SF, LA, Chicago | workday | 1 | 1 | Risk Management Intern |
 | Coffman Engineers | mid | structural | LA, San Diego, Seattle, Portland | smartrecruiters | 6 | 6 | Civil Engineering Intern; Structural Engineering Intern; Electrical Engineering Intern |
+| Colbert Matz Rosenfelt | small | civil_design | Baltimore | html | 3 | 0 |  |
 | Colliers Engineering & Design | top | civil_design | NYC, NJ, DC, Philadelphia | jibe | 33 | 33 | Building Envelope Commissioning Intern; Structural Engineering Intern; Civil Engineering Intern - Highway Design |
 | Collins Engineers | mid | transportation | Boston, DC, Baltimore, Chicago, Providence, Milwaukee | paycom | 6 | 6 | Engineering Intern - Construction Inspection (51613); Engineering Intern - Civil/Design (51564); Engineering Intern - Structural (51454) |
+| Columbia Construction | small | construction | Boston | paylocity | 10 | 1 | Spring 2027 Internship |
 | Commonwealth of Massachusetts (MassDOT, MassDEP, DCR) | top | public_agency | Boston, Worcester, Springfield | taleoenterprise | 51 | 50 | Environmental Justice and Air Quality Intern (Worcester) (UNPAID); Clean Energy Results Program/Water Utility Resilience Program Intern (UNPAID); Bureau of Wate |
 | Commonwealth of Pennsylvania (PennDOT, DEP) | top | public_agency | Philadelphia, Pittsburgh, Harrisburg | neogov | 8 | 0 |  |
 | Con Edison | top | utility | NYC | oraclehcm | 4 | 4 | Analyst Aide Temp Coops - College Students (Business Majors); Engineering Aide Temp Coops - College Students (Engineering Majors); Computer Aide Temp Coops - Co |
+| Concrete General | small | construction | DC | html | 3 | 0 |  |
+| Condon-Johnson & Associates | small | geotech_materials | SF, LA, Seattle | jazzhr | 26 | 2 | Construction Intern; Project Engineer Intern |
+| Coneco Engineers & Scientists | small | water_env | Boston | html | 2 | 0 |  |
 | Consigli Construction | mid | construction | NYC, Boston, DC, Hartford, Worcester | workable | 50 | 50 | Estimating Intern (Summer 2027); Estimating Intern (Summer 2027); HR Operations Intern (Summer 2027) |
 | Consor Engineers | top | transportation | SF, LA, Sacramento, San Diego, Houston, Seattle, Portland, Miami | icims | 4 | 4 | Transportation Intern; Transportation Planning Student Intern; Transportation Intern |
 | Conti Federal Services | mid | construction | NJ, Orlando | ukgready | 44 | 1 | Construction Operation Intern – Germany |
 | Contra Costa Water District | mid | public_agency | SF | neogov | 2 | 0 |  |
 | Control Point Associates | mid | civil_design | NJ, NYC, Boston, Philadelphia | jazzhr | 22 | 1 | Internship Application |
+| Converse Consultants | small | geotech_materials | LA | html (own site) | 2 | 0 |  |
 | Cordoba Corporation | mid | cm_program_mgmt | LA, SF, Sacramento, San Diego | icims | 0 | 0 |  |
 | County of Orange CA (OC Public Works) | top | public_agency | LA | neogov | 17 | 15 | Law Student Intern (Unpaid); Health Disaster Preparedness (Unpaid Intern); Emergency Management: Hazard Mitigation-Climate Adaptation Intern - OCSD (Unpaid Inte |
+| CP Engineers | small | water_env | NJ | workable | 17 | 0 |  |
 | CRH Americas | top | manufacturer | Atlanta, NJ, Boston, Hartford, Albany | successfactors | 65 | 63 | Intern :Construction; Intern - Environmental; Aggregates Intern |
 | CSG Consultants | mid | civil_design | SF, LA, Sacramento | greenhouse | 5 | 0 |  |
 | Cumming Group | mid | cm_program_mgmt | NYC, Boston, DC, SF, LA | workday | 49 | 0 |  |
@@ -107,22 +130,39 @@ By sector: construction 82, public_agency 67, civil_design 53, water_env 36, tra
 | DC Water | top | public_agency | DC | oraclehcm | 30 | 0 |  |
 | DCI Engineers | mid | structural | SF, LA, San Diego, Seattle, Portland | adp | 49 | 13 | Structural Intern - Summer 2027; Structural Intern - Summer 2027; Structural Intern - Summer 2027 |
 | Degenkolb Engineers | mid | structural | SF, LA, San Diego, Seattle | hirebridge (via html) | 14 | 1 | Entry-Level Structural Engineer ,  Intern |
+| Dellbrook JKS | small | construction | Boston | workable | 9 | 0 |  |
+| Delon Hampton & Associates | small | civil_design | DC | adp | 7 | 0 |  |
+| Delphi Construction | small | construction | Boston | bamboohr | 8 | 0 |  |
 | Delve Underground | mid | geotech_materials | SF, NYC, Boston, DC, LA, Seattle | rippling | 22 | 3 | Civil Engineer Intern Co-Op; Civil Engineering Intern; Civil Engineering Intern - Summer 2027 |
 | DeSilva Gates Construction | mid | construction | SF | workable | 4 | 0 |  |
 | DeSimone Consulting Engineering | mid | structural | NYC, Miami, SF, Boston, Chicago, LA | ukg | 20 | 0 |  |
+| Development Facilitators (DFI) | small | civil_design | Baltimore, DC | html | 9 | 0 |  |
 | Dewberry | top | civil_design | NYC, NJ, Boston, DC, LA | icims | 49 | 46 | GIS Analyst Intern; Site/Civil Engineering Intern; Construction Management Intern |
 | Dimeo Construction | mid | construction | Providence, Boston, Hartford | workable | 6 | 0 |  |
+| DiPrete Engineering | small | civil_design | Providence, Boston | paycor | 1 | 0 |  |
+| DMY Engineering Consultants | small | geotech_materials | DC, Baltimore | html | 6 | 0 |  |
 | Dominion Energy | top | utility | Richmond, DC | successfactors | 2 | 2 | Intern - Associate Project Design (Northern Virginia - Multiple Locations); Nuclear Intern - Engineering Coordination Mechanical Engineer - Surry |
+| Donohoe Construction | small | construction | DC | icims | 40 | 0 |  |
 | DPR Construction | top | construction | NYC, NJ, Boston, DC, SF, LA | workday | 9 | 9 | Union - Apprentice Concrete; Union - Concrete Apprentice Carpenter; Apprenticeships & Training Coordinator-Electrical |
+| Dr. Sauer & Partners | small | geotech_materials | DC | html (own site) | 5 | 0 |  |
 | Dudek | mid | water_env | SF, LA, San Diego, Sacramento | icims | 0 | 0 |  |
 | Duke Energy | top | utility |  | workday | 2 | 1 | Electrician Apprentice Substation Construction |
+| Dustin Construction | small | construction | DC | html | 10 | 1 | Intern |
 | Dynamic Engineering Consultants | mid | civil_design | NJ, Philadelphia, Dallas, Miami | icims | 19 | 19 | Traffic & Transportation Engineering Internship (Summer 2027); Traffic & Transportation Engineering Internship (Summer 2027); Land Surveyor Internship (Summer 2 |
 | EA Engineering, Science, and Technology | mid | water_env | Baltimore, NYC, DC, Seattle | greenhouse | 16 | 0 |  |
+| EBA Engineering | small | civil_design | DC, Baltimore | applicantpro | 8 | 0 |  |
 | EBMUD (East Bay Municipal Utility District) | top | public_agency | SF | neogov | 1 | 0 |  |
+| ECCO III Enterprises | small | construction | NYC | html (own site) | 25 | 0 |  |
+| Eckersley O'Callaghan | small | structural | NYC, SF, LA | html (own site) | 15 | 0 |  |
 | ECS Group of Companies | top | geotech_materials | DC, Baltimore, Richmond, Charlotte, Atlanta | jibe | 136 | 136 | Construction Materials Internship (Level 3); Construction Materials Internship (Level 2); Construction Materials Internship (Level 2) |
+| Ehlert Bryan | small | structural | DC | html (own site) | 4 | 1 | Structural Engineering Internship |
+| EKI Environment & Water | small | water_env | SF, LA | adp | 11 | 0 |  |
 | Empire State Development | mid | public_agency | NYC | StateJobsNY (html) | 31 | 0 |  |
 | ENGEO | mid | geotech_materials | SF, LA, Sacramento | paylocity | 22 | 2 | Geotechnical Engineering Intern; Geotechnical Engineering Intern |
+| Entech Engineering | small | civil_design | Philadelphia, Harrisburg, Pittsburgh | ukgready | 24 | 1 | Internship - Summer 2027 |
+| Environmental Resolutions Inc | small | civil_design | NJ, Philadelphia | adp | 7 | 0 |  |
 | Environmental Science Associates | mid | water_env | SF, LA, San Diego, Sacramento, Seattle | greenhouse | 21 | 0 |  |
+| Epsilon Associates | small | water_env | Boston | bamboohr | 6 | 0 |  |
 | ERM | top | water_env | NYC, NJ, Boston, DC, SF, LA | workday | 10 | 9 | Internship Environmental Health and Safety; Sustainability Analyst (Intern); Environmental Consulting Intern - Nature, Water & Impact Assessment |
 | Esri | top | aec_software | LA, DC, Boston | greenhouse | 1 | 1 | R&D Internship – Developer Technology |
 | Essential Utilities (Aqua, Peoples) | top | utility | Philadelphia, Pittsburgh | workday | 3 | 0 |  |
@@ -386,6 +426,7 @@ By sector: construction 82, public_agency 67, civil_design 53, water_env 36, tra
 | AvalonBay Communities | Radancy TalentBrew site (jobs.avalonbay.com, now redirecting to jobs.vivmarkresidential.com) answers 403 from a Cloudflare bot wall to plain requests, so @talentbrew cannot read it; Workday behind | TalentBrew behind Cloudflare | https://jobs.avalonbay.com/search-jobs?k=intern |
 | Balfour Beatty US | unsupported ATS: Dayforce (Ceridian) candidate portal | Dayforce | https://jobs.dayforcehcm.com/balfourbeatty/CANDIDATEPORTALBUILDINGCIVILS |
 | Barletta Heavy Division | no job board: barlettaco.com/careers has no job list or ATS link (internships section with contact only) | none | https://barlettaco.com/careers/ |
+| Barr & Barr | no job board found on the careers page (no list or ATS link) | none found | https://www.barrandbarr.com/careers/ |
 | Beals and Thomas | no job board: one opening listed as text, apply by e-mail recruiting@bealsandthomas.com | none (email) | https://www.bealsandthomas.com/new-careers |
 | Bernards | no job board found: bernards.com/careers has no job list or ATS link in its HTML | none found | https://www.bernards.com/careers/ |
 | BOND Brothers | no job board found: bondbrothers.com/careers has only a contact/resume form (Gravity Forms), no job list or ATS link | none (form) | https://bondbrothers.com/careers/ |
@@ -404,13 +445,16 @@ By sector: construction 82, public_agency 67, civil_design 53, water_env 36, tra
 | Churchill Consulting Engineers | part of Trilon Group; its careers link to the Trilon Pinpoint board, saved as 'Trilon Group (Rinker Design Associates)' | pinpoint | https://trilongroup.pinpointhq.com |
 | Clayco | unsupported ATS: Crelate candidate portal widget (app.crelate.com) embedded on claycorp.com/careers/professionals | Crelate | https://claycorp.com/careers/professionals |
 | Coakley & Williams Construction | unsupported ATS: Criterion HCM job board (iframe on coakleywilliams.com/work-at-cwc) | Criterion HCM | https://coakleynwilliamsconstruction.criterionhcm.com/jobs/262/1/ |
+| Commodore Builders | careers URL answers 404 and no ATS host in the page HTML; not researched further (small firm) | none found | https://commodorebuilders.com/careers |
 | Corman Kokosing | subsidiary of Kokosing; cormankokosing.com and kokosing.biz both time out from this network (ConnectTimeout), ATS not identified | unknown | https://www.cormankokosing.com/ |
 | Cornerstone Earth Group | no job board: apply by e-mail careers@cornerstoneearth.com | none (email) | https://cornerstoneearth.com/careers/ |
+| Cranshaw Construction | not researched beyond finding the careers page (small firm, list ran out of budget); no ATS host in the page HTML | none found | https://cranshaw.com/about/careers/ |
 | DC Government (DDOT, DPW, DOEE) | unsupported ATS: Oracle PeopleSoft Candidate Gateway (fluid). careers.dc.gov meta-refreshes to /psp/erecruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?FOCUS=Applicant ; a plain GET of the /psc/ component returns a 'cookies required' login error page, so reading it needs a cookie session plus PeopleSoft ICAJAX posts (not simple JSON/HTML) | PeopleSoft | https://careers.dc.gov/psp/erecruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?FOCUS=Applicant |
 | Denver Water | unsupported ATS: ADP Recruiting Management (recruiting.adp.com/srccar, not Workforce Now/MyJobs) | ADP Recruiting Management | https://recruiting.adp.com/srccar/public/RTI.home?c=1164851&d=DenverWaterExternalCareerSite |
 | Devcon Construction | no job board: Wix careers page with a resume form, no job list or ATS link | none | https://www.devcon-const.com/careers |
 | E-J Electric | no job board found: ej1899.com/careers has no job list or ATS link | none found | https://www.ej1899.com/careers/ |
 | E.W. Howell | no job board: careers page only links to the company's Indeed page | none (Indeed) | https://www.indeed.com/cmp/Ew-Howell-Construction-Group-1/jobs |
+| Elaine Construction | no job board found on the careers page (no list or ATS link) | none found | https://www.elaine.com/careers/ |
 | Englekirk | acquired by WSP (englekirk.com/careers redirects to wsp.com/en-us/careers) |  | https://www.wsp.com/en-us/careers/job-opportunities?country=US |
 | Environmental Partners Group | acquired by Apex Companies (envpartners.com now shows Apex Companies, LLC; old careers page 404) |  | https://www.envpartners.com/ |
 | Forell Elsesser | no careers page or job board on its site (only a LinkedIn link) |  | https://www.forell.com/ |
@@ -483,6 +527,7 @@ By sector: construction 82, public_agency 67, civil_design 53, water_env 36, tra
 | Sam Schwartz | acquired by TYLin (samschwartz.com redirects to tylin.com/samschwartz); jobs are on TYLin's board |  | https://www.tylin.com/samschwartz |
 | Sanborn Head | unsupported ATS: ClearCompany (hrmdirect redirects to apply.clearcompany.com, JS list) | ClearCompany | https://apply.clearcompany.com/sanbornhead |
 | Schaaf & Wheeler | no job board: careers page, apply by e-mail jobs@swsv.com (site now schaafandwheeler.com) | none (email) | https://schaafandwheeler.com/careers.shtml |
+| Sciame Construction | careers URL answers 404 and no ATS host in the page HTML; not researched further (small firm) | none found | https://sciame.com/careers |
 | Severud Associates | no job board: two openings listed as plain text, apply by email (positions@severud.com) |  | https://www.severud.com/our-firm/careers/ |
 | SFMTA / SFPUC | covered by the City and County of San Francisco row (same SmartRecruiters board CityAndCountyOfSanFrancisco1) | smartrecruiters (covered) | https://careers.smartrecruiters.com/CityAndCountyOfSanFrancisco1 |
 | Sika USA | unsupported ATS: IBM Kenexa BrassRing (global Sika job search; usa.sika.com vacancy pages load it by script) | BrassRing | https://krb-xjobs.brassring.com/TGnewUI/Search/Home/Home?partnerid=30001&siteid=5009#home |

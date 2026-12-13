@@ -359,3 +359,43 @@ Yonkers Contracting,https://yonkerscontracting.bamboohr.com/careers,@bamboohr
 Advanced Infrastructure Design (AID),https://aidpe.com/careers/,@html:h5.elementor-heading-title
 Albert A. Webb Associates,https://webbassociates.applicantpro.com/jobs/,@applicantpro
 Armand Corporation,https://armandcorporation.applytojob.com/apply,@jazzhr
+Battery Park City Authority,https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&AgID=545,@html:a[href*='vacancyDetailsView.cfm']
+Bertin Engineering,https://www.bertinengineering.com/careers,@html:div.sqs-html-content h3
+BETA Group,https://recruiting.paylocity.com/recruiting/jobs/All/75981c30-5979-4bfc-b653-adf458735785/BETA-GROUP-INC,@paylocity
+Blach Construction,https://blachconstruction.bamboohr.com/careers,@bamboohr
+Brandow & Johnston,https://recruiting.paylocity.com/recruiting/jobs/All/44b8ed72-047f-4b09-95fc-0111999e8918/BJ-HBK-Inc,@paylocity
+Brierley Associates,https://www.brierleyassociates.com/careers/,@html:a.awsm-job-item >> h2.awsm-job-post-title
+Bryant Associates,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=698d8929-54b6-4bad-8f33-ca7905fa40e7&ccId=19000101_000001&lang=en_US,@adp
+BSC Group,https://bsccompanies.bamboohr.com/careers,@bamboohr
+Cahill Contractors,https://job-boards.greenhouse.io/cahillcontractors,@greenhouse
+Cannon,https://recruiting.paylocity.com/recruiting/jobs/All/80846ac9-8482-4519-8509-7071d98b1b90/Cannon-Corp,@paylocity
+Capitol Paving of DC,https://capitolpaving.com/careers/,@html:h4.et_pb_module_header
+Cauldwell Wingate,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7db5834f-a182-4f78-991c-a5604aaf437e&ccId=19000101_000001&lang=en_US,@adp
+CDW Consultants,https://www.cdwconsultants.com/about-us/careers/,@html:h3.fl-heading
+Citnalta Construction,https://jobs.miter.com/citnalta-construction-corp,@html:div[class*='_container'] > div > div[class$='_title']
+City of Berkeley,https://www.governmentjobs.com/careers/berkeley,"@neogov:Berkeley, CA"
+City of Stamford CT,https://www.governmentjobs.com/careers/stamfordct,"@neogov:Stamford, CT"
+Colbert Matz Rosenfelt,https://www.cmrengineers.com/careers,@html:div.job-listing-title
+Columbia Construction,https://recruiting.paylocity.com/recruiting/jobs/All/85842f4e-7110-4fa2-b69b-badec17247df/Columbia-Construction-Company,@paylocity
+Concrete General,https://concretegeneral.com/employment/,@html:ul.cgi-open-positions h4
+Condon-Johnson & Associates,https://condonjohnson.applytojob.com/apply,@jazzhr
+Coneco Engineers & Scientists,https://coneco.com/careers/,@html:div.page-default-content h3.wp-block-heading
+Converse Consultants,https://www.converseconsultants.com/careers,@html:#careers .career .job-title
+CP Engineers,https://apply.workable.com/cp-engineers/,@workable
+Dellbrook JKS,https://apply.workable.com/dellbrookjks/,@workable
+Delon Hampton & Associates,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eede96e8-adaa-430c-a356-f9c7eab7ce5e&ccId=19000101_000001&lang=en_US,@adp
+Delphi Construction,https://delphiconstruction.bamboohr.com/careers,@bamboohr
+Development Facilitators (DFI),https://www.dfiengineering.com/careers,@html:div.job-wrapper div.body-copy.large
+DiPrete Engineering,https://recruitingbypaycor.com/career/CareerHome.action?clientId=8a7883d088e0b78e01893083854f1bdc,@paycor
+DMY Engineering Consultants,https://dmyec.com/openings/,@html:a.opening >> h3.opening-name
+Donohoe Construction,https://jobs-donohoe.icims.com/jobs/search?ss=1,@icims
+Dr. Sauer & Partners,https://www.dr-sauer.com/careers/vacancies,@html:a.node_teaser_details_title
+Dustin Construction,https://dustinconstruction.com/job-openings/,@html:ul.openings li
+EBA Engineering,https://ebaengineering.applicantpro.com/jobs/,@applicantpro
+ECCO III Enterprises,https://ecco-iii.com/careers/,@html:.elementor-post__card h3.elementor-post__title a
+Eckersley O'Callaghan,https://www.eocengineers.com/careers,@html:tbody tr td.col-md-4:first-child
+Ehlert Bryan,https://ehlert-bryan.com/about/careers/,@html:.et_pb_with_border .et_pb_text_inner p
+EKI Environment & Water,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2ac04128-bcdc-4f9a-a089-79c4da84e4e5&ccId=19000101_000001&lang=en_US,@adp
+Entech Engineering,https://secure7.saashr.com/ta/6210112.careers?CareersSearch,@ukgready
+Environmental Resolutions Inc,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f587a4e1-fe04-4231-afcb-0834d7c5c98f&ccId=9201654360097_2&lang=en_US,@adp
+Epsilon Associates,https://epsilonassociates.bamboohr.com/careers,@bamboohr
