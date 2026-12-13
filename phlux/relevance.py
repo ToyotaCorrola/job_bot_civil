@@ -141,7 +141,10 @@ class Classifier:
         for name, pattern in self.role_phrases:
             hit = _hit(pattern, title)
             if hit:
-                # A role phrase can sit beside a more specific field ("Field Engineer - Bridges").
+                # A role phrase that names its own field decides ("Environmental Scientist/Geologist").
+                if name not in ("civil", "construction", "engineering"):
+                    return name, hit
+                # A general one can sit beside a more specific field ("Field Engineer - Bridges").
                 specific = next(((n, h) for n, p in self.disciplines for h in [_hit(p, title)]
                                  if h and n not in (name, "civil", "construction")), None)
                 return specific or (name, hit)

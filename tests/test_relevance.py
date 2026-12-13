@@ -279,3 +279,11 @@ def test_more_disciplines(title, discipline):
 def test_adjacent_work_is_badged_by_what_it_is(title, badge):
     verdict = classify(title, "civil_design")
     assert (verdict.label, verdict.discipline) == ("adjacent", badge), verdict.reasons
+
+
+@pytest.mark.parametrize("title, discipline", [
+    ("Environmental Scientist/Geologist Intern", "environmental"), ("Field Engineer Intern, Geotechnical", "geotechnical"),
+    ("Civil Engineering Intern, Water Resources", "water"), ("Structural Engineer Intern, Water", "structural"),
+])
+def test_a_role_that_names_its_field_keeps_it(title, discipline):
+    assert classify(title, "civil_design").discipline == discipline

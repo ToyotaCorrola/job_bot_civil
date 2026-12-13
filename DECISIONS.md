@@ -51,6 +51,16 @@ Short notes on choices made while turning the robotics scraper into phlux-civil,
 - **`has_internships` now means "has something to email".** A run that finds only accounting interns or rural postings sends nothing; the postings are still stored.
 
 - **A title is judged part by part, the job before the team.** "Electrical Engineering Intern - Aviation & Federal" was being kept as transportation because of the team's market; the first part of a title that names a role, an excluded function or a discipline now decides. Found in the first full scrape, along with law, leasing and security interns and roles open only to returning interns, which are now excluded.
+- **Some roles are closed to a new applicant whatever else the title says** (`restricted` in `relevance.json`): "For Current/Former Interns Only", "Returning Intern", "New Grad", DoD SkillBridge, union apprenticeships, "Students ONLY" of one named university.
+- **What a student job is called does not decide.** "Internship Program", "Student Assistant", "General Applicant Pool", "College Aide" are `neutral_phrases`: they are set aside before the vague-function words (program, assistant, services) are checked, so Walsh's "Internship Program - Bay Area" is kept as an internship with no discipline stated.
+- **Agencies and utilities keep a no-discipline title only when it is bare.** They hire across every function, and the excluded list can never name them all ("Revenue Intern", "Labor Relations", "Continuous Improvement"). At employers in `bare_title_sectors` a title is `generic` only when nothing is left once the student-job words are taken out ("College Aide", "Summer Intern", "Student Intern, Level II"). Engineering and construction firms still keep unknown functions as `generic`, because there an unnamed team is usually an engineering one. The cost: an agency internship in the field whose title uses none of the listed words is missed; add the word to `disciplines`.
+- **Power, controls, piping, process and missile work are other disciplines**, with electrical and mechanical. EH&S, hydrogeology, geophysics, laboratory, building science and ecosystem restoration are named in-scope ones.
+- **Adjacent work is badged by what it is**: planning, energy, or data & analytics (`adjacent_badges`).
+- **Connecticut counts statewide as tier 1.** Its towns are close together and the Census place file leaves many out; a state with no rural interior worth excluding is simpler listed whole, as New Jersey is.
+- **Towns the Census place file does not list are named in `locations.json`.** New England towns, Pennsylvania and Michigan townships and New York neighbourhoods are not Census "places", so distance cannot be measured for them; the suburbs that turned up in real postings (Acton MA, Worcester PA, Canton MI, East Elmhurst NY) and their neighbours are listed under their metro.
+- **A location that names a state but no real town is undecided, not rural.** "Nationwide, CA", "Field Assignment, KS", "Florida, FL", a county, or a town written without its state that several states share is `unknown` and kept with the "location not stated" label. A named town that no metro accepts is still dropped.
+- **More board styles are read**: "US | NY | New York - address", "US.FL.Orlando.address", "Houston, US-TX, United States", "Westwood-MA", "Minneapolis/St Paul, MN", towns and states run together without commas, a borough or neighbourhood alone, "Greater X Area" and "X Metro".
+- **A place abroad followed by "+3" is out of scope.** "Birmingham, United Kingdom +3" names a foreign place; the uncounted others are not assumed to be in the US. A US town off the map followed by "+2" stays undecided.
 
 ## Adapters
 
@@ -66,6 +76,10 @@ Short notes on choices made while turning the robotics scraper into phlux-civil,
 - **NEOGOV rows carry a home (`@neogov:Los Angeles, CA`).** Agencies often give a street address or a building as the location; the home places those postings on the map.
 - **An iCIMS portal that only forwards to another site is an error.** Several firms kept the portal address but moved their listings to a branded site; the old behaviour read that as "no jobs" and would have marked stored postings closed.
 - **Bot challenges are not worked around.** Boards that answer scripts with a CAPTCHA or a JavaScript challenge (Systra, NJ Transit, New Jersey civil service) are listed as unreadable.
+- **SuccessFactors sites that draw their job list with a script are read through the site's own search service.** The older template puts the jobs in the page; the newer one asks `/services/recruiting/v1/jobs`, ten at a time. The row's Link carries the keyword (`q=intern`), since such sites list thousands of jobs.
+- **Taleo Business Edition is read in one session**, because its "next page" links only work with the cookie the first page set. Before this a long board stopped at its first page.
+- **UKG Ready is read on all three of its hosts** (saashr.com, mykronos.com, entertimeonline.com) and with a company id that is a name as well as a number. ApplicantPro is also read on applicantpool.com.
+- **A shortfall warning needs a real gap.** Taleo Enterprise and SuccessFactors report totals that count a posting once per location; a warning is written only when more than three postings and more than a tenth of the total are missing.
 
 ## Tagging, website and discovery
 
