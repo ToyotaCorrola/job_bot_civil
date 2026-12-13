@@ -79,3 +79,43 @@ HDR,civil_design,top,"multidisciplinary: water, transportation, resources"
 Heidelberg Materials,manufacturer,top,
 Hensel Phelps,construction,top,"general contractor: buildings, aviation, water"
 Hill International,cm_program_mgmt,top,
+Hines,developer_owner,top,"real estate developer, investor and manager"
+HITT Contracting,construction,top,
+HNTB,transportation,top,"bridges, highways, transit, aviation"
+Holder Construction,construction,top,
+IMEG,civil_design,top,"MEP, structural and civil building engineering"
+Intertek PSI,geotech_materials,top,
+Jacobs,civil_design,top,"multidiscipline infrastructure, water, transportation, federal"
+JE Dunn Construction,construction,top,"general contractor: healthcare, mission critical, education"
+JLL,cm_program_mgmt,top,
+KCI Technologies,civil_design,top,
+Keller North America,geotech_materials,top,geotechnical specialty contractor
+Kiewit,construction,top,"heavy civil, transportation, water, power and building contractor/engineer"
+Kimley-Horn,civil_design,top,"land development, transportation, water"
+"King County (Metro, Wastewater Treatment)",public_agency,top,"county government, transit, wastewater"
+Kleinfelder,geotech_materials,top,"geotechnical, materials testing, environmental"
+KPFF,structural,top,
+LA Metro,public_agency,top,transit agency
+Langan,geotech_materials,top,
+Layton Construction,construction,top,
+Lendlease,construction,top,
+LJA Engineering,civil_design,top,"land development, transportation, water"
+Los Angeles County (Public Works),public_agency,top,"county government, public works"
+Mace,cm_program_mgmt,top,program and construction management consultancy
+Martin Marietta,manufacturer,top,
+"Maryland DOT (SHA, MTA, MDTA, Port)",public_agency,top,state DOT
+Massport (Massachusetts Port Authority),public_agency,top,airports and seaport authority
+MBTA,public_agency,top,transit agency
+McCarthy Building Companies,construction,top,"general contractor: buildings, water, heavy civil"
+Mead & Hunt,civil_design,top,"aviation, water, transportation, architecture"
+Metropolitan Washington Airports Authority (MWAA),public_agency,top,airports and Dulles toll road authority
+Metropolitan Water District of Southern California,public_agency,top,regional water wholesaler
+Metropolitan Water Reclamation District of Greater Chicago,public_agency,top,wastewater and stormwater
+Michael Baker International,transportation,top,
+Michels,construction,top,"pipeline, tunneling, transmission, foundations and heavy civil contractor"
+Montgomery County MD,public_agency,top,"county government: transportation, environment"
+Montrose Environmental,water_env,top,
+Mott MacDonald,civil_design,top,"transportation, water, tunnels, buildings"
+"MTA (NYC Transit, Construction & Development, LIRR, Metro-North)",public_agency,top,"subway, bus, commuter rail, capital construction"
+MWRA (Massachusetts Water Resources Authority),public_agency,top,water and sewer authority
+National Grid US,utility,top,"electric and gas utility (NY, MA)"
