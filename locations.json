@@ -37,6 +37,7 @@
     {
       "name": "Connecticut",
       "tier": 1,
+      "states": ["CT"],
       "centers": [["CT", "New Haven", 14], ["CT", "Hartford", 16]],
       "towns": {
         "CT": ["New Haven", "Hartford", "West Hartford", "East Hartford", "Glastonbury", "Rocky Hill", "Wethersfield",

@@ -73,6 +73,17 @@ class TestLocation:
         assert location("", "Boston, MA") == "Boston, MA"
         assert location("Countywide", "Los Angeles, CA") == "Los Angeles, CA"
 
+    @pytest.mark.parametrize("shown", [
+        "County of San Diego, CA", "Pasadena City Hall, CA", "California 90017, CA",
+        "Various locations throughout Baltimore County, MD", "Multiple locations in King County, WA",
+    ])
+    def test_home_stands_in_for_the_agencys_own_area(self, shown):
+        assert location(shown, "Home, ST") == "Home, ST"
+        assert location(shown) == shown
+
+    def test_a_named_county_elsewhere_is_kept(self):
+        assert location("Cumberland County, PA", "Harrisburg, PA") == "Cumberland County, PA"
+
     def test_without_a_home_the_text_is_kept(self):
         assert location("10  Park Plaza,  Boston") == "10 Park Plaza, Boston"
 

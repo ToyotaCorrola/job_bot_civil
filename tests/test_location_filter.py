@@ -145,3 +145,35 @@ def test_cli(capsys):
     assert "in_scope tier 1 (New York City) -> kept" in out
     assert "out_of_scope -> dropped" in out
     assert location_filter.main([]) == 2
+
+
+@pytest.mark.parametrize("text, tier, place", [
+    ("Location QUEENS", 1, "New York, NY"),
+    ("White Plains", 1, "White Plains, NY"),
+    ("Albany", 3, "Albany, NY"),
+    ("US | NY | New York - 322 Eighth Avenue", 1, "New York, NY"),
+    ("US | IL | Chicago - 200 South Wacker Drive", 2, "Chicago, IL"),
+    ("US.FL.Orlando.482 S Keller Rd", 2, "Orlando, FL"),
+    ("US.NV.Henderson", 2, "Henderson, NV"),
+    ("Houston, US-TX, United States", 2, "Houston, TX"),
+    ("Westwood-MA", 1, "Westwood, MA"),
+    ("Washington DC, USA", 1, "Washington, DC"),
+    ("Berlin-CT", 1, "Berlin, CT"),
+])
+def test_more_board_styles(text, tier, place):
+    verdict = check(text)
+    assert (verdict.status, verdict.tier, verdict.place) == (IN_SCOPE, tier, place), verdict.reason
+
+
+def test_a_bare_town_named_in_two_states_stays_unknown():
+    assert check("Richmond").status == UNKNOWN
+    assert check("Marcy").status == UNKNOWN
+
+
+def test_a_barred_place_abroad_is_out_of_scope():
+    assert check("CA | ON | Toronto - 3381 Steeles Avenue East").status == OUT_OF_SCOPE
+
+
+def test_a_county_cannot_be_placed():
+    verdict = check("Southern Santa Clara County, CA")
+    assert verdict.status == UNKNOWN and "county" in verdict.reason

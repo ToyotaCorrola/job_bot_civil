@@ -59,10 +59,16 @@ def agency_request(url: str) -> Tuple[str, List[Tuple[str, str]]]:
     return segments[1], params
 
 
+# An agency's own area rather than a town: "County of San Diego, CA", "Pasadena City Hall, CA",
+# "Various locations throughout Baltimore County, MD", "California 90017, CA".
+_AREA = re.compile(r"\b(?:county of|city of|throughout|various|multiple|metropolitan area|city hall|city yards?)\b|\b\d{5},\s*[A-Z]{2}$",
+                   re.IGNORECASE)
+
+
 def location(shown: str, home: str = "") -> str:
-    """Return a posting's location: what the agency typed, or *home* when that names no US state."""
+    """Return a posting's location: what the agency typed, or *home* when that names no US state or only the agency's area."""
     shown = " ".join(shown.split())
-    if home and not _STATE.search(shown):
+    if home and (not _STATE.search(shown) or _AREA.search(shown)):
         return home
     return shown
 

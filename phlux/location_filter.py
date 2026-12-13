@@ -126,6 +126,20 @@ class LocationFilter:
         self.metros.sort(key=lambda m: m.tier)
         self.states_in_scope = {state for m in self.metros
                                 for state in [*m.states, *(s for s, _ in m.towns), *(c[0] for c in m.centers)]}
+        # Towns the file names, by name alone, for boards that give a town and no state.
+        self.named_towns: Dict[str, set] = {}
+        for metro in self.metros:
+            for state, town in [*metro.towns, *((c[0], _key(c[1])) for c in metro.centers)]:
+                self.named_towns.setdefault(town, set()).add(state)
+
+    def _with_states(self, text: str) -> str:
+        """Give a state to each bare town in *text* that ``locations.json`` names in one state only."""
+        parts = []
+        for part in text.split(";"):
+            part = part.strip()
+            states = self.named_towns.get(_key(part), ())
+            parts.append(f"{part}, {next(iter(states))}" if len(states) == 1 else part)
+        return "; ".join(parts)
 
     # ── One place ────────────────────────────────────────────────────────────
 
@@ -173,7 +187,7 @@ class LocationFilter:
         text = " ".join((text or "").split())
         if not text:
             return Verdict(UNKNOWN, reason="no location given")
-        located = places.parse(_normalize(text), self.gazetteer)
+        located = places.parse(self._with_states(_normalize(text)), self.gazetteer)
         best: Optional[Verdict] = None
         misses: List[str] = []
         state_only: List[str] = []
@@ -183,7 +197,9 @@ class LocationFilter:
                 continue
             metro, town, why = self.metro_of(state, towns)
             if metro is None:
-                misses.append(f"{town}, {state}")
+                # A county is not a town: it may or may not be near a metro.
+                (state_only if _COUNTY.search(town) and state in self.states_in_scope else misses).append(
+                    f"{town}, {state}")
                 continue
             found = Verdict(IN_SCOPE, metro.tier, metro.name, f"{_title(town)}, {state}", why, metro.home)
             if best is None or found.tier < best.tier:
@@ -193,7 +209,7 @@ class LocationFilter:
         if located.remote:
             return Verdict(REMOTE, reason="the text says remote")
         if state_only or located.vague or located.more:
-            what = ("names only a state: " + ", ".join(state_only)) if state_only else "names no single place"
+            what = ("names only a state or county: " + ", ".join(state_only)) if state_only else "names no single place"
             return Verdict(UNKNOWN, reason=f"{what} ({text!r})")
         if misses:
             return Verdict(OUT_OF_SCOPE, reason="no accepted metro covers " + "; ".join(misses))
@@ -213,6 +229,9 @@ class LocationFilter:
         return not policy["drop_out_of_scope"]
 
 
+_COUNTY = re.compile(r"\bcount(?:y|ies)\b", re.IGNORECASE)
+
+
 def _title(town: str) -> str:
     """Return *town* as written, or capitalised when the text shouted or whispered it."""
     return town.title() if town.isupper() or town.islower() else town
@@ -226,13 +245,47 @@ _BARE_CITIES = {"new york": "New York, NY", "new york city": "New York, NY", "ny
                 "washington dc metro": "Washington, DC", "washington dc metro area": "Washington, DC",
                 "dc metro": "Washington, DC", "greater los angeles": "Los Angeles, CA",
                 "greater los angeles area": "Los Angeles, CA", "northern new jersey": "Newark, NJ",
-                "northern virginia": "Arlington, VA"}
+                "northern virginia": "Arlington, VA", "washington dc": "Washington, DC",
+                "manhattan": "New York, NY", "brooklyn": "New York, NY", "queens": "New York, NY",
+                "bronx": "New York, NY", "the bronx": "New York, NY", "staten island": "New York, NY"}
+# Styles that use "|" or "." between country, state and town, read before the text is split into places:
+# "US | NY | New York - 32 Old Slip", "US.FL.Orlando.482 S Keller Rd", "Houston, US-TX, United States".
+_BARRED = re.compile(r"^([A-Z]{2})\s*\|\s*([A-Z]{2})\s*\|\s*(.+?)(?:\s+-\s+.*)?$")
+_DOTTED = re.compile(r"^US\.([A-Z]{2})\.(.+?)(?:\.\s*\d.*)?$")
+_US_STATE_CODE = re.compile(r"^(.+?),\s*US-([A-Z]{2})\b.*$")
+_TOWN_DASH_STATE = re.compile(r"^([A-Za-z][A-Za-z .']+?)-([A-Z]{2})$")
+_LABEL = re.compile(r"^(?:work\s+)?location\s*:?\s+", re.IGNORECASE)
+_HOME_COUNTRY = re.compile(r",?\s*\b(?:USA|U\.S\.A\.|United States(?: of America)?)\s*$", re.IGNORECASE)
+_COUNTRY_CODES = {"CA": "Canada", "GB": "United Kingdom", "UK": "United Kingdom", "AU": "Australia", "IN": "India",
+                  "MX": "Mexico", "DE": "Germany", "IE": "Ireland", "SG": "Singapore", "AE": "United Arab Emirates"}
+
+
+def _restyle(text: str) -> str:
+    """Rewrite one whole location text written country-first into "Town, ST" (or "Town, Country")."""
+    text = _LABEL.sub("", text.strip())
+    barred = _BARRED.match(text)
+    if barred:
+        country, region, town = barred.groups()
+        return f"{town}, {region}" if country == "US" else f"{town}, {_COUNTRY_CODES.get(country, country)}"
+    dotted = _DOTTED.match(text)
+    if dotted and dotted.group(1) in places.STATES:
+        return f"{dotted.group(2).strip()}, {dotted.group(1)}"
+    coded = _US_STATE_CODE.match(text)
+    if coded and coded.group(2) in places.STATES:
+        return f"{coded.group(1).strip()}, {coded.group(2)}"
+    return text
 
 
 def _normalize_one(part: str) -> str:
     part = part.strip()
     if _key(part) in _BARE_CITIES:
         return _BARE_CITIES[_key(part)]
+    homeless = _HOME_COUNTRY.sub("", part).strip(" ,")
+    if homeless != part and _key(homeless) in _BARE_CITIES:
+        return _BARE_CITIES[_key(homeless)]
+    joined = _TOWN_DASH_STATE.match(part)
+    if joined and joined.group(2) in places.STATES:
+        return f"{joined.group(1).strip()}, {joined.group(2)}"
     dashed = _DASHED_US.match(part)
     if dashed and dashed.group(1).upper() in places.STATES:
         return f"{dashed.group(2).strip()}, {dashed.group(1).upper()}"
@@ -255,6 +308,7 @@ def _normalize_one(part: str) -> str:
 def _normalize(text: str) -> str:
     """Rewrite job-board location styles :mod:`phlux.site.places` doesn't read into "Town, ST"."""
     # "/" and " & " separate places on some boards ("New York, NY / Newark, NJ").
+    text = _restyle(text)
     text = re.sub(r"\s+/\s+|\s+&\s+(?=[A-Z][a-z]+,\s*[A-Z]{2}\b)", "; ", text)
     return "; ".join(_normalize_one(part) for part in re.split(r"[;|]", text) if part.strip())
 

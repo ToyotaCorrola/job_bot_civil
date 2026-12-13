@@ -1,6 +1,7 @@
 """Read ApplicantPro (isolved Talent Acquisition) career sites.
 
-A row's Link is the company's career site, ``https://<company>.applicantpro.com/jobs/``.
+A row's Link is the company's career site, ``https://<company>.applicantpro.com/jobs/``
+(some sites are on ``applicantpool.com``, the same system).
 Its page fills the list from ``/core/jobs/<site id>?getParams={}``, plain JSON
 holding every open job; the site id is the largest ``domain_id`` in the page's
 source (the other is the vendor's own). One request reads the whole board.
@@ -18,7 +19,7 @@ from ..models import Posting
 from .base import adapter, format_place, get
 
 NAME = "applicantpro"
-_HOST = re.compile(r"^[\w-]+\.applicantpro\.com$", re.IGNORECASE)
+_HOST = re.compile(r"^[\w-]+\.applicant(?:pro|pool)\.com$", re.IGNORECASE)
 _SITE_ID = re.compile(r'domain_?id"?\s*[:=]\s*"?(\d+)', re.IGNORECASE)
 
 
