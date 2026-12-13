@@ -194,28 +194,45 @@ Loudoun County VA,public_agency,mid,county government
 M&J Engineering,civil_design,mid,"transportation and infrastructure design, construction inspection"
 Mace,cm_program_mgmt,top,program and construction management consultancy
 Magnusson Klemencic Associates,structural,mid,
+Malcolm Drilling,geotech_materials,mid,deep foundations and shoring specialty contractor
+Manafort Brothers,construction,mid,"heavy civil, demolition and foundations contractor"
+Mark Thomas,transportation,mid,"highways, bridges, survey, landscape architecture"
+Markon,cm_program_mgmt,mid,"federal program, facilities and construction management consulting"
 Martin Marietta,manufacturer,top,
 "Maryland DOT (SHA, MTA, MDTA, Port)",public_agency,top,state DOT
 Massport (Massachusetts Port Authority),public_agency,top,airports and seaport authority
+MATT Construction,construction,mid,institutional and cultural general contractor
+MBP,cm_program_mgmt,mid,construction management and consulting engineering
 MBTA,public_agency,top,transit agency
 McCarthy Building Companies,construction,top,"general contractor: buildings, water, heavy civil"
+McCormick Taylor,transportation,mid,"highways, traffic, environmental planning"
+McGuire and Hester,construction,mid,"heavy civil, pipeline and landscape contractor"
+McLean Contracting,construction,mid,"marine and heavy civil contractor (bridges, piers, dredging)"
 Mead & Hunt,civil_design,top,"aviation, water, transportation, architecture"
+Metrolink (SCRRA),public_agency,mid,commuter rail
 Metropolitan Washington Airports Authority (MWAA),public_agency,top,airports and Dulles toll road authority
 Metropolitan Water District of Southern California,public_agency,top,regional water wholesaler
 Metropolitan Water Reclamation District of Greater Chicago,public_agency,top,wastewater and stormwater
 Michael Baker International,transportation,top,
 Michels,construction,top,"pipeline, tunneling, transmission, foundations and heavy civil contractor"
+Milrose Consultants (Howard L. Zimmerman Architects & Engineers),structural,mid,"building code consulting, facade and restoration engineering"
+Moffatt & Nichol,civil_design,mid,
+Monadnock Construction,construction,mid,residential and affordable housing builder
 Montgomery County MD,public_agency,top,"county government: transportation, environment"
 Montrose Environmental,water_env,top,
+Morley Builders,construction,mid,
 Mott MacDonald,civil_design,top,"transportation, water, tunnels, buildings"
 "MTA (NYC Transit, Construction & Development, LIRR, Metro-North)",public_agency,top,"subway, bus, commuter rail, capital construction"
 MWRA (Massachusetts Water Resources Authority),public_agency,top,water and sewer authority
+Nassau County NY,public_agency,mid,county government: public works
 National Grid US,utility,top,"electric and gas utility (NY, MA)"
 New Jersey Turnpike Authority,public_agency,top,toll roads: New Jersey Turnpike and Garden State Parkway
 New York Power Authority (NYPA),utility,top,"state power authority, hydro, transmission, canals"
 New York State agencies - internships (StateJobsNY),public_agency,top,"state agency internships, all agencies"
 New York State Thruway Authority,public_agency,top,toll highway and bridges
 "NextEra Energy (FPL, NextEra Energy Resources)",utility,top,electric utility and renewables developer
+Nicholson Construction,geotech_materials,mid,"geotechnical specialty contractor (deep foundations, grouting)"
+Ninyo & Moore,geotech_materials,mid,"geotechnical, materials testing, environmental"
 Nucor,manufacturer,top,"steel and steel products (rebar, beams, joists, Vulcraft, Harris Rebar)"
 NV5,civil_design,top,"infrastructure, testing and inspection, geospatial"
 "NYC City Jobs (DEP, DDC, DOT, Parks, HPD, NYCHA, DOB)",public_agency,top,"NYC mayoral agencies: water, design and construction, streets, parks, housing"
@@ -223,21 +240,44 @@ NYC School Construction Authority,public_agency,top,school construction program
 NYCEDC (NYC Economic Development Corporation),public_agency,top,"city economic development, waterfront and capital projects"
 NYS Department of Environmental Conservation,public_agency,top,"environmental regulation, water and remediation"
 NYSDOT (New York State Department of Transportation),public_agency,top,state highways and bridges
+OCTA (Orange County Transportation Authority),public_agency,mid,county transit and highway programs
+OHLA USA (Judlau Contracting),construction,mid,"heavy civil contractor: transit, bridges, tunnels, water (Judlau is OHLA USA's NYC arm)"
 Olsson,civil_design,top,
+Orange County Sanitation District,public_agency,mid,wastewater utility
+Pankow,construction,mid,design-build general contractor (concrete structures)
 Pape-Dawson Engineers,civil_design,top,
 Parsons,transportation,top,"infrastructure, transit, federal/defense"
+Partner Engineering and Science,geotech_materials,mid,"environmental and engineering due diligence, materials testing"
 PCL Construction,construction,top,"building, civil and industrial contractor"
+Pennoni,civil_design,mid,"multidiscipline civil, transportation, survey, geotech"
 PG&E (Pacific Gas and Electric),utility,top,gas and electric utility
+PMA Consultants,cm_program_mgmt,mid,"program and construction management, scheduling"
 Port Authority of New York and New Jersey (incl. PATH),public_agency,top,"airports, bridges, tunnels, PATH rail, seaport, World Trade Center"
+Port of Oakland,public_agency,mid,port and airport
+Posillico,construction,mid,"heavy civil contractor: highways, utilities, drilling, environmental"
 Procore,aec_software,top,construction management software
 Prologis,developer_owner,top,
 PSEG,utility,top,"electric and gas utility (PSE&G), Long Island grid operator"
+Psomas,civil_design,mid,"civil engineering, surveying, construction management"
+Quiddity,civil_design,mid,
 Ramboll,water_env,top,
+rand* construction,construction,mid,commercial interiors and base-building general contractor
 Related Companies,developer_owner,top,"real estate developer, owner and builder (Hudson Yards)"
+Rick Engineering,civil_design,mid,"land development, water resources, transportation"
 RK&K,transportation,top,"highways, bridges, water, construction inspection"
+Roux,water_env,mid,"environmental consulting, remediation"
 RS&H,transportation,top,"aviation, transportation and buildings engineering"
+S&ME,geotech_materials,mid,"geotechnical, materials testing, environmental"
+Sacramento County,public_agency,mid,"county government: water resources, transportation"
 San Diego County,public_agency,top,county government: public works
+San Diego County Water Authority,public_agency,mid,water wholesaler
+San Mateo County,public_agency,mid,county government: public works
+SANDAG,public_agency,mid,regional transportation planning
+Santa Clara County,public_agency,mid,county government: roads and airports
+Schnabel Engineering,geotech_materials,mid,"geotechnical, dam and tunnel engineering"
 SEPTA,public_agency,top,"regional rail, subway and bus transit"
+Shannon & Wilson,geotech_materials,mid,
+Shawmut Design and Construction,construction,mid,
 Simpson Strong-Tie,manufacturer,top,
 Skanska USA,construction,top,"building and heavy civil contractor, developer"
 "Skidmore, Owings & Merrill",structural,top,
