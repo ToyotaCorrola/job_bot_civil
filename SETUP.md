@@ -33,7 +33,17 @@ The bot reads it from the `GMAIL_APP_PASSWORD` environment variable. It is never
 1. Go to <https://developer.usajobs.gov/apirequest/> and request a key with your email address.
 2. The key arrives by email. You need two values: the key itself and the email address you requested it with.
 
-Without them the federal rows (Army Corps, EPA, USGS and so on) are skipped with one log line, and everything else runs normally.
+Without them any `@usajobs` row is skipped with one log line, and everything else runs normally.
+
+The federal rows are **not in `companies.csv` yet**, because they could not be run without a key. They are ready in `discovery/usajobs-rows.csv` (Army Corps, EPA, USGS, National Park Service, NAVFAC, FHWA, FEMA, NRCS, Reclamation, GSA, NOAA, Energy). Once you have the key:
+
+```bash
+export USAJOBS_API_KEY=...            # PowerShell: $env:USAJOBS_API_KEY = "..."
+export USAJOBS_USER_AGENT_EMAIL=...   # the address the key was issued to
+python -m phlux.adapters.usajobs discovery/usajobs-rows.csv
+```
+
+That runs every row and prints what it read. A row marked `EMPTY` most likely has a wrong agency code (they were written from memory): look the agency up at <https://data.usajobs.gov/api/codelist/agencysubelements> and fix the `a=` value. Then, for each row that reads postings, copy `Name,Link,ClassName` into `companies.csv`, `Name,Sector,Tier,Segment` into `industries.csv`, and the name into `lists/civil.json`, as in step 9.
 
 ## 4. Create the GitHub repository and push
 
@@ -118,6 +128,8 @@ No code changes are needed for any of these:
 - `locations.json`: the metros and towns in each tier.
 - `config.json` → `LOCATION_POLICY`: which tiers to accept, and whether remote and unstated locations are kept.
 - `config.json` → `hide_upperclass_only`: set to `true` to drop postings that need junior or senior standing instead of listing them in the lower section.
+
+How a posting is judged, in order: it must be an internship, co-op or student role; not for a season already under way or over ("Summer 2026" in December 2026); in the field (`relevance.json`); and somewhere `locations.json` covers. `out/scrape-report.md`, written by every `--dry-run`, shows for each company how many postings each of those steps removed.
 
 Check an edge case from the command line:
 

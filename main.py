@@ -17,6 +17,7 @@ from typing import Any, Callable, Dict, List, Optional, Set
 import pytz
 
 from phlux import branding
+from phlux import alerts
 from phlux.config import load_company_list_setting, load_config, load_email_config, sender_configured
 from phlux.lists import scrape_scope
 from phlux.scraping import ScrapeManager, load_company_data
@@ -85,8 +86,12 @@ def _format_email_html(message: Dict[str, Any], filter_fn: Callable[[str], bool]
 
 
 def format_message_html(message: Dict[str, Any]) -> str:
-    """Return the HTML body for the internship-alert email."""
-    return _format_email_html(message, is_internship, branding.INTERNSHIP_HEADING)
+    """Return the HTML body for the internship-alert email.
+
+    Only postings that pass :func:`phlux.alerts.select` appear: internships in
+    the field, for a season still ahead, somewhere ``locations.json`` covers.
+    """
+    return alerts.format_message(message)
 
 
 def format_message_html_fulltime(message: Dict[str, Any]) -> str:
@@ -203,16 +208,17 @@ def send_email_fulltime(
 
 
 def has_internships(message: dict) -> bool:
-    """Return True if any job in *message* matches internship / co-op keywords.
+    """Return True if *message* holds any posting the alert email would show.
+
+    That is narrower than "an internship title": the posting must also be in
+    the field, for a season still ahead and in a covered location
+    (:func:`phlux.alerts.select`), so a run that only found accounting interns
+    or rural postings sends nothing.
 
     Args:
         message: Same structured dict as accepted by :func:`send_email`.
     """
-    return any(
-        is_internship(job["title"])
-        for company_data in message.get("companies", {}).values()
-        for job in company_data.get("jobs", [])
-    )
+    return bool(alerts.select(message))
 
 
 def only_companies(message: dict, names: Set[str]) -> dict:
@@ -232,6 +238,8 @@ def has_full_time_roles(message: dict) -> bool:
 # ── Dry run ───────────────────────────────────────────────────────────────────
 
 PREVIEW_PATH = Path("out") / "preview.html"
+# What each company's board held and what the filters kept, from a dry run's scrape.
+REPORT_PATH = Path("out") / "scrape-report.md"
 
 
 def open_postings(data: Dict[str, Any], companies) -> Dict[str, Any]:
@@ -322,7 +330,9 @@ def _dry_run_preview(fixture: Optional[str] = None):
                 "so this shows every posting open right now. Nothing was sent or saved.")
         message = open_postings(result["data"], companies)
     path = write_preview(message, note)
-    print(f"Dry run: wrote {path}. Nothing sent, storage.json untouched.")
+    REPORT_PATH.parent.mkdir(parents=True, exist_ok=True)
+    REPORT_PATH.write_text(alerts.scrape_report(result["data"], companies), encoding="utf-8")
+    print(f"Dry run: wrote {path} and {REPORT_PATH}. Nothing sent, storage.json untouched.")
     return path, message
 
 

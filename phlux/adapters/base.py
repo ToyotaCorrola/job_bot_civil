@@ -20,6 +20,7 @@ job has several (:func:`place`). It must come out the same on every run.
 from __future__ import annotations
 
 import logging
+import os
 import re
 import time
 from typing import Callable, Dict, Iterable, List, Optional
@@ -46,6 +47,20 @@ RETRIES_429 = 3
 MAX_PAGES = 200
 
 ADAPTERS: Dict[str, Callable[[str], List[Posting]]] = {}
+# Adapter name -> environment variables it cannot run without (an API key).
+# A row whose adapter lacks one is skipped for the run, not failed: see
+# :func:`missing_env` and :func:`phlux.scraping.runnable`.
+REQUIRED_ENV: Dict[str, List[str]] = {}
+
+
+def requires_env(name: str, variables: List[str]) -> None:
+    """Declare the environment *variables* the ``@name`` adapter needs."""
+    REQUIRED_ENV[name] = list(variables)
+
+
+def missing_env(name: str) -> List[str]:
+    """Return the environment variables the ``@name`` adapter needs that are unset or empty."""
+    return [v for v in REQUIRED_ENV.get(name, []) if not os.environ.get(v, "").strip()]
 
 
 def adapter(name: str):

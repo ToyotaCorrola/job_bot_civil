@@ -74,6 +74,33 @@ _PROGRAM_PATTERN = re.compile(
     r"|\bsummer\s+(?:analyst|associate)s?\b",
     re.IGNORECASE,
 )
+# Civil and public-sector student titles that never say "intern": NYC's "College
+# Aide" and "Engineering Aide", "Summer Engineer", externships, practicums and
+# anything that says undergraduate. ("Undergraduate" holds "graduat", which rules
+# a program title out below, so it is matched here, where nothing rules it out.)
+_STUDENT_TITLE_PATTERN = re.compile(
+    r"\b(?:college|engineering|student|summer|seasonal)\s+aides?\b"
+    r"|\bundergrad(?:uate)?s?\b|\bexternships?\b|\bpracticum\b",
+    re.IGNORECASE,
+)
+# Program names that are student roles unless the title also says it is a
+# full-time one (see _NOT_PROGRAM_PATTERN): federal "Pathways", apprenticeships,
+# cadets, "Summer Engineer"/"Summer Hire", and a "Fellow" only where the word
+# before it marks a student program ("Urban Fellow", "Summer Fellow"). A bare
+# "Fellow" is a senior title ("Technical Fellow", "Engineering Fellow").
+_CIVIL_PROGRAM_PATTERN = re.compile(
+    r"\bpathways\b(?!\s+(?:manager|director|coordinator|specialist|advis[oe]r|counselor))"
+    r"|\bapprentice(?:ship)?s?\b|\bcadets?\b"
+    r"|\bsummer\s+(?:engineer|hire|help|worker|staff|technician|laborer|assistant|scholar)s?\b"
+    r"|\b(?:urban|summer|student|undergraduate|college|civic|climate|sustainability|policy|public\s+service)"
+    r"\s+fellows?\b",
+    re.IGNORECASE,
+)
+# "Trainee" alone is usually a full-time civil-service title ("Engineer Trainee",
+# "Inspector Trainee"); it is a student role only beside a word that says so.
+# ("Student Trainee" and "Intern/Trainee" already match on their other word.)
+_TRAINEE_PATTERN = re.compile(r"\btrainees?\b", re.IGNORECASE)
+_TRAINEE_CONTEXT_PATTERN = re.compile(r"\b(?:summer|college|seasonal|temporary|part[- ]time)\b", re.IGNORECASE)
 # Full-time roles that still match the above: postdoc fellowships, the programs'
 # recruiters, and new-grad roles naming a graduation window ("Entry-Level
 # (Graduation Date: Fall 2026-Summer 2027)").
@@ -82,9 +109,14 @@ _NOT_PROGRAM_PATTERN = re.compile(r"post-?doc|graduat|entry[- ]level|new grad|re
 
 def is_internship(title: str) -> bool:
     """Return True if *title* matches internship, co-op, student or student-program keywords."""
-    if _INTERN_PATTERN.search(title):
+    if _INTERN_PATTERN.search(title) or _STUDENT_TITLE_PATTERN.search(title):
         return True
-    return bool(_PROGRAM_PATTERN.search(title)) and not _NOT_PROGRAM_PATTERN.search(title)
+    program = (
+        _PROGRAM_PATTERN.search(title)
+        or _CIVIL_PROGRAM_PATTERN.search(title)
+        or (_TRAINEE_PATTERN.search(title) and _TRAINEE_CONTEXT_PATTERN.search(title))
+    )
+    return bool(program) and not _NOT_PROGRAM_PATTERN.search(title)
 
 
 def board_link(link: str) -> str:

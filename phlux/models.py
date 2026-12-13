@@ -49,4 +49,7 @@ class ScrapeResult:
     urls: List[str] = field(default_factory=list)
     # Per job, the description line that shows it takes new grads, or "".
     early: List[str] = field(default_factory=list)
+    # Per job, what its description says about an internship (see
+    # :func:`phlux.scraping.internship_note`): empty or parallel to ``jobs``.
+    notes: List[dict] = field(default_factory=list)
 

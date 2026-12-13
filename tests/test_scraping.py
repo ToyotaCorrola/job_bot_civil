@@ -864,3 +864,58 @@ class TestTrackFailures:
         assert len(calls) == len(names) + 2
         assert sorted(data["failing"]) == names
         assert all("429" in data["failing"][n]["error"] for n in names)
+
+
+class TestInternshipNotes:
+    """What an internship's description says is read at scrape time and stored with the posting."""
+
+    UPPER = "Open to rising juniors and seniors pursuing a degree in Civil Engineering."
+    POSTINGS = [
+        Posting("greenhouse:1", "Summer Intern", "New York, NY", description="Join us. " + UPPER),
+        Posting("greenhouse:2", "Operations Intern", "Boston, MA",
+                description="Students majoring in Construction Management. Open to all class years."),
+        Posting("greenhouse:3", "Civil Engineer", "Boston, MA", description=UPPER),
+        Posting("greenhouse:4", "Survey Intern", "Boston, MA"),
+        Posting("greenhouse:5", "Marketing Lead", "Boston, MA", description="x"),
+    ]
+
+    def test_note_reads_standing_and_degree_fields(self):
+        from phlux.scraping import internship_note
+
+        assert internship_note("Summer Intern", "Join us. " + self.UPPER) == {
+            "standing": "upperclass", "standing_line": self.UPPER, "fields": "civil"}
+        assert internship_note("Civil Engineer", self.UPPER) == {}  # not an internship
+        assert internship_note("Survey Intern", "") == {}
+
+    def test_get_board_jobs_fills_notes_in_step_with_titles(self):
+        notes = []
+        with patch("phlux.scraping.board_postings", return_value=self.POSTINGS):
+            titles, ids, _, _, _ = get_board_jobs("Acme", "https://job-boards.greenhouse.io/acme",
+                                                  "@greenhouse->FILTER:intern|civil", notes)
+        assert ids == ["greenhouse:1", "greenhouse:2", "greenhouse:3", "greenhouse:4"]
+        assert [n.get("standing", "") for n in notes] == ["upperclass", "underclass", "", ""]
+        assert [n.get("fields", "") for n in notes] == ["civil", "construction", "", ""]
+
+    def test_scrape_company_carries_notes(self):
+        with patch("phlux.scraping.board_postings", return_value=self.POSTINGS):
+            result = scrape_company(Company("Acme", "https://job-boards.greenhouse.io/acme", "@greenhouse"))
+        assert len(result.notes) == len(result.jobs) == 5
+        assert result.notes[0]["standing"] == "upperclass"
+
+    def test_notes_are_stored_and_alerted(self):
+        data, new_jobs = {"companies": {}}, {}
+        result = ScrapeResult("Acme", ["⭐️ Summer Intern", "⭐️ Survey Intern"], "https://x",
+                              ["greenhouse:1", "greenhouse:4"], ["New York, NY", ""], ["", ""], ["", ""],
+                              [{"standing": "upperclass", "standing_line": self.UPPER, "fields": "civil"}, {}])
+        process_jobs(data, result, new_jobs)
+        stored = data["companies"]["Acme"]
+        assert stored[0]["standing"] == "upperclass" and stored[0]["fields"] == "civil"
+        assert "standing" not in stored[1] and "fields" not in stored[1]
+        assert new_jobs["companies"]["Acme"]["jobs"][0]["standing_line"] == self.UPPER
+
+    def test_a_stored_posting_gains_a_note_it_lacked(self):
+        data = {"companies": {"Acme": [{"title": "⭐️ Summer Intern", "date": "N/A", "id": "greenhouse:1"}]}}
+        result = ScrapeResult("Acme", ["⭐️ Summer Intern"], "https://x", ["greenhouse:1"], [""], [""], [""],
+                              [{"standing": "underclass", "standing_line": "All class years."}])
+        process_jobs(data, result, {})
+        assert data["companies"]["Acme"][0]["standing"] == "underclass"

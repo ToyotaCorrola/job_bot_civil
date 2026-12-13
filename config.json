@@ -5,5 +5,12 @@
     "login": "REPLACE_ME",
     "fulltime_enabled": false
   },
-  "COMPANY_LIST": "civil"
+  "COMPANY_LIST": "civil",
+  "LOCATION_POLICY": {
+    "tiers": [1, 2, 3],
+    "allow_remote": true,
+    "allow_unknown": true,
+    "drop_out_of_scope": true
+  },
+  "hide_upperclass_only": false
 }

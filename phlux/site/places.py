@@ -36,7 +36,7 @@ _BY_NAME["washington dc"] = _BY_NAME["washington d.c."] = _BY_NAME["d.c."] = "DC
 
 US_WORDS = {"us", "usa", "u.s.", "u.s.a.", "united states", "united states of america", "america"}
 # Towns written without their state often enough to name it here. Where a name
-# exists in several states, this is the one robotics postings mean.
+# exists in several states, this is the one job postings mean.
 HUBS = {
     "san francisco": "CA", "south san francisco": "CA", "bay area": "CA", "san francisco bay area": "CA",
     "silicon valley": "CA", "sunnyvale": "CA", "mountain view": "CA", "palo alto": "CA", "san jose": "CA",
@@ -84,6 +84,9 @@ class Located:
     abroad: bool = False
     vague: bool = False
     more: int = 0  # further locations the text only counts ("+2")
+    # Parallel to ``places``: the text's own town candidates for each place, so a
+    # caller can match names the Census data lacks ("Long Island City", "Tysons").
+    raw: List[Tuple[str, List[str]]] = field(default_factory=list)
 
 
 def _clean(text: str) -> str:
@@ -153,6 +156,7 @@ def _one(part: str, gazetteer: Gazetteer, out: Located) -> None:
         towns = [_clean(t) for j, t in enumerate(tokens) if j != i]
         town = next((t for t in towns if gazetteer.point(state, t)), "")
         out.places.append((state, town))
+        out.raw.append((state, [t for t in towns if t]))
         return
     if len(tokens) == 1:
         raw = " ".join(tokens[0].split()).casefold()
@@ -161,6 +165,7 @@ def _one(part: str, gazetteer: Gazetteer, out: Located) -> None:
             if name in HUBS:
                 town = REGION_TOWNS.get(name, town)
                 out.places.append((HUBS[name], town if gazetteer.point(HUBS[name], town) else ""))
+                out.raw.append((HUBS[name], [town]))
                 return
         # A bare name is abroad only when it surely is; "Flexible - Any Site" is just vague.
         if not us and (town.casefold() in ABROAD or not town.isascii()):

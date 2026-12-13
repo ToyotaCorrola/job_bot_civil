@@ -8,7 +8,7 @@ import time
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from datetime import datetime, timedelta
 from pathlib import Path
-from typing import Collection, Dict, Iterable, List, Tuple
+from typing import Collection, Dict, Iterable, List, Optional, Tuple
 
 import pytz
 from selenium.common.exceptions import TimeoutException
@@ -21,7 +21,9 @@ from .boards import BOARDS, board_postings, keyword_in
 from .early_career import early_career_lines
 from .lists import filter_companies, load_companies
 from .models import Company, ScrapeResult
+from .relevance import described_fields
 from .scrapers import API_SCRAPERS
+from .standing import standing
 from .utils import board_link, get_driver, is_internship
 
 logger = logging.getLogger(__name__)
@@ -390,8 +392,35 @@ def board_of(instructions: str) -> str | None:
     return _board_token(instructions)[0]
 
 
+def internship_note(title: str, description: str) -> Dict[str, str]:
+    """Return what an internship's *description* says that its title does not.
+
+    Descriptions are never stored, so the two things alerts need from them are
+    read here and kept with the posting:
+
+    * ``standing`` and ``standing_line``: whether it is open to first- and
+      second-year students or needs junior/senior standing, and the sentence
+      that says so (:mod:`phlux.standing`);
+    * ``fields``: the in-scope degree fields it asks for, pipe-joined
+      (:func:`phlux.relevance.described_fields`), which lets a title that names
+      no discipline still be recognised as a civil or construction internship.
+
+    Empty for postings that are not internships or have no description.
+    """
+    if not description or not is_internship(title):
+        return {}
+    note: Dict[str, str] = {}
+    label, line = standing(title, description)
+    if label:
+        note["standing"], note["standing_line"] = label, line
+    fields = described_fields(description)
+    if fields:
+        note["fields"] = "|".join(fields)
+    return note
+
+
 @retry(wait=wait_fixed(5), stop=stop_after_attempt(3))
-def get_board_jobs(name: str, urls: str, instructions: str
+def get_board_jobs(name: str, urls: str, instructions: str, notes: Optional[List[dict]] = None
                    ) -> Tuple[List[str], List[str], List[str], List[str], List[str]]:
     """Read a company's postings from its job board's API.
 
@@ -406,14 +435,17 @@ def get_board_jobs(name: str, urls: str, instructions: str
         ``(titles, ids, locations, urls, early)``: titles normalized and starred
         like page scrapes, and each posting's ``board:id`` key, location, own
         page and new-grad description line (:mod:`phlux.early_career`; "" for
-        most, and always for internships) in the same order.
+        most, and always for internships) in the same order. When *notes* is
+        a list, each posting's :func:`internship_note` is appended to it, also
+        in that order.
     """
     board, arg = _board_token(instructions)
     postings = board_postings(board, urls, arg)
     # The whole board, before any FILTER: its senior postings tell boilerplate apart.
     early = early_career_lines((p.id, p.title, p.description) for p in postings)
     # Boards keep stray double spaces that a browser would collapse.
-    rows = [(" ".join(p.title.split()), p.id, p.location, p.url, early.get(p.id, "")) for p in postings]
+    rows = [(" ".join(p.title.split()), p.id, p.location, p.url, early.get(p.id, ""), p.description)
+            for p in postings]
     for action in instructions.strip().strip('"').split("->")[1:]:
         action = action.strip()
         if action.startswith(f"{FILTER}:"):
@@ -422,8 +454,33 @@ def get_board_jobs(name: str, urls: str, instructions: str
         elif action and action != UNDETECTED:
             logger.warning("Ignoring %s for %s: it has no meaning for a board API", action, name)
     titles = finish_titles(name, [row[0] for row in rows], strip_badge=False)
+    if notes is not None:
+        notes.extend(internship_note(row[0], row[5]) for row in rows)
     return (titles, [row[1] for row in rows], [row[2] for row in rows], [row[3] for row in rows],
             ["" if t.startswith("⭐️") else row[4] for t, row in zip(titles, rows)])
+
+
+def runnable(companies: Iterable[Company]) -> List[Company]:
+    """Return *companies* without the rows whose adapter lacks an API key it needs.
+
+    Such a row (``@usajobs`` without ``USAJOBS_API_KEY``) is left out of the run
+    entirely: it is not a failure, and its stored postings are not taken for
+    closed. Each adapter is named once in the log, with the variables to set.
+    """
+    from .adapters.base import missing_env
+
+    kept: List[Company] = []
+    skipped: Dict[str, List[str]] = {}
+    for company in companies:
+        board = board_of(company.selector)
+        missing = missing_env(board) if board else []
+        if missing:
+            skipped.setdefault(f"@{board} (set {', '.join(missing)})", []).append(company.name)
+        else:
+            kept.append(company)
+    for what, names in skipped.items():
+        logger.warning("Skipping %d %s row(s): %s", len(names), what, ", ".join(names))
+    return kept
 
 
 def scrape_company(company: Company) -> ScrapeResult:
@@ -436,8 +493,11 @@ def scrape_company(company: Company) -> ScrapeResult:
     """
     try:
         if board_of(company.selector):
-            titles, ids, locations, urls, early = get_board_jobs(company.name, company.link, company.selector)
-            return ScrapeResult(company.name, titles, company.link, ids, locations, urls, early)
+            notes: List[dict] = []
+            titles, ids, locations, urls, early = get_board_jobs(company.name, company.link, company.selector, notes)
+            # A retried read appends again: the last read's notes are the ones that match.
+            return ScrapeResult(company.name, titles, company.link, ids, locations, urls, early,
+                                notes[-len(titles):] if titles else [])
         jobs = get_jobs_headless(company.name, company.link, company.selector)
         return ScrapeResult(company.name, jobs, company.link)
     except Exception as e:
@@ -536,12 +596,13 @@ def process_jobs(data: dict, result: ScrapeResult, new_jobs: Dict, seed: bool = 
     locations = result.locations or [""] * len(result.jobs)
     urls = result.urls or [""] * len(result.jobs)
     lines = result.early or [""] * len(result.jobs)
+    notes = result.notes or [{}] * len(result.jobs)
     new_list = []
     alerts = []
-    for job, job_id, location, url, early in zip(result.jobs, ids, locations, urls, lines):
+    for job, job_id, location, url, early, note in zip(result.jobs, ids, locations, urls, lines, notes):
         job = job.replace("\n", " - ")
         if job_id and job_id in existing_ids:
-            _fill_in(by_id.get(job_id), url=url, location=location, early=early)
+            _fill_in(by_id.get(job_id), url=url, location=location, early=early, **note)
             continue
         if job in existing_titles:
             entry = by_title.get(job)
@@ -549,12 +610,12 @@ def process_jobs(data: dict, result: ScrapeResult, new_jobs: Dict, seed: bool = 
                 entry["id"] = job_id
                 existing_ids.add(job_id)
                 by_id[job_id] = entry
-            _fill_in(entry, url=url, location=location, early=early)
+            _fill_in(entry, url=url, location=location, early=early, **note)
             continue
         record = {"title": job, "date": stamp}
         if job_id:
             record["id"] = job_id
-        _fill_in(record, url=url, location=location, early=early)
+        _fill_in(record, url=url, location=location, early=early, **note)
         new_list.append(record)
         alerts.append(record)
 
@@ -750,6 +811,7 @@ class ScrapeManager:
         # stored yet has its first batch recorded silently instead of emailed.
         seed_empty = data.get(SEED_FLAG, False)
 
+        companies = runnable(companies)
         logger.info("Scraping %d companies with max_workers=%d", len(companies), max_workers)
 
         def record(company: Company, result: ScrapeResult | None, error: Exception | None) -> None:

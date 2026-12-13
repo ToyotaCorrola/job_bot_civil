@@ -62,7 +62,7 @@ class TestFormatMessageHtml:
 
     def test_contains_job_title(self, intern_message):
         html = self._call(intern_message)
-        assert "Software Engineer Intern" in html
+        assert "Civil Engineering Intern" in html
 
     def test_contains_apply_link(self, intern_message):
         html = self._call(intern_message)
@@ -98,24 +98,29 @@ class TestFormatMessageHtml:
         assert isinstance(html, str)
 
     def test_shows_location_escaped(self, intern_message):
-        intern_message["companies"]["Acme"]["jobs"][0]["location"] = "R&D Campus <Munich> +1"
+        intern_message["companies"]["Acme"]["jobs"][0]["location"] = "R&D <Campus>"
         html = self._call(intern_message)
-        assert "Software Engineer Intern <span" in html
-        assert "· R&amp;D Campus &lt;Munich&gt; +1</span>" in html
+        assert "Civil Engineering Intern <span" in html
+        assert "· R&amp;D &lt;Campus&gt;</span>" in html
 
-    def test_no_location_span_without_location(self, intern_message):
+    def test_shows_the_in_scope_place_of_several(self, intern_message):
+        intern_message["companies"]["Acme"]["jobs"][0]["location"] = "Omaha, NE; Newark, NJ"
         html = self._call(intern_message)
-        assert "·" not in html
+        assert "· Newark, NJ + other locations</span>" in html
+
+    def test_says_when_no_location_is_given(self, intern_message):
+        html = self._call(intern_message)
+        assert "· location not stated</span>" in html
 
     def test_links_title_to_its_posting(self, intern_message):
         intern_message["companies"]["Acme"]["jobs"][0]["url"] = "https://jobs.lever.co/acme/1?a=1&b=2"
         html = self._call(intern_message)
         assert '<a href="https://jobs.lever.co/acme/1?a=1&amp;b=2" target="_blank"' in html
-        assert ">Software Engineer Intern</a>" in html
+        assert ">Civil Engineering Intern</a>" in html
 
     def test_plain_title_without_a_link(self, intern_message):
         html = self._call(intern_message)
-        assert "Software Engineer Intern</a>" not in html
+        assert "Civil Engineering Intern</a>" not in html
 
 
 # ── format_message_html_fulltime ──────────────────────────────────────────────
@@ -132,7 +137,7 @@ class TestFormatMessageHtmlFulltime:
 
     def test_includes_fulltime_title(self, fulltime_message):
         html = self._call(fulltime_message)
-        assert "Software Engineer" in html
+        assert "Civil Engineer" in html
 
     def test_contains_company_name(self, fulltime_message):
         html = self._call(fulltime_message)
@@ -318,7 +323,7 @@ class TestMainAlertsByAudience:
 
     @staticmethod
     def _jobs(*companies):
-        return {"companies": {c: {"jobs": [{"title": "Intern", "date": "2026-11-11"}], "link": ""}
+        return {"companies": {c: {"jobs": [{"title": "Civil Engineering Intern", "date": "2026-11-11"}], "link": ""}
                               for c in companies}}
 
     def test_usual_alert_keeps_to_the_list(self, tmp_path, monkeypatch):
@@ -372,7 +377,7 @@ class TestDryRun:
         result = {"data": {"companies": {}}, "new_jobs": intern_message}
         manager, send, smtp = self._run(tmp_path, monkeypatch, ["--dry-run"], result)
         preview = (tmp_path / "out" / "preview.html").read_text(encoding="utf-8")
-        assert "Software Engineer Intern" in preview
+        assert "Civil Engineering Intern" in preview
         assert not (tmp_path / "storage.json").exists()
         send.assert_not_called()
         smtp.send_message.assert_not_called()
@@ -389,7 +394,7 @@ class TestDryRun:
         manager, _, _ = self._run(tmp_path, monkeypatch, ["--dry-run", "--fixture", "fixture.json"],
                                   fixture=intern_message)
         manager.return_value.scrape_companies.assert_not_called()
-        assert "Software Engineer Intern" in (tmp_path / "out" / "preview.html").read_text(encoding="utf-8")
+        assert "Civil Engineering Intern" in (tmp_path / "out" / "preview.html").read_text(encoding="utf-8")
 
     def test_send_test_needs_dry_run(self, tmp_path, monkeypatch):
         with pytest.raises(SystemExit):

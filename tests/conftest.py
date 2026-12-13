@@ -13,7 +13,7 @@ def intern_message():
     return {
         "companies": {
             "Acme": {
-                "jobs": [{"title": "Software Engineer Intern", "date": "5/1"}],
+                "jobs": [{"title": "Civil Engineering Intern", "date": "5/1"}],
                 "link": "https://acme.com/careers",
             }
         }
@@ -25,7 +25,7 @@ def fulltime_message():
     return {
         "companies": {
             "Acme": {
-                "jobs": [{"title": "Software Engineer", "date": "5/1"}],
+                "jobs": [{"title": "Civil Engineer", "date": "5/1"}],
                 "link": "https://acme.com/careers",
             }
         }
@@ -38,8 +38,8 @@ def mixed_message():
         "companies": {
             "Acme": {
                 "jobs": [
-                    {"title": "Software Engineer Intern", "date": "5/1"},
-                    {"title": "Software Engineer", "date": "5/1"},
+                    {"title": "Civil Engineering Intern", "date": "5/1"},
+                    {"title": "Civil Engineer", "date": "5/1"},
                 ],
                 "link": "https://acme.com/careers",
             }

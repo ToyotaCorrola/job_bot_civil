@@ -88,6 +88,53 @@ class TestIsInternship:
     def test_ignores_full_time_programs(self, title):
         assert is_internship(title) is False
 
+    @pytest.mark.parametrize("title", [
+        "Student Trainee (Civil Engineering)",
+        "Summer Trainee - Water Resources",
+        "College Aide - Bureau of Engineering Design & Construction",
+        "Engineering Aide",
+        "Summer Aide, Capital Projects",
+        "Pathways Program - Civil Engineer",
+        "Engineering Apprentice",
+        "Urban Fellow",
+        "Summer Fellow, Climate Resilience",
+        "Climate Fellows",
+        "Student Engineer",
+        "Engineering Student - Bridges",
+        "Undergraduate Researcher, Hydrology",
+        "Field Intern",
+        "Summer Associate - Transportation Planning",
+        "Summer Engineer",
+        "Summer Hire (Engineering)",
+        "EIT-Track Intern",
+        "Survey Cadet",
+        "Structural Engineering Externship",
+    ])
+    def test_matches_civil_and_public_sector_student_titles(self, title):
+        assert is_internship(title) is True
+
+    @pytest.mark.parametrize("title", [
+        "Engineer in Training",
+        "Engineer In Training (EIT) - Structures",
+        "Junior Engineer",
+        "Engineer Trainee",                     # NYSDOT's full-time entry title
+        "Construction Inspector Trainee",
+        "Management Trainee",
+        "Technical Fellow",
+        "Engineering Fellow - Geotechnical",
+        "Senior Fellow",
+        "Internal Audit Analyst",
+        "Internal Auditor",
+        "Pathways Recent Graduate - Civil Engineer",
+        "Career Pathways Coordinator",
+        "Apprenticeship Program Recruiter",
+        "Assistant Civil Engineer",
+        "Civil Engineer I",
+        "Aide to the Commissioner",
+    ])
+    def test_ignores_full_time_civil_titles(self, title):
+        assert is_internship(title) is False
+
     def test_false_for_fulltime_role(self):
         assert is_internship("Software Engineer") is False
 
