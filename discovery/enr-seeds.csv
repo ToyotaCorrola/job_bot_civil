@@ -1,1 +1,139 @@
+# Firms copied by hand from industry rankings, checked by discovery before seeds.txt.
+# enr_list names the ranking each firm is expected on. ENR's lists sit behind a paywall, so no rank
+# is filled in: add ranks from enr.com and discovery will check the best-ranked firms first.
 name,website,enr_list,rank,hq,offices
+AECOM,https://aecom.com,Top 500 Design Firms,,,NYC|NJ|Boston|DC|SF|LA
+Jacobs Engineering,https://jacobs.taleo.net,Top 500 Design Firms,,,NYC
+Stantec,https://www.stantec.com,Top 500 Design Firms,,,NYC|NJ|Boston|DC|SF|LA
+WSP,https://www.wsp.com,Top 500 Design Firms,,,NYC|NJ|Boston|DC|SF|LA
+Arcadis,https://www.arcadis.com,Top 500 Design Firms,,,NYC|NJ|Boston|DC|SF|LA
+Tetra Tech,https://www.tetratech.com,Top 500 Design Firms,,,NYC|NJ|Boston|DC|SF|LA
+Black & Veatch,https://www.bv.com,Top 500 Design Firms,,,NYC|Boston|DC|SF|LA|Kansas City
+Burns & McDonnell,https://www.burnsmcd.com,Top 500 Design Firms,,,NYC|NJ|Boston|DC|SF|LA|Kansas City
+HDR,https://www.hdrinc.com,Top 500 Design Firms,,,NYC|NJ|Boston|DC|SF|LA
+Parsons,https://www.parsons.com,Top 500 Design Firms,,,NYC|NJ|DC|SF|LA
+Kimley-Horn,https://www.kimley-horn.com,Top 500 Design Firms,,,NYC|NJ|Boston|DC|SF|LA|Raleigh
+Michael Baker,https://www.mbakerintl.com,Top 500 Design Firms,,,NYC
+GFT (Gannett Fleming),https://www.gftinc.com,Top 500 Design Firms,,,NYC|NJ|Boston|DC|LA|Philadelphia
+STV,https://www.stvinc.com,Top 500 Design Firms,,,NYC|NJ|Boston|DC|LA
+Mott MacDonald,https://www.mottmac.com,Top 500 Design Firms,,,NYC|NJ|Boston|DC|SF|LA
+AtkinsRealis,https://www.atkinsrealis.com,Top 500 Design Firms,,,NYC|DC|LA|Tampa|Atlanta
+Dewberry,https://www.dewberry.com,Top 500 Design Firms,,,NYC|NJ|Boston|DC|LA
+HNTB,https://www.hntb.com,Top 500 Design Firms,,,NYC|NJ|Boston|DC|SF|LA|Kansas City
+Kleinfelder,https://www.kleinfelder.com,Top 500 Design Firms,,,NYC|NJ|Boston|DC|SF|LA|San Diego
+Terracon,https://www.terracon.com,Top 500 Design Firms,,,NJ|DC|SF|LA|Kansas City
+Hatch,https://www.hatch.com,Top 500 Design Firms,,,NYC|SF|Pittsburgh
+Ramboll,https://www.ramboll.com,Top 500 Design Firms,,,NYC|NJ|Boston|DC|SF|LA
+ERM,https://www.erm.com,Top 500 Design Firms,,,NYC|NJ|Boston|DC|SF|LA
+Arup,https://www.arup.com,Top 500 Design Firms,,,NYC|NJ|Boston|DC|SF|LA
+Buro Happold,https://www.burohappold.com,Top 500 Design Firms,,,NYC|Boston|DC|SF|LA
+Wood,https://www.woodplc.com,Top 500 Design Firms,,,Houston
+Amentum,https://www.amentum.com,Top 500 Design Firms,,,DC|NYC
+Bechtel,https://www.bechtel.com,Top 400 Contractors,,,DC|Houston
+Fluor,https://www.fluor.com,Top 400 Contractors,,,Dallas|Houston|LA
+Atlas Technical Consultants,https://www.oneatlas.com,Top 500 Design Firms,,,NYC|NJ|DC|SF|LA|Austin
+Intertek PSI,https://www.intertek.com,Top 500 Design Firms,,,NYC|NJ|DC|SF|LA
+Thornton Tomasetti,https://www.thorntontomasetti.com,Top 500 Design Firms,,,NYC|NJ|Boston|DC|SF|LA
+Langan,https://www.langan.com,Top 500 Design Firms,,,NYC|NJ|Boston|DC|SF|LA
+"Skidmore, Owings & Merrill",https://www.som.com,Top 500 Design Firms,,,NYC|DC|SF|LA|Chicago
+Walter P Moore,https://www.walterpmoore.com,Top 500 Design Firms,,,NYC|DC|SF|LA|Houston
+KPFF,https://www.kpff.com,Top 500 Design Firms,,,NYC|DC|SF|LA|Seattle|Portland
+"Wiss, Janney, Elstner Associates",https://www.wje.com,Top 500 Design Firms,,,NYC|NJ|Boston|DC|SF|LA|Chicago
+Hazen and Sawyer,https://www.hazenandsawyer.com,Top 500 Design Firms,,,NYC|NJ|Boston|DC|SF|LA
+CDM Smith,https://www.cdmsmith.com,Top 500 Design Firms,,,NYC|NJ|Boston|DC|SF|LA
+Brown and Caldwell,https://brownandcaldwell.com,Top 500 Design Firms,,,NYC|NJ|Boston|DC|SF|LA
+Carollo Engineers,https://carollo.com,Top 500 Design Firms,,,Boston|DC|SF|LA
+CHA Consulting,https://www.chasolutions.com,Top 500 Design Firms,,,NYC|NJ|Boston|DC|Albany
+Geosyntec Consultants,https://www.geosyntec.com,Top 500 Design Firms,,,NYC|NJ|Boston|DC|SF|LA
+TRC Companies,https://www.trccompanies.com,Top 500 Design Firms,,,NYC|NJ|Boston|DC|SF|LA
+Montrose Environmental,https://montrose-env.com,Top 500 Design Firms,,,NYC|NJ|Boston|SF|LA
+VHB,https://www.vhb.com,Top 500 Design Firms,,,NYC|NJ|Boston|DC|Hartford|Providence
+GPI (Greenman-Pedersen),https://www.gpinet.com,Top 500 Design Firms,,,NYC|NJ|Boston|DC
+Colliers Engineering & Design,https://colliersengineering.com,Top 500 Design Firms,,,NYC|NJ|DC|Philadelphia
+"JMT (Johnson, Mirmiran & Thompson)",https://www.jmt.com,Top 500 Design Firms,,,NYC|NJ|DC|Baltimore|Philadelphia
+RK&K,https://www.rkk.com,Top 500 Design Firms,,,DC|Baltimore|Raleigh|Richmond
+Hill International,https://www.hillintl.com,Top 500 Design Firms,,,NYC|NJ|DC|Philadelphia|LA
+Systra,https://www.systra.com/usa,Top 500 Design Firms,,,NYC|NJ|LA|SF
+Turner Construction,https://www.turnerconstruction.com,Top 400 Contractors,,,NYC|NJ|Boston|DC|SF|LA
+Skanska,https://group.skanska.com,Top 400 Contractors,,,NYC
+Lendlease,https://www.lendlease.com,Top 400 Contractors,,,NYC|Boston|SF|LA|Chicago
+STO Building Group,https://stobuildinggroup.com,Top 400 Contractors,,,NYC|NJ|Boston|DC|SF|LA
+Gilbane Building Company,https://www.gilbaneco.com,Top 400 Contractors,,,NYC|NJ|Boston|DC|SF|Providence
+Suffolk Construction,https://www.suffolk.com,Top 400 Contractors,,,NYC|Boston|DC|SF|LA|Miami
+Whiting-Turner,https://www.whiting-turner.com,Top 400 Contractors,,,NYC|NJ|Boston|DC|SF|LA|Baltimore
+Clark Construction,https://www.clarkconstruction.com,Top 400 Contractors,,,DC|SF|LA|San Diego|Seattle
+Balfour Beatty US,https://www.balfourbeattyus.com,Top 400 Contractors,,,DC|SF|LA|Dallas|Charlotte
+Kiewit,https://www.kiewit.com,Top 400 Contractors,,,NYC|NJ|Boston|DC|SF|LA
+Granite Construction,https://www.graniteconstruction.com,Top 400 Contractors,,,SF|LA|Sacramento|Seattle
+Sundt Construction,https://www.sundt.com,Top 400 Contractors,,,LA|San Diego|Sacramento|Phoenix
+McCarthy Building Companies,https://www.mccarthy.com,Top 400 Contractors,,,SF|LA|San Diego|Sacramento|St. Louis
+Webcor,https://www.webcor.com,Top 400 Contractors,,,SF|LA|San Diego
+Swinerton,https://swinerton.com,Top 400 Contractors,,,NYC|SF|LA|San Diego|Sacramento
+DPR Construction,https://www.dpr.com,Top 400 Contractors,,,NYC|NJ|Boston|DC|SF|LA
+Hensel Phelps,https://www.henselphelps.com,Top 400 Contractors,,,DC|SF|LA|San Diego|Denver
+Tutor Perini,https://www.tutorperini.com,Top 400 Contractors,,,NYC|LA|SF
+Walsh Group,https://www.walshgroup.com,Top 400 Contractors,,,NYC|Boston|DC|SF|LA|Chicago
+AECOM Hunt,https://www.aecomhunt.com,Top 400 Contractors,,,NYC|DC|Dallas|Phoenix
+Dragados USA,https://www.dragados-usa.com,Top 400 Contractors,,,NYC|LA|SF
+Turner & Townsend,https://www.turnerandtownsend.com,Top 500 Design Firms,,,NYC|Boston|DC|SF|LA
+Mace,https://www.macegroup.com,Top 500 Design Firms,,,NYC|LA
+Thornton Tomasetti Careers,https://careers.thorntontomasetti.com,Top 500 Design Firms,,,NYC
+Gilbane,https://jobs.gilbaneco.com,Top 400 Contractors,,,NYC
+Garver,https://garverusa.com,Top 500 Design Firms,,,NYC|DC|Dallas|Tampa
+Bowman Consulting,https://bowman.com,Top 500 Design Firms,,,NYC|NJ|DC|LA|Chicago
+NV5,https://www.nv5.com,Top 500 Design Firms,,,NYC|NJ|Boston|DC|SF|LA
+SLR Consulting,https://www.slrconsulting.com,Top 500 Design Firms,,,NYC|Boston|SF|LA|Seattle
+Westwood Professional Services,https://westwoodps.com,Top 500 Design Firms,,,Minneapolis|Dallas|Denver|Phoenix
+Olsson,https://www.olsson.com,Top 500 Design Firms,,,Kansas City|Denver|Phoenix|Dallas
+Benesch,https://www.benesch.com,Top 500 Design Firms,,,Chicago|Boston|Hartford|Nashville|Charlotte
+Mead & Hunt,https://meadhunt.com,Top 500 Design Firms,,,DC|SF|Sacramento|Minneapolis|Denver
+Halff,https://www.halff.com,Top 500 Design Firms,,,Dallas|Houston|Austin|Tampa
+Freese and Nichols,https://www.freese.com,Top 500 Design Firms,,,Dallas|Houston|Austin|Raleigh|Denver
+Volkert,https://www.volkert.com,Top 500 Design Firms,,,DC|Atlanta|Tampa|Nashville
+KCI Technologies,https://www.kci.com,Top 500 Design Firms,,,DC|Baltimore|Philadelphia|Raleigh|Atlanta
+Bohler,https://bohlerengineering.com,Top 500 Design Firms,,,NYC|NJ|Boston|DC|Philadelphia
+Langan Careers,https://www.langan.com/careers,Top 500 Design Firms,,,NYC
+ECS Group of Companies,https://www.ecslimited.com,Top 500 Design Firms,,,DC|Baltimore|Richmond|Charlotte|Atlanta
+UES,https://teamues.com,Top 500 Design Firms,,,Miami|Tampa|Atlanta|LA|Dallas
+Stantec Careers,https://www.stantec.com/en/careers,Top 500 Design Firms,,,NYC
+Michael Baker Careers,https://mbakerintl.com/careers,Top 500 Design Firms,,,NYC
+Stanley Consultants,https://www.stanleyconsultants.com,Top 500 Design Firms,,,Chicago|Denver|Phoenix|Austin
+LJA Engineering,https://www.lja.com,Top 500 Design Firms,,,Houston|Dallas|Austin|Tampa
+Pape-Dawson Engineers,https://www.pape-dawson.com,Top 500 Design Firms,,,Austin|Dallas|Houston
+Atwell,https://www.atwell-group.com,Top 500 Design Firms,,,Detroit|Chicago|Denver|Phoenix|Tampa
+TYLin,https://www.tylin.com,Top 500 Design Firms,,,NYC|NJ|Boston|DC|SF|LA
+Dewberry Careers,https://www.dewberry.com/careers,Top 500 Design Firms,,,NYC
+Mott MacDonald Careers,https://www.mottmac.com/careers,Top 500 Design Firms,,,NYC
+Kimley-Horn Careers,https://www.kimley-horn.com/careers,Top 500 Design Firms,,,NYC
+Tetra Tech Careers,https://www.tetratech.com/careers,Top 500 Design Firms,,,NYC
+"Rummel, Klepper & Kahl Careers",https://www.rkk.com/careers,Top 500 Design Firms,,,Baltimore
+KPFF Careers,https://www.kpff.com/careers,Top 500 Design Firms,,,Seattle
+Thornton Tomasetti Greenhouse,https://job-boards.greenhouse.io/thorntontomasetti,Top 500 Design Firms,,,NYC
+Thornton Tomasetti Lever,https://jobs.lever.co/thorntontomasetti,Top 500 Design Firms,,,NYC
+Structure Tone,https://structuretone.com,Top 400 Contractors,,,NYC|NJ|Boston|Philadelphia
+JLL,https://www.us.jll.com,Top 500 Design Firms,,,NYC|Boston|DC|SF|LA|Chicago
+CBRE,https://www.cbre.com,Top 500 Design Firms,,,NYC|Boston|DC|SF|LA|Dallas
+Jacobs Careers,https://careers.jacobs.com,Top 500 Design Firms,,,NYC
+Arup Careers,https://jobs.arup.com,Top 500 Design Firms,,,NYC
+Hensel Phelps Careers,https://www.henselphelps.com/careers,Top 400 Contractors,,,DC
+Mortenson,https://www.mortenson.com,Top 400 Contractors,,,Minneapolis|Seattle|Denver|Chicago|Phoenix
+PCL Construction,https://www.pcl.com,Top 400 Contractors,,,LA|San Diego|Seattle|Denver|DC
+JE Dunn Construction,https://jedunn.com,Top 400 Contractors,,,Kansas City|Atlanta|Denver|Dallas|Houston
+Brasfield & Gorrie,https://www.brasfieldgorrie.com,Top 400 Contractors,,,Atlanta|Nashville|Charlotte|Dallas|Miami
+Holder Construction,https://www.holderconstruction.com,Top 400 Contractors,,,Atlanta|DC|Dallas|Phoenix
+Barton Malow,https://www.bartonmalow.com,Top 400 Contractors,,,Detroit|Baltimore|Atlanta|Columbus
+Clayco,https://claycorp.com,Top 400 Contractors,,,Chicago|St. Louis|Atlanta|Phoenix
+Layton Construction,https://www.laytonconstruction.com,Top 400 Contractors,,,Salt Lake City|Phoenix|Nashville
+Flatiron Dragados,https://www.flatirondragados.com,Top 400 Contractors,,,NYC|SF|LA|Seattle|Denver
+Lane Construction,https://www.laneconstruct.com,Top 400 Contractors,,,DC|Charlotte|Hartford|Tampa
+Skanska Careers,https://www.usa.skanska.com/who-we-are/careers,Top 400 Contractors,,,NYC
+Traylor Bros,https://www.traylor.com,Top 400 Contractors,,,LA|DC|Dallas
+Kiewit Careers,https://kiewitcareers.kiewit.com,Top 400 Contractors,,,NYC
+Michels,https://www.michels.us,Top 400 Contractors,,,Seattle|NYC
+HITT Contracting,https://www.hitt.com,Top 400 Contractors,,,DC|Atlanta|Denver|Houston|Seattle
+Kokosing,https://www.kokosing.biz,Top 400 Contractors,,,Columbus|Cleveland|Cincinnati
+Allan Myers,https://www.allanmyers.com,Top 400 Contractors,,,Philadelphia|Baltimore|DC|Richmond
+Archer Western,https://www.walshgroup.com/careers,Top 400 Contractors,,,Atlanta
+Zachry Construction,https://www.zachryconstructioncorp.com,Top 400 Contractors,,,Austin|Houston|Dallas
+Hazen Careers,https://www.hazenandsawyer.com/careers,Top 500 Design Firms,,,NYC
+CDM Smith Careers,https://www.cdmsmith.com/en/Careers,Top 500 Design Firms,,,Boston

@@ -1,1 +1,41 @@
 Name,Sector,Tier,Segment
+AECOM,civil_design,top,"transportation, water, buildings, environment"
+AES,utility,top,"power generation, renewables, utilities (Indiana, Ohio)"
+Allan Myers,construction,top,"heavy civil contractor and materials: highways, bridges, water plants, site work"
+Amentum,cm_program_mgmt,top,"federal engineering, program management and technical services (incl. former Jacobs CMS)"
+American Water,utility,top,investor-owned water and wastewater utility
+Amrize (formerly Holcim US / Lafarge),manufacturer,top,"cement, aggregates, ready-mix and building envelope"
+Amtrak,public_agency,top,"intercity passenger rail, capital delivery"
+Arcadis,water_env,top,"water, environment, transportation, program management"
+Arcosa (Stavola Companies),manufacturer,top,"construction aggregates, asphalt and engineered structures (Stavola is its New Jersey aggregates and paving arm)"
+Ardurra,civil_design,top,"water, transportation, public works (includes Remington & Vernick)"
+AtkinsRealis,civil_design,top,"transportation, water, buildings, nuclear"
+Atwell,civil_design,top,"land development, power, real estate consulting"
+Autodesk,aec_software,top,"design and construction software (AutoCAD, Revit, Civil 3D)"
+"Avangrid (Iberdrola group: NYSEG, RG&E, United Illuminating, Central Maine Power)",utility,top,"electric and gas utilities, onshore and offshore wind"
+BART (Bay Area Rapid Transit),public_agency,top,rail transit
+Barton Malow,construction,top,"general contractor: industrial, sports, education, mission critical"
+Bechtel,construction,top,"EPC: energy, infrastructure, nuclear, mining megaprojects"
+Benesch,transportation,top,"bridges, highways, rail, construction engineering"
+Bentley Systems,aec_software,top,
+Black & Veatch,water_env,top,"power, water and wastewater, EPC"
+Bohler,civil_design,top,land development site civil
+Bowman Consulting,civil_design,top,"land development, transportation, energy, survey"
+Brasfield & Gorrie,construction,top,"general contractor: healthcare, commercial, industrial, water"
+Brookfield Properties,developer_owner,top,"real estate owner, operator and developer"
+Brown and Caldwell,water_env,top,"water, wastewater and environmental engineering"
+Burns & McDonnell,civil_design,top,"power, transportation, water, EPC design-build"
+Carollo Engineers,water_env,top,water and wastewater
+CDM Smith,water_env,top,"water, wastewater, environment, transportation"
+Cemex USA,manufacturer,top,"cement, ready-mix concrete and aggregates"
+CHA Consulting,civil_design,top,
+Cianbro,construction,top,"heavy civil, marine and industrial contractor"
+"City and County of San Francisco (SFPUC, SFMTA, Public Works, Airport, Port)",public_agency,top,"city utilities, transit, public works"
+City of Boston,public_agency,top,"city government: public works, transportation, water"
+"City of Long Beach (Port, Public Works, Utilities)",public_agency,top,city government and port
+"City of Los Angeles (LADWP, LA Sanitation, Engineering, Port, LAWA)",public_agency,top,"city government, water and power, port, airports"
+"City of Philadelphia (Water Department, Streets, exempt and intern roles)",public_agency,top,city departments incl. water and streets
+"City of Philadelphia civil service (Water Department, Streets)",public_agency,top,city government
+City of San Diego,public_agency,top,"city government: public utilities, engineering"
+City of San Jose,public_agency,top,"city government: public works, environmental services"
+Clark Construction,construction,top,general contractor: buildings and civil infrastructure

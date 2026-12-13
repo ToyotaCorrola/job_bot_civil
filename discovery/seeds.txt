@@ -2,3 +2,69 @@
 # One per line: Name,website (quote a name that has a comma). The website may
 # also be a careers page or a job board URL. Lines starting with # are ignored.
 # Firms copied from a published ranking go in enr-seeds.csv instead.
+Alpha Corporation,https://apply.clearcompany.com/alphacorporation
+Arlington County VA,https://www.governmentjobs.com/careers/arlington
+Arup,https://www.arup.com
+Atlas Technical Consultants,https://www.oneatlas.com
+AvalonBay Communities,https://www.avalonbay.com
+Balfour Beatty US,https://www.balfourbeattyus.com
+Brailsford & Dunlavey,https://apply.clearcompany.com/bdconnect
+Brudis & Associates,https://brudis.hire.trakstar.com/
+Build Group,https://www.buildgc.com
+Buro Happold,https://www.burohappold.com
+C.W. Driver,https://www.cwdriver.com
+California High-Speed Rail Authority,https://calcareers.ca.gov/CalHRPublic/Search/JobSearchResults.aspx#kw=high-speed%20rail
+Caltrans (California Department of Transportation),https://calcareers.ca.gov/CalHRPublic/Search/JobSearchResults.aspx#kw=student%20assistant
+CBRE,https://www.cbre.com
+Clayco,https://claycorp.com
+"DC Government (DDOT, DPW, DOEE)",https://careers.dc.gov/psp/erecruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?FOCUS=Applicant
+Denver Water,https://recruiting.adp.com/srccar/public/RTI.home?c=1164851&d=DenverWaterExternalCareerSite
+Green International Affiliates,https://www.greenintl.com
+Grunley Construction,https://www.grunley.com
+H2M architects + engineers,https://www.h2m.com
+Haley & Aldrich,https://www.haleyaldrich.com
+Halmar International,https://www.halmarinternational.com
+Hathaway Dinwiddie,https://hdc-hff.viewpointforcloud.com/careers/BrowseJobs
+Hunter Roberts Construction Group,https://www.hrcg.com
+Iteris,https://us241.dayforcehcm.com/CandidatePortal/en-US/iteris
+J. Fletcher Creamer & Son,https://www.jfcson.com
+"JMT (Johnson, Mirmiran & Thompson)",https://www.jmt.com
+John P. Picone,https://www.johnpicone.com
+Kennedy Jenks,https://www.kennedyjenks.com/careers
+Kokosing,https://www.kokosing.biz
+L+M Development Partners,https://jobs.dayforcehcm.com/en-US/lmdp/LMDPCAREERS
+Lane Construction,https://www.laneconstruct.com
+Manhattan Construction,https://manhattanconstruction.csod.com/ux/ats/careersite/9/home?c=manhattanconstruction
+"MassDOT / Commonwealth of Massachusetts (MassCareers; also MassDEP, DCR)",https://massanf.taleo.net/careersection/ex/jobsearch.ftl
+McKissack & McKissack (DC),http://ejob.bz/jb.do?reqGK=27782987&companyGK=56894&portalGK=48677
+McMillen,https://www.mcmillen.com
+McNamara Salvia,https://www.mcsal.com
+Messer Construction,https://www.messer.com
+Middlesex Corporation,https://www.middlesexco.com
+Morgan-Keller Construction,https://morgankellerinc-hff.viewpointforcloud.com/Careers/BrowseJobs
+Mortenson,https://www.mortenson.com
+NJ Transit,https://jobs.njtransit.com/en/sites/Careers/jobs
+NJDOT / NJ DEP / New Jersey state civil service,https://info.csc.nj.gov/jobannouncements/DefaultJobAnnouncement/JobList?md=1
+Okland Construction,https://www.okland.com
+Orsted US,https://orsted.com/en/careers/vacancies-list
+P.W. Grosser Consulting,https://careers.pwgrosser.com/job-opportunities
+Passaic Valley Sewerage Commission,https://www.nj.gov/pvsc/home/employ/index.html
+Pavarini McGovern,https://www.pavarinimcgovern.com
+Pepper Construction,https://www.pepperconstruction.com
+Pond & Company,https://us242.dayforcehcm.com/CandidatePortal/en-US/pondco/SITE/CANDIDATEPORTAL
+Power Construction,https://www.powerconstruction.net
+PS&S,https://careers-psands.icims.com/jobs/search?ss=1
+Railroad Construction Company,https://www.railroadconstruction.com
+Sanborn Head,https://www.sanbornhead.com
+Sika USA,https://usa.sika.com
+SJW Group / San Jose Water,https://ctwater.csod.com/ux/ats/careersite/6/home?c=ctwater
+Southern California Edison,https://www.sce.com
+Suburban Consulting Engineers,https://www.suburbanconsulting.com
+Systra,https://www.systra.com/usa
+Traffic Planning and Design,https://www.trafficpd.com
+Triad Engineering,https://triadeng.applicantpool.com/jobs/
+Truebeck Construction,https://truebeck.com
+Turner Construction,https://www.turnerconstruction.com
+Whiting-Turner,https://www.whiting-turner.com
+Wiles Mensch,https://www.wilesmensch.com
+Zachry Construction,https://www.zachryconstructioncorp.com
