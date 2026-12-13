@@ -11,6 +11,7 @@ from phlux.discovery.fingerprints import (
     WORKABLE_JOB,
     Hit,
     find_boards,
+    find_by_hand,
     find_hints,
     find_unsupported,
 )
@@ -129,3 +130,39 @@ def test_hints_name_a_board_without_a_slug():
     ashby = '<a href="/jobs?ashby_jid=a5cb058a-681c-4f72-8b4d-1429b154a182">x</a>'
     assert find_hints(ashby) == {"ashby": {"a5cb058a-681c-4f72-8b4d-1429b154a182"}}
     assert find_hints("<p>no boards here</p>") == {}
+
+
+@pytest.mark.parametrize("html, hit", [
+    (f'<a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid={UUID}&ccId=19000101_000003&type=MP&lang=en_US">',
+     Hit("adp", UUID, "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html"
+                      f"?cid={UUID}&ccId=19000101_000003&lang=en_US")),
+    (f'<iframe src="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid={UUID}">',
+     Hit("adp", UUID, "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html"
+                      f"?cid={UUID}&ccId=19000101_000001&lang=en_US")),
+    ('<a href="https://myjobs.adp.com/acmecareers/cx/job-listing">',
+     Hit("adp", "acmecareers", "https://myjobs.adp.com/acmecareers/cx/job-listing")),
+    ('<a href="https://acme-engineers.pinpointhq.com/en/postings/1">',
+     Hit("pinpoint", "acme-engineers", "https://acme-engineers.pinpointhq.com")),
+    ('<a href="https://acme.breezy.hr/p/abc-civil-intern">', Hit("breezy", "acme", "https://acme.breezy.hr")),
+    ('<a href="https://acme.applicantpro.com/jobs/">Careers</a>',
+     Hit("applicantpro", "acme", "https://acme.applicantpro.com/jobs/")),
+    ('<a href="https://secure4.saashr.com/ta/6162827.careers?CareersSearch&ein_id=68164544">',
+     Hit("ukgready", "6162827", "https://secure4.saashr.com/ta/6162827.careers?CareersSearch")),
+    ('<a href="https://acme.taleo.net/careersection/ex/jobsearch.ftl?lang=en&portal=101430233">',
+     Hit("taleoenterprise", "acme/ex", "https://acme.taleo.net/careersection/ex/jobsearch.ftl?lang=en&keyword=intern")),
+    ('<a href="https://www.governmentjobs.com/careers/bartca?keyword=intern">Jobs</a>',
+     Hit("neogov", "bartca", "https://www.governmentjobs.com/careers/bartca")),
+    ('<a href="https://recruiting2.ultipro.com/ACM1000ACME/JobBoard/E91A4E74-901c-48b2-bc05-892991d3ef15/?q=&o=postedDateDesc">',
+     Hit("ukg", "ACM1000ACME/e91a4e74-901c-48b2-bc05-892991d3ef15",
+         "https://recruiting2.ultipro.com/ACM1000ACME/JobBoard/e91a4e74-901c-48b2-bc05-892991d3ef15/")),
+    ('<a href="https://acme.teamtailor.com/jobs/1-intern">', Hit("teamtailor", "acme", "https://acme.teamtailor.com/jobs")),
+])
+def test_boards_with_readers_added_for_civil_firms(html, hit):
+    assert find_boards(html) == [hit]
+    assert hit.board in BOARDS
+
+
+def test_systems_read_but_linked_by_hand():
+    assert find_by_hand('<script src="https://rmkcdn.successfactors.com/x.js">') == ["SuccessFactors"]
+    assert find_by_hand('<a href="https://acme.avature.net/careers">') == ["Avature"]
+    assert find_by_hand('<a href="https://jobs.lever.co/acme">') == []

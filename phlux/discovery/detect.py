@@ -32,7 +32,7 @@ import requests
 from ..boards import board_postings
 from ..utils import is_internship
 from .crawl import MAX_PAGES, Crawler, normalize_url
-from .fingerprints import Hit, board_link, find_boards, find_hints, find_unsupported
+from .fingerprints import Hit, board_link, find_boards, find_by_hand, find_hints, find_unsupported
 from .identify import CONFIRMED, IDENTIFY, REJECTED, company_domain, corroborate, resolve_lead
 from .names import core_key, display_name, domain_label, name_key, slug_guesses, slug_key
 
@@ -114,6 +114,8 @@ class _Search:
         self.failures: List[str] = []
         self.notes: List[str] = []
         self.unsupported: List[str] = []
+        # Job systems phlux reads but can't link from a page (the row is written by hand).
+        self.by_hand: List[str] = []
         # Boards the site mentions without a slug, with the job ids it links.
         self.hints: Dict[str, Set[str]] = {}
 
@@ -128,6 +130,7 @@ class _Search:
         *source* is the company page that led there, when *url* is where it redirected.
         """
         self.unsupported += [ats for ats in find_unsupported(text) if ats not in self.unsupported]
+        self.by_hand += [ats for ats in find_by_hand(text) if ats not in self.by_hand]
         for board, ids in find_hints(text).items():
             self.hints.setdefault(board, set()).update(ids)
         hits = find_boards(text, url)
@@ -194,6 +197,9 @@ class _Search:
     def reason(self, crawler: Optional[Crawler]) -> str:
         if self.failures:
             return self.failures[0]
+        if self.by_hand:
+            return (f"uses {', '.join(self.by_hand)}, which phlux reads but cannot link from a page: "
+                    "write the row by hand from its job search page")
         if self.unsupported:
             return f"uses {', '.join(self.unsupported)}, which phlux has no reader for"
         if crawler and crawler.blocked:
@@ -211,7 +217,7 @@ def _short(error: Exception) -> str:
 def detect(name: str, website: str, batch: str = "", max_pages: int = MAX_PAGES) -> Detection:
     """Return the job board of the company *name* whose website (or careers/board URL) is *website*.
 
-    *batch* is the company's YC batch ("Summer 2024"), which a board naming it confirms a guess.
+    *batch* is an accelerator batch ("Summer 2024"), which no seed file gives; a board naming it confirms a guess.
     """
     search = _Search(name, batch)
     if not website:

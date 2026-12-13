@@ -114,6 +114,35 @@ def _oracle(match: re.Match) -> Optional[Tuple[str, str]]:
     return host_.split(".")[0], f"https://{host_}/hcmUI/CandidateExperience/{lang}/sites/{site}/jobs"
 
 
+def _adp_workforce_now(match: re.Match) -> Optional[Tuple[str, str]]:
+    cid, cc_id = match.group(1), match.group(2) or "19000101_000001"
+    return cid, ("https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html"
+                 f"?cid={cid}&ccId={cc_id}&lang=en_US")
+
+
+def _ukg_net(match: re.Match) -> Optional[Tuple[str, str]]:
+    host, tenant, board = match.group(1).lower(), match.group(2), match.group(3).lower()
+    return f"{tenant}/{board}", f"https://{host}.ukg.net/{tenant}/JobBoard/{board}/"
+
+
+def _ukgready(match: re.Match) -> Optional[Tuple[str, str]]:
+    host, company = match.group(1).lower(), match.group(2)
+    return company, f"https://{host}/ta/{company}.careers?CareersSearch"
+
+
+def _taleo_enterprise(match: re.Match) -> Optional[Tuple[str, str]]:
+    company, section = match.group(1).lower(), match.group(2)
+    if section.lower() in ("rest", "theme"):
+        return None
+    # Boards this size need a search: the row reads the section's "intern" results.
+    return f"{company}/{section}", f"https://{company}.taleo.net/careersection/{section}/jobsearch.ftl?lang=en&keyword=intern"
+
+
+def _ukg(match: re.Match) -> Optional[Tuple[str, str]]:
+    host, tenant, board = match.group(1).lower(), match.group(2), match.group(3).lower()
+    return f"{tenant}/{board}", f"https://{host}.ultipro.com/{tenant}/JobBoard/{board}/"
+
+
 def _lead(match: re.Match) -> Optional[Tuple[str, str]]:
     return match.group(1), ""
 
@@ -190,6 +219,25 @@ FINGERPRINTS: List[Fingerprint] = [
         _taleo),
     _fp("oraclehcm", "oraclecloud.com",
         r"([a-z0-9.-]+\.oraclecloud\.com)/hcmUI/CandidateExperience/([a-z]{2}(?:-[A-Z]{2})?)/sites/(\w+)", _oracle),
+    # ADP: a Workforce Now career center (its cid, and ccId when the link gives one) or a MyJobs site.
+    _fp("adp", "workforcenow.adp.com",
+        r"workforcenow\.adp\.com/mascsr/default/mdf/recruitment/recruitment\.html\?(?:[^\"'\s<>]*?&)?cid=(" + UUID + ")"
+        r"(?:[^\"'\s<>]*?&ccId=([0-9]+_[0-9]+))?", _adp_workforce_now),
+    _fp("adp", "myjobs.adp.com", r"myjobs\.adp\.com/" + SLUG + r"(?=/cx\b|[\"'\s<>?#]|$)",
+        _slug_link("https://myjobs.adp.com/{slug}/cx/job-listing", {"public", "static", "assets", "api"})),
+    _fp("pinpoint", "pinpointhq.com", SUB + r"\.pinpointhq\.com",
+        _slug_link("https://{slug}.pinpointhq.com", VENDOR_SUBDOMAINS)),
+    _fp("breezy", "breezy.hr", SUB + r"\.breezy\.hr", _slug_link("https://{slug}.breezy.hr", VENDOR_SUBDOMAINS)),
+    _fp("applicantpro", "applicantpro.com", SUB + r"\.applicantpro\.com",
+        _slug_link("https://{slug}.applicantpro.com/jobs/", VENDOR_SUBDOMAINS)),
+    _fp("ukgready", "careers", r"([\w.-]+\.(?:saashr|mykronos)\.com)/ta/(\d+)\.careers", _ukgready),
+    _fp("taleoenterprise", "taleo.net", r"([\w-]+)\.taleo\.net/careersection/([\w-]+)/", _taleo_enterprise),
+    _fp("neogov", "governmentjobs.com", r"governmentjobs\.com/careers/([A-Za-z0-9_-]+)",
+        _slug_link("https://www.governmentjobs.com/careers/{slug}", {"home", "search", "jobs"})),
+    _fp("ukg", "ultipro.com", r"(recruiting\d*)\.ultipro\.com/([A-Za-z0-9]+)/JobBoard/([0-9a-fA-F-]{36})", _ukg),
+    _fp("ukg", "ukg.net", r"([\w-]+\.rec\.pro)\.ukg\.net/([A-Za-z0-9]+)/JobBoard/([0-9a-fA-F-]{36})", _ukg_net),
+    _fp("teamtailor", "teamtailor.com", SUB + r"\.teamtailor\.com",
+        _slug_link("https://{slug}.teamtailor.com/jobs", VENDOR_SUBDOMAINS | {"career", "scripts"})),
     _fp(CAREERPUCK, "careerpuck.com", r"app\.careerpuck\.com/job-board/" + SLUG, _lead),
     _fp(CAREERPUCK, "careerpuck.com", SUB + r"\.careerpuck\.com", _slug_link("", VENDOR_SUBDOMAINS | {"public", "unfurl"})),
 ]
@@ -217,6 +265,8 @@ JOB_SYSTEM_DOMAINS = {
     "ultipro.com", "successfactors.com", "zohorecruit.com", "freshteam.com", "homerun.co", "comeet.com",
     "join.com", "polymer.co", "trakstar.com", "jobscore.com", "applicantpro.com", "trinethire.com",
     "careers-page.com", "avature.net", "phenompeople.com", "factorialhr.com", "linkedin.com",
+    "governmentjobs.com", "usajobs.gov", "ukg.com", "dayforcehcm.com", "csod.com", "brassring.com",
+    "talentbrew.com", "jibeapply.com", "tal.net", "isolvedhire.com", "applicantstack.com",
 }
 
 
@@ -232,16 +282,10 @@ UNSUPPORTED: List[Tuple[str, str, re.Pattern]] = [
         ("Greenhouse EU", "eu.greenhouse.io", r"(?:job-)?boards\.eu\.greenhouse\.io/"),
         ("Jobvite", "jobvite.com", r"jobs\.jobvite\.com/"),
         ("Recruitee", "recruitee.com", r"[a-z0-9-]+\.recruitee\.com"),
-        ("Breezy HR", "breezy.hr", r"[a-z0-9-]+\.breezy\.hr"),
-        ("Teamtailor", "teamtailor.com", r"[a-z0-9-]+\.teamtailor\.com"),
         ("Personio", "personio.", r"\.jobs\.personio\.(?:de|com)"),
-        ("Pinpoint", "pinpointhq.com", r"[a-z0-9-]+\.pinpointhq\.com"),
         ("Wellfound", "/company/", r"(?:wellfound\.com|angel\.co)/company/[\w-]+/jobs"),
         ("YC Work at a Startup", "/companies/", r"ycombinator\.com/companies/[\w-]+/jobs"),
         ("YC Work at a Startup", "workatastartup.com", r"workatastartup\.com/"),
-        ("ADP", "adp.com", r"workforcenow\.adp\.com|myjobs\.adp\.com"),
-        ("UKG", "ultipro.com", r"recruiting2?\.ultipro\.com"),
-        ("SuccessFactors", "successfactors", r"career\d*\.successfactors\.(?:com|eu)"),
         ("Zoho Recruit", "zohorecruit.", r"[a-z0-9-]+\.zohorecruit\.(?:com|eu|in)"),
         ("Freshteam", "freshteam.com", r"[a-z0-9-]+\.freshteam\.com/jobs"),
         ("Homerun", "homerun.co", r"[a-z0-9-]+\.homerun\.co"),
@@ -253,9 +297,21 @@ UNSUPPORTED: List[Tuple[str, str, re.Pattern]] = [
         ("ApplicantPro", "applicantpro.com", r"[a-z0-9-]+\.applicantpro\.com"),
         ("TriNet Hire", "trinethire.com", r"app\.trinethire\.com"),
         ("Manatal", "careers-page.com", r"careers-page\.com/"),
+        ("Factorial", "factorialhr.com", r"[a-z0-9-]+\.factorialhr\.com"),
+    ]
+]
+
+# Job systems phlux reads (see phlux.adapters) but whose careers sites live on the
+# company's own domain or under numbered filters, so no Link can be built from
+# a page: the row is written by hand from the search page a person opens.
+BY_HAND: List[Tuple[str, str, re.Pattern]] = [
+    (name, needle, re.compile(pattern, re.IGNORECASE))
+    for name, needle, pattern in [
+        ("SuccessFactors", "successfactors", r"career\d*\.successfactors\.(?:com|eu)|rmkcdn\.successfactors\.com"),
         ("Avature", "avature.net", r"[a-z0-9-]+\.avature\.net"),
         ("Phenom", "phenompeople.com", r"cdn\.phenompeople\.com"),
-        ("Factorial", "factorialhr.com", r"[a-z0-9-]+\.factorialhr\.com"),
+        ("TalentBrew", "tbcdn.talentbrew.com", r"tbcdn\.talentbrew\.com"),
+        ("Jibe", "jibecdn.com", r"jibecdn\.com|app\.jibeapply\.com"),
     ]
 ]
 
@@ -318,6 +374,14 @@ def find_unsupported(text: str) -> List[str]:
     text = unescape(text)
     lowered = text.lower()
     found = [name for name, needle, pattern in UNSUPPORTED if needle in lowered and pattern.search(text)]
+    return list(dict.fromkeys(found))
+
+
+def find_by_hand(text: str) -> List[str]:
+    """Return the names of job systems in *text* that phlux reads but cannot link from a page."""
+    text = unescape(text)
+    lowered = text.lower()
+    found = [name for name, needle, pattern in BY_HAND if needle in lowered and pattern.search(text)]
     return list(dict.fromkeys(found))
 
 
