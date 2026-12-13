@@ -39,3 +39,43 @@ City of Boston,public_agency,top,"city government: public works, transportation,
 City of San Diego,public_agency,top,"city government: public utilities, engineering"
 City of San Jose,public_agency,top,"city government: public works, environmental services"
 Clark Construction,construction,top,general contractor: buildings and civil infrastructure
+Colliers Engineering & Design,civil_design,top,"multidiscipline civil, survey, transportation"
+"Commonwealth of Massachusetts (MassDOT, MassDEP, DCR)",public_agency,top,"state DOT, environmental protection, conservation and recreation"
+"Commonwealth of Pennsylvania (PennDOT, DEP)",public_agency,top,"state government: transportation, environmental protection"
+Con Edison,utility,top,"electric, gas and steam utility"
+Consor Engineers,transportation,top,"transportation and water engineering, construction management"
+County of Orange CA (OC Public Works),public_agency,top,county government: public works
+CRH Americas,manufacturer,top,"aggregates, asphalt, cement, paving and construction"
+DC Water,public_agency,top,water and wastewater utility
+Dewberry,civil_design,top,
+Dominion Energy,utility,top,electric and gas utility
+DPR Construction,construction,top,
+Duke Energy,utility,top,"electric and gas utility (Carolinas, Florida, Midwest)"
+EBMUD (East Bay Municipal Utility District),public_agency,top,water and wastewater utility
+ECS Group of Companies,geotech_materials,top,"geotechnical, construction materials testing, environmental"
+ERM,water_env,top,
+Esri,aec_software,top,
+"Essential Utilities (Aqua, Peoples)",utility,top,"water, wastewater and natural gas utility"
+Eversource,utility,top,"electric, gas and water utility"
+"Exelon (ComEd, PECO, BGE, Pepco, Delmarva, ACE)",utility,top,electric and gas transmission and distribution utilities
+EXP,civil_design,top,"buildings, infrastructure and transportation engineering"
+Exponent,structural,top,"engineering and scientific consulting, failure analysis (civil and structural practices)"
+Fairfax County,public_agency,top,"county government: public works, stormwater"
+Flatiron Dragados,construction,top,
+Fluor,construction,top,
+Freese and Nichols,water_env,top,
+Fugro,geotech_materials,top,geotechnical site investigation and geo-data
+Garver,transportation,top,"aviation, transportation, water"
+Geosyntec Consultants,water_env,top,"environmental remediation, geotechnical, water resources"
+GFT (Gannett Fleming),transportation,top,"transit, highways, bridges, water, dams"
+GHD,water_env,top,"water, environment, transportation and buildings engineering"
+Gilbane Building Company,construction,top,
+GPI (Greenman-Pedersen),transportation,top,transportation design and construction inspection
+Granite Construction,construction,top,
+Halff,civil_design,top,"water resources, transportation, land development"
+Hatch,civil_design,top,"mining, energy and infrastructure engineering"
+Hazen and Sawyer,water_env,top,
+HDR,civil_design,top,"multidisciplinary: water, transportation, resources"
+Heidelberg Materials,manufacturer,top,
+Hensel Phelps,construction,top,"general contractor: buildings, aviation, water"
+Hill International,cm_program_mgmt,top,
