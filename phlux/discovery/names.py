@@ -1,18 +1,19 @@
 """Normalize company names, domains and board slugs so the same company compares equal.
 
-Discovery has to recognize a company under several spellings: YC lists
-"Relativity Space" while ``companies.csv`` says "Relativity", a Greenhouse
+Discovery has to recognize a company under several spellings: a ranking lists
+"Summit Engineering Group" while ``companies.csv`` says "Summit", a Greenhouse
 board calls itself "Welch’s " (curly apostrophe, trailing space), and a board
 slug is "welchsinc". Three kinds of key cover this:
 
 * :func:`name_key` drops case, accents and punctuation: "Welch’s" -> "welchs";
   :func:`legal_key` also drops a legal suffix (Inc, LLC…).
-* :func:`core_key` also drops trailing generic words (Inc, Labs, AI, Robotics,
-  Space…): "Relativity Space" -> "relativity". Short cores collide across
-  different companies ("Path Robotics" and "PathAI" share "path"), so callers
-  only compare cores of at least :data:`MIN_CORE` characters.
+* :func:`core_key` also drops trailing generic words (Inc, Group, Engineering,
+  Construction, Associates…): "Summit Engineering Group" -> "summit". Short
+  cores collide across different companies ("Path Engineering" and "PathAI"
+  share "path"), so callers only compare cores of at least :data:`MIN_CORE`
+  characters.
 * :func:`registrable_domain` reduces a URL to the domain a company owns:
-  ``https://careers.irobot.com/x`` -> ``irobot.com``.
+  ``https://careers.acme-engineers.com/x`` -> ``acme-engineers.com``.
 """
 from __future__ import annotations
 
@@ -26,17 +27,19 @@ MIN_CORE = 5
 
 # Trailing words that only give a company's legal form; dropping them is always safe.
 LEGAL_WORDS = {"inc", "incorporated", "corp", "corporation", "co", "company", "llc", "ltd", "limited", "gmbh", "plc"}
-# Trailing words that say what kind of company it is rather than which one.
+# Trailing words that say what kind of company it is rather than which one:
+# "Summit Engineering and Environmental Services" is still "summit".
 GENERIC_WORDS = LEGAL_WORDS | {
-    "technologies", "technology", "tech", "labs", "lab", "systems", "industries", "ai",
-    "robotics", "robot", "robots", "autonomy", "aerospace", "space", "aviation", "motors",
-    "automation", "hq", "the",
+    "engineering", "engineers", "construction", "constructors", "contractors", "contracting", "builders",
+    "consulting", "consultants", "associates", "group", "partners", "design", "infrastructure",
+    "environmental", "services", "international", "usa", "and",
+    "technologies", "technology", "tech", "labs", "lab", "systems", "industries", "ai", "hq", "the",
 }
 
 # Second-level suffixes under which companies register a third label (acme.co.uk).
 _SECOND_LEVEL = {"co", "com", "org", "net", "ac", "gov", "edu", "ne", "or"}
 
-# Words a startup puts around its name in a domain: getacme.com, acmehq.com.
+# Words a company puts around its name in a domain: getacme.com, acmehq.com.
 _DOMAIN_PREFIXES = ("get", "try", "use", "join", "hello")
 _DOMAIN_SUFFIXES = ("hq", "app", "inc", "team")
 # Legal suffixes dropped from a display name: "Applied Electrodynamics, Inc."
@@ -68,7 +71,7 @@ def _strip(name: str, trailing: set) -> str:
 
 
 def legal_key(name: str) -> str:
-    """Return :func:`name_key` without a legal suffix: "Ambi Robotics, Inc." -> "ambirobotics"."""
+    """Return :func:`name_key` without a legal suffix: "Acme Engineers, Inc." -> "acmeengineers"."""
     return _strip(name, LEGAL_WORDS)
 
 
@@ -117,7 +120,7 @@ def registrable_domain(url: str) -> str:
 
 
 def domain_label(domain: str) -> str:
-    """Return the name part of a registrable domain: ``relativityspace.com`` -> ``relativityspace``."""
+    """Return the name part of a registrable domain: ``summitengineering.com`` -> ``summitengineering``."""
     return registrable_domain(domain).split(".")[0] if domain else ""
 
 
@@ -127,7 +130,7 @@ def slug_key(slug: str) -> str:
 
 
 def bare_label(label: str) -> str:
-    """Return a domain label without startup affixes: ``getacme`` -> ``acme``, ``acmehq`` -> ``acme``."""
+    """Return a domain label without marketing affixes: ``getacme`` -> ``acme``, ``acmehq`` -> ``acme``."""
     for prefix in _DOMAIN_PREFIXES:
         if label.startswith(prefix) and len(label) - len(prefix) >= 4:
             label = label[len(prefix):]
@@ -142,8 +145,8 @@ def bare_label(label: str) -> str:
 def slug_guesses(name: str, domains: Iterable[str] = (), limit: int = 4) -> List[str]:
     """Return likely board slugs for a company, most specific first.
 
-    "Relativity Space" at relativityspace.com gives ``relativityspace``,
-    ``relativity-space`` and ``relativity``.
+    "Summit Engineering" at summitengineering.com gives ``summitengineering``,
+    ``summit-engineering`` and ``summit``.
     """
     guesses: List[str] = []
     for variant in name_variants(name) or [name]:

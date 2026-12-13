@@ -10,12 +10,14 @@ from __future__ import annotations
 
 import argparse
 import csv
+import html
 import json
 import logging
 from datetime import date
 from pathlib import Path
 from typing import Any, Dict, List
 
+from phlux import branding
 from phlux.analytics import clean, titles
 from phlux.analytics.dates import resolve_company_dates
 from phlux.analytics.sources import REPO_ROOT, Source, iter_sources
@@ -31,6 +33,29 @@ DASHBOARD_TEMPLATE = REPO_ROOT / "dashboard" / "template.html"
 # a <script type="application/json"> block, so the payload is inert markup rather
 # than executable code.
 DATA_MARKER = "__DATA__"
+
+
+def brand_markers() -> Dict[str, str]:
+    """Return the markers a page template may carry for this deployment's name and links.
+
+    Templates never spell the project's name, field or addresses out: they come
+    from :mod:`phlux.branding`, which works the links out from the repository
+    the build runs in.
+    """
+    return {
+        "__DISPLAY_NAME__": branding.DISPLAY_NAME,
+        "__TAGLINE__": branding.TAGLINE,
+        "__FIELD__": branding.FIELD,
+        "__REPO_URL__": branding.repo_url(),
+        "__SITE_URL__": branding.site_url(),
+    }
+
+
+def fill_branding(template: str) -> str:
+    """Return *template* with every :func:`brand_markers` marker replaced (HTML-escaped)."""
+    for marker, value in brand_markers().items():
+        template = template.replace(marker, html.escape(value))
+    return template
 
 
 def load_known_companies(path: Path = COMPANIES_CSV) -> List[str]:
@@ -50,11 +75,12 @@ def load_known_companies(path: Path = COMPANIES_CSV) -> List[str]:
 
 
 def load_industries(path: Path = INDUSTRIES_CSV) -> Dict[str, Dict[str, str]]:
-    """Return the sector and robotics tagging for each company.
+    """Return each company's tagging from ``industries.csv``: sector, tier and segment.
 
-    ``robotics_tier`` is ``"core"`` for companies that build or operate robots,
-    ``"adjacent"`` for the ones that enable them — simulation, sensors, silicon,
-    automation software, research labs — and ``"none"`` otherwise.
+    ``sector`` is what kind of employer it is (``civil_design``, ``construction``,
+    ``public_agency``, ``utility``…), ``tier`` its size or prominence (``top``,
+    ``mid`` or ``small``; agencies and utilities use the same three) and
+    ``segment`` a free-text note ("general contractor", "water utility").
 
     Args:
         path: Location of ``industries.csv``.
@@ -69,16 +95,17 @@ def load_industries(path: Path = INDUSTRIES_CSV) -> Dict[str, Dict[str, str]]:
     with path.open("r", encoding="utf-8") as f:
         return {
             row["Name"].strip(): {
-                "sector": row["Sector"].strip() or "unknown",
-                "robotics_tier": row["RoboticsTier"].strip() or "none",
-                "robotics_segment": row["RoboticsSegment"].strip(),
+                "sector": (row.get("Sector") or "").strip() or "unknown",
+                "tier": (row.get("Tier") or "").strip(),
+                "segment": (row.get("Segment") or "").strip(),
             }
             for row in csv.DictReader(f)
             if row.get("Name")
         }
 
 
-UNTAGGED = {"sector": "unknown", "robotics_tier": "none", "robotics_segment": ""}
+# A company with no row in industries.csv.
+UNTAGGED = {"sector": "unknown", "tier": "", "segment": ""}
 
 
 def load_source_rows(source: Source, today: date | None = None) -> List[Dict[str, Any]]:
@@ -222,8 +249,8 @@ def export_json(df, companies, path: Path) -> None:
         meta_by_name[name] = {
             "name": name,
             "sector": rows["sector"].iloc[0],
-            "tier": rows["robotics_tier"].iloc[0],
-            "segment": rows["robotics_segment"].iloc[0],
+            "tier": rows["tier"].iloc[0],
+            "segment": rows["segment"].iloc[0],
             "rows": int(len(rows)),
             "kept": int(rows["keep"].sum()),
             "suspect": bool(rows["is_suspect"].any()),
@@ -297,6 +324,8 @@ def build_dashboard(payload_path: Path, out_path: Path,
     template = template_path.read_text(encoding="utf-8")
     if DATA_MARKER not in template:
         raise ValueError(f"{template_path} has no {DATA_MARKER} marker")
+    # Branding first: the payload's own text must never be read as a marker.
+    template = fill_branding(template)
 
     payload = payload_path.read_text(encoding="utf-8")
     # A literal "</script>" inside the JSON would close the host block early.

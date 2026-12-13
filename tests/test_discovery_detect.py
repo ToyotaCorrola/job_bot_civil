@@ -17,7 +17,6 @@ from phlux.discovery.identify import (
     ashby_identity,
     corroborate,
     greenhouse_identity,
-    batch_code,
     lever_identity,
     resolve_careerpuck,
     resolve_lead,
@@ -150,8 +149,8 @@ def test_wall_of():
 
 
 def test_site_name():
-    assert site_name('<meta property="og:site_name" content="Relativity Space">') == "Relativity Space"
-    assert site_name("<title>Acme Robotics | Robots for farms</title>") == "Acme Robotics"
+    assert site_name('<meta property="og:site_name" content="Summit Engineering">') == "Summit Engineering"
+    assert site_name("<title>Acme Engineering | Bridges for farms</title>") == "Acme Engineering"
     assert site_name("<p>no title</p>") == ""
 
 
@@ -163,36 +162,28 @@ def test_site_name():
     (Identity(name="Something Else", mentions={"acme.com"}), CONFIRMED, "it names acme.com"),
     (Identity(name="Acme", sites={"acme-boats.com"}), REJECTED, "it belongs to acme-boats.com"),
     (Identity(mentions={"acmecloud.com"}), REJECTED, "it names acmecloud.com, not acme.com"),
-    (Identity(name="Acme", text="Acme (YC S24) builds farm robots."), CONFIRMED, "it says YC S24"),
-    (Identity(name="Acme Robotics", text="Acme (YC W21) builds farm robots."), NAME_ONLY,
-     "only its name, 'Acme Robotics', matches"),
-    (Identity(name="Acme Robotics, Inc."), NAME_ONLY, "only its name, 'Acme Robotics, Inc.', matches"),
+    (Identity(name="Acme Engineering, Inc."), NAME_ONLY, "only its name, 'Acme Engineering, Inc.', matches"),
     (Identity(name="Acme Pharmacy"), REJECTED, "it is 'Acme Pharmacy'"),
-    (Identity(text="Acme Robotics builds robots for farms."), NAME_ONLY,
+    (Identity(text="Acme Engineering builds bridges for farms."), NAME_ONLY,
      "only the company's name appears in its postings"),
-    (Identity(text="We build robots."), REJECTED, "nothing on it names the company"),
+    (Identity(text="We build bridges."), REJECTED, "nothing on it names the company"),
 ])
 def test_corroborate(identity, verdict, why):
     job_ids = {"7"} if identity.job_ids else ()
-    assert corroborate(identity, "Acme Robotics", {"acme.com"}, job_ids, batch="Summer 2024") == (verdict, why)
-
-
-def test_batch_code():
-    assert [batch_code(b) for b in ("Summer 2024", "Winter 2016", "Spring 2025", "Fall 2026", "IK12", "")] == [
-        "S24", "W16", "X25", "F26", "", ""]
+    assert corroborate(identity, "Acme Engineering", {"acme.com"}, job_ids) == (verdict, why)
 
 
 def test_greenhouse_identity(web):
-    web.routes[GH + "relativity"] = api({"name": "Relativity Space", "content": "<p>See relativityspace.com</p>"})
-    web.routes[GH + "relativity" + JOBS] = api({"jobs": [
-        {"id": 1, "absolute_url": "https://boards.greenhouse.io/relativity/jobs/1",
-         "content": "&lt;p&gt;Questions? careers@relativity-help.com&lt;/p&gt;"},
-        {"id": 2, "absolute_url": "https://www.relativityspace.com/careers?gh_jid=2"},
+    web.routes[GH + "summit"] = api({"name": "Summit Engineering", "content": "<p>See summitengineering.com</p>"})
+    web.routes[GH + "summit" + JOBS] = api({"jobs": [
+        {"id": 1, "absolute_url": "https://boards.greenhouse.io/summit/jobs/1",
+         "content": "&lt;p&gt;Questions? careers@summit-help.com&lt;/p&gt;"},
+        {"id": 2, "absolute_url": "https://www.summitengineering.com/careers?gh_jid=2"},
     ]})
-    identity = greenhouse_identity("relativity")
-    assert identity.name == "Relativity Space"
-    assert identity.sites == {"relativityspace.com"}
-    assert {"relativityspace.com", "relativity-help.com"} <= identity.mentions
+    identity = greenhouse_identity("summit")
+    assert identity.name == "Summit Engineering"
+    assert identity.sites == {"summitengineering.com"}
+    assert {"summitengineering.com", "summit-help.com"} <= identity.mentions
     assert "<p>Questions?" in identity.text
     assert identity.job_ids == {"1", "2"}
     assert greenhouse_identity("nobody") is None
@@ -258,10 +249,10 @@ def test_workable_embed_resolves_through_a_job_link(web):
 
 
 def test_workable_embed_without_jobs_matches_the_account_id(web):
-    web.routes["https://apply.workable.com/api/v1/widget/accounts/77"] = api({"name": "Realtime Robotics", "jobs": []})
-    web.routes["https://apply.workable.com/api/v1/accounts/realtime-robotics"] = api({"id": 77})
+    web.routes["https://apply.workable.com/api/v1/widget/accounts/77"] = api({"name": "Realtime Engineering", "jobs": []})
+    web.routes["https://apply.workable.com/api/v1/accounts/realtime-engineering"] = api({"id": 77})
     hit, _ = resolve_workable_account("77")
-    assert hit == Hit("workable", "realtime-robotics", "https://apply.workable.com/realtime-robotics/")
+    assert hit == Hit("workable", "realtime-engineering", "https://apply.workable.com/realtime-engineering/")
 
 
 # ── Detection ─────────────────────────────────────────────────────────────────
@@ -271,13 +262,13 @@ def test_board_linked_from_the_careers_page(web):
     web.routes["https://acme.com/"] = response('<a href="/careers">Careers</a>')
     web.routes["https://acme.com/careers"] = response('<a href="https://jobs.ashbyhq.com/acme">Open roles</a>')
     web.boards[("ashby", "https://jobs.ashbyhq.com/acme")] = [
-        "Robotics Software Intern", "Mechanical Engineer", "Internal Tools Engineer", "Controls Co-op"]
-    found = detect("Acme Robotics", "https://acme.com")
+        "Structural Engineering Intern", "Mechanical Engineer", "Internal Tools Engineer", "Controls Co-op"]
+    found = detect("Acme Engineering", "https://acme.com")
     assert (found.board, found.slug, found.link) == ("ashby", "acme", "https://jobs.ashbyhq.com/acme")
     assert (found.postings, found.internships) == (4, 2)
-    assert found.internship_titles == ["Robotics Software Intern", "Controls Co-op"]
+    assert found.internship_titles == ["Structural Engineering Intern", "Controls Co-op"]
     assert found.evidence == "linked from https://acme.com/careers"
-    assert found.row("Acme Robotics, Inc.") == "Acme Robotics,https://jobs.ashbyhq.com/acme,@ashby"
+    assert found.row("Acme Engineering, Inc.") == "Acme Engineering,https://jobs.ashbyhq.com/acme,@ashby"
     assert found.pages == 2
 
 
@@ -304,20 +295,20 @@ def test_a_gone_bamboohr_account_is_not_a_board(web):
     web.routes["https://richtech.com/"] = response('<a href="https://richtech.bamboohr.com/careers">Jobs</a>')
     web.boards[("bamboohr", "https://richtech.bamboohr.com/careers")] = RuntimeError(
         "BambooHR board 'richtech' is gone (redirects to https://www.bamboohr.com/)")
-    found = detect("RichTech Robotics", "https://richtech.com")
+    found = detect("RichTech Engineering", "https://richtech.com")
     assert not found.found
     assert found.reason == ("bamboohr 'richtech' could not be read: "
                             "BambooHR board 'richtech' is gone (redirects to https://www.bamboohr.com/)")
 
 
 def test_a_guessed_slug_is_kept_when_the_board_names_the_company_site(web):
-    web.routes["https://acmerobotics.com/"] = response("<p>We build robots.</p>")
-    web.routes[GH + "acmerobotics"] = api({"name": "ACME", "content": "<p>Visit https://acmerobotics.com</p>"})
-    web.routes[GH + "acmerobotics" + JOBS] = api({"jobs": []})
-    web.boards[("greenhouse", "https://job-boards.greenhouse.io/acmerobotics")] = ["Engineer"]
-    found = detect("Acme Robotics", "https://acmerobotics.com")
-    assert found.link == "https://job-boards.greenhouse.io/acmerobotics"
-    assert found.evidence == "guessed greenhouse slug 'acmerobotics'; it names acmerobotics.com"
+    web.routes["https://acmeengineering.com/"] = response("<p>We build bridges.</p>")
+    web.routes[GH + "acmeengineering"] = api({"name": "ACME", "content": "<p>Visit https://acmeengineering.com</p>"})
+    web.routes[GH + "acmeengineering" + JOBS] = api({"jobs": []})
+    web.boards[("greenhouse", "https://job-boards.greenhouse.io/acmeengineering")] = ["Engineer"]
+    found = detect("Acme Engineering", "https://acmeengineering.com")
+    assert found.link == "https://job-boards.greenhouse.io/acmeengineering"
+    assert found.evidence == "guessed greenhouse slug 'acmeengineering'; it names acmeengineering.com"
 
 
 def test_a_same_name_board_of_another_company_is_rejected(web):
@@ -349,22 +340,22 @@ def test_a_confirmed_guess_beats_a_name_only_one(web):
     web.routes["https://spaceium.com/"] = response("<p>In-space refueling</p>")
     web.routes[GH + "spaceium"] = api({"name": "Spaceium", "content": ""})
     web.routes[GH + "spaceium" + JOBS] = api({"jobs": []})
-    web.orgs["spaceium"] = {"name": "Spaceium", "publicWebsite": None}
+    web.orgs["spaceium"] = {"name": "Spaceium", "publicWebsite": "https://spaceium.com"}
     web.routes["https://api.ashbyhq.com/posting-api/job-board/spaceium"] = api(
-        {"jobs": [{"id": "a", "descriptionPlain": "Spaceium (YC S24) refuels spacecraft."}]})
+        {"jobs": [{"id": "a", "descriptionPlain": "Spaceium refuels spacecraft."}]})
     web.boards[("greenhouse", "https://job-boards.greenhouse.io/spaceium")] = ["Engineer"]
     web.boards[("ashby", "https://jobs.ashbyhq.com/spaceium")] = ["Electrical Intern (Fall 26)"]
-    found = detect("Spaceium Inc", "https://spaceium.com", batch="Summer 2024")
+    found = detect("Spaceium Inc", "https://spaceium.com")
     assert (found.board, found.verified) == ("ashby", True)
-    assert found.evidence == "guessed ashby slug 'spaceium'; it says YC S24"
+    assert found.evidence == "guessed ashby slug 'spaceium'; it names spaceium.com"
 
 
 def test_a_job_id_on_the_site_proves_a_guessed_slug(web):
     web.routes["https://acme.com/"] = response('<a href="/careers">Careers</a>')
-    web.routes["https://acme.com/careers"] = response('<a href="/careers/job?gh_jid=555">Robotics Intern</a>')
+    web.routes["https://acme.com/careers"] = response('<a href="/careers/job?gh_jid=555">Civil Intern</a>')
     web.routes[GH + "acmeinc"] = api({"name": "Totally Different Name"})
     web.routes[GH + "acmeinc" + JOBS] = api({"jobs": [{"id": 555, "absolute_url": "https://acme.com/careers/job?gh_jid=555"}]})
-    web.boards[("greenhouse", "https://job-boards.greenhouse.io/acmeinc")] = ["Robotics Intern"]
+    web.boards[("greenhouse", "https://job-boards.greenhouse.io/acmeinc")] = ["Civil Intern"]
     found = detect("Acme", "https://acme.com")
     assert found.link == "https://job-boards.greenhouse.io/acmeinc"
     assert "a job linked from the company's site is on it" in found.evidence
@@ -401,5 +392,5 @@ def test_no_website_and_no_board_by_name(web):
 def test_rows_quote_names_and_filter_big_boards():
     small = Detection(board="lever", link="https://jobs.lever.co/acme", postings=FILTER_ABOVE)
     big = Detection(board="lever", link="https://jobs.lever.co/acme", postings=FILTER_ABOVE + 1)
-    assert small.row("Acme, Robots") == '"Acme, Robots",https://jobs.lever.co/acme,@lever'
+    assert small.row("Acme, Bridges") == '"Acme, Bridges",https://jobs.lever.co/acme,@lever'
     assert big.row("Acme") == "Acme,https://jobs.lever.co/acme,@lever->FILTER:intern"

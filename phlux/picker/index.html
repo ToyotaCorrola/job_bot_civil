@@ -429,7 +429,7 @@ kbd {
       <div class="row">
         <div class="field grow">
           <label for="list-name">List name</label>
-          <input type="text" id="list-name" placeholder="Robotics" autocomplete="off">
+          <input type="text" id="list-name" placeholder="Civil" autocomplete="off">
         </div>
         <div class="field grow">
           <label for="start-from">Start from</label>
@@ -441,7 +441,7 @@ kbd {
       </div>
       <div class="field">
         <label for="list-desc">Description <span class="hint">(optional)</span></label>
-        <input type="text" id="list-desc" placeholder="Hardware + robotics companies only" autocomplete="off">
+        <input type="text" id="list-desc" placeholder="Civil design firms and public agencies only" autocomplete="off">
       </div>
       <div class="row end">
         <button class="primary" id="start">Start swiping →</button>
@@ -634,7 +634,7 @@ function buildCard(i) {
     card.append(carried);
   }
 
-  const tagText = [c.sector, c.tier && c.tier !== "none" ? c.tier : "", c.segment]
+  const tagText = [c.sector, c.tier, c.segment]
     .filter(Boolean)
     .map((t) => t.replace(/_/g, " "));
   if (tagText.length) {

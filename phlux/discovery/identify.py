@@ -6,8 +6,8 @@ company's: names collide (navier.com is a different company from Navier the
 boat maker at navierboat.com; Greenhouse "preload" is a tank builder, not
 Preload at preload.ai). So :func:`corroborate` sorts a guessed board into:
 
-* :data:`CONFIRMED`: a job id the company's site links is on it, it names the
-  company's domain, or it names the company's YC batch ("Spaceium (YC S24)");
+* :data:`CONFIRMED`: a job id the company's site links is on it, or it names
+  the company's domain;
 * :data:`NAME_ONLY`: nothing contradicts it and its name matches, which is
   how same-name companies slip through, so it is reported for a person to check;
 * :data:`REJECTED`: it names another company's site, or nothing ties it to this one.
@@ -165,24 +165,16 @@ IDENTIFY: Dict[str, Callable[[str], Optional[Identity]]] = {
 CONFIRMED = "confirmed"
 NAME_ONLY = "name only"
 REJECTED = "rejected"
-_SEASONS = {"winter": "W", "spring": "X", "summer": "S", "fall": "F"}
-
-
-def batch_code(batch: str) -> str:
-    """Return YC's short code for a batch: "Summer 2024" -> "S24" ("" if it isn't one)."""
-    match = re.match(r"(winter|spring|summer|fall)\s+(?:20)?(\d\d)$", batch.strip(), re.IGNORECASE)
-    return f"{_SEASONS[match.group(1).lower()]}{match.group(2)}" if match else ""
 
 
 def corroborate(identity: Identity, name: str, domains: Iterable[str],
-                job_ids: Iterable[str] = (), batch: str = "") -> Tuple[str, str]:
+                job_ids: Iterable[str] = ()) -> Tuple[str, str]:
     """Return whether a guessed board is the company's (:data:`CONFIRMED`, :data:`NAME_ONLY`
     or :data:`REJECTED`), and why.
 
     Strongest first: a job id the company's site links is on the board; the
     board names the company's domain; the board names another company's site
-    (rejected); it names the company's YC batch; its name matches (or, on
-    Lever, its postings name the company).
+    (rejected); its name matches (or, on Lever, its postings name the company).
     """
     domains = {d for d in domains if d}
     if set(job_ids) & identity.job_ids:
@@ -198,9 +190,6 @@ def corroborate(identity: Identity, name: str, domains: Iterable[str],
     rivals = {d for d in identity.mentions - domains if len(core) >= 4 and domain_label(d).startswith(core)}
     if rivals:
         return REJECTED, f"it names {sorted(rivals)[0]}, not {sorted(domains)[0] if domains else 'the company site'}"
-    code = batch_code(batch)
-    if code and re.search(r"\b(?:YC|Y Combinator)\W{0,3}" + code + r"\b", identity.text, re.IGNORECASE):
-        return CONFIRMED, f"it says YC {code}"
     if identity.name:
         if names_match(identity.name, name):
             return NAME_ONLY, f"only its name, {identity.name!r}, matches"

@@ -1,23 +1,28 @@
-"""Build the Phlux site: one HTML page with its data inside.
+"""Build the site: one HTML page with its data inside.
 
-The page lists every internship the bot is tracking at the companies it
+The page lists the internships the bot is tracking at the companies it
 scrapes, open or closed in the last :data:`RECENT_DAYS`, with when each
 company is expected to open for the coming summer (:mod:`phlux.site.forecast`).
 It is static, so GitHub Pages can serve it; the bot rebuilds it after each run.
 
-Internships are the titles the bot itself starred (``⭐️``), so the site and the
-alert emails agree on what counts. Season, degree and field come from the
+Internships are the titles the bot itself starred (``⭐️``) that an alert email
+would also show (:func:`alert_fields`): in the field (:mod:`phlux.relevance`),
+somewhere ``locations.json`` covers (:mod:`phlux.location_filter`) and not for
+a season already gone by. Each carries the email's badges: discipline, metro
+and location tier, and class standing. Season, degree and field come from the
 analytics title parser.
 
-The new-grad view lists unstarred titles that name an engineering, robotics or
-AI/ML role (:func:`phlux.analytics.titles.is_engineering_role`) and either say new
-grad or early career in the title, or carry the description line the scraper
-found saying the role takes new grads (``early``, see :mod:`phlux.early_career`).
-They never go in an email: only starred titles do.
+The new-grad view lists unstarred titles that name a civil, environmental or
+construction engineering role (:func:`phlux.analytics.titles.is_engineering_role`)
+and either say new grad or early career in the title, or carry the description
+line the scraper found saying the role takes new grads (``early``, see
+:mod:`phlux.early_career`). They never go in an email: only starred titles do.
 
 ``template.html`` is written as a page body (title, styles, markup, scripts,
 no ``<html>`` or ``<head>``) so the same file can also be previewed as a
-claude.ai artifact; :func:`render` wraps it in a document for the site.
+claude.ai artifact; :func:`render` wraps it in a document for the site. It
+names the project and links its repository only through the markers of
+:func:`phlux.analytics.dataset.brand_markers`.
 """
 from __future__ import annotations
 
@@ -30,7 +35,9 @@ from typing import Any, Dict, Iterable, List, Optional
 
 import pytz
 
-from phlux.analytics.dataset import load_industries
+from phlux import location_filter, relevance
+from phlux.alerts import job_standing, past_season
+from phlux.analytics.dataset import fill_branding, load_industries
 from phlux.analytics.sources import STORAGE
 from phlux.analytics.titles import is_engineering_role, is_senior_title, parse_title
 from phlux.health import find_issues, status
@@ -51,7 +58,10 @@ STAR = "⭐️"
 # Closed internships stay on the site this long, for the "recently closed" view.
 RECENT_DAYS = 30
 EASTERN = pytz.timezone("US/Eastern")
-ROBOTICS_TIERS = {"core", "adjacent"}
+# What the alert email would say about an internship (see alert_fields); blank
+# on every other row. ``tier`` here is the location's (1 to 3, 0 when it is
+# remote or not stated), not the company's size tier.
+NO_ALERT_FIELDS: Dict[str, Any] = {"discipline": "", "relevance": "", "tier": 0, "metro": "", "standing": ""}
 # The day the scrapes were widened to read new-grad roles too. Roles already open
 # at those companies were recorded undated, so an undated new-grad role was open by
 # this day (or by the season's start, if that is later).
@@ -117,26 +127,76 @@ def _row(name: str, entry: Dict[str, Any], title: str) -> Dict[str, Any]:
         "degree": parsed.degree or "",
         "field": parsed.domain,
         "early": "",
+        **NO_ALERT_FIELDS,
     }
 
 
-def internship_rows(name: str, entries: Iterable[Any], today: date) -> List[Dict[str, Any]]:
+def discipline_label(verdict: relevance.Verdict) -> str:
+    """Return an internship's discipline badge, worded as :func:`phlux.alerts.badges` words it."""
+    if verdict.label == relevance.GENERIC:
+        return "discipline not stated"
+    if verdict.label == relevance.ADJACENT:
+        return "adjacent"
+    return relevance.default_classifier().label_of(verdict.discipline) if verdict.discipline else ""
+
+
+def alert_fields(entry: Dict[str, Any], title: str, sector: str, today: date) -> Optional[Dict[str, Any]]:
+    """Return what an alert email would show for a stored internship, or None if it would leave it out.
+
+    Left out, as by :func:`phlux.alerts.select`: a season already gone by, a
+    title outside the field, and a place no metro in ``locations.json`` covers.
+    The email's ``LOCATION_POLICY`` and ``hide_upperclass_only`` settings are not
+    applied here: the page shows the tier and standing and lets the reader filter.
+
+    Args:
+        entry: The stored posting.
+        title: Its title without the star.
+        sector: Its company's ``Sector`` in ``industries.csv`` ("" if untagged).
+        today: The day seasons are judged against.
+    """
+    if past_season(title, today):
+        return None
+    described = [f for f in (entry.get("fields") or "").split("|") if f]
+    verdict = relevance.classify(title, sector, fields=described)
+    if not verdict.included:
+        return None
+    place = location_filter.check(entry.get("location"))
+    if place.status == location_filter.OUT_OF_SCOPE:
+        return None
+    return {
+        "discipline": discipline_label(verdict),
+        "relevance": verdict.label,
+        "tier": place.tier or 0,
+        "metro": place.metro,
+        "standing": job_standing(entry)[0],
+    }
+
+
+def internship_rows(name: str, entries: Iterable[Any], today: date, sector: str = "") -> List[Dict[str, Any]]:
     """Return the site's rows for one company's stored internships.
 
-    Open ones and those closed in the last :data:`RECENT_DAYS`; titles lose
-    their star and gain the fields the page filters on.
+    Open ones and those closed in the last :data:`RECENT_DAYS` that an alert
+    would show (:func:`alert_fields`); titles lose their star and gain the
+    fields the page filters on. *sector* is the company's in ``industries.csv``.
     """
-    return [_row(name, e, e["title"][len(STAR):].strip())
-            for e in entries if _listed(e, today) and e["title"].startswith(STAR)]
+    rows = []
+    for entry in entries:
+        if not _listed(entry, today) or not entry["title"].startswith(STAR):
+            continue
+        title = entry["title"][len(STAR):].strip()
+        shown = alert_fields(entry, title, sector, today)
+        if shown is not None:
+            rows.append({**_row(name, entry, title), **shown})
+    return rows
 
 
 def new_grad_rows(name: str, entries: Iterable[Any], today: date) -> List[Dict[str, Any]]:
     """Return the site's rows for one company's new-grad engineering roles.
 
-    Unstarred titles, open or closed lately like internships, that name an
-    engineering, robotics or AI/ML role and either read as new grad, or (below
-    senior level) carry a description line saying the role takes new grads,
-    which the row keeps as ``early`` to show why it is listed.
+    Unstarred titles, open or closed lately like internships, that name a
+    civil, environmental or construction engineering role and either read as
+    new grad, or (below senior level) carry a description line saying the role
+    takes new grads, which the row keeps as ``early`` to show why it is listed.
     """
     rows = []
     for entry in entries:
@@ -152,15 +212,25 @@ def new_grad_rows(name: str, entries: Iterable[Any], today: date) -> List[Dict[s
     return rows
 
 
-def other_rows(name: str, entries: Iterable[Any], today: date) -> List[Dict[str, Any]]:
+def other_rows(name: str, entries: Iterable[Any], today: date, sector: str = "") -> List[Dict[str, Any]]:
     """Return the site's rows for one company's other stored postings.
 
-    Everything open or closed lately that is neither an internship nor a
-    new-grad role (:func:`new_grad_rows`), so the All jobs tab, which adds
-    those two lists, shows each posting once.
+    Everything open or closed lately that is neither on the internship view
+    (:func:`internship_rows`) nor a new-grad role (:func:`new_grad_rows`), so
+    the All jobs tab, which adds those two lists, shows each posting once. An
+    internship the internship view leaves out (an accounting intern, a season
+    gone by) is still a posting, and is listed here without its star.
     """
-    return [_row(name, e, e["title"].strip()) for e in entries
-            if _listed(e, today) and not e["title"].startswith(STAR) and not new_grad_rows(name, [e], today)]
+    rows = []
+    for entry in entries:
+        if not _listed(entry, today):
+            continue
+        if entry["title"].startswith(STAR):
+            if not internship_rows(name, [entry], today, sector):
+                rows.append(_row(name, entry, entry["title"][len(STAR):].strip()))
+        elif not new_grad_rows(name, [entry], today):
+            rows.append(_row(name, entry, entry["title"].strip()))
+    return rows
 
 
 def season_window(cycle: int) -> tuple[date, date]:
@@ -257,7 +327,7 @@ def build_payload(
         storage: ``storage.json`` contents.
         companies: The active list's companies, in list order.
         forecasts: Each company's opening forecast, by name.
-        industries: ``industries.csv`` tagging, by name.
+        industries: ``industries.csv`` tagging (sector, tier, segment), by name.
         icons: Each company's logo, as a URL or ``data:`` URI, by name.
         now: The build time.
         history: Past internships (:func:`phlux.site.forecast.season_rows`)
@@ -265,9 +335,9 @@ def build_payload(
         gazetteer: Town lookup for placing postings on the map; without it
             (or *state_paths*) the page has no map.
         state_paths: Each state's outline, from :func:`phlux.site.geo.load_states`.
-        listed: The ``COMPANY_LIST`` companies' names: the Robotics tab shows
-            these and no others. Without a list, it goes by the
-            ``industries.csv`` robotics tags.
+        listed: The ``COMPANY_LIST`` companies' names: the page's Alert list
+            tab shows these and no others. Without a list every company is on
+            it, as every company is in the emails.
     """
     today = now.date()
     listed = set(listed) if listed is not None else None
@@ -277,26 +347,25 @@ def build_payload(
     company_rows, postings, new_grad = [], [], []
     for company in companies:
         tags = industries.get(company.name, {})
-        tier = tags.get("robotics_tier", "core")
         fc = forecasts.get(company.name)
-        tagged = tier in ROBOTICS_TIERS
         company_rows.append({
             "name": company.name,
-            # Robotics companies by segment (humanoids, warehouse…), the rest
-            # by sector (big tech, quant…), so either tab can be narrowed.
-            "segment": tags.get("robotics_segment", "") if tagged else tags.get("sector", ""),
-            # Whether the segment is a robotics one, for grouping the segment picker.
-            "roboticsSegment": tagged,
-            # On the Robotics tab: the alert list's companies, the same ones the
-            # usual emails cover.
-            "robotics": company.name in listed if listed is not None else tagged,
+            # What kind of employer it is (civil design, construction, public
+            # agency…), which the sector picker groups by; "unknown" and a
+            # blank tier for a company industries.csv doesn't tag.
+            "sector": tags.get("sector") or "unknown",
+            "tier": tags.get("tier", ""),
+            "segment": tags.get("segment", ""),
+            # On the Alert list tab: the alert list's companies, the same ones
+            # the usual emails cover.
+            "listed": company.name in listed if listed is not None else True,
             "careers": board_link(company.link),
             "icon": icons.get(company.name, ""),
             "checked": checked.get(company.name, ""),
             "health": status(issues.get(company.name)),
             "forecast": fc.as_dict() if fc else None,
         })
-        postings += internship_rows(company.name, stored.get(company.name, []), today)
+        postings += internship_rows(company.name, stored.get(company.name, []), today, tags.get("sector", ""))
         new_grad += new_grad_rows(company.name, stored.get(company.name, []), today)
 
     index = {c["name"]: i for i, c in enumerate(company_rows)}
@@ -304,7 +373,7 @@ def build_payload(
     for p in postings + new_grad:
         p["where"] = mapper.where(p["location"]) if mapper else []
     fields = ["company", "title", "url", "location", "found", "closed", "season", "year", "degree", "field", "where",
-              "early"]
+              "early", *NO_ALERT_FIELDS]
 
     # Columns rather than one object per posting: the page embeds this.
     def columns(rows: List[Dict[str, Any]]) -> List[list]:
@@ -336,15 +405,19 @@ def build_payload(
     }
 
 
-def other_jobs(storage: Dict[str, Any], companies: List[Company], today: date) -> Dict[str, Any]:
+def other_jobs(storage: Dict[str, Any], companies: List[Company], today: date,
+               industries: Optional[Dict[str, Dict[str, str]]] = None) -> Dict[str, Any]:
     """Return :data:`JOBS_FILE`'s contents: every company's :func:`other_rows`.
 
-    Companies are numbered by their place in *companies*, as on the page.
+    Companies are numbered by their place in *companies*, as on the page;
+    *industries* is the same tagging :func:`build_payload` is given.
     """
     stored = storage.get("companies", {})
+    industries = industries or {}
     postings = []
     for i, company in enumerate(companies):
-        for r in other_rows(company.name, stored.get(company.name, []), today):
+        sector = industries.get(company.name, {}).get("sector", "")
+        for r in other_rows(company.name, stored.get(company.name, []), today, sector):
             postings.append([i if f == "company" else r[f] for f in OTHER_FIELDS])
     return {"fields": OTHER_FIELDS, "postings": postings}
 
@@ -355,7 +428,9 @@ def _json(value: Any) -> str:
 
 
 def render(payload: Dict[str, Any], template: str, document: bool = True) -> str:
-    """Return the page with *payload* inside, as a full document or a bare body.
+    """Return the page with *payload* and the project's name and links inside.
+
+    The page is a full document, or a bare body for an artifact preview.
 
     Raises:
         ValueError: If the template has no :data:`DATA_MARKER`.
@@ -364,7 +439,8 @@ def render(payload: Dict[str, Any], template: str, document: bool = True) -> str
         raise ValueError(f"template has no {DATA_MARKER} marker")
     # A literal "</script>" in a title would close the data block early.
     data = _json(payload).replace("</", "<\\/")
-    body = template.replace(DATA_MARKER, data)
+    # Branding first, so a job title can never be read as one of its markers.
+    body = fill_branding(template).replace(DATA_MARKER, data)
     return DOCUMENT.format(body=body) if document else body
 
 
@@ -372,11 +448,13 @@ def load_history(names: List[str], today: date) -> tuple[Dict[str, Forecast], Li
     """Return *names*' forecasts and every past internship, from the full scrape history.
 
     Forecasts follow summer internships only; the past seasons view shows
-    every season's.
+    every season's. A deployment that has scraped nothing yet has neither.
     """
     from phlux.analytics import build_dataset
 
     df = build_dataset(today=today)
+    if df.empty:
+        return {}, []
     forecasts = {f.company: f for f in forecast(names, openings(df), today)}
     return forecasts, season_rows(df, summer_only=False, keep_uncertain=True)
 
@@ -386,7 +464,7 @@ def build_site(out_dir: Path, now: Optional[datetime] = None, document: bool = T
     """Write ``index.html`` for every company the bot scrapes into *out_dir* and return its path.
 
     That's every company while anyone is on ``all_internships_bcc``; the page's
-    Robotics tab narrows it to the ``COMPANY_LIST`` companies.
+    Alert list tab narrows it to the ``COMPANY_LIST`` companies.
     """
     now = now or datetime.now(EASTERN)
     storage = json.loads(storage_path.read_text(encoding="utf-8"))
@@ -394,10 +472,11 @@ def build_site(out_dir: Path, now: Optional[datetime] = None, document: bool = T
     listed = listed_companies()
     icons = {c.name: logos.data_uri(c.name) for c in companies}
     forecasts, history = load_history([c.name for c in companies], now.date())
-    payload = build_payload(storage, companies, forecasts, load_industries(), icons, now, history,
+    industries = load_industries()
+    payload = build_payload(storage, companies, forecasts, industries, icons, now, history,
                             Gazetteer(geo.load_places()), geo.load_states(),
                             listed=[c.name for c in listed] if listed is not None else None)
-    jobs = other_jobs(storage, companies, now.date())
+    jobs = other_jobs(storage, companies, now.date(), industries)
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / JOBS_FILE).write_text(_json(jobs), encoding="utf-8")
     path = out_dir / "index.html"

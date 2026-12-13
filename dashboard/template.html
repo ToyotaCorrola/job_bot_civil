@@ -1,4 +1,4 @@
-<title>Robotics Intern Radar</title>
+<title>__DISPLAY_NAME__ intern radar</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
@@ -364,8 +364,8 @@ tbody tr.clickable { cursor: pointer; }
   color: var(--ink-2);
   white-space: nowrap;
 }
-.chip.core { border-color: var(--s1); color: var(--s1); }
-.chip.adjacent { border-color: var(--axis); }
+.chip.top { border-color: var(--s1); color: var(--s1); }
+.chip.mid { border-color: var(--axis); }
 
 .flag {
   display: inline-flex;
@@ -466,26 +466,26 @@ tbody tr.clickable { cursor: pointer; }
 <div class="wrap">
   <header class="masthead">
     <div style="display:flex; flex-direction:column; gap:6px;">
-      <h1>Robotics Intern Radar</h1>
-      <p class="lede">Every posting phlux has watched appear on a robotics or robotics-adjacent careers page — who opens first, who hires most, and which scrapers you can trust.</p>
+      <h1>__DISPLAY_NAME__ intern radar</h1>
+      <p class="lede">Every posting phlux has watched appear on the careers pages of the __FIELD__ companies it tracks — who opens first, who hires most, and which scrapers you can trust.</p>
     </div>
     <div class="stamp" id="stamp"></div>
   </header>
 
   <section class="filters" aria-label="Filters">
     <div class="field">
-      <label for="f-tier">Robotics tier</label>
+      <label for="f-tier">Tier</label>
       <select id="f-tier">
-        <option value="robotics">Robotics — core + adjacent</option>
-        <option value="core">Core only — builds robots</option>
-        <option value="adjacent">Adjacent only — enables robots</option>
         <option value="all">Everything tracked</option>
-        <option value="none">Non-robotics (for contrast)</option>
+        <option value="top">Top — the largest, best-known employers</option>
+        <option value="mid">Mid</option>
+        <option value="small">Small</option>
+        <option value="untagged">Not tagged</option>
       </select>
     </div>
     <div class="field">
-      <label for="f-segment">Segment</label>
-      <select id="f-segment"><option value="all">All segments</option></select>
+      <label for="f-sector">Sector</label>
+      <select id="f-sector"><option value="all">All sectors</option></select>
     </div>
     <div class="field">
       <label for="f-level">Level</label>
@@ -529,7 +529,7 @@ tbody tr.clickable { cursor: pointer; }
     <div class="panel-head">
       <div>
         <h2>The opening race</h2>
-        <p>The day each company's first internship of the season was spotted. One dot per company; the vertical rule is the segment's median.</p>
+        <p>The day each company's first internship of the season was spotted. One dot per company; the vertical rule is the sector's median.</p>
       </div>
       <div class="tools">
         <button type="button" id="race-view" aria-pressed="false">Table</button>
@@ -544,7 +544,7 @@ tbody tr.clickable { cursor: pointer; }
     <div class="panel-head">
       <div>
         <h2>Postings per month</h2>
-        <p>New postings first seen each month, split by how close the company is to robotics.</p>
+        <p>New postings first seen each month, split by the company's tier (its size and prominence).</p>
       </div>
       <div class="tools">
         <button type="button" id="vol-view" aria-pressed="false">Table</button>
@@ -559,9 +559,9 @@ tbody tr.clickable { cursor: pointer; }
   <div class="two-col">
     <section class="panel">
       <div class="panel-head">
-        <div><h2>Segments by volume</h2><p>Postings in the current slice.</p></div>
+        <div><h2>Sectors by volume</h2><p>Postings in the current slice.</p></div>
       </div>
-      <div class="ranks" id="segments"></div>
+      <div class="ranks" id="sectors"></div>
     </section>
     <section class="panel">
       <div class="panel-head">
@@ -610,52 +610,38 @@ tbody tr.clickable { cursor: pointer; }
   const LVL_INTERN = LEVELS.indexOf("intern");
   const LVL_NEWGRAD = LEVELS.indexOf("new_grad");
 
-  const SEGMENT_LABEL = {
-    autonomous_vehicles: "Autonomous vehicles",
-    humanoids: "Humanoids",
-    warehouse_logistics: "Warehouse & logistics",
-    industrial_field: "Industrial & field",
-    defense_autonomy: "Defense autonomy",
-    medical_robotics: "Medical robotics",
-    consumer_service: "Consumer & service",
-    research_labs: "Research labs",
-    robotics_software: "Robotics software",
-    sensors_silicon: "Sensors & silicon",
-    industrial_automation: "Industrial automation",
-    ev_automotive: "EV & automotive",
-    space_hardware: "Space hardware",
-  };
   const DOMAIN_LABEL = {
-    ml_ai: "ML & AI",
-    hardware: "Hardware",
-    software: "Software",
-    engineering_general: "Engineering (general)",
-    other_engineering: "Other engineering",
-    research: "Research",
-    business: "Business",
-    data: "Data",
-    quant_finance: "Quant & finance",
-    product: "Product",
-    design: "Design",
-    security: "Security",
+    structural: "Structural",
+    geotechnical: "Geotechnical",
+    water_env: "Water & environmental",
+    transportation: "Transportation",
+    construction: "Construction",
+    materials: "Materials",
+    bim_cad: "BIM & CAD",
+    survey_gis: "Survey & GIS",
+    data_analytics: "Data & analytics",
     other: "Other",
   };
+  // The Sector column of industries.csv; a company with no row there is "unknown".
   const SECTOR_LABEL = {
-    robotics: "Robotics",
-    big_tech: "Big tech",
-    semiconductors: "Semiconductors",
-    quant_finance: "Quant & finance",
-    fintech: "Fintech",
-    enterprise_software: "Enterprise software",
-    consumer_internet: "Consumer internet",
-    gaming: "Gaming",
-    defense_services: "Defense services",
-    biotech: "Biotech",
-    consulting: "Consulting",
-    other: "Other",
+    civil_design: "Civil design",
+    structural: "Structural",
+    water_env: "Water & environmental",
+    geotech_materials: "Geotechnical & materials",
+    transportation: "Transportation",
+    construction: "Construction",
+    cm_program_mgmt: "CM & program management",
+    public_agency: "Public agency",
+    federal: "Federal",
+    utility: "Utility",
+    developer_owner: "Developer & owner",
+    aec_software: "AEC software",
+    manufacturer: "Manufacturer",
+    unknown: "Not tagged",
   };
+  const TIER_LABEL = { top: "Top", mid: "Mid", small: "Small" };
 
-  const segLabel = (s) => SEGMENT_LABEL[s] || (s ? s : "Not robotics");
+  const segLabel = (s) => SECTOR_LABEL[s] || s || SECTOR_LABEL.unknown;
   const domLabel = (d) => DOMAIN_LABEL[d] || d;
   const fmt = (n) => n.toLocaleString("en-US");
 
@@ -700,19 +686,19 @@ tbody tr.clickable { cursor: pointer; }
 
   const TITLE_LOWER = P.title.map((t) => t.toLowerCase());
 
-  // Segments present in the data, ordered by how many companies sit in each.
-  const SEGMENTS = (function () {
+  // Sectors present in the data, ordered by how many companies sit in each.
+  const SECTORS = (function () {
     const count = new Map();
     CO.forEach((c) => {
-      if (!c.segment) return;
-      count.set(c.segment, (count.get(c.segment) || 0) + 1);
+      if (!c.sector) return;
+      count.set(c.sector, (count.get(c.sector) || 0) + 1);
     });
     return Array.from(count.keys()).sort((a, b) => count.get(b) - count.get(a));
   })();
 
   const state = {
-    tier: "robotics",
-    segment: "all",
+    tier: "all",
+    sector: "all",
     level: "all",
     epoch: "all",
     q: "",
@@ -726,11 +712,8 @@ tbody tr.clickable { cursor: pointer; }
   // ── Filtering ────────────────────────────────────────────────────────────
 
   function companyPasses(c) {
-    if (state.tier === "robotics" && c.tier === "none") return false;
-    if (state.tier === "core" && c.tier !== "core") return false;
-    if (state.tier === "adjacent" && c.tier !== "adjacent") return false;
-    if (state.tier === "none" && c.tier !== "none") return false;
-    if (state.segment !== "all" && c.segment !== state.segment) return false;
+    if (state.tier !== "all" && (c.tier || "untagged") !== state.tier) return false;
+    if (state.sector !== "all" && c.sector !== state.sector) return false;
     return true;
   }
 
@@ -843,9 +826,9 @@ tbody tr.clickable { cursor: pointer; }
     });
 
     const tiles = [
-      { label: "Companies posting", value: fmt(companies.size), note: companies.size ? SEGMENTS.filter((s) => {
-          return Array.from(companies).some((c) => CO[c].segment === s);
-        }).length + " segments represented" : "—" },
+      { label: "Companies posting", value: fmt(companies.size), note: companies.size ? SECTORS.filter((s) => {
+          return Array.from(companies).some((c) => CO[c].sector === s);
+        }).length + " sectors represented" : "—" },
       { label: "Internships", value: fmt(interns), note: "postings matching the slice" },
       { label: "New grad roles", value: fmt(newGrad), note: "entry-level, non-intern" },
       { label: "First to open", value: earliest ? shortDate(earliest.day) : "—",
@@ -935,7 +918,7 @@ tbody tr.clickable { cursor: pointer; }
       document.getElementById("leaderboard"),
       shown.map((r) => ({
         name: CO[r.co].name,
-        sub: segLabel(CO[r.co].segment) + (CO[r.co].suspect ? " · check data" : ""),
+        sub: segLabel(CO[r.co].sector) + (CO[r.co].suspect ? " · check data" : ""),
         n: r.n,
         co: r.co,
       })),
@@ -965,7 +948,7 @@ tbody tr.clickable { cursor: pointer; }
     }
     const bySeg = new Map();
     first.forEach((day, c) => {
-      const seg = CO[c].segment || "not_robotics";
+      const seg = CO[c].sector || "unknown";
       if (!bySeg.has(seg)) bySeg.set(seg, []);
       bySeg.get(seg).push({ co: c, day: day });
     });
@@ -997,7 +980,7 @@ tbody tr.clickable { cursor: pointer; }
         rows.push([CO[p.co].name, segLabel(g.seg), fullDate(p.day)]);
       }));
       buildTable(tableHost, [
-        { label: "Company" }, { label: "Segment" }, { label: "First internship seen" },
+        { label: "Company" }, { label: "Sector" }, { label: "First internship seen" },
       ], rows);
       return;
     }
@@ -1018,7 +1001,7 @@ tbody tr.clickable { cursor: pointer; }
       viewBox: "0 0 " + width + " " + height,
       height: height,
       role: "img",
-      "aria-label": "First internship sighting per company, grouped by robotics segment",
+      "aria-label": "First internship sighting per company, grouped by sector",
     });
 
     // Month gridlines.
@@ -1055,7 +1038,7 @@ tbody tr.clickable { cursor: pointer; }
         x1: padL, x2: width - padR, y1: cy, y2: cy, class: "gridline",
       }));
 
-      // Median rule for the segment.
+      // Median rule for the sector.
       svg.appendChild(svgEl("line", {
         x1: x(g.median), x2: x(g.median), y1: cy - 11, y2: cy + 11,
         stroke: "var(--axis)", "stroke-width": 2,
@@ -1105,19 +1088,20 @@ tbody tr.clickable { cursor: pointer; }
   // ── Postings per month ───────────────────────────────────────────────────
 
   const VOL_SERIES = [
-    { key: "core", label: "Core robotics", color: "var(--s1)" },
-    { key: "adjacent", label: "Robotics-adjacent", color: "var(--s2)" },
-    { key: "none", label: "Everything else", color: "var(--s3)" },
+    { key: "top", label: "Top tier", color: "var(--s1)" },
+    { key: "mid", label: "Mid tier", color: "var(--s2)" },
+    { key: "small", label: "Small", color: "var(--s3)" },
+    { key: "", label: "Not tagged", color: "var(--axis)" },
   ];
 
   function volumeData() {
-    // Always all three tiers, so the comparison holds when the tier filter moves.
+    // Always every tier, so the comparison holds when the tier filter moves.
     const epochCode = state.epoch === "all" ? -1 : SOURCES.indexOf(state.epoch);
     const q = state.q.trim().toLowerCase();
     const series = VOL_SERIES.map(() => new Map());
     for (let i = 0; i < N; i++) {
       const c = CO[P.company[i]];
-      if (state.segment !== "all" && c.segment !== state.segment) continue;
+      if (state.sector !== "all" && c.sector !== state.sector) continue;
       if (epochCode >= 0 && P.source[i] !== epochCode) continue;
       if (!levelPasses(i)) continue;
       if (q && TITLE_LOWER[i].indexOf(q) === -1) continue;
@@ -1173,7 +1157,7 @@ tbody tr.clickable { cursor: pointer; }
       viewBox: "0 0 " + width + " " + height,
       height: height,
       role: "img",
-      "aria-label": "Postings first seen each month, by robotics tier",
+      "aria-label": "Postings first seen each month, by company tier",
     });
 
     const ticks = 4;
@@ -1269,13 +1253,13 @@ tbody tr.clickable { cursor: pointer; }
     host.appendChild(svg);
   }
 
-  // ── Segment + role breakdowns ────────────────────────────────────────────
+  // ── Sector + role breakdowns ────────────────────────────────────────────
 
   function renderBreakdowns() {
     const segCounts = new Map();
     const domCounts = new Map();
     for (const i of ROWS) {
-      const seg = CO[P.company[i]].segment || "not_robotics";
+      const seg = CO[P.company[i]].sector || "unknown";
       segCounts.set(seg, (segCounts.get(seg) || 0) + 1);
       const d = DOMAINS[P.domain[i]];
       domCounts.set(d, (domCounts.get(d) || 0) + 1);
@@ -1285,13 +1269,12 @@ tbody tr.clickable { cursor: pointer; }
       .sort((a, b) => b[1] - a[1])
       .map(([seg, n]) => ({ name: segLabel(seg), n: n, seg: seg }));
     renderRanks(
-      document.getElementById("segments"),
+      document.getElementById("sectors"),
       segItems,
       segItems.length ? segItems[0].n : 1,
       (it) => {
-        if (it.seg === "not_robotics") return;
-        state.segment = it.seg;
-        document.getElementById("f-segment").value = it.seg;
+        state.sector = it.seg;
+        document.getElementById("f-sector").value = it.seg;
         render();
       }
     );
@@ -1306,7 +1289,7 @@ tbody tr.clickable { cursor: pointer; }
 
   const BOARD_COLS = [
     { key: "name", label: "Company", num: false },
-    { key: "segment", label: "Segment", num: false },
+    { key: "sector", label: "Sector", num: false },
     { key: "intern", label: "Interns", num: true },
     { key: "newgrad", label: "New grad", num: true },
     { key: "total", label: "Postings", num: true },
@@ -1337,7 +1320,7 @@ tbody tr.clickable { cursor: pointer; }
     rows.sort((a, b) => {
       let va, vb;
       if (key === "name") { va = CO[a.co].name.toLowerCase(); vb = CO[b.co].name.toLowerCase(); }
-      else if (key === "segment") { va = segLabel(CO[a.co].segment); vb = segLabel(CO[b.co].segment); }
+      else if (key === "sector") { va = segLabel(CO[a.co].sector); vb = segLabel(CO[b.co].sector); }
       else if (key === "health") { va = CO[a.co].keptShare; vb = CO[b.co].keptShare; }
       else if (key === "trend") { va = a.total; vb = b.total; }
       else { va = a[key]; vb = b[key]; }
@@ -1428,11 +1411,11 @@ tbody tr.clickable { cursor: pointer; }
       const tdName = el("td");
       const cell = el("div", "co-cell");
       cell.appendChild(el("span", null, c.name));
-      if (c.tier !== "none") cell.appendChild(el("span", "chip " + c.tier, c.tier));
+      if (c.tier) cell.appendChild(el("span", "chip " + c.tier, TIER_LABEL[c.tier] || c.tier));
       tdName.appendChild(cell);
       tr.appendChild(tdName);
 
-      tr.appendChild(el("td", null, c.segment ? segLabel(c.segment) : SECTOR_LABEL[c.sector] || c.sector));
+      tr.appendChild(el("td", null, segLabel(c.sector)));
       tr.appendChild(el("td", "num", fmt(r.intern)));
       tr.appendChild(el("td", "num", fmt(r.newgrad)));
       tr.appendChild(el("td", "num", fmt(r.total)));
@@ -1498,8 +1481,8 @@ tbody tr.clickable { cursor: pointer; }
     const headText = el("div");
     headText.appendChild(el("h2", null, c.name));
     const sub = el("div", "sub");
-    sub.textContent = (c.segment ? segLabel(c.segment) : SECTOR_LABEL[c.sector] || c.sector) +
-      (c.tier !== "none" ? " · " + c.tier + " robotics" : "");
+    sub.textContent = [segLabel(c.sector), c.segment, c.tier ? (TIER_LABEL[c.tier] || c.tier) + " tier" : ""]
+      .filter(Boolean).join(" · ");
     headText.appendChild(sub);
     head.appendChild(headText);
     const close = el("button", null, "Close");
@@ -1612,8 +1595,8 @@ tbody tr.clickable { cursor: pointer; }
   // ── Wiring ───────────────────────────────────────────────────────────────
 
   function initControls() {
-    const segSel = document.getElementById("f-segment");
-    SEGMENTS.forEach((s) => {
+    const segSel = document.getElementById("f-sector");
+    SECTORS.forEach((s) => {
       const opt = el("option", null, segLabel(s));
       opt.value = s;
       segSel.appendChild(opt);
@@ -1643,7 +1626,7 @@ tbody tr.clickable { cursor: pointer; }
       return node;
     };
     bind("f-tier", "tier");
-    bind("f-segment", "segment");
+    bind("f-sector", "sector");
     bind("f-level", "level");
     bind("f-epoch", "epoch");
 
@@ -1655,12 +1638,12 @@ tbody tr.clickable { cursor: pointer; }
     });
 
     document.getElementById("f-reset").addEventListener("click", () => {
-      state.tier = "robotics";
-      state.segment = "all";
+      state.tier = "all";
+      state.sector = "all";
       state.level = "all";
       state.epoch = "all";
       state.q = "";
-      document.getElementById("f-tier").value = "robotics";
+      document.getElementById("f-tier").value = "all";
       segSel.value = "all";
       document.getElementById("f-level").value = "all";
       epochSel.value = "all";
@@ -1677,9 +1660,8 @@ tbody tr.clickable { cursor: pointer; }
       renderVolume();
     });
 
-    const robotics = CO.filter((c) => c.tier !== "none").length;
     document.getElementById("stamp").textContent =
-      fmt(N) + " postings · " + fmt(CO.length) + " companies · " + robotics + " robotics";
+      fmt(N) + " postings · " + fmt(CO.length) + " companies · " + SECTORS.length + " sectors";
     document.getElementById("provenance").textContent =
       "Built from phlux's own scrape history (" + RAW.origin + " onward). A posting's date is the day the " +
       "scraper first saw the title, so it measures when a job appeared, not when it closed — nothing here " +

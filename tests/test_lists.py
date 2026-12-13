@@ -46,14 +46,14 @@ def write_list(lists_dir, stem, payload):
 
 class TestResolveListPath:
     def test_bare_stem_lands_in_lists_dir(self, lists_dir):
-        assert resolve_list_path("robotics", lists_dir) == lists_dir / "robotics.json"
+        assert resolve_list_path("civil", lists_dir) == lists_dir / "civil.json"
 
     def test_file_name_lands_in_lists_dir(self, lists_dir):
-        assert resolve_list_path("robotics.json", lists_dir) == lists_dir / "robotics.json"
+        assert resolve_list_path("civil.json", lists_dir) == lists_dir / "civil.json"
 
     def test_path_with_directory_is_used_as_given(self, lists_dir):
         from pathlib import Path
-        assert resolve_list_path("custom/robotics.json", lists_dir) == Path("custom/robotics.json")
+        assert resolve_list_path("custom/civil.json", lists_dir) == Path("custom/civil.json")
 
     def test_absolute_path_is_unchanged(self, tmp_path, lists_dir):
         target = tmp_path / "elsewhere.json"
@@ -64,14 +64,14 @@ class TestResolveListPath:
 
 class TestLoadCompanyList:
     def test_reads_full_document(self, lists_dir):
-        write_list(lists_dir, "robotics", {
-            "name": "Robotics",
+        write_list(lists_dir, "civil", {
+            "name": "Civil",
             "description": "hardware only",
             "created": "2026-09-17",
             "companies": ["Nvidia", "Tesla"],
         })
-        result = load_company_list("robotics", lists_dir)
-        assert result.name == "Robotics"
+        result = load_company_list("civil", lists_dir)
+        assert result.name == "Civil"
         assert result.description == "hardware only"
         assert result.companies == ["Nvidia", "Tesla"]
 
@@ -104,10 +104,10 @@ class TestLoadCompanyList:
 
 class TestSaveCompanyList:
     def test_round_trips(self, lists_dir):
-        original = CompanyList(name="Robotics", companies=["Nvidia"], description="d")
-        path = save_company_list(original, "robotics", lists_dir)
-        assert path == lists_dir / "robotics.json"
-        assert load_company_list("robotics", lists_dir).companies == ["Nvidia"]
+        original = CompanyList(name="Civil", companies=["Nvidia"], description="d")
+        path = save_company_list(original, "civil", lists_dir)
+        assert path == lists_dir / "civil.json"
+        assert load_company_list("civil", lists_dir).companies == ["Nvidia"]
 
     def test_stamps_created_date(self, lists_dir):
         save_company_list(CompanyList(name="R", companies=[]), "r", lists_dir)
@@ -128,7 +128,7 @@ class TestSaveCompanyList:
 
 class TestSlugify:
     @pytest.mark.parametrize("raw,expected", [
-        ("Robotics", "robotics"),
+        ("Civil", "civil"),
         ("Big Tech", "big-tech"),
         ("  Quant / HFT  ", "quant-hft"),
         ("!!!", "untitled"),
@@ -170,8 +170,8 @@ class TestSelectCompanies:
         assert select_companies(companies, "") == companies
 
     def test_applies_named_list(self, companies, lists_dir):
-        write_list(lists_dir, "robotics", {"companies": ["Nvidia", "Tesla"]})
-        result = select_companies(companies, "robotics", lists_dir)
+        write_list(lists_dir, "civil", {"companies": ["Nvidia", "Tesla"]})
+        result = select_companies(companies, "civil", lists_dir)
         assert [c.name for c in result] == ["Nvidia", "Tesla"]
 
     def test_stale_list_still_runs(self, companies, lists_dir):
@@ -181,13 +181,13 @@ class TestSelectCompanies:
 
 class TestScrapeScope:
     def test_list_only_by_default(self, companies, lists_dir):
-        write_list(lists_dir, "robotics", {"companies": ["Nvidia", "Tesla"]})
-        scrape, listed = scrape_scope(companies, "robotics", everything=False, lists_dir=lists_dir)
+        write_list(lists_dir, "civil", {"companies": ["Nvidia", "Tesla"]})
+        scrape, listed = scrape_scope(companies, "civil", everything=False, lists_dir=lists_dir)
         assert [c.name for c in scrape] == [c.name for c in listed] == ["Nvidia", "Tesla"]
 
     def test_everything_scrapes_every_company_but_keeps_the_list(self, companies, lists_dir):
-        write_list(lists_dir, "robotics", {"companies": ["Nvidia", "Tesla"]})
-        scrape, listed = scrape_scope(companies, "robotics", everything=True, lists_dir=lists_dir)
+        write_list(lists_dir, "civil", {"companies": ["Nvidia", "Tesla"]})
+        scrape, listed = scrape_scope(companies, "civil", everything=True, lists_dir=lists_dir)
         assert scrape == companies
         assert [c.name for c in listed] == ["Nvidia", "Tesla"]
 
@@ -238,8 +238,8 @@ class TestCompanyListSetting:
 
     def test_returns_trimmed_value(self, tmp_path):
         cfg = tmp_path / "config.json"
-        cfg.write_text('{"COMPANY_LIST": " robotics "}', encoding="utf-8")
-        assert load_company_list_setting(cfg) == "robotics"
+        cfg.write_text('{"COMPANY_LIST": " civil "}', encoding="utf-8")
+        assert load_company_list_setting(cfg) == "civil"
 
     def test_repo_config_points_at_a_real_list(self):
         """The committed config must never reference a list that doesn't exist."""
@@ -263,8 +263,8 @@ class TestPickerHelpers:
             json.dumps({"Nvidia": "https://cdn.example/nvidia.png"}), encoding="utf-8"
         )
         (tmp_path / "industries.csv").write_text(
-            "Name,Sector,RoboticsTier,RoboticsSegment\n"
-            "Nvidia,robotics,adjacent,sensors_silicon\n",
+            "Name,Sector,Tier,Segment\n"
+            "Nvidia,civil_design,top,multidisciplinary\n",
             encoding="utf-8",
         )
         (tmp_path / "config.json").write_text('{"EMAIL": {}}', encoding="utf-8")
@@ -283,12 +283,12 @@ class TestPickerHelpers:
     def test_session_joins_icons_and_industries(self, repo):
         nvidia = self.session(repo)["companies"][0]
         assert nvidia["icon"] == "https://cdn.example/nvidia.png"
-        assert nvidia["sector"] == "robotics"
-        assert nvidia["segment"] == "sensors_silicon"
+        assert nvidia["sector"] == "civil_design"
+        assert (nvidia["tier"], nvidia["segment"]) == ("top", "multidisciplinary")
 
     def test_session_tolerates_companies_without_metadata(self, repo):
         acme = self.session(repo)["companies"][1]
-        assert acme["icon"] == "" and acme["sector"] == ""
+        assert acme["icon"] == "" and (acme["sector"], acme["tier"], acme["segment"]) == ("", "", "")
 
     def test_session_tolerates_missing_side_files(self, repo):
         (repo / "icons.json").unlink()
@@ -296,9 +296,9 @@ class TestPickerHelpers:
         assert len(self.session(repo)["companies"]) == 2
 
     def test_session_lists_saved_lists(self, repo):
-        write_list(repo / "lists", "robotics", {"name": "Robotics", "companies": ["Nvidia"]})
+        write_list(repo / "lists", "civil", {"name": "Civil", "companies": ["Nvidia"]})
         assert self.session(repo)["lists"] == [
-            {"stem": "robotics", "name": "Robotics", "description": "", "companies": ["Nvidia"]}
+            {"stem": "civil", "name": "Civil", "description": "", "companies": ["Nvidia"]}
         ]
 
     def test_session_skips_unreadable_list(self, repo):
@@ -306,15 +306,15 @@ class TestPickerHelpers:
         assert self.session(repo)["lists"] == []
 
     def test_session_reports_active_list(self, repo):
-        (repo / "config.json").write_text('{"COMPANY_LIST": "robotics"}', encoding="utf-8")
-        assert self.session(repo)["active"] == "robotics"
+        (repo / "config.json").write_text('{"COMPANY_LIST": "civil"}', encoding="utf-8")
+        assert self.session(repo)["active"] == "civil"
 
     def test_save_writes_file(self, repo):
         result = save_list_payload(
-            {"name": "Robotics", "companies": ["Nvidia"]}, repo / "lists"
+            {"name": "Civil", "companies": ["Nvidia"]}, repo / "lists"
         )
-        assert result["stem"] == "robotics" and result["count"] == 1
-        assert load_company_list("robotics", repo / "lists").companies == ["Nvidia"]
+        assert result["stem"] == "civil" and result["count"] == 1
+        assert load_company_list("civil", repo / "lists").companies == ["Nvidia"]
 
     def test_save_requires_a_name(self, repo):
         with pytest.raises(ValueError):
@@ -332,20 +332,20 @@ class TestPickerHelpers:
         assert written[0].parent == repo / "lists"
 
     def test_activate_sets_config_key(self, repo):
-        save_list_payload({"name": "Robotics", "companies": ["Nvidia"]}, repo / "lists")
-        activate_list("robotics", repo / "config.json", repo / "lists")
+        save_list_payload({"name": "Civil", "companies": ["Nvidia"]}, repo / "lists")
+        activate_list("civil", repo / "config.json", repo / "lists")
         config = json.loads((repo / "config.json").read_text())
-        assert config["COMPANY_LIST"] == "robotics"
+        assert config["COMPANY_LIST"] == "civil"
 
     def test_activate_preserves_other_config_keys(self, repo):
         (repo / "config.json").write_text('{"EMAIL": {"to": "a@b.com"}}', encoding="utf-8")
-        save_list_payload({"name": "Robotics", "companies": []}, repo / "lists")
-        activate_list("robotics", repo / "config.json", repo / "lists")
+        save_list_payload({"name": "Civil", "companies": []}, repo / "lists")
+        activate_list("civil", repo / "config.json", repo / "lists")
         config = json.loads((repo / "config.json").read_text())
         assert config["EMAIL"] == {"to": "a@b.com"}
 
     def test_activate_empty_stem_clears_key(self, repo):
-        (repo / "config.json").write_text('{"COMPANY_LIST": "robotics"}', encoding="utf-8")
+        (repo / "config.json").write_text('{"COMPANY_LIST": "civil"}', encoding="utf-8")
         activate_list("", repo / "config.json", repo / "lists")
         assert "COMPANY_LIST" not in json.loads((repo / "config.json").read_text())
 

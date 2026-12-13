@@ -1,11 +1,13 @@
 """Write discovery's results: ``discovery/candidates.json`` and ``discovery/README.md``.
 
-``candidates.json`` holds one record per candidate (what the source says, the
-board found or why none was, and when it was first seen), plus the candidates
-skipped as already tracked. ``README.md`` is the same, for reading on GitHub:
-companies with internships open first, then those with a board, then boards
-guessed from the name alone (to check by hand), then the unresolved, with
-ready-to-paste ``companies.csv`` rows.
+``candidates.json`` holds one record per candidate (what its seed file says,
+the board found or why none was, and when it was first seen), plus the
+candidates skipped as already tracked. ``README.md`` is the same, for reading
+on GitHub: companies with internships open first, then those with a board,
+then boards guessed from the name alone (to check by hand), then the
+unresolved, with ready-to-paste ``companies.csv`` rows. Where a section has
+no better order, firms from the rankings file come first, best rank first,
+then the plain seeds.
 
 ``first_seen`` is carried over from the previous ``candidates.json``, so a
 company is marked new only in the run that first found it.
@@ -16,13 +18,14 @@ import json
 from pathlib import Path
 from typing import Dict, Iterable, List, Optional, Sequence
 
+from .. import branding
 from .detect import FILTER_ABOVE, Detection
 from .names import name_key
 from .sources import Candidate, candidate_key
 from .tracked import Match
 
-ACTIVE_LIST = "lists/robotics.json"
-ONE_LINER_CHARS = 90
+ACTIVE_LIST = "lists/civil.json"
+HQ_CHARS = 40
 
 
 def record(candidate: Candidate, detection: Detection, today: str) -> dict:
@@ -31,14 +34,10 @@ def record(candidate: Candidate, detection: Detection, today: str) -> dict:
         "name": candidate.name,
         "website": candidate.website,
         "source": candidate.source,
-        "focus": candidate.focus,
-        "one_liner": candidate.one_liner,
-        "tags": candidate.tags,
-        "lists": candidate.matched,
-        "batch": candidate.batch,
-        "locations": candidate.locations,
-        "yc_hiring": candidate.hiring,
-        "yc_url": candidate.yc_url or None,
+        "enr_list": candidate.enr_list or None,
+        "rank": candidate.rank,
+        "hq": candidate.hq,
+        "offices": candidate.offices,
         "board": detection.board or None,
         "link": detection.link or None,
         "row": detection.row(candidate.name) if detection.found else None,
@@ -135,8 +134,20 @@ def _new(rec: dict, today: str) -> str:
     return "**new**" if rec.get("first_seen") == today else ""
 
 
-def _focus_rank(rec: dict) -> int:
-    return 0 if rec.get("focus") == "robotics" else 1
+def _rank_order(rec: dict) -> tuple:
+    """Sort key: ranked firms by rank, then unranked firms from the rankings file, then plain seeds."""
+    if rec.get("rank") is not None:
+        return (0, rec["rank"])
+    from_rankings = rec.get("enr_list") or "enr" in (rec.get("source") or "").split("+")
+    return (1, 0) if from_rankings else (2, 0)
+
+
+def _listing(rec: dict) -> str:
+    """Return where a company was listed: "ENR Top 500 Design Firms #12", else its seed file."""
+    if rec.get("enr_list") or rec.get("rank") is not None:
+        rank = f"#{rec['rank']}" if rec.get("rank") is not None else ""
+        return " ".join(part for part in (_cell(rec.get("enr_list")), rank) if part)
+    return "enr-seeds.csv" if "enr" in (rec.get("source") or "").split("+") else "seeds.txt"
 
 
 def _rows_block(records: Iterable[dict]) -> List[str]:
@@ -151,19 +162,19 @@ def render(data: dict) -> str:
     records = data["candidates"]
     verified = [r for r in records if r["board"] and r["verified"]]
     interns = sorted((r for r in verified if r["internships"]),
-                     key=lambda r: (-r["internships"], _focus_rank(r), r["name"].casefold()))
+                     key=lambda r: (-r["internships"], _rank_order(r), r["name"].casefold()))
     boards = sorted((r for r in verified if not r["internships"]),
-                    key=lambda r: (_focus_rank(r), -(r["postings"] or 0), r["name"].casefold()))
+                    key=lambda r: (_rank_order(r), -(r["postings"] or 0), r["name"].casefold()))
     guesses = sorted((r for r in records if r["board"] and not r["verified"]),
-                     key=lambda r: (-(r["internships"] or 0), _focus_rank(r), r["name"].casefold()))
+                     key=lambda r: (-(r["internships"] or 0), _rank_order(r), r["name"].casefold()))
     unresolved = sorted((r for r in records if not r["board"]),
-                        key=lambda r: (_focus_rank(r), r["name"].casefold()))
+                        key=lambda r: (_rank_order(r), r["name"].casefold()))
     lines = [
         "# Discovered companies",
         "",
-        "Robotics and robotics-adjacent companies that phlux does not track yet, and the job board each",
-        "one uses. Written by `python -m phlux.discovery` (weekly, `.github/workflows/discovery.yml`);",
-        "the full data is in [`candidates.json`](candidates.json).",
+        f"The {branding.FIELD} companies in the seed files that {branding.PROJECT_NAME} does not track yet,",
+        "and the job board each one uses. Written by `python -m phlux.discovery` (weekly,",
+        "`.github/workflows/discovery.yml`); the full data is in [`candidates.json`](candidates.json).",
         "",
         f"**Last run {today}:** {stats['considered']} candidates from {', '.join(data['sources'])} · "
         f"{stats['tracked']} already in `companies.csv` (skipped) · {stats['with_board']} with a job board "
@@ -181,7 +192,9 @@ def render(data: dict) -> str:
         "   current posting as new (only internships are emailed).",
         "",
         "To check a company by hand: `python -m phlux.discovery detect <careers-or-company-url>`.",
-        "To have one checked every run, add a `Name,website` line to [`seeds.txt`](seeds.txt).",
+        "To have one checked every run, add a `Name,website` line to [`seeds.txt`](seeds.txt), or a row to",
+        "[`enr-seeds.csv`](enr-seeds.csv) (`name,website,enr_list,rank,hq,offices`) when it comes from a",
+        "published ranking.",
         f"Boards with more than {FILTER_ABOVE} postings get `->FILTER:intern` so storage keeps only internships.",
         "",
     ]
@@ -202,14 +215,14 @@ def _board_section(title: str, records: List[dict], today: str, examples: bool =
     if not records:
         return lines + ["None.", ""]
     lines += intro
-    header = "| | Company | What they do | Focus | Board | Postings |"
+    header = "| | Company | Listed in | HQ | Board | Postings |"
     rule = "|---|---|---|---|---|---|"
     if examples:
         header += " Internships | Examples |"
         rule += "---|---|"
     lines += [header, rule]
     for r in records:
-        row = (f"| {_new(r, today)} | {_company(r)} | {_cell(r['one_liner'], ONE_LINER_CHARS)} | {r['focus']} "
+        row = (f"| {_new(r, today)} | {_company(r)} | {_listing(r)} | {_cell(r.get('hq'), HQ_CHARS)} "
                f"| [{r['board']}]({r['link']}) | {r['postings']} |")
         if examples:
             row += f" {r['internships']} | {_cell('; '.join(r['internship_titles']), 140)} |"
@@ -222,21 +235,13 @@ def _unresolved_section(records: List[dict], today: str) -> List[str]:
     lines = [f"## Unresolved ({len(records)})", ""]
     if not records:
         return lines + ["None.", ""]
-    on_yc = sum(1 for r in records if _yc_jobs(r))
-    lines += ["No board phlux can read was found. Some have none (small teams hiring by email);",
-              "others use a job system phlux has no reader for, or block scripted visits.",
-              f"{on_yc} say on YC that they are hiring; their YC jobs pages are linked.", "",
-              "| | Company | What they do | Focus | Why |", "|---|---|---|---|---|"]
-    lines += [f"| {_new(r, today)} | {_company(r)} | {_cell(r['one_liner'], ONE_LINER_CHARS)} | {r['focus']} "
-              f"| {_cell(r['reason'], 160)}{_yc_jobs(r)} |" for r in records]
+    lines += ["No board phlux can read was found. Some have none (small firms hiring by email, agencies",
+              "posting on a civil-service site); others use a job system phlux has no reader for, or block",
+              "scripted visits.", "",
+              "| | Company | Listed in | HQ | Why |", "|---|---|---|---|---|"]
+    lines += [f"| {_new(r, today)} | {_company(r)} | {_listing(r)} | {_cell(r.get('hq'), HQ_CHARS)} "
+              f"| {_cell(r['reason'], 160)} |" for r in records]
     return lines + [""]
-
-
-def _yc_jobs(rec: dict) -> str:
-    """Point at the company's YC jobs page when YC says it is hiring (phlux can't read those)."""
-    if rec.get("yc_hiring") and rec.get("yc_url"):
-        return f" · hiring on [YC]({rec['yc_url'].rstrip('/')}/jobs)"
-    return ""
 
 
 def _tracked_section(skipped: List[dict]) -> List[str]:

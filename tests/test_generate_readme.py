@@ -188,10 +188,10 @@ class TestGenerateListings:
         assert '| <img src="https://logo.example/beta.png" alt="" height="16"> Beta | B |' in page
 
     def test_links_title_to_its_posting(self):
-        jobs = {"Acme": [{"title": "Intern [Robotics]", "date": "2026-10-02", "url": "https://acme.com/jobs/1"},
+        jobs = {"Acme": [{"title": "Intern [Structures]", "date": "2026-10-02", "url": "https://acme.com/jobs/1"},
                          {"title": "Welder", "date": "2026-10-02"}]}
         page = generate_listings(jobs, {"Acme": "https://acme.com"})["2026-10.md"]
-        assert "| [Intern &#91;Robotics&#93;](<https://acme.com/jobs/1>) |" in page
+        assert "| [Intern &#91;Structures&#93;](<https://acme.com/jobs/1>) |" in page
         assert "| Welder |" in page
 
     def test_no_logo_without_icon(self):

@@ -1,9 +1,9 @@
 """Recognize candidates that phlux already tracks, however they are spelled.
 
 ``companies.csv`` names a company once, but a source may spell it differently
-("Relativity Space" vs "Relativity"), list it under a former name, or point at
-a site whose board slug is all the CSV has (``jobs.ashbyhq.com/1x`` for 1X at
-1x.tech). Each tracked row is indexed by:
+("Summit Engineering" vs "Summit"), list it under a former name, or point at
+a site whose board slug is all the CSV has (``jobs.ashbyhq.com/acme`` for Acme
+at acme-engineers.com). Each tracked row is indexed by:
 
 * its name, without case, punctuation or legal suffix (:mod:`phlux.discovery.names`);
 * the domain of its link, when the link is on the company's own site;
@@ -12,13 +12,13 @@ a site whose board slug is all the CSV has (``jobs.ashbyhq.com/1x`` for 1X at
 A candidate matching one of these (:meth:`TrackedIndex.match`) is skipped
 before its site is crawled. A board detected later is checked again against
 the boards already read (:meth:`TrackedIndex.match_board`), which is how
-"Relativity Space" is found to be the tracked "Relativity".
+"Summit Engineering" is found to be the tracked "Summit".
 
 Names that agree only once generic words are dropped (:meth:`TrackedIndex.similar`)
 are not enough to skip a company: Navier AI (navier.ai, engineering software)
-is not the tracked Navier (navierboat.com, boats), and General Aviation
-Company is not General Motors. Such a candidate is checked and reported with
-a note instead.
+is not the tracked Navier (navierboat.com, boats), and Summit Construction is
+not Summit Engineering. Such a candidate is checked and reported with a note
+instead.
 """
 from __future__ import annotations
 

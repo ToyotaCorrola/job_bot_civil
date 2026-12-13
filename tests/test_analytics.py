@@ -169,30 +169,46 @@ class TestParseTitle:
         assert titles.parse_title(title).level == "new_grad"
 
     @pytest.mark.parametrize("title, expected", [
-        ("Software Engineer - New Grad", True),
-        ("Forward Deployed Software Engineer, New Grad", True),
-        ("Quantitative Developer, New Grad", True),
-        ("Engineer I, PCB - New Grad", True),
-        ("Product Designer, New Grad", False),
+        ("Civil Engineer I - Entry Level", True),
+        ("Staff Engineer, New Grad", True),
+        ("Field Engineer - New Grad", True),
+        ("Geotechnical EIT", True),
+        ("Entry Level Estimator", True),
+        ("Assistant Project Manager, Entry Level", True),  # construction's entry role
+        ("Project Manager, Early Career", False),
         ("Area Manager, Early Career (2027)", False),
+        # A civil subject makes a role without "engineer" in its title count…
+        ("Graduate Structural Designer", True),
+        ("Junior Hydrologist", True),
+        ("Transportation Planner, Entry Level", True),
+        ("Associate Environmental Scientist", True),
+        # …unless the role itself is an associate's, assistant's or operator's.
+        ("Construction Associate, Entry Level", False),
+        ("Environmental Assistant II", False),
+        ("Water Treatment Operator, Entry Level", False),
+        ("Construction Accountant, Entry Level", False),
+        ("Entry-Level Engineering Technician", False),
+        # Another field's engineer counts only when the title names a civil subject too.
+        ("Software Engineer - New Grad", False),
+        ("Electrical Engineer I", False),
+        ("Mechanical Engineer, Water Treatment - New Grad", True),
+        ("Product Designer, New Grad", False),
         ("Junior IT Support Engineer", False),
-        ("Solutions Engineer, Early Career", False),
+        ("Sales Engineer, Early Career", False),
         ("Early Career & University Relations Recruiter", False),
-        ("Entry-Level Production Technician", False),
-        ("Entry-Level - AI/Machine Learning Researcher", True),
-        ("Autonomy Scientist, New Grad", True),
-        ("Driving Simulation Researcher, Entry Level", True),
-        ("Perception - New Grad", True),
-        ("Robot Operator, Entry Level", False),
-        ("AI Trainer, Early Career", False),
-        ("Robotics Data Collector - Entry Level", False),
-        ("Robotics AI Strategy & Program Lead, Early Career", False),
-        ("Research Scientist, Materials, Entry Level", False),
-        ("Clinical Robot Associate, Entry Level", False),
-        ("Associate Robotics Engineer, New Grad", True),
     ])
     def test_is_engineering_role(self, title, expected):
         assert titles.is_engineering_role(title) is expected
+
+    @pytest.mark.parametrize("title, expected", [
+        ("Senior Bridge Engineer", True),
+        ("Engineer II", True),
+        ("Project Manager", True),
+        ("Staff Engineer", False),  # the entry-level title at civil and environmental firms
+        ("Transportation Engineer", False),
+    ])
+    def test_is_senior_title(self, title, expected):
+        assert titles.is_senior_title(title) is expected
 
     def test_level_unspecified(self):
         assert titles.parse_title("Staff Software Engineer").level == "unspecified"
@@ -211,40 +227,60 @@ class TestParseTitle:
         assert titles.parse_title("Research Scientist, MS/PhD").degree == "phd"
 
     @pytest.mark.parametrize("title,domain", [
-        ("Machine Learning Software Engineer", "ml_ai"),
-        ("Quantitative Trading Intern", "quant_finance"),
-        ("Equity Analyst Internship", "quant_finance"),
-        ("Data Scientist, Analytics", "data"),
-        ("Security Engineer Intern", "security"),
-        ("RTL Design Engineer, Silicon", "hardware"),
-        ("Chemical Engineering Intern", "other_engineering"),
-        ("Backend Software Engineer", "software"),
-        ("Associate Product Manager", "product"),
-        ("UX Designer Intern", "design"),
-        ("Student Researcher", "research"),
-        ("Marketing Intern", "business"),
-        ("Technical Writer Intern", "business"),
-        ("Systems Engineering Intern", "engineering_general"),
-        ("Automation Engineer Intern", "engineering_general"),
+        ("Structural Engineering Intern", "structural"),
+        ("Bridge Engineering Intern", "structural"),
+        ("Geotechnical Co-op", "geotechnical"),
+        ("Water Resources Intern", "water_env"),
+        ("Environmental Engineering Intern", "water_env"),
+        ("Traffic Engineering Intern", "transportation"),
+        ("Airport Engineering Co-op", "transportation"),
+        ("Project Engineer Intern", "construction"),
+        ("Estimating Intern", "construction"),
+        ("Field Engineer", "construction"),
+        ("Materials Testing Technician Intern", "materials"),
+        ("BIM/VDC Intern", "bim_cad"),
+        ("CAD Drafter", "bim_cad"),
+        ("Survey Intern", "survey_gis"),
+        ("GIS Intern", "survey_gis"),
+        ("Data Analyst Intern", "data_analytics"),
+        ("Power BI Intern", "data_analytics"),
+        ("Marketing Intern", "other"),
+        ("Civil Engineering Intern", "other"),  # names the field, not a part of it
         ("Rotation Programme", "other"),
     ])
     def test_domain(self, title, domain):
         assert titles.parse_title(title).domain == domain
 
-    def test_named_discipline_outranks_the_engineering_catch_all(self):
-        # engineering_general only takes titles no specific rule claimed.
-        assert titles.parse_title("Embedded Systems Engineering Intern").domain == "hardware"
+    def test_bridges_are_structural_before_they_are_transportation(self):
+        assert titles.parse_title("Bridge Engineering Intern").domain == "structural"
+        assert titles.parse_title("Transportation Structures Intern").domain == "structural"
 
-    def test_ml_outranks_software(self):
-        # Ordering matters: an ML role that also says "software" is an ML role.
-        assert titles.parse_title("Software Engineer, AI/Machine Learning").domain == "ml_ai"
+    @pytest.mark.parametrize("title,domain", [
+        # A tool or method outranks the discipline it is used in.
+        ("Structural BIM Intern", "bim_cad"),
+        ("Virtual Design & Construction Intern", "bim_cad"),
+        ("Transportation Data Analyst Intern", "data_analytics"),
+        # Materials titles borrow other disciplines' words.
+        ("Construction Materials Testing Intern", "materials"),
+        ("Geotechnical & Materials Lab Intern", "materials"),
+        # Construction's own words sit in titles that name a discipline too.
+        ("Bridge Construction Inspector", "structural"),
+        ("Water Project Engineer Intern", "water_env"),
+    ])
+    def test_the_more_specific_rule_wins(self, title, domain):
+        # Ordering matters: construction is the catch-all and comes last.
+        assert titles.parse_title(title).domain == domain
+
+    def test_site_safety_is_construction_not_environmental(self):
+        assert titles.parse_title("Environmental Health & Safety Intern").domain == "construction"
 
     @pytest.mark.parametrize("title", ["Varun for President!", "All Locations", "View all"])
     def test_page_furniture_has_no_role_word(self, title):
         assert titles.parse_title(title).has_role_word is False
 
-    def test_real_title_has_role_word(self):
-        assert titles.parse_title("Software Engineer Intern").has_role_word is True
+    @pytest.mark.parametrize("title", ["Civil Engineering Intern", "Land Surveyor", "Construction Inspector"])
+    def test_real_title_has_role_word(self, title):
+        assert titles.parse_title(title).has_role_word is True
 
 
 # ── Flagging ──────────────────────────────────────────────────────────────────
@@ -410,3 +446,47 @@ class TestIsoDates:
         )
         assert [r.value for r in out] == [date(2026, 12, 30), date(2027, 1, 2)]
         assert not any(r.is_seed for r in out)
+
+
+# ── Company tagging and the dashboard page ────────────────────────────────────
+
+class TestLoadIndustries:
+    def test_reads_sector_tier_and_segment(self, tmp_path):
+        from phlux.analytics.dataset import load_industries
+        path = tmp_path / "industries.csv"
+        path.write_text("Name,Sector,Tier,Segment\n"
+                        "Acme,civil_design,top,multidisciplinary\n"
+                        "Metro Water,utility,mid,water utility\n"
+                        "Blank Co,,,\n", encoding="utf-8")
+        assert load_industries(path) == {
+            "Acme": {"sector": "civil_design", "tier": "top", "segment": "multidisciplinary"},
+            "Metro Water": {"sector": "utility", "tier": "mid", "segment": "water utility"},
+            "Blank Co": {"sector": "unknown", "tier": "", "segment": ""},
+        }
+
+    def test_missing_file_tags_nothing(self, tmp_path):
+        from phlux.analytics.dataset import UNTAGGED, load_industries
+        assert load_industries(tmp_path / "industries.csv") == {}
+        assert UNTAGGED == {"sector": "unknown", "tier": "", "segment": ""}
+
+
+class TestBuildDashboard:
+    def test_fills_the_payload_and_the_projects_name(self, tmp_path):
+        from phlux import branding
+        from phlux.analytics.dataset import build_dashboard
+        template = tmp_path / "template.html"
+        template.write_text("<title>__DISPLAY_NAME__</title><p>__FIELD__</p><script>__DATA__</script>",
+                            encoding="utf-8")
+        payload = tmp_path / "dashboard.json"
+        payload.write_text('{"title":"__FIELD__ </script>"}', encoding="utf-8")
+        build_dashboard(payload, tmp_path / "dashboard.html", template)
+        page = (tmp_path / "dashboard.html").read_text(encoding="utf-8")
+        assert page == (f"<title>{branding.DISPLAY_NAME}</title><p>{branding.FIELD}</p>"
+                        '<script>{"title":"__FIELD__ <\\/script>"}</script>')  # the payload's text is left alone
+
+    def test_real_template_names_no_other_project(self):
+        from phlux.analytics.dataset import DASHBOARD_TEMPLATE, DATA_MARKER
+        template = DASHBOARD_TEMPLATE.read_text(encoding="utf-8")
+        assert template.count(DATA_MARKER) == 1
+        assert template.startswith("<title>__DISPLAY_NAME__")
+        assert "robot" not in template.lower() and "github.com" not in template

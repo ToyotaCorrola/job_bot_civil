@@ -7,10 +7,10 @@ include, so different people can run the same scraper over different subsets.
 A list file looks like::
 
     {
-      "name": "Robotics",
-      "description": "Hardware + robotics companies only",
-      "created": "2026-09-17",
-      "companies": ["Nvidia", "Tesla", "Figure"]
+      "name": "Civil",
+      "description": "Civil, environmental and construction employers, plus public agencies and utilities",
+      "created": "2026-12-13",
+      "companies": ["Acme Engineers", "Metro Water Authority"]
     }
 
 A bare JSON array of names is also accepted.
@@ -76,8 +76,8 @@ class CompanyList:
 def resolve_list_path(ref: str | Path, lists_dir: Path | str = DEFAULT_LISTS_DIR) -> Path:
     """Resolve a list reference to a file path.
 
-    Accepts a bare stem (``"robotics"``), a file name (``"robotics.json"``), or
-    a path relative to the repo root (``"lists/robotics.json"``). Absolute paths
+    Accepts a bare stem (``"civil"``), a file name (``"civil.json"``), or
+    a path relative to the repo root (``"lists/civil.json"``). Absolute paths
     are returned unchanged.
 
     Args:

@@ -58,8 +58,8 @@ def _load_industries(path: Path) -> Dict[str, Dict[str, str]]:
             return {
                 row["Name"].strip(): {
                     "sector": (row.get("Sector") or "").strip(),
-                    "tier": (row.get("RoboticsTier") or "").strip(),
-                    "segment": (row.get("RoboticsSegment") or "").strip(),
+                    "tier": (row.get("Tier") or "").strip(),
+                    "segment": (row.get("Segment") or "").strip(),
                 }
                 for row in csv.DictReader(f)
                 if (row.get("Name") or "").strip()
@@ -94,7 +94,7 @@ def build_session(
     Args:
         csv_path: Path to ``companies.csv``.
         icons_path: Path to ``icons.json`` (logos; optional).
-        industries_path: Path to ``industries.csv`` (sector labels; optional).
+        industries_path: Path to ``industries.csv`` (sector, tier and segment; optional).
         lists_dir: Directory holding saved lists.
         config_path: Path to ``config.json``, read for the active list.
         prune: Offer only the active list's companies, for taking some out.

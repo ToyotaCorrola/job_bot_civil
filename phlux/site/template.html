@@ -1,6 +1,6 @@
-<title>Phlux</title>
+<title>__DISPLAY_NAME__</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Every internship at the companies phlux tracks, robotics and beyond, read from their job boards every hour, with forecasts of who opens next.">
+<meta name="description" content="__TAGLINE__">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
@@ -286,7 +286,10 @@ th:last-child, td:last-child { padding-right: 18px; text-align: right; }
 .role .t { font-weight: 500; color: var(--text); text-decoration: none; }
 .role a.t:hover { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
 .role .chips { display: flex; flex-wrap: wrap; gap: 5px; }
-.chip.from-desc, .chip.kind { background: var(--blue-soft); color: var(--blue); border-color: transparent; }
+.chip.from-desc, .chip.kind, .chip.disc { background: var(--blue-soft); color: var(--blue); border-color: transparent; }
+.chip.under { background: var(--green-soft); color: var(--green); border-color: transparent; }
+.chip.upper { background: var(--amber-soft); color: var(--amber); border-color: transparent; }
+.chip.tier1 { border-color: var(--blue); color: var(--text); }
 .role .why { margin: 0; font-size: 12.5px; line-height: 1.45; color: var(--text-2); max-width: 62ch; }
 .loc { color: var(--text-2); font-size: 13px; }
 .posted { white-space: nowrap; }
@@ -454,8 +457,7 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
 <script>
 (function () {
   try {
-    // "phlux-robotics:" keys are from before the site was renamed.
-    var saved = localStorage.getItem("phlux:theme") || localStorage.getItem("phlux-robotics:theme");
+    var saved = localStorage.getItem("phlux:theme");
     if (saved === "light" || saved === "dark") document.documentElement.setAttribute("data-theme", saved);
   } catch (e) {}
 })();
@@ -463,13 +465,13 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
 
 <header class="topbar">
   <div class="gutter">
-    <a class="wordmark" href="#top" aria-label="Phlux">
+    <a class="wordmark" href="#top" aria-label="__DISPLAY_NAME__">
       <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
         <rect width="26" height="26" rx="7" fill="var(--blue)"/>
         <path d="M7 19V7h6.2a4 4 0 0 1 0 8H7" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
         <circle cx="18.6" cy="18.6" r="2" fill="#fff"/>
       </svg>
-      <b>phlux</b>
+      <b>__DISPLAY_NAME__</b>
     </a>
     <nav class="nav" aria-label="Sections">
       <a href="#internships">Internships</a>
@@ -485,7 +487,7 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
         <svg class="moon" width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 9.8A5.6 5.6 0 0 1 6.2 2.5a5.6 5.6 0 1 0 7.3 7.3z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
         <span class="theme-label">Light</span>
       </button>
-      <a class="ghost" href="https://github.com/Ph1so/phlux2.0" target="_blank" rel="noopener">
+      <a class="ghost" href="__REPO_URL__" target="_blank" rel="noopener">
         <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
         GitHub
       </a>
@@ -496,13 +498,13 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
 <main class="gutter" id="top">
   <section class="intro">
     <div class="seg scope" role="group" aria-label="Companies" id="scope">
-      <button type="button" data-v="all" aria-pressed="true">All companies</button>
-      <button type="button" data-v="robotics" aria-pressed="false">Robotics</button>
+      <button type="button" data-v="listed" aria-pressed="true">Alert list</button>
+      <button type="button" data-v="all" aria-pressed="false">All companies</button>
     </div>
     <h1 id="intro-title">Internships</h1>
-    <p id="intro-interns">Every internship at <span id="n-companies">the</span> <span class="scope-robotics">robotics </span>companies we track, read straight from their own job boards every hour, with a forecast of who opens next.</p>
-    <p id="intro-newgrad" hidden>Every new grad and early career engineering, robotics and AI/ML role at <span id="ng-companies">the</span> <span class="scope-robotics">robotics </span>companies we track, read straight from their own job boards every hour.</p>
-    <p id="intro-all" hidden>Every job the bot reads at <span id="all-companies">the</span> <span class="scope-robotics">robotics </span>companies we track: internships, new grad roles and everything else, straight from their own job boards every hour.</p>
+    <p id="intro-interns">__TAGLINE__ Checked every hour at <span id="n-companies">the</span> employers<span class="scope-listed"> on the alert list</span>, with a forecast of who opens next. This page lists what an alert email would: postings in the field, in the metros the alerts cover.</p>
+    <p id="intro-newgrad" hidden>New grad and early career civil, environmental and construction engineering roles at <span id="ng-companies">the</span> employers<span class="scope-listed"> on the alert list</span>, read straight from their own job boards every hour.</p>
+    <p id="intro-all" hidden>Every job the bot reads at <span id="all-companies">the</span> employers<span class="scope-listed"> on the alert list</span>: internships, new grad roles and everything else, straight from their own job boards every hour.</p>
   </section>
 
   <nav class="tabs" aria-label="Season">
@@ -589,8 +591,15 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
         <button type="button" data-v="new" aria-pressed="false">New</button>
         <button type="button" data-v="closed" aria-pressed="false">Closed</button>
       </div>
-      <select class="pick" id="segment" aria-label="Segment"><option value="">All segments</option></select>
-      <select class="pick" id="field" aria-label="Field"><option value="">All fields</option></select>
+      <select class="pick" id="sector" aria-label="Sector"><option value="">All sectors</option></select>
+      <select class="pick" id="discipline" aria-label="Discipline"><option value="">All disciplines</option></select>
+      <select class="pick" id="metro" aria-label="Metro"><option value="">All metros</option></select>
+      <select class="pick" id="standing" aria-label="Class standing">
+        <option value="">Any class standing</option>
+        <option value="underclass">Open to underclassmen</option>
+        <option value="upperclass">Needs junior/senior</option>
+        <option value="none">Not stated</option>
+      </select>
       <select class="pick" id="degree" aria-label="Degree">
         <option value="">Any degree</option>
         <option value="bachelors">Bachelor's</option>
@@ -641,7 +650,7 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
     <div class="card-head">
       <div>
         <h2 id="ng-title">New grad roles</h2>
-        <div class="sub">Engineering, robotics and AI/ML roles whose titles say new grad, early career, entry level, junior or university graduate, or whose descriptions say they take new grads.</div>
+        <div class="sub">Civil, environmental and construction engineering roles whose titles say new grad, early career, entry level, junior or university graduate, or whose descriptions say they take new grads.</div>
       </div>
       <div class="sub" id="ng-count" aria-live="polite"></div>
     </div>
@@ -655,7 +664,7 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
         <button type="button" data-v="new" aria-pressed="false">New</button>
         <button type="button" data-v="closed" aria-pressed="false">Closed</button>
       </div>
-      <select class="pick" id="ng-segment" aria-label="Segment"><option value="">All segments</option></select>
+      <select class="pick" id="ng-sector" aria-label="Sector"><option value="">All sectors</option></select>
       <select class="pick" id="ng-field" aria-label="Field"><option value="">All fields</option></select>
       <select class="pick" id="ng-degree" aria-label="Degree">
         <option value="">Any degree</option>
@@ -709,7 +718,7 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
         <option value="newgrad">New grad</option>
         <option value="other">Everything else</option>
       </select>
-      <select class="pick" id="all-segment" aria-label="Segment"><option value="">All segments</option></select>
+      <select class="pick" id="all-sector" aria-label="Sector"><option value="">All sectors</option></select>
       <select class="pick" id="all-field" aria-label="Field"><option value="">All fields</option></select>
     </form>
     <div class="active" id="all-active" hidden></div>
@@ -766,7 +775,7 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
           <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 11l3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
           <input type="search" id="pq" placeholder="Search roles or companies" autocomplete="off" aria-label="Search past roles">
         </label>
-        <select class="pick" id="p-segment" aria-label="Segment"><option value="">All segments</option></select>
+        <select class="pick" id="p-sector" aria-label="Sector"><option value="">All sectors</option></select>
         <select class="pick" id="p-field" aria-label="Field"><option value="">All fields</option></select>
         <select class="pick" id="p-term" aria-label="Season">
           <option value="">Any season</option>
@@ -791,7 +800,7 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
   <footer class="notes">
     <div>
       <h3>Where this comes from</h3>
-      <p>A bot reads each company's own job board every hour, mostly through the public APIs behind Greenhouse, Lever, Ashby, Workday and similar systems. Internships are titles that say intern, co-op or student. New grad roles are engineering, robotics and AI/ML titles that say new grad, early career, entry level, junior or university graduate, plus roles whose descriptions welcome recent graduates or ask for 0 years of experience. All jobs lists everything else the bot reads too.</p>
+      <p>A bot reads each company's own job board every hour, mostly through the public APIs behind Greenhouse, Lever, Ashby, Workday and similar systems. Internships are titles that say intern, co-op or student, kept when an alert email would show them: in civil, environmental, water, structural, geotechnical, transportation or construction work, in a metro the alerts cover, and not for a season already gone by. New grad roles are civil, environmental and construction engineering titles that say new grad, early career, entry level, junior or university graduate, plus roles whose descriptions welcome recent graduates or ask for 0 years of experience. All jobs lists everything else the bot reads too.</p>
     </div>
     <div>
       <h3>How forecasts work</h3>
@@ -799,7 +808,7 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
     </div>
     <div>
       <h3>Open and closed</h3>
-      <p>A posting closes when its board stops listing it. Large drops wait an hour for a second look, so a board that briefly fails to load doesn't close everything. Built with <a href="https://github.com/Ph1so/phlux2.0">phlux</a>.</p>
+      <p>A posting closes when its board stops listing it. Large drops wait an hour for a second look, so a board that briefly fails to load doesn't close everything. Built with <a href="__REPO_URL__">__DISPLAY_NAME__</a>.</p>
     </div>
   </footer>
 </main>
@@ -816,25 +825,23 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
   var PER_COMPANY = 10;
   var FRESH_DAYS = 14;
 
-  var SEGMENTS = {
-    autonomous_vehicles: "Autonomous vehicles", warehouse_logistics: "Warehouse & logistics",
-    research_labs: "Research labs", defense_autonomy: "Defense & autonomy",
-    industrial_field: "Industrial & field", humanoids: "Humanoids",
-    robotics_software: "Robotics software", ev_automotive: "EVs & automotive",
-    consumer_service: "Consumer & service", industrial_automation: "Industrial automation",
-    space_hardware: "Space hardware", medical_robotics: "Medical robotics",
-    sensors_silicon: "Sensors & silicon",
-    // Companies outside robotics go by sector.
-    big_tech: "Big tech", enterprise_software: "Enterprise software", quant_finance: "Quant & trading",
-    consumer_internet: "Consumer internet", fintech: "Fintech", gaming: "Gaming", semiconductors: "Semiconductors",
-    defense_services: "Defense & services", consulting: "Consulting", biotech: "Biotech", other: "Other tech"
+  // A company's Sector in industries.csv; one with no row there is "unknown".
+  var SECTORS = {
+    civil_design: "Civil design", structural: "Structural", water_env: "Water & environmental",
+    geotech_materials: "Geotechnical & materials", transportation: "Transportation", construction: "Construction",
+    cm_program_mgmt: "CM & program management", public_agency: "Public agency", federal: "Federal",
+    utility: "Utility", developer_owner: "Developer & owner", aec_software: "AEC software",
+    manufacturer: "Manufacturer", unknown: "Sector not tagged"
   };
+  // The title parser's domains (phlux.analytics.titles).
   var FIELDS = {
-    ml_ai: "ML & AI", software: "Software", hardware: "Hardware & robotics",
-    other_engineering: "Aerospace & other eng.", engineering_general: "Engineering",
-    data: "Data", security: "Security", research: "Research", product: "Product",
-    design: "Design", business: "Business", quant_finance: "Quant", other: "Other"
+    structural: "Structural", geotechnical: "Geotechnical", water_env: "Water & environmental",
+    transportation: "Transportation", construction: "Construction", materials: "Materials",
+    bim_cad: "BIM & CAD", survey_gis: "Survey & GIS", data_analytics: "Data & analytics", other: "Other"
   };
+  // Location tiers of locations.json, as the alert email heads them.
+  var TIERS = { 1: "Priority metros", 2: "Other large metros", 3: "Smaller cities" };
+  var STANDING = { underclass: ["Open to underclassmen", "under"], upperclass: ["Needs junior/senior", "upper"] };
   var DEGREES = { bachelors: "Bachelor's", masters: "Master's", phd: "PhD" };
   var KINDS = { intern: "Internship", newgrad: "New grad" };
   var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -853,7 +860,11 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
       company: c, title: r[f.title], url: at("url", ""), location: at("location", ""),
       found: r[f.found] ? parseDay(r[f.found]) : null, closed: at("closed", ""),
       season: at("season", ""), year: at("year", 0), degree: at("degree", ""), field: at("field", ""),
-      where: at("where", []), early: at("early", ""), kind: kind
+      where: at("where", []), early: at("early", ""), kind: kind,
+      // What the alert email says of an internship: its discipline badge, how sure
+      // the match is, the metro and location tier (0: remote or not stated), class standing.
+      discipline: at("discipline", ""), relevance: at("relevance", ""), tier: at("tier", 0),
+      metro: at("metro", ""), standing: at("standing", "")
     };
     p.closedDay = p.closed && p.closed !== "N/A" ? parseDay(p.closed) : null;
     p.isNew = !p.closed && p.found !== null && daysFrom(p.found) >= -7;
@@ -948,21 +959,18 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
     return a;
   }
   function store(key, value) { try { localStorage.setItem("phlux:" + key, value); } catch (e) {} }
-  // Falls back to the key from before the site was renamed (phlux robotics).
-  function recall(key) {
-    try {
-      var value = localStorage.getItem("phlux:" + key);
-      return value !== null ? value : localStorage.getItem("phlux-robotics:" + key);
-    } catch (e) { return null; }
-  }
+  function recall(key) { try { return localStorage.getItem("phlux:" + key); } catch (e) { return null; } }
   function plural(n, word, many) { return n.toLocaleString("en-US") + " " + (n === 1 ? word : many || word + "s"); }
 
   // ── State ─────────────────────────────────────────────────────────────
   var $ = function (id) { return document.getElementById(id); };
-  var state = { q: "", segment: "", field: "", degree: "", season: "", status: "open", company: null, place: null, shown: PAGE };
-  // The All companies / Robotics tabs: every company scraped (the default), or robotics companies only.
-  var roboticsOnly = recall("robotics") === "1";
-  function inScope(c) { return !roboticsOnly || c.robotics; }
+  var state = { q: "", sector: "", discipline: "", metro: "", standing: "", degree: "", season: "", status: "open",
+                company: null, place: null, shown: PAGE };
+  // The Alert list / All companies tabs: the companies the alert emails cover (the default), or every
+  // company scraped. When the two are the same companies there is nothing to choose and the tabs are hidden.
+  var scopeChoice = companies.some(function (c) { return c.listed; }) && !companies.every(function (c) { return c.listed; });
+  var listedOnly = scopeChoice && recall("listed") !== "0";
+  function inScope(c) { return !listedOnly || c.listed; }
 
   // ── Forecast groups ───────────────────────────────────────────────────
   function byExpected(a, b) { return parseDay(a.forecast.expected) - parseDay(b.forecast.expected); }
@@ -1116,7 +1124,24 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
     list.forEach(function (p) { var v = key(p); if (v != null) seen[v] = (seen[v] || 0) + 1; });
     return Object.keys(seen).sort(function (a, b) { return seen[b] - seen[a]; });
   }
-  rank(postings, function (p) { return p.field; }).forEach(function (v) { $("field").appendChild(new Option(FIELDS[v] || v, v)); });
+  rank(postings, function (p) { return p.discipline || null; }).forEach(function (v) {
+    $("discipline").appendChild(new Option(v.charAt(0).toUpperCase() + v.slice(1), v));
+  });
+  // Metros under their location tier, which can be picked whole ("tier:1").
+  (function () {
+    var tierOf = {};
+    postings.forEach(function (p) { if (p.metro) tierOf[p.metro] = p.tier; });
+    [1, 2, 3].forEach(function (t) {
+      var names = Object.keys(tierOf).filter(function (m) { return tierOf[m] === t; }).sort();
+      if (!names.length) return;
+      var box = document.createElement("optgroup");
+      box.label = "Tier " + t + ": " + TIERS[t].toLowerCase();
+      box.appendChild(new Option("All of tier " + t, "tier:" + t));
+      names.forEach(function (m) { box.appendChild(new Option(m, m)); });
+      $("metro").appendChild(box);
+    });
+    $("metro").appendChild(new Option("Remote or not stated", "none"));
+  })();
   rank(ngPostings, function (p) { return p.field; }).forEach(function (v) { $("ng-field").appendChild(new Option(FIELDS[v] || v, v)); });
   rank(postings, function (p) { return p.season ? p.season + "|" + (p.year || "") : null; }).sort().forEach(function (v) {
     var parts = v.split("|");
@@ -1138,8 +1163,12 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
     if (s.status === "open" && p.closed) return false;
     if (s.status === "new" && !p.isNew) return false;
     if (s.status === "closed" && !p.closedDay) return false;
-    if (s.segment && c.segment !== s.segment) return false;
+    if (s.sector && c.sector !== s.sector) return false;
     if (s.field && p.field !== s.field) return false;
+    if (s.discipline && p.discipline !== s.discipline) return false;
+    if (s.metro === "none" ? p.metro : s.metro &&
+        (s.metro.indexOf("tier:") === 0 ? p.tier !== +s.metro.slice(5) : p.metro !== s.metro)) return false;
+    if (s.standing === "none" ? p.standing : s.standing && p.standing !== s.standing) return false;
     if (s.degree === "none" ? p.degree : s.degree && p.degree !== s.degree) return false;
     if (s.season === "none" ? p.season : s.season && p.season + "|" + (p.year || "") !== s.season) return false;
     if (s.q) {
@@ -1168,7 +1197,8 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
     b.type = "button";
     b.addEventListener("click", function () { (pick || pickCompany)(c); });
     nm.appendChild(b);
-    nm.appendChild(el("span", "seg-name", SEGMENTS[c.segment] || ""));
+    nm.appendChild(el("span", "seg-name", [c.sector !== "unknown" && (SECTORS[c.sector] || c.sector), c.segment]
+      .filter(Boolean).join(" · ")));
     cell.appendChild(nm);
     td.appendChild(cell);
     return td;
@@ -1206,9 +1236,24 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
     box.appendChild(p.url ? link(p.url, "t", r.title) : el("span", "t", r.title));
     var chips = el("div", "chips");
     if (kinds && KINDS[p.kind]) chips.appendChild(el("span", "chip kind", KINDS[p.kind]));
-    [seasonLabel(p.season, p.year), DEGREES[p.degree], FIELDS[p.field]].forEach(function (t) {
+    // An internship shows the alert email's badges; its discipline stands in for the title's field.
+    if (p.discipline) chips.appendChild(el("span", p.relevance === "strong" ? "chip disc" : "chip", p.discipline));
+    [seasonLabel(p.season, p.year), DEGREES[p.degree], !p.discipline && FIELDS[p.field]].forEach(function (t) {
       if (t && t !== "Other") chips.appendChild(el("span", "chip", t));
     });
+    var metros = [], best = 0;
+    r.items.forEach(function (i) {
+      if (!i.metro) return;
+      if (metros.indexOf(i.metro) === -1) metros.push(i.metro);
+      if (!best || i.tier < best) best = i.tier;
+    });
+    if (metros.length) {
+      var metro = el("span", "chip" + (best === 1 ? " tier1" : ""),
+        metros[0] + (metros.length > 1 ? " +" + (metros.length - 1) : "") + " · tier " + best);
+      metro.title = TIERS[best] + ": " + metros.join(", ");
+      chips.appendChild(metro);
+    }
+    if (STANDING[p.standing]) chips.appendChild(el("span", "chip " + STANDING[p.standing][1], STANDING[p.standing][0]));
     if (p.early) chips.appendChild(el("span", "chip from-desc", "From description"));
     if (!p.url && p.company.careers) chips.appendChild(link(p.company.careers, "board-link", "Job board ↗"));
     if (chips.childNodes.length) box.appendChild(chips);
@@ -1230,6 +1275,7 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
     tr.appendChild(when);
     return tr;
   }
+  var BOARD_PICKERS = ["sector", "discipline", "metro", "standing", "degree", "season"];
   function renderActive() {
     var box = $("active");
     box.textContent = "";
@@ -1245,7 +1291,7 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
   }
   function renderBoard() {
     renderActive();
-    ["segment", "field", "degree", "season"].forEach(function (id) { $(id).classList.toggle("set", !!state[id]); });
+    BOARD_PICKERS.forEach(function (id) { $(id).classList.toggle("set", !!state[id]); });
     var matching = postings.filter(function (p) { return matches(p); });
     var hits = groupRoles(matching).sort(orderFor(state));
     var body = $("rows");
@@ -1401,7 +1447,7 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
   }
 
   // ── New grad ──────────────────────────────────────────────────────────
-  var ng = { q: "", segment: "", field: "", degree: "", status: "open", company: null, shown: PAGE };
+  var ng = { q: "", sector: "", field: "", degree: "", status: "open", company: null, shown: PAGE };
   function pickNgCompany(c) {
     ng.company = c;
     ng.shown = PAGE;
@@ -1490,7 +1536,7 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
   function renderNewGrad() {
     $("ng-companies").textContent = String(paintRoleStats("g", ngPostings));
     paintBoard("ng", ng, ngPostings, {
-      pickers: ["segment", "field", "degree"], since: function () { return NG.since; },
+      pickers: ["sector", "field", "degree"], since: function () { return NG.since; },
       pick: pickNgCompany, redraw: renderNewGrad
     });
   }
@@ -1498,7 +1544,7 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
   // ── All jobs ──────────────────────────────────────────────────────────
   // Internships and new grad roles are on the page already; every other job
   // is in DATA.allJobs.src, fetched the first time the tab opens.
-  var all = { q: "", segment: "", field: "", kind: "", status: "open", company: null, shown: PAGE };
+  var all = { q: "", sector: "", field: "", kind: "", status: "open", company: null, shown: PAGE };
   var allPostings = null, allFailed = false, allLoading = null;
   function loadAllJobs() {
     if (allLoading) return allLoading;
@@ -1520,7 +1566,7 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
       rank(allPostings, function (p) { return p.field; }).forEach(function (v) {
         $("all-field").appendChild(new Option(FIELDS[v] || v, v));
       });
-      fillSegments();
+      fillSectors();
       renderAllJobs();
     });
     return allLoading;
@@ -1538,7 +1584,7 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
     }
     $("all-companies").textContent = String(paintRoleStats("a", allPostings));
     var count = paintBoard("all", all, allPostings, {
-      pickers: ["kind", "segment", "field"],
+      pickers: ["kind", "sector", "field"],
       since: function (r) { return r.first.kind === "intern" ? DATA.seasonStart : NG.since; },
       pick: pickAllCompany, redraw: renderAllJobs, kinds: true, perCompany: PER_COMPANY
     });
@@ -1603,7 +1649,7 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
 
   // ── Past seasons ──────────────────────────────────────────────────────
   var PAST = DATA.past || [];
-  var past = { season: 0, q: "", segment: "", field: "", term: "", sort: "first", open: {} };
+  var past = { season: 0, q: "", sector: "", field: "", term: "", sort: "first", open: {} };
   function seasonName(cycle) { return (cycle - 1) + "–" + String(cycle).slice(2) + " season"; }
 
   function seasonData(i) {
@@ -1624,7 +1670,7 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
   }
   function pastMatches(it) {
     if (!inScope(it.company)) return false;
-    if (past.segment && it.company.segment !== past.segment) return false;
+    if (past.sector && it.company.sector !== past.sector) return false;
     if (past.field && it.field !== past.field) return false;
     if (past.term === "none" ? it.season : past.term && it.season !== past.term) return false;
     if (past.q) {
@@ -1770,7 +1816,7 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
   } else {
     $("tab-past").hidden = true;
   }
-  [["past-season", "season"], ["p-segment", "segment"], ["p-field", "field"], ["p-term", "term"], ["p-sort", "sort"]].forEach(function (pair) {
+  [["past-season", "season"], ["p-sector", "sector"], ["p-field", "field"], ["p-term", "term"], ["p-sort", "sort"]].forEach(function (pair) {
     $(pair[0]).addEventListener("change", function () {
       past[pair[1]] = pair[1] === "season" ? +$(pair[0]).value : $(pair[0]).value;
       renderPast();
@@ -1784,13 +1830,12 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
   // any other hash is a place in this season's view.
   var currentView = "now";
   function paintScope() {
+    $("scope").hidden = !scopeChoice;
     Array.prototype.forEach.call($("scope").querySelectorAll("button"), function (b) {
-      b.setAttribute("aria-pressed", String((b.dataset.v === "robotics") === roboticsOnly));
+      b.setAttribute("aria-pressed", String((b.dataset.v === "listed") === listedOnly));
     });
-    Array.prototype.forEach.call(document.querySelectorAll(".scope-robotics"), function (el) { el.hidden = !roboticsOnly; });
-    var what = currentView === "newgrad" ? "new grad roles" : currentView === "all" ? "jobs" : "internships";
-    $("intro-title").textContent = roboticsOnly ? "Robotics " + what
-      : currentView === "all" ? "All jobs" : what.charAt(0).toUpperCase() + what.slice(1);
+    Array.prototype.forEach.call(document.querySelectorAll(".scope-listed"), function (el) { el.hidden = !listedOnly; });
+    $("intro-title").textContent = currentView === "newgrad" ? "New grad roles" : currentView === "all" ? "All jobs" : "Internships";
   }
   function route() {
     var view = currentView = location.hash === "#past" && PAST.length > 0 ? "past"
@@ -1823,7 +1868,7 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
   window.addEventListener("hashchange", route);
 
   // ── Wiring ────────────────────────────────────────────────────────────
-  ["segment", "field", "degree", "season"].forEach(function (id) {
+  BOARD_PICKERS.forEach(function (id) {
     var input = $(id), saved = recall(id);
     if (saved && Array.prototype.some.call(input.options, function (o) { return o.value === saved; })) {
       input.value = saved;
@@ -1847,7 +1892,7 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
   });
   $("filters").addEventListener("submit", function (e) { e.preventDefault(); });
   $("more").addEventListener("click", function () { state.shown += PAGE; renderBoard(); });
-  ["segment", "field", "degree"].forEach(function (k) {
+  ["sector", "field", "degree"].forEach(function (k) {
     $("ng-" + k).addEventListener("change", function () { ng[k] = $("ng-" + k).value; ng.shown = PAGE; renderNewGrad(); });
   });
   $("ng-q").addEventListener("input", function () { ng.q = $("ng-q").value.trim(); ng.shown = PAGE; renderNewGrad(); });
@@ -1861,7 +1906,7 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
   });
   $("ng-filters").addEventListener("submit", function (e) { e.preventDefault(); });
   $("ng-more").addEventListener("click", function () { ng.shown += PAGE; renderNewGrad(); });
-  ["kind", "segment", "field"].forEach(function (k) {
+  ["kind", "sector", "field"].forEach(function (k) {
     $("all-" + k).addEventListener("change", function () { all[k] = $("all-" + k).value; all.shown = PAGE; renderAllJobs(); });
   });
   $("all-q").addEventListener("input", function () { all.q = $("all-q").value.trim(); all.shown = PAGE; renderAllJobs(); });
@@ -1877,8 +1922,8 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
   $("all-more").addEventListener("click", function () { all.shown += PAGE; renderAllJobs(); });
   Array.prototype.forEach.call($("scope").querySelectorAll("button"), function (b) {
     b.addEventListener("click", function () {
-      roboticsOnly = b.dataset.v === "robotics";
-      store("robotics", roboticsOnly ? "1" : "0");
+      listedOnly = b.dataset.v === "listed";
+      store("listed", listedOnly ? "1" : "0");
       if (state.company && !inScope(state.company)) state.company = null;
       if (ng.company && !inScope(ng.company)) ng.company = null;
       if (all.company && !inScope(all.company)) all.company = null;
@@ -1914,41 +1959,31 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
     }, 150);
   });
 
-  // Each segment picker lists the segments in the current tab. A choice the
-  // tab doesn't have is cleared. When a tab has both robotics segments and
-  // other sectors, the two kinds are grouped.
-  var roboticsSegment = {};
-  companies.forEach(function (c) { if (c.roboticsSegment) roboticsSegment[c.segment] = true; });
-  function fillSegments() {
+  // Each sector picker lists the sectors in the current tab. A choice the
+  // tab doesn't have is cleared.
+  function fillSectors() {
     function fill(id, values, s) {
       var pick = $(id);
       while (pick.children.length > 1) pick.removeChild(pick.lastChild);
-      var kinds = [values.filter(function (v) { return roboticsSegment[v]; }),
-                   values.filter(function (v) { return !roboticsSegment[v]; })];
-      var grouped = kinds[0].length && kinds[1].length;
-      kinds.forEach(function (kind, i) {
-        var box = pick;
-        if (grouped) { box = document.createElement("optgroup"); box.label = i ? "Tech, finance & more" : "Robotics"; pick.appendChild(box); }
-        kind.forEach(function (v) { box.appendChild(new Option(SEGMENTS[v] || v, v)); });
-      });
-      if (s.segment && values.indexOf(s.segment) === -1) s.segment = "";
-      pick.value = s.segment;
-      pick.classList.toggle("set", !!s.segment);
+      values.forEach(function (v) { pick.appendChild(new Option(SECTORS[v] || v, v)); });
+      if (s.sector && values.indexOf(s.sector) === -1) s.sector = "";
+      pick.value = s.sector;
+      pick.classList.toggle("set", !!s.sector);
     }
-    function segment(p) { return inScope(p.company) && p.company.segment || null; }
-    fill("segment", rank(postings, segment), state);
-    fill("ng-segment", rank(ngPostings, segment), ng);
-    if (allPostings) fill("all-segment", rank(allPostings, segment), all);
+    function sector(p) { return inScope(p.company) && p.company.sector || null; }
+    fill("sector", rank(postings, sector), state);
+    fill("ng-sector", rank(ngPostings, sector), ng);
+    if (allPostings) fill("all-sector", rank(allPostings, sector), all);
     if (PAST.length) {
       var seen = {};
       PAST.forEach(function (s) {
-        s.rows.forEach(function (r) { var c = companies[r[0]]; if (inScope(c) && c.segment) seen[c.segment] = 1; });
+        s.rows.forEach(function (r) { var c = companies[r[0]]; if (inScope(c) && c.sector) seen[c.sector] = 1; });
       });
-      fill("p-segment", Object.keys(seen).sort(function (a, b) { return (SEGMENTS[a] || a).localeCompare(SEGMENTS[b] || b); }), past);
+      fill("p-sector", Object.keys(seen).sort(function (a, b) { return (SECTORS[a] || a).localeCompare(SECTORS[b] || b); }), past);
     }
   }
   function renderAll() {
-    fillSegments();
+    fillSectors();
     var g = groups();
     renderStats(g);
     renderOpenings(g);

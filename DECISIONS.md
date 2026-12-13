@@ -44,3 +44,21 @@ Short notes on choices made while turning the robotics scraper into phlux-civil,
 - **A row whose adapter lacks its key is left out of the run**, rather than returning nothing. Returning nothing would let the closure tracker mark every stored federal posting closed.
 - **USAJOBS rows do not narrow by location in the API** by default; `locations.json` stays the one place that decides. `@usajobs:metros` sends the tier 1 and 2 metro centres with a radius for anyone who wants the API to narrow instead.
 
+- **Five more adapters, chosen by how many wanted employers each one unblocked:** NEOGOV (about twenty city, county and transit agencies), UKG Pro (Brown and Caldwell, Halff, Ardurra, LJA, DASNY and others), UKG Ready (NJ Turnpike, GPI, Barton & Loguidice), ApplicantPro (MWRA, Psomas, S&ME) and Taleo Enterprise (HDR, Commonwealth of Massachusetts). All five read the same JSON or HTML fragment the board's own page loads, with no login and no key.
+- **Left unreadable on purpose:** Dayforce, Cornerstone, ClearCompany, CalCareers, PeopleSoft and SilkRoad each block fewer than five wanted employers or need a browser session. They are listed with their URLs in `discovery/civil-unreadable.md`.
+- **Taleo Enterprise rows search by keyword** (`keyword=intern` in the Link). HDR lists over two thousand postings; reading them all on every run to keep two hundred is wasteful and slow.
+- **NEOGOV reads in title order.** The newest-first order changes between pages, so postings were read twice and others missed.
+- **NEOGOV rows carry a home (`@neogov:Los Angeles, CA`).** Agencies often give a street address or a building as the location; the home places those postings on the map.
+- **An iCIMS portal that only forwards to another site is an error.** Several firms kept the portal address but moved their listings to a branded site; the old behaviour read that as "no jobs" and would have marked stored postings closed.
+- **Bot challenges are not worked around.** Boards that answer scripts with a CAPTCHA or a JavaScript challenge (Systra, NJ Transit, New Jersey civil service) are listed as unreadable.
+
+## Tagging, website and discovery
+
+- **`industries.csv` is `Name,Sector,Tier,Segment`**; an untagged company is sector "unknown" with no tier.
+- **Title domains, in match order:** bim_cad, survey_gis, data_analytics, materials, structural, geotechnical, water_env, transportation, construction. Bridges count as structural. A plain "Civil Engineering Intern" is "other".
+- **"Staff" is not a senior title.** Staff Engineer is the entry-level title at most civil firms.
+- **The website's internship view applies the email's relevance, out-of-scope and past-season tests**, but not `LOCATION_POLICY` tiers or `hide_upperclass_only`: the site has its own filters for those. Internships the email drops stay visible, unstarred, under All jobs.
+- **Discovery is seed-driven.** It checks `discovery/enr-seeds.csv` by rank, then `discovery/seeds.txt`. The accelerator and startup-directory sources are gone, and with them the batch check that confirmed a guessed board.
+- **`discovery/enr-seeds.csv` holds no ranks.** ENR's lists are paywalled and ranks written from memory would be invented; the column is there for whoever has the list.
+- **Site and dashboard templates take the project name, tagline and links from placeholders** filled at build time, so a rename is one edit.
+- **The website's scripts were exercised with a stub page, not a real browser.**

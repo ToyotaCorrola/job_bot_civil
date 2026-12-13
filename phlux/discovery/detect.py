@@ -106,9 +106,8 @@ def _rank(detection: Detection) -> tuple:
 class _Search:
     """One company's detection: the hits tried so far and the best board confirmed."""
 
-    def __init__(self, name: str, batch: str = ""):
+    def __init__(self, name: str):
         self.name = name
-        self.batch = batch
         self.best: Optional[Detection] = None
         self.tried: Set[tuple] = set()
         self.failures: List[str] = []
@@ -178,7 +177,7 @@ class _Search:
                 continue
             if identity is None:
                 continue
-            verdict, why = corroborate(identity, self.name, domains, self.hints.get(board, ()), self.batch)
+            verdict, why = corroborate(identity, self.name, domains, self.hints.get(board, ()))
             if verdict == REJECTED:
                 self.notes.append(f"guessed {board} {slug!r} rejected: {why}")
                 continue
@@ -214,12 +213,9 @@ def _short(error: Exception) -> str:
     return (str(error) or type(error).__name__).splitlines()[0][:200]
 
 
-def detect(name: str, website: str, batch: str = "", max_pages: int = MAX_PAGES) -> Detection:
-    """Return the job board of the company *name* whose website (or careers/board URL) is *website*.
-
-    *batch* is an accelerator batch ("Summer 2024"), which no seed file gives; a board naming it confirms a guess.
-    """
-    search = _Search(name, batch)
+def detect(name: str, website: str, max_pages: int = MAX_PAGES) -> Detection:
+    """Return the job board of the company *name* whose website (or careers/board URL) is *website*."""
+    search = _Search(name)
     if not website:
         search.guess(set())
         detection = search.result(None)

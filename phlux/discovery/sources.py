@@ -1,21 +1,21 @@
-"""Where candidate companies come from: the open YC dataset and a hand-kept seed file.
+"""Where candidate companies come from: two hand-kept seed files in ``discovery/``.
 
 A source is anything with a ``name`` and a ``candidates()`` method returning
-:class:`Candidate` objects, so another directory can be added without touching
-the rest of discovery.
+:class:`Candidate` objects, so another list can be added without touching the
+rest of discovery. No source reads the network: discovery only checks the
+companies a person has written down.
 
-:class:`YCSource` reads `yc-oss <https://github.com/yc-oss/api>`_, a daily
-mirror of YC's company directory, one JSON file per tag or industry. Only
-companies whose status is ``Active`` are kept. Its tags were chosen by reading
-what each one holds: :data:`ROBOTICS_TAGS` are robots and autonomy;
-:data:`ADJACENT_TAGS` are the hardware, aerospace and EV companies that hire
-the same students (the owner's list already has SpaceX, Joby, Rivian). Broader
-tags were left out after reading them: "hardware" is mostly phones and
-gadgets, "automation"/"robotic process automation" are office software, and
-"defense"/"computer vision" are mostly software too.
+:class:`EnrSeedFile` reads ``discovery/enr-seeds.csv``, copied by hand from
+published industry rankings (ENR's Top 500 Design Firms, Top 400 Contractors
+and the like). Its header is ``name,website,enr_list,rank,hq,offices``:
+``enr_list`` is free text naming the ranking, ``rank`` may be blank, and
+``offices`` is a ``|``-separated list of metros. Its candidates come out best
+rank first, unranked ones last, which is the order discovery checks and
+reports them in.
 
 :class:`SeedFile` reads ``discovery/seeds.txt``, where the owner drops
-companies heard about elsewhere, one ``Name,website`` per line.
+companies heard about elsewhere and not yet verified, one ``Name,website`` per
+line.
 """
 from __future__ import annotations
 
@@ -23,47 +23,31 @@ import csv
 import logging
 from dataclasses import dataclass, field
 from pathlib import Path
-from typing import Dict, Iterable, List, Optional, Protocol, Tuple
+from typing import Dict, Iterable, List, Optional, Protocol
 
-from ..adapters.base import get
-from .names import LEGAL_WORDS, name_key, registrable_domain
+from .names import name_key, registrable_domain
 
 logger = logging.getLogger(__name__)
 
-YC_API = "https://yc-oss.github.io/api/{path}.json"
-
-# Lists under the API: "tags/…" are YC's tags, "industries/…" its industries.
-ROBOTICS_TAGS: Tuple[str, ...] = (
-    "tags/robotics", "tags/drones", "tags/autonomous-delivery", "tags/autonomous-trucking",
-    "tags/autonomous-shipping", "tags/self-driving-vehicles", "tags/unmanned-vehicle",
-    "tags/food-service-robots-and-machines", "tags/medical-robotics", "tags/robotic-surgery",
-    "tags/swarm-robotics", "tags/lidar", "industries/manufacturing-and-robotics", "industries/drones",
-)
-ADJACENT_TAGS: Tuple[str, ...] = (
-    "tags/hard-tech", "tags/aerospace", "tags/space-exploration", "tags/commercial-space-launch",
-    "tags/electric-vehicles", "industries/aviation-and-space",
-)
+ENR_COLUMNS = ("name", "website", "enr_list", "rank", "hq", "offices")
 
 
 @dataclass
 class Candidate:
     """A company that might be worth tracking.
 
-    ``focus`` is "robotics" for companies in a robotics tag, "adjacent" for the
-    rest; ``matched`` lists the source lists the company was found in.
+    ``source`` names the seed file it came from ("enr", "seeds", or both
+    joined by "+"). ``enr_list``, ``rank``, ``hq`` and ``offices`` are what
+    ``enr-seeds.csv`` says of it, blank for a company from ``seeds.txt``.
     """
 
     name: str
     website: str
     source: str
-    focus: str = "robotics"
-    one_liner: str = ""
-    tags: List[str] = field(default_factory=list)
-    matched: List[str] = field(default_factory=list)
-    batch: str = ""
-    locations: str = ""
-    hiring: Optional[bool] = None
-    yc_url: str = ""
+    enr_list: str = ""
+    rank: Optional[int] = None
+    hq: str = ""
+    offices: List[str] = field(default_factory=list)
     former_names: List[str] = field(default_factory=list)
 
     @property
@@ -84,54 +68,10 @@ class Source(Protocol):
         ...
 
 
-class YCSource:
-    """Active companies in the chosen yc-oss tag and industry lists."""
-
-    name = "yc"
-
-    def __init__(self, robotics: Iterable[str] = ROBOTICS_TAGS, adjacent: Iterable[str] = ADJACENT_TAGS):
-        self.lists = [(path, "robotics") for path in robotics] + [(path, "adjacent") for path in adjacent]
-
-    def candidates(self) -> List[Candidate]:
-        """Return each active company once, robotics focus winning over adjacent.
-
-        Raises:
-            requests.HTTPError: If a list can't be read; a partial run would
-                drop companies from the report, so it is better not to run.
-        """
-        found: Dict[int, Candidate] = {}
-        for path, focus in self.lists:
-            for company in get(YC_API.format(path=path)).json():
-                if company.get("status") != "Active":
-                    continue
-                label = path.split("/", 1)[1]
-                candidate = found.get(company["id"])
-                if candidate is None:
-                    found[company["id"]] = candidate = self._candidate(company, focus)
-                elif focus == "robotics":
-                    candidate.focus = "robotics"
-                if label not in candidate.matched:
-                    candidate.matched.append(label)
-        return list(found.values())
-
-    @staticmethod
-    def _candidate(company: dict, focus: str) -> Candidate:
-        name = (company.get("name") or "").strip()
-        return Candidate(
-            name=name,
-            website=(company.get("website") or "").strip(),
-            source="yc",
-            focus=focus,
-            one_liner=(company.get("one_liner") or "").strip(),
-            tags=list(company.get("tags") or []),
-            batch=company.get("batch") or "",
-            locations=company.get("all_locations") or "",
-            hiring=company.get("isHiring"),
-            yc_url=company.get("url") or "",
-            # YC splits "Acme, Inc" into two former names; a bare "Inc" names nothing.
-            former_names=[n for n in company.get("former_names") or []
-                          if n and n != name and name_key(n) not in LEGAL_WORDS],
-        )
+def _data_lines(path: Path) -> List[str]:
+    """Return a seed file's lines without blank ones and ``#`` comments."""
+    return [line for line in path.read_text(encoding="utf-8").splitlines()
+            if line.strip() and not line.lstrip().startswith("#")]
 
 
 class SeedFile:
@@ -145,20 +85,67 @@ class SeedFile:
     def candidates(self) -> List[Candidate]:
         if not self.path.exists():
             return []
-        lines = [line for line in self.path.read_text(encoding="utf-8").splitlines()
-                 if line.strip() and not line.lstrip().startswith("#")]
         found = []
-        for row in csv.reader(lines):
+        for row in csv.reader(_data_lines(self.path)):
             name = row[0].strip() if row else ""
             if not name:
                 continue
             website = row[1].strip() if len(row) > 1 else ""
-            found.append(Candidate(name=name, website=website, source="seeds", focus="robotics"))
+            found.append(Candidate(name=name, website=website, source="seeds"))
         return found
 
 
+def parse_rank(text: str) -> Optional[int]:
+    """Return a ranking position as a number ("12", "#12", "12 "), or None when blank or unreadable."""
+    digits = text.strip().lstrip("#").strip()
+    return int(digits) if digits.isdigit() else None
+
+
+class EnrSeedFile:
+    """Companies copied by hand from industry rankings into ``enr-seeds.csv`` (``#`` starts a comment)."""
+
+    name = "enr"
+
+    def __init__(self, path: Path):
+        self.path = Path(path)
+
+    def candidates(self) -> List[Candidate]:
+        """Return the file's companies, best rank first and unranked ones last (file order within a tie)."""
+        if not self.path.exists():
+            return []
+        found = []
+        for row in csv.DictReader(_data_lines(self.path)):
+            cells = {column: (row.get(column) or "").strip() for column in ENR_COLUMNS}
+            if not cells["name"]:
+                continue
+            rank = parse_rank(cells["rank"])
+            if cells["rank"] and rank is None:
+                logger.warning("%s: rank %r of %s is not a number; treated as unranked",
+                               self.path.name, cells["rank"], cells["name"])
+            found.append(Candidate(
+                name=cells["name"],
+                website=cells["website"],
+                source="enr",
+                enr_list=cells["enr_list"],
+                rank=rank,
+                hq=cells["hq"],
+                offices=[office.strip() for office in cells["offices"].split("|") if office.strip()],
+            ))
+        return sorted(found, key=rank_order)
+
+
+def rank_order(candidate: Candidate) -> tuple:
+    """Sort key putting ranked companies first, best rank first, and unranked ones after them."""
+    return (candidate.rank is None, candidate.rank or 0)
+
+
 def gather(sources: Iterable[Source]) -> List[Candidate]:
-    """Return every source's candidates, each company once (by domain, then name)."""
+    """Return every source's candidates, each company once (by domain, then name).
+
+    A company in two sources keeps the record of the source listed first and
+    names both ("enr+seeds"), so the ranking file should come before the plain
+    seed file: its record says more.
+    """
     seen: Dict[str, Candidate] = {}
     by_name: Dict[str, Candidate] = {}
     for source in sources:

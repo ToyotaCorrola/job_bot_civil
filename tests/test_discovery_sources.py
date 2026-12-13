@@ -1,49 +1,8 @@
-"""Tests for phlux/discovery/sources.py — YC dataset and seed file (HTTP mocked)."""
-from unittest.mock import MagicMock, patch
+"""Tests for phlux/discovery/sources.py — the two hand-kept seed files."""
+from phlux.discovery.run import default_sources
+from phlux.discovery.sources import Candidate, EnrSeedFile, SeedFile, candidate_key, gather, parse_rank
 
-from phlux.discovery.sources import YC_API, SeedFile, YCSource, gather
-
-
-def response(payload):
-    mock = MagicMock()
-    mock.json.return_value = payload
-    return mock
-
-
-def company(id_, name, status="Active", website="https://example.com", **extra):
-    return {"id": id_, "name": name, "status": status, "website": website, "one_liner": f"{name} things",
-            "tags": ["Robotics"], "batch": "Winter 2024", "all_locations": "SF", "isHiring": True,
-            "url": f"https://www.ycombinator.com/companies/{name.lower()}", "former_names": [name], **extra}
-
-
-LISTS = {
-    YC_API.format(path="tags/robotics"): [
-        company(1, "Acme", website="https://acme.com"),
-        company(2, "Gone", status="Inactive"),
-        company(3, "Bolt", website="https://bolt.dev", former_names=["Bolt", "Old Bolt", "Inc"]),
-    ],
-    YC_API.format(path="tags/hard-tech"): [company(1, "Acme", website="https://acme.com"), company(4, "Rocket")],
-}
-
-
-def test_yc_keeps_active_companies_once():
-    source = YCSource(robotics=["tags/robotics"], adjacent=["tags/hard-tech"])
-    with patch("phlux.discovery.sources.get", side_effect=lambda url: response(LISTS[url])):
-        found = {c.name: c for c in source.candidates()}
-    assert sorted(found) == ["Acme", "Bolt", "Rocket"]
-    acme = found["Acme"]
-    assert (acme.focus, acme.matched, acme.website, acme.source) == (
-        "robotics", ["robotics", "hard-tech"], "https://acme.com", "yc")
-    assert (acme.one_liner, acme.batch, acme.hiring, acme.yc_url) == (
-        "Acme things", "Winter 2024", True, "https://www.ycombinator.com/companies/acme")
-    assert found["Rocket"].focus == "adjacent"
-    assert found["Bolt"].former_names == ["Old Bolt"]
-
-
-def test_default_yc_lists_are_robotics_related():
-    paths = [path for path, _ in YCSource().lists]
-    assert "tags/robotics" in paths and "industries/manufacturing-and-robotics" in paths
-    assert "tags/robotic-process-automation" not in paths  # office software, not robots
+ENR_HEADER = "name,website,enr_list,rank,hq,offices\n"
 
 
 def test_seed_file(tmp_path):
@@ -52,23 +11,74 @@ def test_seed_file(tmp_path):
     found = SeedFile(seeds).candidates()
     assert [(c.name, c.website, c.source) for c in found] == [
         ("Acme", "https://acme.com", "seeds"), ("Bolt, Inc.", "bolt.dev", "seeds"), ("NoSite", "", "seeds")]
+    assert (found[0].enr_list, found[0].rank, found[0].hq, found[0].offices) == ("", None, "", [])
     assert SeedFile(tmp_path / "missing.txt").candidates() == []
 
 
-class Static:
-    def __init__(self, name, candidates):
-        self.name, self._candidates = name, candidates
+class TestEnrSeedFile:
+    def write(self, tmp_path, rows):
+        path = tmp_path / "enr-seeds.csv"
+        path.write_text(ENR_HEADER + rows, encoding="utf-8")
+        return EnrSeedFile(path)
 
-    def candidates(self):
-        return self._candidates
+    def test_missing_file_has_no_candidates(self, tmp_path):
+        assert EnrSeedFile(tmp_path / "enr-seeds.csv").candidates() == []
+
+    def test_header_alone_has_no_candidates(self, tmp_path):
+        assert self.write(tmp_path, "").candidates() == []
+
+    def test_reads_every_column(self, tmp_path):
+        source = self.write(tmp_path, '"Acme Engineers, Inc.",https://acme.com,Top 500 Design Firms,12,'
+                                      '"New York, NY",New York City | Boston|\n')
+        [acme] = source.candidates()
+        assert acme == Candidate(name="Acme Engineers, Inc.", website="https://acme.com", source="enr",
+                                 enr_list="Top 500 Design Firms", rank=12, hq="New York, NY",
+                                 offices=["New York City", "Boston"])
+
+    def test_blank_rank_is_unranked_and_sorts_last(self, tmp_path):
+        source = self.write(tmp_path, "Unranked Co,https://unranked.example,Top 400 Contractors,,,\n"
+                                      "Second,https://second.example,Top 400 Contractors,2,,\n"
+                                      "Also Unranked,https://also.example,,,,\n"
+                                      "First,https://first.example,Top 400 Contractors,1,,\n")
+        found = source.candidates()
+        assert [(c.name, c.rank) for c in found] == [
+            ("First", 1), ("Second", 2), ("Unranked Co", None), ("Also Unranked", None)]  # file order within a tie
+
+    def test_unreadable_rank_is_unranked(self, tmp_path):
+        [acme] = self.write(tmp_path, "Acme,https://acme.com,Top 500 Design Firms,n/a,,\n").candidates()
+        assert acme.rank is None
+
+    def test_skips_comments_blank_lines_and_nameless_rows(self, tmp_path):
+        path = tmp_path / "enr-seeds.csv"
+        path.write_text("# copied by hand from the published lists\n" + ENR_HEADER
+                        + "\n# a note\n,https://nameless.example,,,,\nAcme,acme.com\n", encoding="utf-8")
+        found = EnrSeedFile(path).candidates()
+        assert [(c.name, c.website, c.offices) for c in found] == [("Acme", "acme.com", [])]  # short row: blanks
 
 
-def test_gather_merges_a_company_listed_twice(tmp_path):
-    seeds = tmp_path / "seeds.txt"
-    seeds.write_text("ACME,https://www.acme.com/about\nZed,https://zed.io\nBolt,\n", encoding="utf-8")
-    yc = Static("yc", [YCSource._candidate(company(1, "Acme", website="http://acme.com"), "robotics"),
-                       YCSource._candidate(company(3, "Bolt", website="https://bolt.dev"), "robotics")])
-    found = {c.name: c for c in gather([yc, SeedFile(seeds)])}
-    assert sorted(found) == ["Acme", "Bolt", "Zed"]
-    assert found["Acme"].source == "yc+seeds"  # same domain
-    assert found["Bolt"].source == "yc+seeds"  # same name
+def test_parse_rank():
+    assert [parse_rank(text) for text in ("12", " 7 ", "#3", "", "n/a", "12a")] == [12, 7, 3, None, None, None]
+
+
+def test_gather_merges_a_company_listed_in_both_files(tmp_path):
+    (tmp_path / "enr-seeds.csv").write_text(
+        ENR_HEADER + "Acme,http://acme.com,Top 500 Design Firms,40,,\nBolt,https://bolt.dev,Top 500 Design Firms,7,,\n",
+        encoding="utf-8")
+    (tmp_path / "seeds.txt").write_text("ACME,https://www.acme.com/about\nZed,https://zed.io\nBolt,\n", encoding="utf-8")
+    # Same company by candidate_key (its domain), whatever the spelling or page.
+    assert candidate_key("ACME", "https://www.acme.com/about") == candidate_key("Acme", "http://acme.com") == "acme.com"
+    found = gather(default_sources(tmp_path))
+    # Ranked firms first, best rank first, then the plain seeds.
+    assert [c.name for c in found] == ["Bolt", "Acme", "Zed"]
+    by_name = {c.name: c for c in found}
+    assert by_name["Acme"].source == "enr+seeds"  # same domain
+    assert by_name["Bolt"].source == "enr+seeds"  # same name
+    assert by_name["Zed"].source == "seeds"
+    # The ranking file's record is the one kept: it says more.
+    assert (by_name["Acme"].website, by_name["Acme"].rank) == ("http://acme.com", 40)
+
+
+def test_default_sources_read_the_two_seed_files_ranked_list_first(tmp_path):
+    sources = default_sources(tmp_path)
+    assert [(s.name, s.path.name) for s in sources] == [("enr", "enr-seeds.csv"), ("seeds", "seeds.txt")]
+    assert gather(sources) == []  # neither file exists yet

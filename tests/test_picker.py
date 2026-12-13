@@ -8,7 +8,7 @@ from phlux.picker import build_session, prune_list_payload
 
 @pytest.fixture
 def repo(tmp_path):
-    """A companies.csv, a lists/ dir with an active 'robotics' list, and config.json."""
+    """A companies.csv, a lists/ dir with an active 'civil' list, and config.json."""
     csv_path = tmp_path / "companies.csv"
     csv_path.write_text(
         "Name,Link,ClassName\n"
@@ -20,11 +20,11 @@ def repo(tmp_path):
     )
     lists_dir = tmp_path / "lists"
     lists_dir.mkdir()
-    (lists_dir / "robotics.json").write_text(
+    (lists_dir / "civil.json").write_text(
         json.dumps(
             {
-                "name": "robotics",
-                "description": "Robots",
+                "name": "civil",
+                "description": "Civil firms",
                 "created": "2026-09-17",
                 "companies": ["Tesla", "Zoox", "ABB"],
             }
@@ -32,7 +32,7 @@ def repo(tmp_path):
         encoding="utf-8",
     )
     config_path = tmp_path / "config.json"
-    config_path.write_text(json.dumps({"EMAIL": "x", "COMPANY_LIST": "robotics"}), encoding="utf-8")
+    config_path.write_text(json.dumps({"EMAIL": "x", "COMPANY_LIST": "civil"}), encoding="utf-8")
     return {
         "csv_path": csv_path,
         "icons_path": tmp_path / "icons.json",
@@ -43,7 +43,7 @@ def repo(tmp_path):
 
 
 def read_list(repo):
-    return json.loads((repo["lists_dir"] / "robotics.json").read_text(encoding="utf-8"))
+    return json.loads((repo["lists_dir"] / "civil.json").read_text(encoding="utf-8"))
 
 
 class TestPruneSession:
@@ -53,9 +53,9 @@ class TestPruneSession:
 
     def test_describes_list_being_pruned(self, repo):
         prune = build_session(**repo, prune=True)["prune"]
-        assert prune["stem"] == "robotics"
-        assert prune["name"] == "robotics"
-        assert prune["description"] == "Robots"
+        assert prune["stem"] == "civil"
+        assert prune["name"] == "civil"
+        assert prune["description"] == "Civil firms"
 
     def test_normal_session_unchanged(self, repo):
         session = build_session(**repo)
@@ -76,7 +76,7 @@ class TestPruneListPayload:
         saved = read_list(repo)
         assert saved["companies"] == ["Tesla", "Zoox"]  # original order kept
         assert saved["created"] == "2026-09-17"
-        assert saved["description"] == "Robots"
+        assert saved["description"] == "Civil firms"
 
     def test_does_not_touch_config(self, repo):
         before = repo["config_path"].read_text(encoding="utf-8")

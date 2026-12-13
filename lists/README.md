@@ -11,10 +11,13 @@ companies.
 Point `COMPANY_LIST` in `config.json` at the file:
 
 ```json
-{ "COMPANY_LIST": "robotics" }
+{ "COMPANY_LIST": "civil" }
 ```
 
-The value may be a bare stem (`robotics`), a file name (`robotics.json`), or a
+That is this deployment's list: [`civil.json`](civil.json), named "Civil", the
+employers the alert emails cover.
+
+The value may be a bare stem (`civil`), a file name (`civil.json`), or a
 path. Leave it empty, `null`, or omit it entirely to scrape every company in
 `companies.csv` — the original behaviour.
 
@@ -52,10 +55,10 @@ Saving writes the file here and, if the box is ticked, sets `COMPANY_LIST` in
 
 ```json
 {
-  "name": "Robotics",
-  "description": "Hardware and robotics companies only",
-  "created": "2026-09-17",
-  "companies": ["Nvidia", "Tesla", "Figure"]
+  "name": "Civil",
+  "description": "Civil, environmental and construction employers, plus public agencies and utilities",
+  "created": "2026-12-13",
+  "companies": ["Acme Engineers", "Metro Water Authority"]
 }
 ```
 

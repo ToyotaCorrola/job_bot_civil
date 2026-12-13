@@ -38,7 +38,7 @@ def fake_get(routes):
 GH_JOBS = {"jobs": [
     {"id": 1, "title": "Software Engineer Intern"},
     {"id": 2, "title": "Recruiter"},
-    {"id": 3, "title": "Winter Co-op, Robotics"},
+    {"id": 3, "title": "Winter Co-op, Structures"},
 ]}
 GH = "https://boards-api.greenhouse.io/v1/boards/acme/"
 
@@ -68,7 +68,7 @@ class TestGreenhouse:
         assert [(p.id, p.title) for p in postings] == [
             ("greenhouse:1", "Software Engineer Intern"),
             ("greenhouse:2", "Recruiter"),
-            ("greenhouse:3", "Winter Co-op, Robotics"),
+            ("greenhouse:3", "Winter Co-op, Structures"),
         ]
 
     def test_keyword_matches_titles_case_insensitively(self):
@@ -80,7 +80,7 @@ class TestGreenhouse:
     def test_department_filter_includes_children(self):
         departments = {"departments": [
             {"id": 10, "name": "Engineering", "child_ids": [11], "jobs": [{"id": 1}]},
-            {"id": 11, "name": "Robotics", "child_ids": [], "jobs": [{"id": 3}]},
+            {"id": 11, "name": "Structures", "child_ids": [], "jobs": [{"id": 3}]},
             {"id": 12, "name": "People", "child_ids": [], "jobs": [{"id": 2}]},
         ]}
         mock, _ = fake_get({GH + "jobs": GH_JOBS, GH + "departments": departments})
@@ -123,7 +123,7 @@ class TestPlace:
 
 class TestLever:
     JOBS = [
-        {"id": "a", "text": "Robotics Intern", "hostedUrl": "https://jobs.lever.co/acme/a",
+        {"id": "a", "text": "Civil Intern", "hostedUrl": "https://jobs.lever.co/acme/a",
          "categories": {"commitment": "Internship", "location": "Denver", "allLocations": ["Denver", "Austin"]}},
         {"id": "b", "text": "Controls Engineer", "categories": {"commitment": "Full-time"}},
     ]
@@ -132,7 +132,7 @@ class TestLever:
         mock, calls = fake_get({"https://api.lever.co/v0/postings/acme": self.JOBS})
         with mock:
             postings = lever_postings("https://jobs.lever.co/acme")
-        assert [(p.id, p.title) for p in postings] == [("lever:a", "Robotics Intern"), ("lever:b", "Controls Engineer")]
+        assert [(p.id, p.title) for p in postings] == [("lever:a", "Civil Intern"), ("lever:b", "Controls Engineer")]
         assert [p.location for p in postings] == ["Denver +1", ""]
         assert [p.url for p in postings] == ["https://jobs.lever.co/acme/a", ""]
         assert calls[0][1]["params"] == {"mode": "json"}
@@ -218,7 +218,7 @@ class TestBoardPostings:
 class TestKeywordIn:
     @pytest.mark.parametrize("title, keyword, expected", [
         ("Software Engineer Intern", "intern", True),
-        ("Robotics Internship", "intern", True),
+        ("Civil Internship", "intern", True),
         ("Senior Software Engineer, Internal Tooling", "intern", False),
         ("International Expansion Lead", "intern", False),
         ("Internet Services Engineer", "INTERN", False),

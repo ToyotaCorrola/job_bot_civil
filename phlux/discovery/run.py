@@ -1,6 +1,7 @@
 """Command line: ``python -m phlux.discovery`` checks every candidate; ``… detect <url>`` checks one site.
 
-A full run gathers candidates from the sources, skips those ``companies.csv``
+A full run gathers candidates from the two seed files (``discovery/enr-seeds.csv``
+in rank order, then ``discovery/seeds.txt``), skips those ``companies.csv``
 already has, detects each remaining company's board (at most :data:`MAX_WORKERS`
 at a time, so no site or board API sees more than a few requests at once), and
 writes ``discovery/candidates.json`` and ``discovery/README.md``.
@@ -25,8 +26,8 @@ from .crawl import PAGE_TIMEOUT, normalize_url, site_name
 from .detect import Detection, detect
 from .fingerprints import find_boards
 from .names import domain_label, host
-from .report import build, load, record, skipped_record, stamp, write
-from .sources import Candidate, SeedFile, Source, YCSource, gather
+from .report import ACTIVE_LIST, build, load, record, skipped_record, stamp, write
+from .sources import Candidate, EnrSeedFile, SeedFile, Source, gather
 from .tracked import Match, TrackedIndex
 
 logger = logging.getLogger(__name__)
@@ -40,7 +41,7 @@ MAX_WORKERS = 8
 def check(candidate: Candidate, tracked: TrackedIndex) -> Tuple[Optional[Detection], Optional[Match]]:
     """Detect one candidate's board; a board some ``companies.csv`` row already reads makes it tracked."""
     try:
-        detection = detect(candidate.name, candidate.website, candidate.batch)
+        detection = detect(candidate.name, candidate.website)
     except Exception as error:  # One odd site must not sink the weekly run.
         logger.exception("%s: detection failed", candidate.name)
         return Detection(reason=f"detection failed: {type(error).__name__}: {error}"[:200]), None
@@ -101,6 +102,11 @@ def run(sources: Sequence[Source], out_dir: Path = OUT_DIR, csv_path: Path = COM
     return data
 
 
+def default_sources(out_dir: Path = OUT_DIR) -> List[Source]:
+    """Return the seed files in *out_dir*, the ranked list first so ``--limit`` checks the best-ranked firms."""
+    return [EnrSeedFile(out_dir / "enr-seeds.csv"), SeedFile(out_dir / "seeds.txt")]
+
+
 def default_name(url: str) -> str:
     """Return a company name for *url*: a board's slug, else the site's own name, else its domain."""
     hits = find_boards(url)
@@ -132,7 +138,7 @@ def detect_one(url: str, name: str = "") -> int:
     if not detection.verified:
         print("Unverified:  only the name matches; open the board to check it is this company's.")
     print(f"Row:         {detection.row(name)}")
-    print("Remember to add the name to the active list (lists/robotics.json) too.")
+    print(f"Remember to add the name to the active list ({ACTIVE_LIST}) too.")
     return 0
 
 
@@ -141,7 +147,6 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     parser.add_argument("--workers", type=int, default=MAX_WORKERS, help="parallel companies (at most 8)")
     parser.add_argument("--limit", type=int, help="check only the first N candidates (for trying it out)")
     parser.add_argument("--out", type=Path, default=OUT_DIR, help="where to write the report")
-    parser.add_argument("--no-yc", action="store_true", help="skip the YC dataset (seeds only)")
     parser.add_argument("-v", "--verbose", action="store_true")
     sub = parser.add_subparsers(dest="command")
     one = sub.add_parser("detect", help="print the companies.csv row for one company or careers URL")
@@ -153,9 +158,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
                         format="%(asctime)s %(levelname)s %(name)s: %(message)s", stream=sys.stderr)
     if args.command == "detect":
         return detect_one(args.url, args.name)
-    sources: List[Source] = [] if args.no_yc else [YCSource()]
-    sources.append(SeedFile(args.out / "seeds.txt"))
-    stats = run(sources, args.out, workers=args.workers, limit=args.limit)["stats"]
+    stats = run(default_sources(args.out), args.out, workers=args.workers, limit=args.limit)["stats"]
     print(f"{stats['considered']} candidates: {stats['tracked']} tracked, {stats['with_board']} with a board "
           f"({stats['with_internships']} with internships), {stats['name_only']} matched by name only, "
           f"{stats['unresolved']} unresolved, {stats['new']} new")

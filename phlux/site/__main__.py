@@ -11,6 +11,7 @@ import json
 import logging
 from pathlib import Path
 
+from phlux import branding
 from phlux.lists import REPO_ROOT, scraped_companies
 
 from . import geo, logos
@@ -27,7 +28,7 @@ def refresh_logos() -> None:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(prog="python -m phlux.site", description="Build the Phlux page.")
+    parser = argparse.ArgumentParser(prog="python -m phlux.site", description=f"Build the {branding.DISPLAY_NAME} page.")
     parser.add_argument("command", nargs="?", choices=("build", "logos", "geo"), default="build")
     parser.add_argument("--out", type=Path, default=Path("site"), help="Output directory (default: site/).")
     parser.add_argument("--storage", type=Path, help="Storage file to read (default: the repo's storage.json).")

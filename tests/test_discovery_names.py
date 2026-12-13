@@ -20,8 +20,8 @@ from phlux.discovery.names import (
     ("Welch’s ", "welchs"),
     ("Welch's", "welchs"),
     ("Pony.ai", "ponyai"),
-    ("Ambi Robotics, Inc.", "ambiroboticsinc"),
-    ("Café Robotique", "caferobotique"),
+    ("Ambi Engineering, Inc.", "ambiengineeringinc"),
+    ("Café Génie", "cafegenie"),
     ("R&D Labs", "randdlabs"),
 ])
 def test_name_key(name, key):
@@ -29,11 +29,11 @@ def test_name_key(name, key):
 
 
 @pytest.mark.parametrize("name, core", [
-    ("Relativity Space", "relativity"),
-    ("Relativity", "relativity"),
+    ("Summit Engineering", "summit"),
+    ("Summit", "summit"),
     ("Machina Labs, Inc.", "machina"),
-    ("Path Robotics", "path"),
-    ("Robotics", "robotics"),  # nothing else left: keep it
+    ("Path Engineering", "path"),
+    ("Engineering", "engineering"),  # nothing else left: keep it
     ("The Bot Company", "bot"),
 ])
 def test_core_key_drops_generic_trailing_words(name, core):
@@ -41,17 +41,17 @@ def test_core_key_drops_generic_trailing_words(name, core):
 
 
 def test_legal_key_drops_only_the_legal_form():
-    assert legal_key("Ambi Robotics, Inc.") == "ambirobotics"
+    assert legal_key("Ambi Engineering, Inc.") == "ambiengineering"
     assert legal_key("Acme Co") == "acme"
     assert legal_key("Inc") == "inc"
 
 
 def test_names_match_needs_a_long_core():
-    assert names_match("Relativity Space", "Relativity")
-    assert names_match("Acme Robotics, Inc.", "Acme Robotics")  # short core, but only "Inc" differs
+    assert names_match("Summit Engineering", "Summit")
+    assert names_match("Acme Engineering, Inc.", "Acme Engineering")  # short core, but only "Inc" differs
     assert names_match("Welch’s ", "Welch's")
-    # "path" is too short a core: Path Robotics and PathAI are different companies.
-    assert not names_match("Path Robotics", "PathAI")
+    # "path" is too short a core: Path Engineering and PathAI are different companies.
+    assert not names_match("Path Engineering", "PathAI")
 
 
 def test_name_variants_split_aliases():
@@ -71,9 +71,9 @@ def test_display_name(name, shown):
 
 
 @pytest.mark.parametrize("url, domain", [
-    ("https://careers.irobot.com/search-jobs", "irobot.com"),
-    ("http://www.Relativityspace.com", "relativityspace.com"),
-    ("relativityspace.com/careers", "relativityspace.com"),
+    ("https://careers.ironbridge.com/search-jobs", "ironbridge.com"),
+    ("http://www.SummitEngineering.com", "summitengineering.com"),
+    ("summitengineering.com/careers", "summitengineering.com"),
     ("https://jobs.acme.co.uk/x", "acme.co.uk"),
     ("https://www.1x.tech:443/", "1x.tech"),
     ("", ""),
@@ -83,7 +83,7 @@ def test_registrable_domain(url, domain):
 
 
 def test_domain_label_and_slug_key():
-    assert domain_label("relativityspace.com") == "relativityspace"
+    assert domain_label("summitengineering.com") == "summitengineering"
     assert slug_key("ispace-inc") == "ispaceinc"
     assert slug_key("Superhuman%20Platform%20Inc") == "superhumanplatforminc"
 
@@ -96,10 +96,10 @@ def test_bare_label_strips_startup_affixes():
 
 
 def test_slug_guesses_most_specific_first():
-    assert slug_guesses("Relativity Space", ["relativityspace.com"]) == [
-        "relativityspace", "relativity-space", "relativity"]
+    assert slug_guesses("Summit Engineering", ["summitengineering.com"]) == [
+        "summitengineering", "summit-engineering", "summit"]
 
 
 def test_slug_guesses_use_the_domain():
     assert slug_guesses("Navier", ["navierboat.com"]) == ["navier", "navierboat"]
-    assert "acme" in slug_guesses("Acme Robotics", ["getacme.com"], limit=10)
+    assert "acme" in slug_guesses("Acme Engineering", ["getacme.com"], limit=10)

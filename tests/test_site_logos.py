@@ -5,7 +5,7 @@ from unittest.mock import MagicMock, patch
 from phlux.site import logos
 
 ICONS = {
-    "Acme Robotics": {"readme": "https://cdn.brandfetch.io/acme.com/w/400/h/400?c=abc", "email": "x"},
+    "Acme Engineers": {"readme": "https://cdn.brandfetch.io/acme.com/w/400/h/400?c=abc", "email": "x"},
     "Beta": "https://www.google.com/s2/favicons?domain=beta.ai&sz=128",
     "Gamma": "",
 }
@@ -27,12 +27,12 @@ def test_sized_asks_for_a_small_logo():
 
 def test_fetches_each_logo_once_and_embeds_it(tmp_path):
     with patch("phlux.site.logos.get", return_value=image()) as get:
-        assert logos.fetch_missing(["Acme Robotics", "Beta", "Gamma"], ICONS, tmp_path) == 2
-        assert logos.fetch_missing(["Acme Robotics", "Beta", "Gamma"], ICONS, tmp_path) == 0
+        assert logos.fetch_missing(["Acme Engineers", "Beta", "Gamma"], ICONS, tmp_path) == 2
+        assert logos.fetch_missing(["Acme Engineers", "Beta", "Gamma"], ICONS, tmp_path) == 0
     assert get.call_count == 2
-    assert (tmp_path / "acme-robotics.webp").read_bytes() == b"RIFF....WEBP"
+    assert (tmp_path / "acme-engineers.webp").read_bytes() == b"RIFF....WEBP"
     assert json.loads((tmp_path / "sources.json").read_text())["beta"] == ICONS["Beta"]
-    assert logos.data_uri("Acme Robotics", tmp_path) == "data:image/webp;base64,UklGRi4uLi5XRUJQ"
+    assert logos.data_uri("Acme Engineers", tmp_path) == "data:image/webp;base64,UklGRi4uLi5XRUJQ"
     assert logos.data_uri("Gamma", tmp_path) == ""
 
 

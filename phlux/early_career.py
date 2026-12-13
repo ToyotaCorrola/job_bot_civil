@@ -1,6 +1,6 @@
 """Find job descriptions that say a role is open to new grads.
 
-Most robotics postings never put a level in the title ("Controls Engineer"), so
+Most engineering postings never put a level in the title ("Transportation Engineer"), so
 the title test (:mod:`phlux.analytics.titles`) misses roles whose descriptions
 say "recent graduates are encouraged to apply" or ask for 0-2 years. Greenhouse,
 Lever and Ashby send each posting's description with the board, so the line that

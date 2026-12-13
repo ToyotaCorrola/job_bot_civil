@@ -3,8 +3,8 @@
 The scraper stores nothing but a title string, so season, target year, level,
 degree and domain all have to be read back out of the text. Every rule here is a
 regex over the lowercased title; the domain rules are ordered and the first match
-wins, which is how "Machine Learning Software Engineer" lands in ``ml_ai`` rather
-than ``software``.
+wins, which is how "Construction Materials Testing Intern" lands in ``materials``
+rather than ``construction``.
 
 The internship test is stricter than :func:`phlux.utils.is_internship`, which the
 email alerts use: that one matches the bare substring ``"ship"`` and so also fires
@@ -59,34 +59,48 @@ _NEW_GRAD_RE = re.compile(
     r"|\b20\d\d (?:start|grad(?:uate)?s?)\b"
 )
 
-# An engineering role, for the site's new-grad view: the title names an engineer or
-# developer, or a robotics, autonomy, vision or AI/ML subject ("Machine Learning
-# Researcher", "Autonomy Scientist"), and isn't a sales, support, operations or
-# data-collection role that borrows the words ("Solutions Engineer", "Robot
-# Operator", "AI Trainer", "University Recruiter, Engineering").
+# An engineering role, for the site's new-grad view: the title names an engineer
+# (or one of construction's entry roles: estimator, superintendent, assistant
+# project manager), or a civil, environmental or construction subject ("Civil
+# Designer", "Hydrologist", "Transportation Planner"), and isn't a sales,
+# support, office or trades role that borrows the words ("Sales Engineer",
+# "Water Treatment Operator", "Construction Accountant").
 _ENGINEERING_ROLE_RE = re.compile(
-    r"\bengineer(?:s|ing)?\b|\bdevelopers?\b|\bsoftware\b|\bfirmware\b|\bprogrammer\b|\bswe\b|\bsde\b"
-    r"|\bapplied scientist\b"
+    r"\bengineer(?:s|ing)?\b|\beit\b|\be\.i\.t\b"
+    r"|\bestimators?\b|\bsuperintendents?\b|\bassistant project managers?\b"
 )
-_ROBOTICS_TOPIC_RE = re.compile(
-    r"\brobot\w*|\bautonom\w*|\bself[- ]driving\b|\bvision\b|\bcv\b|\bperception\b|\bimaging\b"
-    r"|\bai\b|\bartificial intelligence\b|\bml\b|\bmachine learning\b|\bdeep learning\b"
-    r"|\breinforcement learning\b|\brl\b|\bllms?\b|\bfoundation models?\b|\bgenerative\b|\bneural\b|\bnlp\b"
-    r"|\bcontrols\b|\bcontrol (?:systems?|theory)\b|\b(?:motion|motor|flight) control\b"
-    r"|\b(?:motion|path) planning\b|\btrajector\w*|\blocali[sz]ation\b|\bslam\b|\bmapping\b"
-    r"|\bsensor fusion\b|\bstate estimation\b|\bmanipulation\b|\bgrasp\w*|\blocomotion\b|\bkinematic\w*"
-    r"|\bteleoperation\b|\bhaptic\w*|\bhuman[- ]robot\b|\bhri\b|\bmechatronic\w*|\bembedded\b|\bfpga\b"
-    r"|\bactuat\w*|\bsensors?\b|\blidar\b|\bradar\b|\bpower electronics\b|\bsimulation\b|\bsim\b"
-    r"|\bdigital twin\b|\bgnc\b|\bguidance\b|\bnavigation\b|\bdrones?\b|\buav\b|\buas\b|\bhumanoids?\b"
+_CIVIL_TOPIC_RE = re.compile(
+    r"\bcivil\b|\bstructur(?:al|es?)\b|\bbridges?\b|\bseismic\b"
+    r"|\bgeotech\w*|\bgeolog\w*|\bhydrogeolog\w*|\btunnel(?:s|ing)?\b"
+    r"|\bwater\b|\bwastewater\b|\bstormwater\b|\bhydrolog\w*|\bhydraulics?\b|\bcoastal\b"
+    r"|\benvironmental\b|\bremediation\b|\bair quality\b|\bwetlands?\b"
+    r"|\btransportation\b|\btraffic\b|\btransit\b|\bhighways?\b|\broadways?\b|\brail(?:road|way)?\b"
+    r"|\bairports?\b|\baviation\b|\bpavements?\b"
+    r"|\bconstruction\b|\bpre-?construction\b|\bland development\b|\bsite development\b"
+    r"|\bmaterials testing\b|\bsurvey(?:ors?|ing)?\b|\bgis\b|\bgeospatial\b|\bbim\b|\bvdc\b"
+)
+# An engineer of another field ("Software Engineer", "Electrical Engineer I"):
+# engineering, but not this site's, unless the title names a civil subject too
+# ("Mechanical Engineer, Water Treatment").
+_OTHER_FIELD_RE = re.compile(
+    r"\bsoftware\b|\bfirmware\b|\bhardware\b|\bfull[- ]?stack\b|\bfront[- ]?end\b|\bback[- ]?end\b|\bdevops\b"
+    r"|\bcloud\b|\bnetwork\b|\bsecurity\b|\bdata\b|\bmachine learning\b|\bml\b|\bai\b|\bit\b"
+    r"|\belectrical\b|\belectronics?\b|\bmechanical\b|\bchemical\b|\baerospace\b|\bbiomedical\b|\bnuclear\b"
+    r"|\bindustrial\b|\bmanufacturing\b|\bsystems\b|\bcontrols\b|\bprocess\b|\bpetroleum\b|\bmining\b"
 )
 _NOT_ENGINEERING_ROLE_RE = re.compile(
-    r"\b(?:sales|pre-?sales|solutions?|customer|support|recruit(?:er|ers|ing)?|technicians?|managers?"
-    r"|coordinator|director|operators?|teleoperators?|pilots?|annotat\w*|labelers?|trainers?|tutors?"
-    r"|collectors?|strateg\w*|specialists?|analysts?)\b"
+    r"\b(?:sales|pre-?sales|solutions?|customer|support|recruit(?:er|ers|ing)?|technicians?"
+    # The assistant project manager is construction's entry role; other managers are not.
+    r"|(?<!assistant project )managers?"
+    r"|coordinators?|directors?|operators?|drivers?|laborers?|clerks?|administrat\w*|accountants?|accounting"
+    r"|marketing|attorneys?|counsel|paralegals?|trainers?|tutors?|strateg\w*)\b"
 )
-# Roles a subject alone doesn't make engineering ("Clinical Robot Associate",
-# "Robotics Assistant"); "Associate Engineer" still counts by naming an engineer.
-_TOPIC_ONLY_NOT_RE = re.compile(r"\b(?:associates?|assistants?|interns?)\b")
+# Roles a subject alone doesn't make engineering ("Construction Associate",
+# "Environmental Assistant II"); the word as a rank ("Associate Environmental
+# Scientist") is fine, and "Associate Engineer" still counts by naming an engineer.
+_TOPIC_ONLY_NOT_RE = re.compile(
+    r"\b(?:associates?|assistants?|interns?)(?:\s+(?:i{1,3}|iv|v|\d))?\s*(?:$|[,(/|:–-])"
+)
 
 # ── Degree ────────────────────────────────────────────────────────────────────
 
@@ -102,75 +116,65 @@ DEGREE_ORDER = ("phd", "masters", "bachelors")
 
 # ── Domain ────────────────────────────────────────────────────────────────────
 
-# Ordered: the first pattern that matches decides the domain. Specific fields come
-# before the generic engineering catch-alls.
+# Ordered: the first pattern that matches decides the domain. The order runs from
+# the most specific claim to the broadest:
+#
+# 1. A tool or method (BIM/CAD, survey/GIS, data) outranks the discipline it is
+#    used in: "Structural BIM Intern" is a modelling job, "Transportation Data
+#    Analyst" an analytics one.
+# 2. ``materials`` comes before every discipline because its titles borrow their
+#    words ("Construction Materials Testing", "Geotechnical & Materials Lab").
+# 3. ``structural`` comes before ``transportation``: "Bridge Engineering Intern"
+#    is structural (bridges are designed by structural engineers, and
+#    ``relevance.json`` badges them the same way), as is "Transportation
+#    Structures Intern".
+# 4. ``construction`` is last: its words ("construction", "project engineer",
+#    "inspector") sit in many titles that name a discipline too ("Bridge
+#    Construction Inspector", "Water Project Engineer").
 _DOMAIN_PATTERNS: List[Tuple[str, re.Pattern]] = [
-    ("quant_finance", re.compile(
-        r"\bquant(?:itative)?\b|\btrad(?:er|ing)\b|\bactuar(?:y|ial)\b"
-        r"|\bportfolio\b|\bhedge\b|\bmarket mak|\bderivatives?\b"
-        r"|\bequit(?:y|ies)\b|\bsecurities\b|\binvestment\b|\basset management\b"
-        r"|\bfixed income\b|\bcommodit|\bexchange\b"
+    ("bim_cad", re.compile(
+        r"\bbim\b|\bvdc\b|\bcadd?\b|\bautocad\b|\brevit\b|\bcivil ?3d\b|\bmicrostation\b"
+        r"|\bdraft(?:er|ers|ing|sperson)\b|\bvirtual design\b|\bdesign technolog\w*"
+        r"|\b3d model\w*|\bdigital (?:delivery|engineering|twins?)\b"
     )),
-    ("ml_ai", re.compile(
-        r"\bmachine learning\b|\bml\b|\bai\b|\bartificial intelligence\b"
-        r"|\bdeep learning\b|\bnlp\b|\bnatural language\b|\bcomputer vision\b"
-        r"|\bllms?\b|\bgenerative\b|\bperception\b|\breinforcement learning\b"
-        r"|\bspeech\b|\brecommend(?:er|ation)\b"
+    ("survey_gis", re.compile(
+        r"\bsurvey(?:s|ors?|ing)?\b|\bgis\b|\bgeospatial\b|\bgeomatics\b|\bphotogrammetr\w*"
+        r"|\blidar\b|\bmapping\b|\bremote sensing\b|\bcartograph\w*"
     )),
-    ("data", re.compile(
-        r"\bdata (?:scien|engineer|analy|platform|infrastructure)"
-        r"|\banalytics?\b|\bbusiness intelligence\b|\bstatistic(?:s|ian|al)\b"
-        r"|\bdata scientist\b|\bdata (?:management|governance|quality|steward)"
+    ("data_analytics", re.compile(
+        r"\bdata (?:analy|scien|engineer|visuali[sz]|manage)\w*|\banalytics\b|\bpower ?bi\b|\btableau\b"
+        r"|\bbusiness intelligence\b|\bstatistic(?:s|ian|al)\b|\bmachine learning\b|\bpython\b|\bsql\b"
     )),
-    ("security", re.compile(
-        r"\bsecurity\b|\bcryptograph|\binfosec\b|\bprivacy\b|\btrust (?:and|&) safety\b"
-        r"|\bpenetration test|\bthreat\b"
+    ("materials", re.compile(
+        r"\bmaterials? (?:testing|engineer\w*|technicians?|lab\w*|science|scientist|inspect\w*)"
+        r"|\bmaterials\b|\bcmt\b|\basphalt\b|\baggregates?\b|\bconcrete (?:testing|lab\w*|technicians?|technolog\w*)"
+        r"|\bspecial inspect\w*|\bnon-?destructive\b|\bndt\b|\bmetallurg\w*"
     )),
-    ("hardware", re.compile(
-        r"\bhardware\b|\basic\b|\brtl\b|\bsilicon\b|\bfpga\b|\bembedded\b"
-        r"|\bfirmware\b|\belectrical\b|\bmechanical\b|\bthermal\b|\bcircuits?\b"
-        r"|\bsemiconductor\b|\bchip\b|\bphysical design\b|\bsignal (?:and power )?integrity\b"
-        r"|\bpcb\b|\bmechatronic|\bvlsi\b|\bverification engineer\b|\banalog\b"
-        r"|\bmanufactur|\bmaterials?\b|\brobotics?\b|\bmotor\b|\boptical\b"
+    ("structural", re.compile(
+        r"\bstructur(?:al|es?)\b|\bbridges?\b|\bseismic\b|\bfacades?\b"
+        r"|\bbuilding (?:enclosures?|envelope|technology)\b|\bforensic\w*"
     )),
-    ("other_engineering", re.compile(
-        r"\bchemical\b|\bcivil\b|\bbio ?(?:medical|engineer|logy|logical)\b"
-        r"|\baerospace\b|\baeronautic|\bpropulsion\b|\bstructural\b"
-        r"|\bindustrial engineer|\benvironmental\b|\bchemistry\b|\bphysics\b"
-        r"|\bclinical\b|\bpharma|\bgeolog|\bnuclear\b|\bavionics\b"
+    ("geotechnical", re.compile(
+        r"\bgeotech\w*|\bgeo-technical\b|\bgeostructural\b|\bgeolog\w*|\bhydrogeolog\w*|\bsoils?\b"
+        r"|\bfoundations?\b|\btunnel(?:s|ing)?\b|\bearthwork\w*|\bsubsurface\b"
     )),
-    ("software", re.compile(
-        r"\bsoftware\b|\bswe\b|\bdeveloper\b|\bdevelopment engineer\b"
-        r"|\bback ?end\b|\bfront ?end\b|\bfull[- ]?stack\b|\bmobile\b|\bios\b"
-        r"|\bandroid\b|\bplatform\b|\binfrastructure\b|\bdevops\b|\bsre\b"
-        r"|\bsite reliability\b|\bcloud\b|\bsystems? engineer\b|\bweb\b"
-        r"|\bcompiler\b|\bnetwork(?:ing)? engineer\b|\bqa\b|\btest engineer\b"
-        r"|\binformation technology\b|\bit support\b|\bhelp ?desk\b|\bdatabase\b"
+    ("water_env", re.compile(
+        r"\bwater\b|\bwastewater\b|\bstormwater\b|\bhydrolog\w*|\bhydraulics?\b|\bcoastal\b|\bflood\w*"
+        r"|\bwatersheds?\b|\bdrainage\b|\bsewer\w*|\bdams?\b|\blevees?\b|\bdredg\w*"
+        # "Environmental Health & Safety" is a site-safety job: construction's.
+        r"|\benvironment(?:al)?\b(?!,? (?:health|safety))|\bremediation\b|\bair quality\b|\becolog\w*"
+        r"|\bwetlands?\b|\bsustainab\w*|\bclimate\b|\bresilien\w*|\bnatural resources\b|\bsolid waste\b"
     )),
-    ("product", re.compile(
-        r"\bproduct manage|\bproduct management\b|\bapm\b|\bassociate product\b"
-        r"|\btechnical program manage|\btpm\b|\bprogram manage"
+    ("transportation", re.compile(
+        r"\btransportation\b|\btraffic\b|\btransit\b|\bhighways?\b|\broadways?\b|\broads?\b|\bstreets?\b"
+        r"|\brail(?:road|roads|way|ways)?\b|\baviation\b|\bairports?\b|\bairfields?\b|\bpavements?\b"
+        r"|\bmobility\b|\bports?\b"
     )),
-    ("design", re.compile(
-        r"\bdesigner\b|\bux\b|\bui\b|\buser experience\b|\buser research\b"
-        r"|\bgraphic design\b|\bindustrial design\b|\bbrand design\b"
-    )),
-    ("research", re.compile(r"\bresearch|\bscientist\b|\bscience\b|\bscholar\b")),
-    ("business", re.compile(
-        r"\bfinance\b|\bfinancial\b|\baccounting\b|\bmarketing\b|\bsales\b"
-        r"|\bbusiness\b|\boperations?\b|\bstrateg(?:y|ic)\b|\bconsult(?:ing|ant)\b"
-        r"|\blegal\b|\bcounsel\b|\bhuman resources\b|\bpeople\b|\brecruit"
-        r"|\bcommunications?\b|\bsupply chain\b|\blogistics\b|\bprocurement\b"
-        r"|\baudit\b|\btax\b|\bcustomer\b|\bsupport\b|\badmin|\banalyst\b"
-        r"|\bhr\b|\bcompliance\b|\bregulatory\b|\brisk\b|\btechnical writ"
-        r"|\bdocumentation\b|\bwriter\b|\beditorial\b|\bcontent\b|\bmedia\b"
-        r"|\bmerchandis|\bbuyer\b|\bbuying\b|\bretail\b|\bstore\b|\bpricing\b"
-    )),
-    # Last resort before "other": a title that says engineering but names no
-    # discipline. Kept separate rather than folded into software, which would
-    # overstate how much of the board is a software job.
-    ("engineering_general", re.compile(
-        r"\bengineer(?:ing|s)?\b|\bautomation\b|\bdft\b|\btechnician\b"
+    ("construction", re.compile(
+        r"\bconstruction\b|\bpre-?construction\b|\b(?:project|field|site|office|resident|cost) engineer\w*"
+        r"|\bestimat(?:e|es|or|ors|ing)\b|\bsuperintendents?\b|\bproject (?:manage\w*|controls?)\b"
+        r"|\bschedul(?:er|ers|ing)\b|\bsafety\b|\behs\b|\bquality (?:control|assurance)\b|\bqa/?qc\b"
+        r"|\binspect(?:or|ors|ion|ions)\b|\bcommissioning\b|\bowner'?s rep\w*|\bcontractors?\b|\bbuilders?\b"
     )),
 ]
 
@@ -185,6 +189,7 @@ _ROLE_WORD_RE = re.compile(
     r"|animator|counsel|nurse|therap|teach|instructor|professor|attorney|audit"
     r"|tax|actuar|underwrit|pilot|mechanic|electric|civil|chemical|biolog|physic"
     r"|math|statistic|assistant|lead\b|director|officer|clerk|buyer|planner"
+    r"|survey|drafter|inspector|estimat|superintend|foreman|laborer|scheduler|modeler|geolog|hydrolog"
 )
 
 
@@ -253,28 +258,34 @@ def is_internship(title: str) -> bool:
     return bool(_INTERNSHIP_RE.search(title.lower()))
 
 
-# A title that names a level above new grad: "Senior", "Staff", "Lead", "Engineer II".
+# A title that names a level above new grad: "Senior", "Lead", "Engineer II". Not
+# "Staff": at civil and environmental firms "Staff Engineer" is the entry-level title.
 _SENIOR_RE = re.compile(
-    r"\b(?:senior|sr\.?|staff|principal|lead|manager|director|head|vp|architect|chief|expert|distinguished"
+    r"\b(?:senior|sr\.?|principal|lead|manager|director|head|vp|architect|chief|expert|distinguished"
     r"|ii|iii|iv|v|2|3|4|5)\b"
 )
 
 
 def is_senior_title(title: str) -> bool:
-    """Return True if *title* names a level above new grad (senior, staff, lead, II and up)."""
+    """Return True if *title* names a level above new grad (senior, lead, II and up)."""
     return bool(_SENIOR_RE.search(title.lower()))
 
 
 def is_engineering_role(title: str) -> bool:
-    """Return True if *title* is an engineering, software, robotics or AI/ML job.
+    """Return True if *title* is a civil, environmental or construction engineering job.
 
-    Narrower than the domain table: "Product Designer" and "Area Manager" are not
-    engineering roles even when their domain is hardware or software.
+    Narrower than the domain table: "Construction Accountant" and "Water
+    Treatment Operator" are not engineering roles even though their domains are
+    construction and water. An engineer of another field ("Software Engineer")
+    counts only when the title names a civil subject too.
     """
     text = title.lower()
-    named = _ENGINEERING_ROLE_RE.search(text) or (
-        _ROBOTICS_TOPIC_RE.search(text) and not _TOPIC_ONLY_NOT_RE.search(text))
-    return bool(named) and not _NOT_ENGINEERING_ROLE_RE.search(text)
+    if _NOT_ENGINEERING_ROLE_RE.search(text):
+        return False
+    topic = bool(_CIVIL_TOPIC_RE.search(text))
+    if _ENGINEERING_ROLE_RE.search(text):
+        return topic or not _OTHER_FIELD_RE.search(text)
+    return topic and not _TOPIC_ONLY_NOT_RE.search(text)
 
 
 def parse_title(title: str) -> ParsedTitle:

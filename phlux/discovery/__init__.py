@@ -1,9 +1,11 @@
-"""Find robotics companies phlux does not track yet, and the job board each one uses.
+"""Find civil engineering and construction companies phlux does not track yet, and the job board each one uses.
 
 ``python -m phlux.discovery`` runs the whole pipeline (weekly on GitHub Actions):
 
-1. :mod:`~phlux.discovery.sources` gathers candidates: active companies in the
-   robotics-related tags of the open YC dataset, plus ``discovery/seeds.txt``.
+1. :mod:`~phlux.discovery.sources` gathers candidates from two hand-kept files:
+   ``discovery/enr-seeds.csv`` (firms copied from published industry rankings,
+   checked in rank order) and ``discovery/seeds.txt`` (``Name,website`` lines
+   for companies heard about elsewhere).
 2. :mod:`~phlux.discovery.tracked` skips those ``companies.csv`` already has,
    matching names, former names, domains and board slugs.
 3. :mod:`~phlux.discovery.detect` finds each remaining company's board without a

@@ -1,3 +1,4 @@
-# Companies to check on every discovery run, besides the YC dataset.
+# Companies to check on every discovery run that are not verified yet.
 # One per line: Name,website (quote a name that has a comma). The website may
-# also be a careers page or a job board URL.
+# also be a careers page or a job board URL. Lines starting with # are ignored.
+# Firms copied from a published ranking go in enr-seeds.csv instead.
