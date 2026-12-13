@@ -2,9 +2,11 @@ Name,Sector,Tier,Segment
 4LEAF,cm_program_mgmt,mid,"construction management, inspection and plan check"
 A. Morton Thomas and Associates,civil_design,mid,
 AC Transit,public_agency,mid,transit agency
+Advanced Infrastructure Design (AID),geotech_materials,small,"pavement engineering, materials testing and subsurface utility engineering"
 AECOM,civil_design,top,"transportation, water, buildings, environment"
 AES,utility,top,"power generation, renewables, utilities (Indiana, Ohio)"
 AKRF,water_env,mid,
+Albert A. Webb Associates,civil_design,small,"civil engineering, planning and surveying"
 Allan Myers,construction,top,"heavy civil contractor and materials: highways, bridges, water plants, site work"
 Amentum,cm_program_mgmt,top,"federal engineering, program management and technical services (incl. former Jacobs CMS)"
 American Bridge,construction,mid,"bridge and marine contractor, steel erection"
@@ -17,6 +19,7 @@ Apex Companies,water_env,mid,environmental consulting and water resources
 Arcadis,water_env,top,"water, environment, transportation, program management"
 Arcosa (Stavola Companies),manufacturer,top,"construction aggregates, asphalt and engineered structures (Stavola is its New Jersey aggregates and paving arm)"
 Ardurra,civil_design,top,"water, transportation, public works (includes Remington & Vernick)"
+Armand Corporation,cm_program_mgmt,small,construction management and owner's representation
 AtkinsRealis,civil_design,top,"transportation, water, buildings, nuclear"
 Atwell,civil_design,top,"land development, power, real estate consulting"
 Autodesk,aec_software,top,"design and construction software (AutoCAD, Revit, Civil 3D)"
@@ -278,44 +281,81 @@ Schnabel Engineering,geotech_materials,mid,"geotechnical, dam and tunnel enginee
 SEPTA,public_agency,top,"regional rail, subway and bus transit"
 Shannon & Wilson,geotech_materials,mid,
 Shawmut Design and Construction,construction,mid,
+Shimmick,construction,mid,
+Shirley Contracting,construction,mid,heavy civil highway and bridge contractor (Clark Construction subsidiary)
+Simpson Gumpertz & Heger,structural,mid,
 Simpson Strong-Tie,manufacturer,top,
 Skanska USA,construction,top,"building and heavy civil contractor, developer"
 "Skidmore, Owings & Merrill",structural,top,
+Skyline Construction,construction,mid,commercial interiors general contractor
 SLR Consulting,water_env,top,
+SOCOTEC USA,structural,mid,"building envelope, code, forensic and construction-materials consulting (Vidaris, LPI, Advance Testing)"
 Sound Transit,public_agency,top,regional transit agency
 Southland Holdings,construction,top,"heavy civil contractor group (Johnson Bros, American Bridge, Oscar Renda, Heritage Materials)"
+"SPC (Schiavone Construction, John P. Picone)",construction,mid,"heavy civil contractor: subway, tunnels, bridges, water/wastewater plants (Dragados/CIMIC group)"
+Spiniello Companies,construction,mid,water and sewer pipeline rehabilitation contractor
+Stacy and Witbeck,construction,mid,rail and transit heavy civil contractor
 Stanley Consultants,civil_design,top,
 Stantec,civil_design,top,"multidiscipline infrastructure, water, buildings"
 "STO Building Group (Structure Tone, Pavarini McGovern, Layton, LF Driscoll)",construction,top,commercial interiors and building construction management
+STRUCTURAL,construction,mid,"specialty repair contractor: concrete repair, strengthening, post-tensioning"
 STV,transportation,top,
 Suffolk Construction,construction,top,
 Sundt Construction,construction,top,
+SWCA Environmental Consultants,water_env,mid,environmental and natural resources consulting
 Swinerton,construction,top,
+T&M Associates,civil_design,mid,
+Tectonic Engineering,geotech_materials,mid,"geotechnical, construction inspection, survey, telecom"
 Terracon,geotech_materials,top,"geotechnical, materials testing, environmental"
 Tetra Tech,water_env,top,"water, environment, infrastructure consulting"
 Thornton Tomasetti,structural,top,
+Tighe & Bond,water_env,mid,
+Timmons Group,civil_design,mid,"land development, infrastructure and geospatial engineering"
 Tishman Speyer,developer_owner,top,"real estate developer, owner and operator (Rockefeller Center)"
 Toll Brothers,developer_owner,top,homebuilder and land developer
+Torcon,construction,mid,building construction manager
 Traylor Bros,construction,top,"heavy civil contractor: tunnels, bridges, marine"
 TRC Companies,water_env,top,"environmental, power delivery, infrastructure consulting"
 "Trilon Group (Fuss & O'Neill, CME, Naik)",transportation,top,"transportation, water and land development engineering (Trilon Group family: RDA, DRMP, CPH, Waggoner, Fenstermaker and others)"
 Trimble,aec_software,top,"positioning, surveying and construction software/hardware (Tekla, Viewpoint)"
+True Environmental (Matrix New World Engineering),water_env,mid,"environmental, coastal and civil engineering (Matrix New World, now True Environmental)"
 Turner & Townsend,cm_program_mgmt,top,
 Tutor Perini,construction,top,
+Twining,geotech_materials,mid,"materials testing, inspection, geotechnical"
 TYLin,transportation,top,"bridges, transit, buildings, water"
 UES,geotech_materials,top,"geotechnical, materials testing, inspection"
+Ulliman Schutte Construction,construction,mid,water and wastewater treatment plant contractor
+Urban Engineers,transportation,mid,"highways, bridges, transit, construction services"
 Valley Water (Santa Clara Valley Water District),public_agency,top,water district
 Veolia North America (incl. former Suez),utility,top,"contract water and wastewater operations, environmental services"
+Verdantas,water_env,mid,
+Versar,water_env,mid,environmental services and federal construction management
 VHB,transportation,top,
 Virginia DOT (VDOT),public_agency,top,state highways and bridges
 Volkert,transportation,top,
 Vulcan Materials,manufacturer,top,"construction aggregates, asphalt and ready-mix concrete"
+W.E. O'Neil Construction,construction,mid,commercial and multifamily general contractor
+Wagman,construction,mid,heavy civil and bridge contractor
+Walker Consultants,structural,mid,
 "Walsh Group (Walsh Construction, Archer Western)",construction,top,"heavy civil and building contractor: bridges, transit, water plants"
 Walter P Moore,structural,top,
 Webcor,construction,top,
+Welsbach Electric,construction,mid,"electrical contractor: street lighting, traffic signals, transit (EMCOR company)"
+West Yost,water_env,mid,
+Weston & Sampson,water_env,mid,
+Weston Solutions,water_env,mid,"environmental remediation, federal construction"
 Westwood Professional Services,civil_design,top,"land, renewables and power infrastructure, surveying"
+Wetland Studies and Solutions,water_env,mid,"wetland, stream restoration, water resources and site/civil engineering (a Davey company)"
+Willdan Group,civil_design,mid,"municipal engineering, energy and program management"
+William A. Hazel,construction,mid,site development and utility contractor
 "Wiss, Janney, Elstner Associates",structural,top,
 WMATA (Washington Metro),public_agency,top,rail and bus transit
 Wood,civil_design,top,"energy and industrial engineering, environmental consulting"
+Wood Rodgers,civil_design,mid,
+Woodard & Curran,water_env,mid,
+"WRA (Whitman, Requardt & Associates)",transportation,mid,
+Wright-Pierce,water_env,mid,water and wastewater engineering
 WSSC Water,public_agency,top,water and wastewater utility
+XL Construction,construction,mid,"general contractor: life science, tech, healthcare, education"
 Xylem,manufacturer,top,
+Yonkers Contracting,construction,mid,"heavy civil contractor (bridges, highways, transit)"
