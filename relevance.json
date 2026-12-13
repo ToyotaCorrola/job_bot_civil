@@ -3,7 +3,8 @@
     "Which internships are worth an email. Edit the keyword lists freely; no code change is needed.",
     "A keyword matches whole words, ignoring case. A trailing * matches any ending (hydrolog* matches hydrology, hydrologic). A space also matches '-', '/' and '&'.",
     "Keywords in 'case_sensitive' lists must match exactly as written (IT, HR, AI), so the ordinary word 'it' never counts.",
-    "The classifier checks a title in this order: (1) role_phrases, which always win; (2) excluded, which beats every discipline word; (3) disciplines, first match wins and names the badge; (4) other_disciplines, fields Maysara has not asked for; (5) adjacent, kept only at employers in adjacent_sectors; (6) any other title that says engineer or engineering, kept at employers in engineering_sectors; (7) soft_excluded, dropped unless the description asks for an in-scope degree; (8) anything left is 'generic' at an employer in generic_sectors and dropped elsewhere.",
+    "A title is read part by part, split at spaced dashes, colons and brackets ('Electrical Engineering Intern - Aviation & Federal' has two parts), because the job comes before the team. The first part that says anything decides.",
+    "The order: (0) restricted, anywhere in the title: roles closed to a new student applicant; then within each part (1) role_phrases; (2) excluded; (3) disciplines, first match names the badge; (4) other_disciplines, fields Maysara has not asked for. If no part decides: (5) adjacent, kept only at employers in adjacent_sectors; (6) any other title that says engineer or engineering, kept at employers in engineering_sectors; (7) soft_excluded, dropped unless the description asks for an in-scope degree; (8) anything left is 'generic' at an employer in generic_sectors and dropped elsewhere.",
     "Try a title: python -m phlux.relevance \"Project Controls Intern\" --sector construction"
   ],
 
@@ -81,11 +82,13 @@
                "modeling", "innovation", "research", "economics", "energy", "decision science*", "performance management"],
   "adjacent_case_sensitive": ["AI", "BI"],
 
+  "restricted": ["interns only", "returning intern*", "previous intern*", "former intern*", "skillbridge",
+                 "new grad*", "veterans only", "employees only", "internal only"],
   "excluded": ["accounting", "accountant*", "accounts payable", "accounts receivable", "finance", "financial",
                "fp a", "treasury", "tax", "audit*", "payroll", "billing", "human resources", "people operations",
-               "people culture", "talent", "recruit*", "marketing", "communications", "public relations",
+               "people culture", "talent", "recruit*", "marketing", "communication*", "public relations",
                "public affairs", "media", "social media", "graphic design*", "brand*", "content", "creative",
-               "video*", "photograph*", "legal", "law clerk*", "paralegal*", "counsel", "attorney*", "sales",
+               "video*", "photograph*", "legal", "law clerk*", "paralegal*", "counsel", "attorney*", "law", "law school", "law student*", "sales", "leasing", "security", "business support", "ict",
                "business development", "proposal*", "pursuit*", "executive assistant*", "administrative assistant*",
                "receptionist*", "office services", "office administrat*", "help desk", "helpdesk", "it support",
                "desktop support", "information technology", "information systems", "procurement", "purchasing",

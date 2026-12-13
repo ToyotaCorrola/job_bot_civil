@@ -164,3 +164,36 @@ def test_load_sectors(tmp_path):
     path.write_text("Name,Sector,Tier,Segment\nAcme,construction,mid,general\n", encoding="utf-8")
     assert relevance.load_sectors(path) == {"Acme": "construction"}
     assert relevance.load_sectors(tmp_path / "missing.csv") == {}
+
+
+# The first part of a title that says anything decides: the job before the team.
+@pytest.mark.parametrize("title, label, discipline", [
+    ("Electrical Engineering Intern - Aviation & Federal (Morristown)", "excluded", ""),
+    ("Mechanical Engineering Intern- Land Development", "excluded", ""),
+    ("Electrical Engineering Intern (Aviation) - Summer 2027", "excluded", ""),
+    ("Process Mechanical Engineering Intern - Water (Summer 2027)", "excluded", ""),
+    ("Architecture Intern - Aviation & Federal", "excluded", ""),
+    ("Electrical Design Intern - Industrial & Water Engineering (Summer 2027)", "excluded", ""),
+    ("Intern - Mechanical Engineering (Water)", "excluded", ""),
+    ("Structural Engineering Intern - Global Facilities, Food & Beverage (Wallingford)", "strong", "structural"),
+    ("Traffic/Electrical and Highways Intern", "strong", "transportation"),
+    ("Mechanical/Electrical/Plumbing/Structural Engineering Interns", "strong", "structural"),
+    ("Summer 2027 Internships- Structural, Mechanical, Electrical", "strong", "structural"),
+    ("Engineering Intern - Summer 2027 - Water", "strong", "water"),
+    ("Water Business Group Intern", "strong", "water"),
+    ("Student Intern Program, Summer 2027 - Engineering, Architecture, Landscape Architecture", "strong", "engineering"),
+])
+def test_the_job_named_first_decides(title, label, discipline):
+    verdict = classify(title, "civil_design")
+    assert (verdict.label, verdict.discipline) == (label, discipline), verdict.reasons
+
+
+@pytest.mark.parametrize("title", [
+    "Law Student Intern (Unpaid)", "Law School Summer (1L) Intern 2027", "Leasing Summer 2027 Internship - New York, NY",
+    "ICT Security Intern", "Electronic Security Intern", "Science Communication Intern",
+    "DOD SkillBridge Intern - Superintendent, Project Engineer",
+    "WED - Intern Civil Engineer (Summer 2027) (For Current & Recent HNTB Interns Only)",
+    "Returning New Grad Software Engineer I (For Current/Previous Interns ONLY)",
+])
+def test_more_functions_outside_the_field(title):
+    assert classify(title, "public_agency").label == "excluded"

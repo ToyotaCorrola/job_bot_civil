@@ -92,6 +92,15 @@ def _compile(keywords: Iterable[str], case_sensitive: bool = False) -> Optional[
     return re.compile(r"(?<![\w])(?:" + "|".join(parts) + r")(?![\w])", 0 if case_sensitive else re.IGNORECASE)
 
 
+# What separates the parts of a title: a spaced dash, a colon, a bar, an "@" or brackets.
+_PART_BREAK = re.compile(r"\s+[-\u2013\u2014|@]\s*|[-\u2013\u2014:]\s+|\s*[()\[\]]\s*")
+
+
+def _parts(title: str) -> List[str]:
+    """Return a title's parts in order ("Intern - Water (Boston)" -> ["Intern", "Water", "Boston"])."""
+    return [part.strip() for part in _PART_BREAK.split(title) if part and part.strip()]
+
+
 def _hit(pattern: Optional[re.Pattern], text: str) -> str:
     match = pattern.search(text) if pattern else None
     return match.group(0) if match else ""
@@ -107,7 +116,11 @@ class Classifier:
         self.engineering_sectors = set(config.get("engineering_sectors", self.generic_sectors))
         self.role_phrases = [(name, _compile(words)) for name, words in config.get("role_phrases", {}).items()]
         self.disciplines = [(name, _compile(words)) for name, words in config.get("disciplines", {}).items()]
+        self.restricted = _compile(config.get("restricted", []))
         self.other = _compile(config.get("other_disciplines", []))
+        # Another discipline together with the "engineering" that belongs to it.
+        self._other_with_noun = (re.compile(self.other.pattern + r"(?:[\s/&,-]+(?:and\s+)?(?:engineering|engineers?)\b)?",
+                                            re.IGNORECASE) if self.other else None)
         self.adjacent = _compile(config.get("adjacent", []))
         self.adjacent_cs = _compile(config.get("adjacent_case_sensitive", []), case_sensitive=True)
         self.excluded = _compile(config.get("excluded", []))
@@ -151,6 +164,16 @@ class Classifier:
 
     # ── The decision ─────────────────────────────────────────────────────────
 
+    def _lists_engineering_too(self, part: str) -> bool:
+        """Whether *part* names engineering in its own right beside another discipline.
+
+        "Engineering, Architecture, Landscape Architecture" is a programme open
+        to engineers; "Electrical Engineering" is not.
+        """
+        if self.other is None:
+            return False
+        return bool(_ENGINEER_WORD.search(self._other_with_noun.sub(" ", part)))
+
     def classify(self, title: str, sector: str = "", description: str = "",
                  fields: Sequence[str] = ()) -> Verdict:
         """Classify one internship.
@@ -165,23 +188,29 @@ class Classifier:
         title = " ".join(title.replace("⭐️", " ").split())
         fields = list(fields) or self.described_fields(description)
 
-        for name, pattern in self.role_phrases:
-            hit = _hit(pattern, title)
-            if hit:
-                discipline, _ = self.discipline_of(title)
-                return Verdict(STRONG, discipline or name, (f"title names the role {hit!r}",))
+        restricted = _hit(self.restricted, title)
+        if restricted:
+            return Verdict(EXCLUDED, "", (f"title says {restricted!r}: not open to a new student applicant",))
 
-        excluded = _hit(self.excluded, title) or _hit(self.excluded_cs, title)
-        if excluded:
-            return Verdict(EXCLUDED, "", (f"title says {excluded!r}, a function outside the field",))
-
-        discipline, keyword = self.discipline_of(title)
-        if discipline:
-            return Verdict(STRONG, discipline, (f"title names {keyword!r} ({self.label_of(discipline)})",))
-
-        other = _hit(self.other, title)
-        if other:
-            return Verdict(EXCLUDED, "", (f"title names {other!r}, a discipline not asked for",))
+        # A title often says the job first and the team after a dash or in brackets
+        # ("Electrical Engineering Intern - Aviation & Federal"). The first part
+        # that says anything decides, so a team's market cannot rescue another
+        # discipline's job, nor a team's name sink one of ours.
+        for part in _parts(title):
+            for name, pattern in self.role_phrases:
+                hit = _hit(pattern, part)
+                if hit:
+                    discipline, _ = self.discipline_of(part)
+                    return Verdict(STRONG, discipline or name, (f"title names the role {hit!r}",))
+            excluded = _hit(self.excluded, part) or _hit(self.excluded_cs, part)
+            if excluded:
+                return Verdict(EXCLUDED, "", (f"title says {excluded!r}, a function outside the field",))
+            discipline, keyword = self.discipline_of(part)
+            if discipline:
+                return Verdict(STRONG, discipline, (f"title names {keyword!r} ({self.label_of(discipline)})",))
+            other = _hit(self.other, part)
+            if other and not self._lists_engineering_too(part):
+                return Verdict(EXCLUDED, "", (f"title names {other!r}, a discipline not asked for",))
 
         adjacent = _hit(self.adjacent, title) or _hit(self.adjacent_cs, title)
         if adjacent:

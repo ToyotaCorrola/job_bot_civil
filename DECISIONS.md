@@ -50,6 +50,8 @@ Short notes on choices made while turning the robotics scraper into phlux-civil,
 - **A bare "New York" means the city.** Boards that write only "New York" nearly always mean it.
 - **`has_internships` now means "has something to email".** A run that finds only accounting interns or rural postings sends nothing; the postings are still stored.
 
+- **A title is judged part by part, the job before the team.** "Electrical Engineering Intern - Aviation & Federal" was being kept as transportation because of the team's market; the first part of a title that names a role, an excluded function or a discipline now decides. Found in the first full scrape, along with law, leasing and security interns and roles open only to returning interns, which are now excluded.
+
 ## Adapters
 
 - **USAJOBS rows are prepared but not installed.** The API needs a key, and calling it without one is not permitted, so the twelve agency rows sit in `discovery/usajobs-rows.csv` with a command that runs them once the key exists (`SETUP.md` step 3). The agency codes were written from memory and are the first thing that command checks. The test fixtures follow the documented response shape; they were not recorded from a live call.
