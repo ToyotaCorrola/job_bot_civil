@@ -1,8 +1,8 @@
 # Civil company list: what was added and what was dropped
 
-160 companies have a row in `companies.csv` that was run and read postings. 135 of them (84%) have an office in a tier 1 metro (New York City, New Jersey, Connecticut, Boston, Washington DC/Baltimore, the Bay Area, Los Angeles/Orange County/San Diego).
+200 companies have a row in `companies.csv` that was run and read postings. 173 of them (86%) have an office in a tier 1 metro (New York City, New Jersey, Connecticut, Boston, Washington DC/Baltimore, the Bay Area, Los Angeles/Orange County/San Diego).
 
-By sector: public_agency 40, construction 27, civil_design 26, utility 14, water_env 13, transportation 11, manufacturer 8, geotech_materials 6, cm_program_mgmt 4, aec_software 4, developer_owner 4, structural 3.
+By sector: public_agency 46, construction 33, civil_design 32, water_env 18, utility 15, transportation 15, manufacturer 10, geotech_materials 8, cm_program_mgmt 6, developer_owner 6, structural 6, aec_software 5.
 
 "Internships now" is what the row read on the day it was verified (December 2026, before most summer postings open), after the row's own `FILTER`. "Read" is the number of postings the row returns.
 
@@ -10,13 +10,21 @@ By sector: public_agency 40, construction 27, civil_design 26, utility 14, water
 
 | Company | Tier | Sector | Metros | ATS | Read | Internships now | Example titles |
 |---|---|---|---|---|---:|---:|---|
+| 4LEAF | mid | cm_program_mgmt | SF, Sacramento, LA | paylocity | 14 | 0 |  |
+| A. Morton Thomas and Associates | mid | civil_design | DC, Baltimore, Richmond | lever | 12 | 10 | Civil Engineer Intern - May 2027; Civil Engineer Intern - May 2027; Structural Engineer Intern - May 2027 |
+| AC Transit | mid | public_agency | SF | neogov | 7 | 0 |  |
 | AECOM | top | civil_design | NYC, NJ, Boston, DC, SF, LA | directemployers | 60 | 60 | Electrical Intern; Electrical Intern; Planning Intern |
 | AES | top | utility | DC | workday | 12 | 12 | Solar Technician Apprentice; Co-op - T&D standards Power Systems - (Fall 2027); Transmission Planning Engineer - Intern (Summer 2027) |
+| AKRF | mid | water_env | NYC, NJ, DC, Philadelphia | adp | 19 | 4 | Civil Engineer Intern; Civil Engineer Intern; Environmental Scientist/Geologist Intern |
 | Allan Myers | top | construction | Philadelphia, Baltimore, DC, Richmond | jibe | 32 | 28 | Recruiting Intern; Purchasing Analyst Internship 2027; Purchasing Analyst Internship 2027 |
 | Amentum | top | cm_program_mgmt | DC, NYC | html | 16 | 16 | Intern - GN&C Spring Intern; DoD SkillBridge Intern - Engineering; Intern - GN&C Graduate Spring Intern |
+| American Bridge | mid | construction | Pittsburgh, NYC, SF, Tampa | jazzhr | 9 | 0 |  |
 | American Water | top | utility | NJ, Philadelphia, St. Louis | successfactors | 37 | 37 | Communications Intern; Communications Intern; Communications Intern |
 | Amrize (formerly Holcim US / Lafarge) | top | manufacturer | Chicago, Boston, DC | successfactors | 24 | 24 | Supply Chain Intern (Summer 2027); Quarry Operations & Engineering Intern (Summer 2027); Environmental Engineer Intern (Summer 2027) |
 | Amtrak | top | public_agency | NYC, DC, Philadelphia | successfactors | 13 | 2 | Electrician Apprenticeship Period 1 - 90419561 - Beech Grove; Station Design Intern - 90419539 - New York |
+| Anchor Construction | mid | construction | DC | applicantpro | 8 | 0 |  |
+| Anchor QEA | mid | water_env | NYC, NJ, Boston, SF, Seattle, Portland | bamboohr | 15 | 0 |  |
+| Apex Companies | mid | water_env | Boston, NYC, NJ, DC, LA | greenhouse | 3 | 3 | Co-Op/Intern; Engineering Internship (Spring/Summer 2027); Engineering Internship (Spring/Summer 2027) |
 | Arcadis | top | water_env | NYC, NJ, Boston, DC, SF, LA | eightfold | 17 | 17 | Structural BIM Design Intern; Environmental Engineering Intern; Construction Management Intern |
 | Arcosa (Stavola Companies) | top | manufacturer | NJ, Dallas, Houston, Phoenix | ukg | 1 | 0 |  |
 | Ardurra | top | civil_design | NJ, Philadelphia, Miami, Tampa, Pittsburgh, LA | ukg | 52 | 52 | Civil Engineering Intern; Transportation Engineering Intern; Water/Wastewater Intern |
@@ -24,11 +32,15 @@ By sector: public_agency 40, construction 27, civil_design 26, utility 14, water
 | Atwell | top | civil_design | Detroit, Chicago, Denver, Phoenix, Tampa | greenhouse | 0 | 0 |  |
 | Autodesk | top | aec_software | SF, Boston, NYC, Portland | workday | 1 | 1 | Apprentice, Talent Acquisition & People Experience |
 | Avangrid (Iberdrola group: NYSEG, RG&E, United Illuminating, Central Maine Power) | top | utility | Boston | workday | 0 | 0 |  |
+| Baltimore County MD | mid | public_agency | DC | neogov | 4 | 1 | Police Cadet (Ages 17 1/2 to 20 years and 4 months) |
 | BART (Bay Area Rapid Transit) | top | public_agency | SF | neogov | 19 | 0 |  |
+| Barton & Loguidice | mid | civil_design | Syracuse, Albany, Rochester, Boston, Harrisburg | ukgready | 4 | 2 | Intern (Multiple Locations - Summer 2027); Intern (Transportation Construction Inspection - Summer 2027) |
 | Barton Malow | top | construction | Detroit, Baltimore, Atlanta, Columbus | successfactors | 1 | 1 | Risk Management Intern |
 | Bechtel | top | construction | DC, Houston | phenom | 2 | 2 | Summer Intern 2027 IS&T Support / Summer Intern 2027 Soporte IS&T; 2027 - Summer Intern (AUS) - Engineering |
 | Benesch | top | transportation | Chicago, Boston, Hartford, Nashville, Charlotte | greenhouse | 40 | 40 | Bridge Design & Structural Engineering Internship; Bridge Design & Structural Engineering Internship; Bridge Design & Structural Engineering Internship |
 | Bentley Systems | top | aec_software | Philadelphia | workday | 2 | 2 | Intern; Software Quality Analyst, Intern |
+| BKF Engineers | mid | civil_design | SF, LA, Sacramento | workable | 5 | 5 | 2027 Summer Civil Engineering Intern; 2027 Summer Civil Engineering Intern; 2027 Summer Civil Engineering Intern |
+| BL Companies | mid | civil_design | Hartford, NYC, Boston, Baltimore, Philadelphia | paycom | 0 | 0 |  |
 | Black & Veatch | top | water_env | NYC, Boston, DC, SF, LA, Kansas City | successfactors | 42 | 42 | Electrical Engineer Intern - Substation (Chattanooga); Mechanical Engineer Intern - Piping (Raleigh); Structural Engineer Intern, Transmission Line (Bloomington |
 | Bohler | top | civil_design | NYC, NJ, Boston, DC, Philadelphia | gem | 15 | 15 | Civil Engineering Intern - Land Development, Summer 2027; Civil Engineering Intern - Land Development, Summer 2027; Civil Engineering Intern - Land Development, |
 | Bowman Consulting | top | civil_design | NYC, NJ, DC, LA, Chicago | jibe | 28 | 28 | Mechanical (HVAC) Design Intern; Drafting Intern - Summer 2027; Traffic/Transportation Intern - Summer 2027 |
@@ -170,6 +182,34 @@ By sector: public_agency 40, construction 27, civil_design 26, utility 14, water
 | Suffolk Construction | top | construction | NYC, Boston, DC, SF, LA, Miami | icims | 7 | 7 | Construction Management Intern - West Palm Beach, FL; Construction Management Intern - Dallas, TX; Construction Management Intern - San Diego, CA |
 | Sundt Construction | top | construction | LA, San Diego, Sacramento, Phoenix | oraclehcm | 23 | 23 | Water Wastewater Group Intern - Engineer; Water Wastewater Group Intern - General; Advanced Facilities - Intern - Engineer |
 | Swinerton | top | construction | NYC, SF, LA, San Diego, Sacramento | workday | 3 | 3 | Apprentice Drywall Framer; Project Engineer Intern; Apprentice Drywaller |
+| Terracon | top | geotech_materials | NJ, DC, SF, LA, Kansas City | talentbrew | 112 | 112 | Intern; Intern; Intern |
+| Tetra Tech | top | water_env | NYC, NJ, Boston, DC, SF, LA | taleo enterprise + selectminds (via html) | 3 | 2 | Civil, Water Resources, or Geotechnical Intern; DoD SkillBridge Intern (Active Duty Military Only) |
+| Thornton Tomasetti | top | structural | NYC | workday | 42 | 39 | AI & Computer Vision Intern; Acoustic Engineer Intern; Structural Engineer Intern |
+| Tishman Speyer | top | developer_owner | NYC, Boston, DC, SF, LA | workday | 29 | 0 |  |
+| Toll Brothers | top | developer_owner | NYC, NJ, Philadelphia, DC | icims | 35 | 35 | 2027 Internship Program: Land Development Intern; 2027 Internship Program: Marketing Management Intern; 2027 Internship Program - Homebuilding Operations Rotati |
+| Traylor Bros | top | construction | LA, DC, Dallas | html | 8 | 8 | Spring 2027 Engineer Intern/Co-op - Heavy Civil Construction; Spring 2027 Engineer Intern/Co-op - Underground Construction & Tunneling; Spring 2027 Engineer Int |
+| TRC Companies | top | water_env | NYC, NJ, Boston, DC, SF, LA | jibe | 178 | 178 | Environmental – Air Quality Intern; Civil Engineering Intern; Environmental Intern |
+| Trilon Group (Fuss & O'Neill, CME, Naik) | top | transportation | DC, Richmond, Orlando, Tampa, Denver | pinpoint | 28 | 26 | Civil Engineering Intern – Aviation; Civil Engineering Intern – Aviation; Internship - Landscape Designer |
+| Trimble | top | aec_software | Denver, SF, Portland | workday | 22 | 22 | Telecom Intern; Video Production Intern; AI Developer Intern |
+| Turner & Townsend | top | cm_program_mgmt | NYC, Boston, DC, SF, LA | smartrecruiters | 10 | 6 | Degree Apprenticeship 2027 - Project Management - UK Wide; Degree Apprenticeship 2027 - Cost and Commercial Management - UK Wide; Degree Apprenticeship 2027 - P |
+| Tutor Perini | top | construction | NYC, LA, SF | workday | 0 | 0 |  |
+| TYLin | top | transportation | NYC, NJ, Boston, DC, SF, LA | workday | 61 | 59 | Intern, Sustainability; Civil Engineering Intern; Intern, Electrical Designer |
+| UES | top | geotech_materials | Miami, Tampa, Atlanta, LA, Dallas | jibe | 5 | 5 | Intern, Geotechnical Engineering; Construction Materials Testing (CMT) Intern; Engineering & Construction Internships - Summer 2027 |
+| Valley Water (Santa Clara Valley Water District) | top | public_agency | SF | neogov | 9 | 2 | Management Analyst I - Next Gen Career Pathways (Limited Term); Skilled Trades Internship: Part-Time Year-Round |
+| Veolia North America (incl. former Suez) | top | utility | NJ, NYC, Boston | smartrecruiters | 23 | 23 | Project Engineering Intern; Engineering Intern; Process Engineering Intern |
+| VHB | top | transportation | NYC, NJ, Boston, DC, Hartford, Providence | icims | 19 | 18 | Transportation Intern - Summer 2027; Landscape Design Intern - Summer 2027; Landscape Architect Intern- Summer 2027 |
+| Virginia DOT (VDOT) | top | public_agency | DC | oraclehcm | 2 | 2 | C0825 - VDOT Business Intern Wage; H1013 - District Engineering Intern Wage |
+| Volkert | top | transportation | DC, Atlanta, Tampa, Nashville | adp | 1 | 1 | College Intern |
+| Vulcan Materials | top | manufacturer | LA, SF, DC, Atlanta | oraclehcm | 18 | 16 | Project Engineer Development Program Intern; 2027 Summer Internship- Data & Analytics (Irving, TX); Diesel Mechanic Apprentice |
+| Walsh Group (Walsh Construction, Archer Western) | top | construction | NYC, Boston, DC, SF, LA, Chicago, Atlanta | directemployers | 15 | 15 | Internship Program- Roanoke, VA 2026-27; Safety Internship Program - Delaware Region 2026 – 2027; Safety Internship Program - North Carolina & Virginia Region 2 |
+| Walter P Moore | top | structural | NYC, DC, SF, LA, Houston | icims | 40 | 40 | Civil Engineering Intern- MME; Civil Engineering Intern- MME; Structural Intern |
+| Webcor | top | construction | SF, LA, San Diego | workday | 30 | 0 |  |
+| Westwood Professional Services | top | civil_design | Minneapolis, Dallas, Denver, Phoenix | paylocity | 73 | 73 | Survey Intern; Survey Intern; Civil Engineering Intern, Water Resources |
+| Wiss, Janney, Elstner Associates | top | structural | NYC, NJ, Boston, DC, SF, LA, Chicago | workday | 38 | 4 | Summer 2027 Internship - Bridges (Northbrook, IL); Summer 2027 Internship (Fire Protection Engineering Students); Summer 2027 Internship (Janney Technical Cente |
+| WMATA (Washington Metro) | top | public_agency | DC | oraclehcm | 14 | 1 | Apprentice, Tech Skills Program Coordinator |
+| Wood | top | civil_design | Houston | oraclehcm | 0 | 0 |  |
+| WSSC Water | top | public_agency | DC | PeopleAdmin (html) | 11 | 0 |  |
+| Xylem | top | manufacturer | NYC, DC, Charlotte | workday | 3 | 1 | Manufacturing Engineering Intern |
 
 ## Dropped
 
