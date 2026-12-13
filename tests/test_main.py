@@ -429,3 +429,18 @@ class TestUnconfiguredSender:
             main.main()
         send.assert_not_called()
         assert not (tmp_path / "storage.json").exists()
+
+    def test_run_stops_before_saving_when_alert_recipient_is_missing(self, tmp_path, monkeypatch, intern_message):
+        monkeypatch.chdir(tmp_path)
+        listed = [Company("Acme", "https://acme.com/careers", "sel")]
+        manager = MagicMock()
+        manager.return_value.scrape_companies.return_value = {"data": {"companies": {}}, "new_jobs": intern_message}
+        cfg = {**ALL_CFG, "from": "bot@example.test", "login": "bot@example.test", "to": ""}
+        with patch("main.load_config"), patch("main.ScrapeManager", manager), \
+             patch("main.load_email_config", return_value=cfg), \
+             patch("main.load_company_data", return_value=listed), \
+             patch("main.scrape_scope", return_value=(listed, listed)), \
+             patch("main.send_email") as send, pytest.raises(SystemExit):
+            main.main()
+        send.assert_not_called()
+        assert not (tmp_path / "storage.json").exists()

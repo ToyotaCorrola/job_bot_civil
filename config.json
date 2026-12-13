@@ -1,8 +1,5 @@
 {
   "EMAIL": {
-    "from": "REPLACE_ME",
-    "to": "REPLACE_ME",
-    "login": "REPLACE_ME",
     "fulltime_enabled": false
   },
   "COMPANY_LIST": "civil",

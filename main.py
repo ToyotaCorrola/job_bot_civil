@@ -285,7 +285,7 @@ def send_test(message: Dict[str, Any], address: str) -> None:
     """
     email_cfg = load_email_config()
     if not sender_configured(email_cfg):
-        raise SystemExit("Fill in EMAIL.from and EMAIL.login in config.json before sending a test (see SETUP.md).")
+        raise SystemExit("Set the EMAIL_FROM and EMAIL_LOGIN environment variables before sending a test (see SETUP.md).")
     _send_email_impl(
         message,
         subject=f"[TEST] {branding.INTERNSHIP_SUBJECT}",
@@ -385,12 +385,18 @@ def main(argv: Optional[List[str]] = None) -> None:
 
     new_jobs = result["new_jobs"]
     listed_jobs = only_companies(new_jobs, listed_names)
-    if has_internships(listed_jobs) and not sender_configured(email_cfg):
+    recipient = email_cfg.get("to")
+    recipient_configured = (
+        isinstance(recipient, str)
+        and bool(recipient.strip())
+        and not recipient.strip().startswith("REPLACE_ME")
+    )
+    if has_internships(listed_jobs) and (not sender_configured(email_cfg) or not recipient_configured):
         # Stop before saving: once storage.json records these postings they are
         # never "new" again, so an alert that cannot be sent would be lost.
         raise SystemExit(
-            "config.json still has the REPLACE_ME sender address, so the alert for this run's new "
-            "internships cannot be sent. Fill in EMAIL.from and EMAIL.login (see SETUP.md) and run again; "
+            "Email settings are missing, so the alert for this run's new internships cannot be sent. "
+            "Set EMAIL_FROM, EMAIL_LOGIN, and EMAIL_TO (see SETUP.md) and run again; "
             "storage.json was left untouched so nothing is lost."
         )
 

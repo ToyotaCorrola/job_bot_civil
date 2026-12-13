@@ -2,16 +2,21 @@
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
 from typing import Any, Dict
 
 DEFAULT_CONFIG_PATH = Path(__file__).resolve().parent.parent / "config.json"
-# What config.json ships with until the sender's Gmail address is filled in.
 PLACEHOLDER_ADDRESS = "REPLACE_ME"
+EMAIL_ENV_VARS = {
+    "from": "EMAIL_FROM",
+    "to": "EMAIL_TO",
+    "login": "EMAIL_LOGIN",
+}
 
 # Fallback email settings used when config.json omits an "EMAIL" key (or a field
-# within it). The sender/login default to placeholders that config.json must
-# replace; BCC lists default to empty so the email only goes to "to".
+# within it). Email addresses default to placeholders until their environment
+# variables are set; BCC lists default to empty so the email only goes to "to".
 # ``all_internships_bcc`` get a separate email listing every new internship at
 # every company in companies.csv, not just those in COMPANY_LIST; while it names
 # anyone, the bot scrapes every company (see phlux.lists.scrape_scope).
@@ -55,6 +60,9 @@ def load_email_config(path: Path | str = DEFAULT_CONFIG_PATH) -> Dict[str, Any]:
     addresses or a single comma-separated string.
     """
     email = {**DEFAULT_EMAIL_CONFIG, **load_config(path).get("EMAIL", {})}
+    for key, env_var in EMAIL_ENV_VARS.items():
+        if env_var in os.environ:
+            email[key] = os.environ[env_var].strip()
     for key in ("internship_bcc", "all_internships_bcc", "fulltime_bcc"):
         value = email[key]
         if isinstance(value, str):
@@ -68,5 +76,12 @@ def load_email_config(path: Path | str = DEFAULT_CONFIG_PATH) -> Dict[str, Any]:
 
 
 def sender_configured(email_cfg: Dict[str, Any]) -> bool:
-    """Return True once ``from`` and ``login`` are real addresses, not the shipped placeholders."""
-    return not any(str(email_cfg.get(key, "")).startswith("REPLACE_ME") for key in ("from", "login"))
+    """Return True once ``from`` and ``login`` are set to non-placeholder values."""
+    for key in ("from", "login"):
+        value = email_cfg.get(key)
+        if not isinstance(value, str):
+            return False
+        value = value.strip()
+        if not value or value.startswith(PLACEHOLDER_ADDRESS):
+            return False
+    return True

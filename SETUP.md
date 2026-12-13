@@ -2,22 +2,17 @@
 
 Everything is prepared locally. Nothing has been pushed, no GitHub repository exists yet, and no email has been sent. These are the steps only you can do, in order.
 
-## 1. Fill in the sender address
+## 1. Configure email addresses as secrets
 
-Alerts are sent through Gmail from an account you control (a spare Gmail account is best: the bot also trashes its own old alerts in that mailbox).
+Alerts are sent through Gmail from an account you control (a spare Gmail account is best: the bot also trashes its own old alerts in that mailbox). Add these as repository Actions secrets; do not put email addresses in `config.json`:
 
-In `config.json`, replace both `REPLACE_ME` values with that account's address:
+| Secret | What it is |
+| --- | --- |
+| `EMAIL_FROM` | Sender address shown on alerts |
+| `EMAIL_TO` | Alert recipient |
+| `EMAIL_LOGIN` | Gmail account used to authenticate (often the same as `EMAIL_FROM`) |
 
-```json
-"EMAIL": {
-  "from": "your-sender@gmail.com",
-  "to": "REPLACE_ME",
-  "login": "your-sender@gmail.com",
-  "fulltime_enabled": false
-}
-```
-
-Leave `to` alone for now only if you are ready for Maysara to get mail. To test on yourself first (step 7), set `to` to your own address and change it back afterwards.
+For local runs, set the same names as environment variables in your shell. To test on yourself first (step 7), temporarily set `EMAIL_TO` to your own address.
 
 Optional: add `"health_to": "you@example.com"` to get the Monday scraper-health report somewhere other than the sender's own inbox. It never goes to `to`.
 
@@ -47,7 +42,7 @@ That runs every row and prints what it read. A row marked `EMPTY` most likely ha
 
 ## 4. Create the GitHub repository and push
 
-Make the repository **public**: the schedule keeps a small job running around the clock, which is free on public repositories but would use up a private repository's Actions minutes.
+Create the repository as **private** if you want the project visible only to you and its collaborators. GitHub Actions usage for private repositories counts against your account's included minutes and storage.
 
 ```bash
 # In this directory. Create an empty repo named phlux-civil on github.com first (no README, no licence).
@@ -66,6 +61,9 @@ Repository → Settings → Secrets and variables → Actions → New repository
 
 | Secret | Needed | What it is |
 | --- | --- | --- |
+| `EMAIL_FROM` | yes | sender address shown on alerts |
+| `EMAIL_TO` | yes | alert recipient |
+| `EMAIL_LOGIN` | yes | Gmail account used to authenticate |
 | `GMAIL_APP_PASSWORD` | yes | the app password from step 2 |
 | `USAJOBS_API_KEY` | optional | the key from step 3 |
 | `USAJOBS_USER_AGENT_EMAIL` | optional | the email address the USAJOBS key was requested with |
@@ -80,12 +78,15 @@ Settings → Pages → Build and deployment → Source: **GitHub Actions**. The 
 
 ## 7. Send one test email to yourself
 
-Do this before the real first run, with `EMAIL.to` set to **your own** address.
+Do this before the real first run, with `EMAIL_TO` set to **your own** address.
 
 ```bash
 python -m venv venv
 venv/Scripts/pip install -r requirements.txt        # macOS/Linux: venv/bin/pip
-set GMAIL_APP_PASSWORD=xxxxxxxxxxxxxxxx             # macOS/Linux: export GMAIL_APP_PASSWORD=...
+$env:EMAIL_FROM = "your-sender@example.com"          # Set EMAIL_TO and EMAIL_LOGIN too
+$env:EMAIL_TO = "you@example.com"
+$env:EMAIL_LOGIN = "your-sender@example.com"
+$env:GMAIL_APP_PASSWORD = "xxxxxxxxxxxxxxxx"       # macOS/Linux: export each variable instead
 
 python main.py --dry-run                            # scrapes, writes out/preview.html, sends nothing
 python main.py --dry-run --send-test you@gmail.com  # the same preview, emailed to that one address only
@@ -93,7 +94,7 @@ python main.py --dry-run --send-test you@gmail.com  # the same preview, emailed 
 
 `--dry-run` never writes `storage.json` and never emails `EMAIL.to`. Open `out/preview.html` in a browser to see exactly what the email looks like, and `out/scrape-report.md` for what each company returned.
 
-When the test email looks right, set `EMAIL.to` back to `REPLACE_ME`, commit and push.
+When the test email looks right, restore the intended `EMAIL_TO` secret value in the repository settings.
 
 ## 8. The first real run seeds silently
 

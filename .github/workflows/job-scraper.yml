@@ -21,7 +21,10 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  # Required: the sender account's Gmail app password (see SETUP.md).
+  # Required email settings and Gmail app password (see SETUP.md).
+  EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
+  EMAIL_TO: ${{ secrets.EMAIL_TO }}
+  EMAIL_LOGIN: ${{ secrets.EMAIL_LOGIN }}
   GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
   # Optional. Without the USAJOBS pair the federal rows are skipped; without
   # ICONS_ID (a Brandfetch client id) emails and pages simply carry no logos.

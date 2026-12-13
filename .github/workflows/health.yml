@@ -16,6 +16,8 @@ jobs:
   report:
     runs-on: ubuntu-latest
     env:
+      EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
+      EMAIL_LOGIN: ${{ secrets.EMAIL_LOGIN }}
       GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
     steps:
       - uses: actions/checkout@v3
