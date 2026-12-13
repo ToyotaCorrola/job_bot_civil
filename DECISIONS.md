@@ -21,6 +21,19 @@ Short notes on choices made while turning the robotics scraper into phlux-civil,
 - **The resume PDF and the build brief are git-ignored.** The repository is meant to be public and both hold personal details.
 - **One pre-existing test failure was a Windows portability bug** (`%-d` in a date format in `phlux/health.py`); it is fixed rather than skipped.
 
+## Company list
+
+- **Every row in `companies.csv` was run and read postings before it was added.** `discovery/civil-companies-report.md` records what each read that day; December is before most summer postings open, so many good rows show no internships yet.
+- **Agencies and utilities carry a size tier like everyone else** (`top`, `mid`, `small`); "public" and "utility" are sectors (`public_agency`, `utility`), so a filter on either works without a second meaning for the tier column.
+- **A board with over about fifty postings gets a `FILTER`** of student words (intern, co-op, student, trainee, aide, apprentice, fellow, summer, pathways, cadet, undergraduate); very large boards also search by keyword in the Link. Small boards are read whole.
+- **Firms that share a board share a row**, named for the group with its members in brackets (Trilon Group; Exelon's utilities; NYC City Jobs for DEP, DDC, DOT and the rest).
+- **Acquired firms are not listed separately.** Their postings are on the buyer's board, and the report's dropped table says which.
+- **A NEOGOV agency was added only when its page title names the agency.** Guessed addresses that opened a page with a generic title were left out.
+- **USAJOBS agencies are not in the list yet** (see Adapters).
+- **Careers mailbox addresses were removed from the reports**, so the recipient's is the only address in the repo.
+- **One small contractor is left out because its name matches the old-owner check in the brief.** The only other matches to that check are three real town names in the Census place file.
+- **`discovery/seeds.txt` holds the companies whose board could not be read**, so each discovery run tries them again.
+
 ## Filters
 
 - **Relevance order.** A title is checked against, in order: role phrases that always count ("project controls", "field engineer", "civil engineering"); excluded functions (accounting, HR, marketing, legal, IT, trades); discipline words; disciplines nobody asked for (electrical, mechanical, architecture, nursing); adjacent work (data, Python, planning); a bare "engineering"; vague office words (operations, administrative, technology). Excluded functions beat discipline words, so "Business Operations Intern - Construction Operations" and "Marketing Intern - Water Group" stay out, while "Finance & Project Controls Intern" stays in because a role phrase is checked first. Every list is in `relevance.json`.
@@ -59,6 +72,6 @@ Short notes on choices made while turning the robotics scraper into phlux-civil,
 - **"Staff" is not a senior title.** Staff Engineer is the entry-level title at most civil firms.
 - **The website's internship view applies the email's relevance, out-of-scope and past-season tests**, but not `LOCATION_POLICY` tiers or `hide_upperclass_only`: the site has its own filters for those. Internships the email drops stay visible, unstarred, under All jobs.
 - **Discovery is seed-driven.** It checks `discovery/enr-seeds.csv` by rank, then `discovery/seeds.txt`. The accelerator and startup-directory sources are gone, and with them the batch check that confirmed a guessed board.
-- **`discovery/enr-seeds.csv` holds no ranks.** ENR's lists are paywalled and ranks written from memory would be invented; the column is there for whoever has the list.
+- **`discovery/enr-seeds.csv` names firms and the ranking each is expected on, with no ranks.** ENR's lists are paywalled and ranks written from memory would be invented; add them from enr.com and discovery checks the best-ranked firms first.
 - **Site and dashboard templates take the project name, tagline and links from placeholders** filled at build time, so a rename is one edit.
 - **The website's scripts were exercised with a stub page, not a real browser.**

@@ -30,8 +30,9 @@ logger = logging.getLogger(__name__)
 NAME = "ukgready"
 PAGE_SIZE = 100
 MAX_PAGES = 40
-_HOSTS = ("saashr.com", "mykronos.com")
-_COMPANY = re.compile(r"/ta/(\d+)\.careers", re.IGNORECASE)
+_HOSTS = ("saashr.com", "mykronos.com", "entertimeonline.com")
+# A company is known by its number or by a short name ("/ta/Acme.careers").
+_COMPANY = re.compile(r"/ta/([\w-]+)\.careers", re.IGNORECASE)
 
 
 def company_request(url: str) -> Tuple[str, str, Dict[str, str]]:

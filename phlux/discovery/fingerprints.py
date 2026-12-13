@@ -230,7 +230,7 @@ FINGERPRINTS: List[Fingerprint] = [
     _fp("breezy", "breezy.hr", SUB + r"\.breezy\.hr", _slug_link("https://{slug}.breezy.hr", VENDOR_SUBDOMAINS)),
     _fp("applicantpro", "applicantpro.com", SUB + r"\.applicantpro\.com",
         _slug_link("https://{slug}.applicantpro.com/jobs/", VENDOR_SUBDOMAINS)),
-    _fp("ukgready", "careers", r"([\w.-]+\.(?:saashr|mykronos)\.com)/ta/(\d+)\.careers", _ukgready),
+    _fp("ukgready", "careers", r"([\w.-]+\.(?:saashr|mykronos|entertimeonline)\.com)/ta/([\w-]+)\.careers", _ukgready),
     _fp("taleoenterprise", "taleo.net", r"([\w-]+)\.taleo\.net/careersection/([\w-]+)/", _taleo_enterprise),
     _fp("neogov", "governmentjobs.com", r"governmentjobs\.com/careers/([A-Za-z0-9_-]+)",
         _slug_link("https://www.governmentjobs.com/careers/{slug}", {"home", "search", "jobs"})),

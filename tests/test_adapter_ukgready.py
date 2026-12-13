@@ -21,6 +21,11 @@ def response(requisitions, total):
     return mock
 
 
+def test_named_company_on_the_entertimeonline_host():
+    assert company_request("https://secure2.entertimeonline.com/ta/Acme.careers?CareersSearch") == (
+        "https://secure2.entertimeonline.com", "Acme", {})
+
+
 def test_registered():
     assert ADAPTERS["ukgready"] is fetch
 
