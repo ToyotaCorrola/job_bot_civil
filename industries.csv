@@ -103,8 +103,12 @@ DPR Construction,construction,top,
 Dudek,water_env,mid,"environmental planning, water, biology"
 Duke Energy,utility,top,"electric and gas utility (Carolinas, Florida, Midwest)"
 Dynamic Engineering Consultants,civil_design,mid,
+"EA Engineering, Science, and Technology",water_env,mid,
 EBMUD (East Bay Municipal Utility District),public_agency,top,water and wastewater utility
 ECS Group of Companies,geotech_materials,top,"geotechnical, construction materials testing, environmental"
+Empire State Development,public_agency,mid,"state economic development, capital projects"
+ENGEO,geotech_materials,mid,
+Environmental Science Associates,water_env,mid,
 ERM,water_env,top,
 Esri,aec_software,top,
 "Essential Utilities (Aqua, Peoples)",utility,top,"water, wastewater and natural gas utility"
@@ -113,18 +117,36 @@ Eversource,utility,top,"electric, gas and water utility"
 EXP,civil_design,top,"buildings, infrastructure and transportation engineering"
 Exponent,structural,top,"engineering and scientific consulting, failure analysis (civil and structural practices)"
 Fairfax County,public_agency,top,"county government: public works, stormwater"
+Fehr & Peers,transportation,mid,
+Ferreira Construction,construction,mid,
 Flatiron Dragados,construction,top,
 Fluor,construction,top,
+Foulger-Pratt,construction,mid,developer and general contractor
 Freese and Nichols,water_env,top,
+French & Parrello Associates,civil_design,mid,
+Froehling & Robertson,geotech_materials,mid,"geotechnical, environmental and materials testing engineering"
 Fugro,geotech_materials,top,geotechnical site investigation and geo-data
+Gardiner & Theobald,cm_program_mgmt,mid,
+Garney Construction,construction,mid,water and wastewater contractor
 Garver,transportation,top,"aviation, transportation, water"
+GEI Consultants,geotech_materials,mid,"geotechnical, water resources, environmental"
+Geo-Technology Associates,geotech_materials,mid,"geotechnical and environmental engineering, materials testing"
+GeoEngineers,geotech_materials,mid,"geotechnical, environmental, pipelines"
 Geosyntec Consultants,water_env,top,"environmental remediation, geotechnical, water resources"
 GFT (Gannett Fleming),transportation,top,"transit, highways, bridges, water, dams"
 GHD,water_env,top,"water, environment, transportation and buildings engineering"
 Gilbane Building Company,construction,top,
 GPI (Greenman-Pedersen),transportation,top,transportation design and construction inspection
 Granite Construction,construction,top,
+Graniterock,construction,mid,construction materials and heavy civil contractor
+Gray & Son,construction,mid,"site development, paving and utility contractor"
+Great Lakes Dredge & Dock,construction,mid,
+Groundwater & Environmental Services,water_env,mid,environmental remediation and site assessment
+GZA GeoEnvironmental,geotech_materials,mid,"geotechnical, environmental, water"
 Halff,civil_design,top,"water resources, transportation, land development"
+Hardesty & Hanover,transportation,mid,"movable and fixed bridges, highways"
+Harkins Builders,construction,mid,multifamily and commercial general contractor
+Harris & Associates,cm_program_mgmt,mid,"civil engineering, program and construction management"
 Hatch,civil_design,top,"mining, energy and infrastructure engineering"
 Hazen and Sawyer,water_env,top,
 HDR,civil_design,top,"multidisciplinary: water, transportation, resources"
@@ -135,25 +157,43 @@ Hines,developer_owner,top,"real estate developer, investor and manager"
 HITT Contracting,construction,top,
 HNTB,transportation,top,"bridges, highways, transit, aviation"
 Holder Construction,construction,top,
+Holmes,structural,mid,"building structures, fire engineering"
+Holt Construction,construction,mid,"construction manager / general contractor: aviation, healthcare, commercial"
+Huitt-Zollars,civil_design,mid,"civil engineering, architecture and surveying"
 IMEG,civil_design,top,"MEP, structural and civil building engineering"
 Intertek PSI,geotech_materials,top,
+Irvine Ranch Water District,public_agency,mid,water district
 Jacobs,civil_design,top,"multidiscipline infrastructure, water, transportation, federal"
 JE Dunn Construction,construction,top,"general contractor: healthcare, mission critical, education"
 JLL,cm_program_mgmt,top,
+John Moriarty & Associates,construction,mid,"general contractor / construction manager: residential towers, labs, institutional"
 KCI Technologies,civil_design,top,
 Keller North America,geotech_materials,top,geotechnical specialty contractor
 Kiewit,construction,top,"heavy civil, transportation, water, power and building contractor/engineer"
 Kimley-Horn,civil_design,top,"land development, transportation, water"
 "King County (Metro, Wastewater Treatment)",public_agency,top,"county government, transit, wastewater"
+Kittelson & Associates,transportation,mid,transportation engineering and planning
 Kleinfelder,geotech_materials,top,"geotechnical, materials testing, environmental"
 KPFF,structural,top,
+KPRS Construction,construction,mid,commercial general contractor
+KS Engineers,civil_design,mid,"civil, structural, survey, construction inspection"
+L.F. Jennings,construction,mid,commercial general contractor
 LA Metro,public_agency,top,transit agency
+LaBella Associates,civil_design,mid,"multidiscipline civil, environmental and buildings engineering"
 Langan,geotech_materials,top,
 Layton Construction,construction,top,
+LeChase Construction,construction,mid,general contractor / construction manager
 Lendlease,construction,top,
+Level 10 Construction,construction,mid,"general contractor: tech, life science, healthcare, education"
+LiRo Group,cm_program_mgmt,mid,
 LJA Engineering,civil_design,top,"land development, transportation, water"
+LJB (Aldea Services),civil_design,mid,"structural, civil, tunnel and safety engineering (Aldea Services is LJB's tunnel group in Frederick MD)"
+Lochner,transportation,mid,"highways, bridges, aviation, construction inspection"
 Los Angeles County (Public Works),public_agency,top,"county government, public works"
+Loudoun County VA,public_agency,mid,county government
+M&J Engineering,civil_design,mid,"transportation and infrastructure design, construction inspection"
 Mace,cm_program_mgmt,top,program and construction management consultancy
+Magnusson Klemencic Associates,structural,mid,
 Martin Marietta,manufacturer,top,
 "Maryland DOT (SHA, MTA, MDTA, Port)",public_agency,top,state DOT
 Massport (Massachusetts Port Authority),public_agency,top,airports and seaport authority

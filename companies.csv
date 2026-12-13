@@ -239,3 +239,43 @@ DeSimone Consulting Engineering,https://recruiting.ultipro.com/DES1005DSCEG/JobB
 Dimeo Construction,https://apply.workable.com/dimeo/,@workable
 Dudek,https://careers-dudek.icims.com/jobs/search?ss=1,@icims->FILTER:intern|co-op|coop|student|trainee|aide|apprentice|fellow|summer|pathways|cadet|undergraduate
 Dynamic Engineering Consultants,https://careers-dynamicec.icims.com/jobs/search?ss=1,@icims->FILTER:intern|co-op|coop|student|trainee|aide|apprentice|fellow|summer|pathways|cadet|undergraduate
+"EA Engineering, Science, and Technology",https://job-boards.greenhouse.io/eaengineering,@greenhouse
+Empire State Development,https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&AgID=188,@html:a[href*='vacancyDetailsView.cfm']
+ENGEO,https://recruiting.paylocity.com/recruiting/jobs/All/a77fc967-00ed-4635-acd4-b6b24e98889a/ENGEO-Incorporated,@paylocity
+Environmental Science Associates,https://job-boards.greenhouse.io/environmentalscienceassociates,@greenhouse
+Fehr & Peers,https://jobs.lever.co/fehrandpeers,@lever
+Ferreira Construction,https://ferreiraconstruction.applytojob.com/apply,@jazzhr
+Foulger-Pratt,https://recruitingbypaycor.com/career/CareerHome.action?clientId=8a7883c6902d77d301905b8e896d12a5,@paycor
+French & Parrello Associates,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6bab2611-6eca-4dda-bd57-f4dea7b477ff&ccId=19000101_000001&lang=en_US,@adp
+Froehling & Robertson,https://recruiting.ultipro.com/FRO1009FARI/JobBoard/f8d10422-3d4b-42d2-baf5-860421630489/,@ukg
+Gardiner & Theobald,https://gardiner.pinpointhq.com,@pinpoint->FILTER:intern|co-op|coop|student|trainee|aide|apprentice|fellow|summer|pathways|cadet|undergraduate
+Garney Construction,https://careers.garney.com/search/?q=intern,@successfactors->FILTER:intern|co-op|coop|student|trainee|aide|apprentice|fellow|summer|pathways|cadet|undergraduate
+GEI Consultants,https://jobs.jobvite.com/gei-consultants/jobs,@html:table.jv-job-list tr >> td.jv-job-list-name->FILTER:intern|co-op|coop|student|trainee|aide|apprentice|fellow|summer|pathways|cadet|undergraduate
+Geo-Technology Associates,https://apply.workable.com/geo-technology-associates-inc/,@workable->FILTER:intern|co-op|coop|student|trainee|aide|apprentice|fellow|summer|pathways|cadet|undergraduate
+GeoEngineers,https://www.geoengineers.com/career-opportunities/->https://www.geoengineers.com/career-opportunities/page/2/->https://www.geoengineers.com/career-opportunities/page/3/->https://www.geoengineers.com/career-opportunities/page/4/->https://www.geoengineers.com/career-opportunities/page/5/,@html:.post-border h2.section-title a
+Graniterock,https://phg.tbe.taleo.net/phg02/ats/careers/v2/searchResults?org=GRANITEROCK&cws=38,@taleo
+Gray & Son,https://recruiting.paylocity.com/recruiting/jobs/All/45e31a2f-c981-4780-86c9-a6bb094a6af4/GRAY-SON-INC,@paylocity
+Great Lakes Dredge & Dock,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=782c2409-b287-42ca-9268-2ff13f038551&ccId=19000101_000001&lang=en_US,@adp
+Groundwater & Environmental Services,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf9510fa-6c09-4c01-a8b3-ef05d33fe0c4&ccId=19000101_000001&lang=en_US,@adp
+GZA GeoEnvironmental,https://recruiting.ultipro.com/GZA1000GZAE/JobBoard/4e8d2f3c-fad9-4c18-aa44-0e2f64a9bc41/,@ukg
+Hardesty & Hanover,https://www.hardestyhanover.com/current-openings/,@html:.job-item >> .job-title->FILTER:intern|co-op|coop|student|trainee|aide|apprentice|fellow|summer|pathways|cadet|undergraduate
+Harkins Builders,https://harkinsbuilders.com/careers/current-openings/,@html:.job_list_item >> a.job_item_title_link
+Harris & Associates,https://harrisassociates.applytojob.com/apply,@jazzhr
+Holmes,https://holmes.applytojob.com/apply,@jazzhr
+Holt Construction,https://holtcc.bamboohr.com/jobs/,@bamboohr
+Huitt-Zollars,https://recruiting.paylocity.com/recruiting/jobs/All/dc4e0253-c3db-4887-87de-0274d7704f19/HUITT-ZOLLARS,@paylocity->FILTER:intern|co-op|coop|student|trainee|aide|apprentice|fellow|summer|pathways|cadet|undergraduate
+Irvine Ranch Water District,https://www.governmentjobs.com/careers/irwd,"@neogov:Irvine, CA"
+John Moriarty & Associates,https://www.jm-a.com/careers/,"@html:a[href*=""/careers/job-listing/""]"
+Kittelson & Associates,https://www.kittelson.com/current-opportunities/,@html:article.article--detail h3
+KPRS Construction,https://kprsinc.applytojob.com/apply,@jazzhr
+KS Engineers,https://recruiting.paylocity.com/recruiting/jobs/All/a3be3afc-bb0c-4ccf-99f4-7c6c22ac1e98/KS-Engineers-PC,@paylocity
+L.F. Jennings,https://www.lfjennings.com/careers/,@html:.post-header h2.title
+LaBella Associates,https://apply.workable.com/labella-associates/,@workable->FILTER:intern|co-op|coop|student|trainee|aide|apprentice|fellow|summer|pathways|cadet|undergraduate
+LeChase Construction,https://www.lechase.com/careers/jobs/,"@html:a[href*=""lechase.com/jobs/""]"
+Level 10 Construction,https://level10gc.com/join-our-team/current-positions,"@html:a[href*=""level10gc.com/jobs/""]"
+LiRo Group,https://careers-liro.icims.com/jobs/search?ss=1,@icims->FILTER:intern|co-op|coop|student|trainee|aide|apprentice|fellow|summer|pathways|cadet|undergraduate
+LJB (Aldea Services),https://secure7.saashr.com/ta/6212228.careers?CareersSearch,@ukgready->FILTER:intern|co-op|coop|student|trainee|aide|apprentice|fellow|summer|pathways|cadet|undergraduate
+Lochner,https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=C6D898A81CCCD1B20AB2D2325FE90D89,@paycom
+Loudoun County VA,https://www.governmentjobs.com/careers/loudoun,"@neogov:Leesburg, VA->FILTER:intern|co-op|coop|student|trainee|aide|apprentice|fellow|summer|pathways|cadet|undergraduate"
+M&J Engineering,https://careers-mjengineers.icims.com/jobs/search?ss=1,@icims->FILTER:intern|co-op|coop|student|trainee|aide|apprentice|fellow|summer|pathways|cadet|undergraduate
+Magnusson Klemencic Associates,https://recruiting.paylocity.com/recruiting/jobs/All/444ceafc-db40-4f3a-a782-68e9b1eb7611/Magnusson-Klemencic-Associates-Inc,@paylocity
