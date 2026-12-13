@@ -204,3 +204,14 @@ def test_decisions_say_what_happened_to_each_internship_and_why():
     assert rows["Civil Engineering Intern"][3] == "kept" and rows["Civil Engineering Intern"][4] == "strong"
     assert rows["Accounting Intern"][3] == "dropped: outside the field" and rows["Accounting Intern"][9]
     assert rows["Water Resources Intern"][2:4] == ("Elko, NV", "dropped: location out of scope")
+
+
+def test_decisions_give_each_posting_its_own_place_when_titles_repeat():
+    data = {"companies": {"Acme Engineers": [
+        job("Civil Engineering Intern", location="Elko, NV"), job("Civil Engineering Intern", location="New York, NY"),
+        job("Civil Engineering Intern", location="Minot, ND")]}}
+    companies = [Company("Acme Engineers", "https://a", "@greenhouse")]
+    rows = alerts.decisions(data, companies, SECTORS, SETTINGS, TODAY)
+    assert sorted((row[2], row[3]) for row in rows) == [
+        ("Elko, NV", "dropped: location out of scope"), ("Minot, ND", "dropped: location out of scope"),
+        ("New York, NY", "kept")]

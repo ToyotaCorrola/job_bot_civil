@@ -194,3 +194,26 @@ def test_a_place_abroad_with_unnamed_others_is_out_of_scope():
 def test_new_york_neighbourhoods_and_all_boroughs():
     assert check("Whitestone, NY +1").tier == 1
     assert check("Location NYC-ALL BOROS").tier == 1
+
+
+@pytest.mark.parametrize("text, metro", [
+    ("Greater Los Angeles Area, CA", "Los Angeles"), ("\U0001f50d Denver, CO", "Denver"),
+    ("Saint Louis Park, Minnesota", "Minneapolis-St. Paul"), ("Winston Salem, NC", "Greensboro and Winston-Salem"),
+    ("Detroit Metro, MI", "Detroit"), ("US.FL.Tampa-H Frank", "Tampa"), ("New York NY", "New York City"),
+    ("Acton, MA", "Boston"), ("East Elmhurst, NY", "New York City"), ("Worcester, PA", "Philadelphia"),
+    ("Aurora IL Brighton MI Cottage Grove MN Denver CO", "Chicago"),
+])
+def test_other_spellings_of_a_town(text, metro):
+    verdict = check(text)
+    assert (verdict.status, verdict.metro) == (IN_SCOPE, metro), verdict.reason
+
+
+@pytest.mark.parametrize("text", ["Florida, FL", "Massachusetts, MA", "Nationwide, CA", "Field Assignment, KS"])
+def test_a_word_that_is_not_a_town_leaves_only_the_state(text):
+    # Kansas has a tier-3 metro, so even "Field Assignment, KS" is undecided rather than rural.
+    assert check(text).status == UNKNOWN
+
+
+def test_a_real_small_town_is_still_out_of_scope():
+    assert check("Elko, NV").status == OUT_OF_SCOPE
+    assert check("Clarion, PA").status == OUT_OF_SCOPE

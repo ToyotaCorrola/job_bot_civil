@@ -412,13 +412,21 @@ def decisions(data: Dict[str, Any], companies: Iterable[Any], sectors: Optional[
     for company in companies:
         jobs = [j for j in data.get("companies", {}).get(company.name, []) if isinstance(j, dict) and "closed" not in j]
         picked = select({"companies": {company.name: {"jobs": jobs, "link": company.link}}}, sectors, settings, today)
-        places = {" ".join(j["title"].replace("⭐️", " ").split()): j.get("location") or "" for j in jobs}
+        # Several postings can share a title, so each title keeps its places in order
+        # and a kept posting takes its own place out of the queue.
+        places: Dict[str, List[str]] = {}
+        for job in jobs:
+            places.setdefault(" ".join(job["title"].replace("⭐️", " ").split()), []).append(job.get("location") or "")
         for alert in picked.alerts:
+            waiting = places.get(alert.title, [])
+            if (alert.job.get("location") or "") in waiting:
+                waiting.remove(alert.job.get("location") or "")
             shown = "upperclass section" if alert in picked.upperclass else "kept"
             rows.append((company.name, alert.title, alert.job.get("location") or "", shown, alert.relevance.label,
                          alert.relevance.discipline or "", str(alert.place.tier or ""), alert.place.metro or "",
                          alert.standing, "; ".join(alert.relevance.reasons)))
         for name, title, reason, why in picked.dropped:
             if reason != NOT_INTERNSHIP:
-                rows.append((name, title, places.get(title, ""), f"dropped: {reason}", "", "", "", "", "", why))
+                waiting = places.get(title, [])
+                rows.append((name, title, waiting.pop(0) if waiting else "", f"dropped: {reason}", "", "", "", "", "", why))
     return rows

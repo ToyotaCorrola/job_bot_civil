@@ -119,6 +119,7 @@ class Classifier:
         self.disciplines = [(name, _compile(words)) for name, words in config.get("disciplines", {}).items()]
         self.restricted = _compile(config.get("restricted", []))
         self.neutral = _compile(config.get("neutral_phrases", []))
+        self.adjacent_badges = [(name, _compile(words)) for name, words in config.get("adjacent_badges", {}).items()]
         self.bare_sectors = set(config.get("bare_title_sectors", []))
         self.student_words = {word.casefold() for word in config.get("student_job_words", [])}
         self.other = _compile(config.get("other_disciplines", []))
@@ -239,7 +240,8 @@ class Classifier:
         adjacent = _hit(self.adjacent, title) or _hit(self.adjacent_cs, title)
         if adjacent:
             if sector in self.adjacent_sectors:
-                return Verdict(ADJACENT, DATA_ANALYTICS,
+                badge = next((name for name, pattern in self.adjacent_badges if _hit(pattern, title)), DATA_ANALYTICS)
+                return Verdict(ADJACENT, badge,
                                (f"title names {adjacent!r}, adjacent work", f"employer sector {sector} is in scope"))
             return Verdict(EXCLUDED, "", (f"title names {adjacent!r}, adjacent work",
                                           f"but employer sector {sector or 'unknown'} is not an AEC or public-works one"))

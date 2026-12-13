@@ -100,7 +100,7 @@ def test_generic_only_at_aec_employers(title, sector):
 ])
 def test_adjacent_only_at_aec_employers(title):
     verdict = classify(title, "public_agency")
-    assert (verdict.label, verdict.discipline) == (ADJACENT, "data_analytics")
+    assert (verdict.label, verdict.discipline) == (ADJACENT, "planning" if "Planning" in title else "data_analytics")
     assert classify(title, "aec_software").label == EXCLUDED
 
 
@@ -270,3 +270,12 @@ def test_more_titles_outside_the_field_at_engineering_firms(title):
 def test_more_disciplines(title, discipline):
     verdict = classify(title, "civil_design")
     assert verdict.included and verdict.discipline == discipline, verdict.reasons
+
+
+@pytest.mark.parametrize("title, badge", [
+    ("Planning Intern (Summer 2027)", "planning"), ("Urban Design & Planning Intern", "planning"),
+    ("Clean Energy Engineering Intern (Summer 2027)", "energy"), ("Data Science Intern", "data_analytics"),
+])
+def test_adjacent_work_is_badged_by_what_it_is(title, badge):
+    verdict = classify(title, "civil_design")
+    assert (verdict.label, verdict.discipline) == ("adjacent", badge), verdict.reasons

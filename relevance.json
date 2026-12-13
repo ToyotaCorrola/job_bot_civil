@@ -6,6 +6,7 @@
     "A title is read part by part, split at spaced dashes, colons and brackets ('Electrical Engineering Intern - Aviation & Federal' has two parts), because the job comes before the team. The first part that says anything decides.",
     "The order: (0) restricted, anywhere in the title: roles closed to a new student applicant; then within each part (1) role_phrases; (2) excluded; (3) disciplines, first match names the badge; (4) other_disciplines, fields Maysara has not asked for. If no part decides: (5) adjacent, kept only at employers in adjacent_sectors; (6) any other title that says engineer or engineering, kept at employers in engineering_sectors; (7) soft_excluded, dropped unless the description asks for an in-scope degree; (8) anything left is 'generic' at an employer in generic_sectors and dropped elsewhere. At employers in bare_title_sectors, which hire across every function, a generic title is kept only when it names nothing but the student job itself ('College Aide', 'Summer Intern'): any word left after neutral_phrases and student_job_words are taken out counts as a function the lists do not know.",
     "neutral_phrases are what a student job is called ('Internship Program', 'Student Assistant'); they are ignored when soft_excluded is checked.",
+    "An adjacent title is badged 'data & analytics' unless it matches a list in adjacent_badges, which names another badge (planning, energy).",
     "Try a title: python -m phlux.relevance \"Project Controls Intern\" --sector construction"
   ],
 
@@ -97,6 +98,11 @@
 
   "adjacent_case_sensitive": ["AI", "BI"],
 
+  "adjacent_badges": {
+    "planning": ["planning", "planner*", "urban design"],
+    "energy": ["energy"]
+  },
+
   "restricted": ["interns only", "returning intern*", "previous intern*", "former intern*", "skillbridge",
                  "new grad*", "union apprentice*", "journeyperson*", "journeyman", "journeymen", "veterans only",
                  "employees only", "internal only", "students only"],
@@ -179,6 +185,8 @@
     "bim_cad": "BIM & CAD",
     "civil": "civil",
     "engineering": "engineering",
-    "data_analytics": "data & analytics"
+    "data_analytics": "data & analytics",
+    "planning": "planning",
+    "energy": "energy"
   }
 }

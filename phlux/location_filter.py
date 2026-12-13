@@ -150,6 +150,32 @@ class LocationFilter:
             return None
         return math.hypot(here[0] - there[0], here[1] - there[1]) * MILES_PER_UNIT
 
+    def _names(self, state: str, towns: Sequence[str]) -> List[str]:
+        """Return the names worth trying for one place: each of *towns* and its other spellings.
+
+        A name that is not a town at all ("Nationwide", "Field Assignment",
+        the state's own name) is left out, so the place counts as naming only
+        its state. "Greater Los Angeles Area" also tries "Los Angeles", "Saint
+        Louis Park" also "St. Louis Park", "Tampa-H Frank" also "Tampa".
+        """
+        names: List[str] = []
+        for town in towns:
+            town = _LEADING_SYMBOLS.sub("", town).strip()
+            if not town or _VAGUE_TOWN.search(town):
+                continue
+            if town.casefold() == places.STATES.get(state, "").casefold() and not self.gazetteer.point(state, town):
+                continue  # "Florida, FL" names the state twice; "New York, NY" names a city.
+            tries = [town, _AROUND.sub("", town).strip()]
+            tries += [re.sub(r"^Saint\b", "St.", t, flags=re.IGNORECASE) for t in tries]
+            tries += [re.sub(r"^St\.?\s", "Saint ", t, flags=re.IGNORECASE) for t in tries]
+            tries += [t.replace(" ", "-") for t in tries if t.count(" ") == 1]
+            if "-" in town:
+                tries.append(town.split("-")[0].strip())
+            for name in tries:
+                if name and name not in names:
+                    names.append(name)
+        return names
+
     def metro_of(self, state: str, towns: Sequence[str]) -> Tuple[Optional[Metro], str, str]:
         """Return ``(metro, town, why)`` for a place, trying each of its *towns* names.
 
@@ -192,6 +218,7 @@ class LocationFilter:
         misses: List[str] = []
         state_only: List[str] = []
         for state, towns in located.raw:
+            towns = self._names(state, towns)
             if not towns:
                 (state_only if state in self.states_in_scope else misses).append(state)
                 continue
@@ -232,6 +259,14 @@ class LocationFilter:
         return not policy["drop_out_of_scope"]
 
 
+# Symbols a board puts before a place ("🔍 Denver").
+_LEADING_SYMBOLS = re.compile(r"^[^A-Za-z0-9]+")
+# What stands where a town should but is not one.
+_VAGUE_TOWN = re.compile(
+    r"\b(?:nationwide|statewide|various|multiple|several|locations?|assignment|field|region(?:al|s)?|tbd|"
+    r"anywhere|travel|project\s+sites?|job\s*sites?)\b", re.IGNORECASE)
+# "Greater Los Angeles Area", "Detroit Metro", "Raleigh Area".
+_AROUND = re.compile(r"^greater\s+|\s+(?:metro(?:politan)?(?:\s+area)?|area)$", re.IGNORECASE)
 _COUNTY = re.compile(r"\bcount(?:y|ies)\b", re.IGNORECASE)
 
 
@@ -256,6 +291,7 @@ _BARE_CITIES = {"new york": "New York, NY", "new york city": "New York, NY", "ny
 _BARRED = re.compile(r"^([A-Z]{2})\s*\|\s*([A-Z]{2})\s*\|\s*(.+?)(?:\s+-\s+.*)?$")
 _DOTTED = re.compile(r"^US\.([A-Z]{2})\.(.+?)(?:\.\s*\d.*)?$")
 _US_STATE_CODE = re.compile(r"^(.+?),\s*US-([A-Z]{2})\b.*$")
+_TOWN_STATE_RUN = re.compile(r"\s*([A-Z][A-Za-z.']*(?:\s+[A-Z][a-z.']+)*?)\s+([A-Z]{2})(?=\s|$)")
 _TOWN_DASH_STATE = re.compile(r"^([A-Za-z][A-Za-z .']+?)-([A-Z]{2})$")
 # "Minneapolis/St Paul, MN": two towns sharing one state.
 _TWIN_TOWNS = re.compile(r"^([A-Za-z][A-Za-z .']+?)\s*/\s*([A-Za-z][A-Za-z .']+?),\s*([A-Z]{2})$")
@@ -275,6 +311,10 @@ def _restyle(text: str) -> str:
     dotted = _DOTTED.match(text)
     if dotted and dotted.group(1) in places.STATES:
         return f"{dotted.group(2).strip()}, {dotted.group(1)}"
+    if not re.search(r"[,;|/]", text):
+        run = [(m.group(1), m.group(2)) for m in _TOWN_STATE_RUN.finditer(text) if m.group(2) in places.STATES]
+        if len(run) >= 2 and _TOWN_STATE_RUN.sub("", text).strip() == "":
+            return "; ".join(f"{town.strip()}, {state}" for town, state in run)
     coded = _US_STATE_CODE.match(text)
     if coded and coded.group(2) in places.STATES:
         return f"{coded.group(1).strip()}, {coded.group(2)}"
