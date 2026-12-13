@@ -1,0 +1,20 @@
+{
+  "EMAIL": {
+    "from": "REPLACE_ME",
+    "to": "REPLACE_ME",
+    "login": "REPLACE_ME",
+    "internship_bcc_enabled": true,
+    "internship_bcc": [
+      "REPLACE_ME",
+      "REPLACE_ME",
+      "REPLACE_ME",
+      "REPLACE_ME"
+    ],
+    "all_internships_bcc": [
+      "REPLACE_ME"
+    ],
+    "fulltime_enabled": false,
+    "fulltime_bcc": []
+  },
+  "COMPANY_LIST": "robotics"
+}

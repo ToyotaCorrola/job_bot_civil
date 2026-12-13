@@ -1,0 +1,13 @@
+pandas
+pytz
+selenium
+webdriver-manager
+tenacity
+lxml
+beautifulsoup4
+python-dotenv
+requests
+undetected-chromedriver
+nodriver
+setuptools
+pytest
