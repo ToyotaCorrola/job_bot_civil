@@ -1,0 +1,38 @@
+{
+  "LanguageCode": "EN",
+  "SearchParameters": {},
+  "SearchResult": {
+    "SearchResultCount": 2,
+    "SearchResultCountAll": 3,
+    "SearchResultItems": [
+      {
+        "MatchedObjectId": "801239999",
+        "MatchedObjectDescriptor": {
+          "PositionID": "CESPK-27-0102",
+          "PositionTitle": "Pathways Intern (Hydrology)",
+          "PositionURI": "https://www.usajobs.gov:443/job/801239999",
+          "PositionLocationDisplay": "Sacramento, California",
+          "PositionLocation": [],
+          "OrganizationName": "U.S. Army Corps of Engineers",
+          "QualificationSummary": "Open to students who have completed their junior year.",
+          "UserArea": {"Details": {"JobSummary": "Supports the Water Management Section.", "HiringPath": ["student"]}}
+        },
+        "RelevanceRank": 0
+      },
+      {
+        "MatchedObjectId": "801234500",
+        "MatchedObjectDescriptor": {
+          "PositionTitle": "Student Trainee (Civil Engineering)",
+          "PositionURI": "https://www.usajobs.gov:443/job/801234500",
+          "PositionLocationDisplay": "Multiple Locations"
+        },
+        "RelevanceRank": 0
+      },
+      {
+        "MatchedObjectId": "",
+        "MatchedObjectDescriptor": {"PositionTitle": ""}
+      }
+    ],
+    "UserArea": {"NumberOfPages": "2", "IsRadialSearch": false}
+  }
+}

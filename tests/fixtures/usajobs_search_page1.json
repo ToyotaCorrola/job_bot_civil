@@ -1,0 +1,69 @@
+{
+  "LanguageCode": "EN",
+  "SearchParameters": {},
+  "SearchResult": {
+    "SearchResultCount": 2,
+    "SearchResultCountAll": 3,
+    "SearchResultItems": [
+      {
+        "MatchedObjectId": "801234500",
+        "MatchedObjectDescriptor": {
+          "PositionID": "CENAN-27-0001-PATH",
+          "PositionTitle": "Student Trainee  (Civil Engineering)",
+          "PositionURI": "https://www.usajobs.gov:443/job/801234500",
+          "ApplyURI": ["https://www.usajobs.gov:443/job/801234500?PostingChannelID="],
+          "PositionLocationDisplay": "Multiple Locations",
+          "PositionLocation": [
+            {"LocationName": "New York, New York", "CountryCode": "United States", "CountrySubDivisionCode": "New York", "CityName": "New York, New York", "Longitude": -74.0071, "Latitude": 40.7146},
+            {"LocationName": "Baltimore, Maryland", "CountryCode": "United States", "CountrySubDivisionCode": "Maryland", "CityName": "Baltimore, Maryland", "Longitude": -76.6096, "Latitude": 39.2908},
+            {"LocationName": "New York, New York", "CountryCode": "United States", "CountrySubDivisionCode": "New York", "CityName": "New York, New York", "Longitude": -74.0071, "Latitude": 40.7146}
+          ],
+          "OrganizationName": "U.S. Army Corps of Engineers",
+          "DepartmentName": "Department of the Army",
+          "JobCategory": [{"Name": "General Student Trainee", "Code": "0899"}],
+          "JobGrade": [{"Code": "GS"}],
+          "PositionSchedule": [{"Name": "Full-time", "Code": "1"}],
+          "PositionOfferingType": [{"Name": "Internships", "Code": "15328"}],
+          "QualificationSummary": "Must be enrolled at least half-time in an accredited college pursuing a bachelor's degree in Civil Engineering. Sophomores, juniors and seniors may apply.",
+          "PositionRemuneration": [{"MinimumRange": "17.50", "MaximumRange": "24.10", "RateIntervalCode": "PH", "Description": "Per Hour"}],
+          "PositionStartDate": "2026-12-01T00:00:00.0000",
+          "PositionEndDate": "2027-01-15T23:59:59.9970",
+          "PublicationStartDate": "2026-12-01T00:00:00.0000",
+          "ApplicationCloseDate": "2027-01-15T23:59:59.9970",
+          "UserArea": {
+            "Details": {
+              "JobSummary": "This is a Pathways Internship in the Engineering Division of the New York District.",
+              "WhoMayApply": {"Name": "", "Code": ""},
+              "LowGrade": "4",
+              "HighGrade": "5",
+              "MajorDuties": ["Assists engineers with hydraulic and structural design computations.", "Prepares drawings in CAD."],
+              "Education": "Transcripts are required.",
+              "HiringPath": ["student"]
+            },
+            "IsRadialSearch": false
+          }
+        },
+        "RelevanceRank": 0
+      },
+      {
+        "MatchedObjectId": "801234777",
+        "MatchedObjectDescriptor": {
+          "PositionID": "CENAE-27-0044",
+          "PositionTitle": "Student Trainee (Administrative Support)",
+          "PositionURI": "https://www.usajobs.gov:443/job/801234777",
+          "PositionLocationDisplay": "Concord, Massachusetts",
+          "PositionLocation": [
+            {"LocationName": "Concord, Massachusetts", "CountryCode": "United States", "CountrySubDivisionCode": "Massachusetts", "CityName": "Concord, Massachusetts", "Longitude": -71.3489, "Latitude": 42.4604}
+          ],
+          "OrganizationName": "U.S. Army Corps of Engineers",
+          "DepartmentName": "Department of the Army",
+          "JobCategory": [{"Name": "Administration And Office Support Student Trainee", "Code": "0399"}],
+          "QualificationSummary": "Must be a current student.",
+          "UserArea": {"Details": {"JobSummary": "Provides clerical support.", "MajorDuties": "Files records.", "HiringPath": ["student"]}}
+        },
+        "RelevanceRank": 0
+      }
+    ],
+    "UserArea": {"NumberOfPages": "2", "IsRadialSearch": false}
+  }
+}
