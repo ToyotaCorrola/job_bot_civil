@@ -13,7 +13,8 @@
       "centers": [["NY", "New York", 45], ["NY", "White Plains", 18], ["NY", "Hauppauge", 14], ["CT", "Stamford", 14]],
       "towns": {
         "NY": ["New York", "New York City", "NYC", "Manhattan", "Brooklyn", "Queens", "Bronx", "The Bronx", "Staten Island",
-               "Long Island City", "Flushing", "Jamaica", "Astoria", "Harlem", "Long Island", "Melville", "Hauppauge",
+               "Long Island City", "Flushing", "Jamaica", "Astoria", "Harlem", "Whitestone", "College Point", "Maspeth", "Corona", "Elmhurst",
+               "Woodside", "Bayside", "Rego Park", "Kew Gardens", "Far Rockaway", "Randalls Island", "Wards Island", "Long Island", "Melville", "Hauppauge",
                "Garden City", "Uniondale", "Mineola", "Hicksville", "Woodbury", "Syosset", "Plainview", "Farmingdale",
                "Islandia", "Ronkonkoma", "Bohemia", "Lake Success", "Great Neck", "Rockville Centre", "Jericho",
                "White Plains", "Yonkers", "Tarrytown", "Purchase", "Elmsford", "Hawthorne", "Valhalla", "New Rochelle",

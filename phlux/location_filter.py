@@ -208,6 +208,9 @@ class LocationFilter:
             return best
         if located.remote:
             return Verdict(REMOTE, reason="the text says remote")
+        if located.abroad and not state_only and not misses:
+            # "Birmingham, United Kingdom +3": the place named is abroad, whatever the others are.
+            return Verdict(OUT_OF_SCOPE, reason="outside the United States")
         if state_only or located.vague or located.more:
             what = ("names only a state or county: " + ", ".join(state_only)) if state_only else "names no single place"
             return Verdict(UNKNOWN, reason=f"{what} ({text!r})")
@@ -245,7 +248,7 @@ _BARE_CITIES = {"new york": "New York, NY", "new york city": "New York, NY", "ny
                 "washington dc metro": "Washington, DC", "washington dc metro area": "Washington, DC",
                 "dc metro": "Washington, DC", "greater los angeles": "Los Angeles, CA",
                 "greater los angeles area": "Los Angeles, CA", "northern new jersey": "Newark, NJ",
-                "northern virginia": "Arlington, VA", "washington dc": "Washington, DC",
+                "northern virginia": "Arlington, VA", "washington dc": "Washington, DC", "nyc-all boros": "New York, NY", "all boroughs": "New York, NY",
                 "manhattan": "New York, NY", "brooklyn": "New York, NY", "queens": "New York, NY",
                 "bronx": "New York, NY", "the bronx": "New York, NY", "staten island": "New York, NY"}
 # Styles that use "|" or "." between country, state and town, read before the text is split into places:
@@ -254,6 +257,8 @@ _BARRED = re.compile(r"^([A-Z]{2})\s*\|\s*([A-Z]{2})\s*\|\s*(.+?)(?:\s+-\s+.*)?$
 _DOTTED = re.compile(r"^US\.([A-Z]{2})\.(.+?)(?:\.\s*\d.*)?$")
 _US_STATE_CODE = re.compile(r"^(.+?),\s*US-([A-Z]{2})\b.*$")
 _TOWN_DASH_STATE = re.compile(r"^([A-Za-z][A-Za-z .']+?)-([A-Z]{2})$")
+# "Minneapolis/St Paul, MN": two towns sharing one state.
+_TWIN_TOWNS = re.compile(r"^([A-Za-z][A-Za-z .']+?)\s*/\s*([A-Za-z][A-Za-z .']+?),\s*([A-Z]{2})$")
 _LABEL = re.compile(r"^(?:work\s+)?location\s*:?\s+", re.IGNORECASE)
 _HOME_COUNTRY = re.compile(r",?\s*\b(?:USA|U\.S\.A\.|United States(?: of America)?)\s*$", re.IGNORECASE)
 _COUNTRY_CODES = {"CA": "Canada", "GB": "United Kingdom", "UK": "United Kingdom", "AU": "Australia", "IN": "India",
@@ -283,6 +288,9 @@ def _normalize_one(part: str) -> str:
     homeless = _HOME_COUNTRY.sub("", part).strip(" ,")
     if homeless != part and _key(homeless) in _BARE_CITIES:
         return _BARE_CITIES[_key(homeless)]
+    twins = _TWIN_TOWNS.match(part)
+    if twins and twins.group(3) in places.STATES:
+        return f"{twins.group(1).strip()}, {twins.group(3)}; {twins.group(2).strip()}, {twins.group(3)}"
     joined = _TOWN_DASH_STATE.match(part)
     if joined and joined.group(2) in places.STATES:
         return f"{joined.group(1).strip()}, {joined.group(2)}"

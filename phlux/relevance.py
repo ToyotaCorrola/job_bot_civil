@@ -92,6 +92,7 @@ def _compile(keywords: Iterable[str], case_sensitive: bool = False) -> Optional[
     return re.compile(r"(?<![\w])(?:" + "|".join(parts) + r")(?![\w])", 0 if case_sensitive else re.IGNORECASE)
 
 
+_ROMAN = re.compile(r"[ivx]+", re.IGNORECASE)
 # What separates the parts of a title: a spaced dash, a colon, a bar, an "@" or brackets.
 _PART_BREAK = re.compile(r"\s+[-\u2013\u2014|@]\s*|[-\u2013\u2014:]\s+|\s*[()\[\]]\s*")
 
@@ -117,6 +118,9 @@ class Classifier:
         self.role_phrases = [(name, _compile(words)) for name, words in config.get("role_phrases", {}).items()]
         self.disciplines = [(name, _compile(words)) for name, words in config.get("disciplines", {}).items()]
         self.restricted = _compile(config.get("restricted", []))
+        self.neutral = _compile(config.get("neutral_phrases", []))
+        self.bare_sectors = set(config.get("bare_title_sectors", []))
+        self.student_words = {word.casefold() for word in config.get("student_job_words", [])}
         self.other = _compile(config.get("other_disciplines", []))
         # Another discipline together with the "engineering" that belongs to it.
         self._other_with_noun = (re.compile(self.other.pattern + r"(?:[\s/&,-]+(?:and\s+)?(?:engineering|engineers?)\b)?",
@@ -163,6 +167,26 @@ class Classifier:
         return self.labels.get(discipline, discipline.replace("_", " "))
 
     # ── The decision ─────────────────────────────────────────────────────────
+
+    def function_words(self, title: str) -> List[str]:
+        """Return the words of *title* that say what the job does, beyond naming a student job.
+
+        "College Aide (Summer 2027)" has none; "Revenue Intern" has "Revenue".
+        Ignored: words of one or two letters, anything with a digit, Roman
+        numerals ("Level III") and short acronyms ("SFPUC"), which name a place
+        or a unit more often than a function.
+        """
+        plain = self.neutral.sub(" ", title) if self.neutral else title
+        shouted = plain.isupper()
+        found = []
+        for word in re.findall(r"[A-Za-z][A-Za-z'&-]*", plain):
+            bare = word.strip("-'&")
+            if len(bare) < 3 or bare.casefold() in self.student_words or _ROMAN.fullmatch(bare):
+                continue
+            if bare.isupper() and len(bare) <= 6 and not shouted:
+                continue
+            found.append(word)
+        return found[:3]
 
     def _lists_engineering_too(self, part: str) -> bool:
         """Whether *part* names engineering in its own right beside another discipline.
@@ -230,7 +254,8 @@ class Classifier:
             return Verdict(EXCLUDED, "", ("title says engineering without a discipline",
                                           f"and employer sector {sector or 'unknown'} is not an engineering one"))
 
-        soft = _hit(self.soft, title)
+        # "Internship Program" and "Student Assistant" are what a student job is called, not what it does.
+        soft = _hit(self.soft, self.neutral.sub(" ", title) if self.neutral else title)
         if soft:
             if fields:
                 return Verdict(STRONG, fields[0], (f"title says {soft!r}, usually outside the field",
@@ -241,6 +266,11 @@ class Classifier:
         if fields:
             return Verdict(STRONG, fields[0], ("title names no discipline",
                                                f"but the description asks for a degree in {', '.join(fields)}"))
+        if sector in self.bare_sectors:
+            named = self.function_words(title)
+            if named:
+                return Verdict(EXCLUDED, "", (f"title names {' '.join(named)!r}, which is in none of the lists",
+                                              f"and employer sector {sector} hires across every function"))
         if sector in self.generic_sectors:
             return Verdict(GENERIC, "", ("title names no discipline and nothing excluded",
                                          f"employer sector {sector} is an AEC or public-works one"))

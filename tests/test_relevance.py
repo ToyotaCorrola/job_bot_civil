@@ -197,3 +197,76 @@ def test_the_job_named_first_decides(title, label, discipline):
 ])
 def test_more_functions_outside_the_field(title):
     assert classify(title, "public_agency").label == "excluded"
+
+
+@pytest.mark.parametrize("title, sector, label, discipline", [
+    ("Internship Program - Bay Area, CA - 2026 - 2027", "construction", "generic", ""),
+    ("Summer 2027 Intern - General Applicant Pool", "civil_design", "generic", ""),
+    ("General Internship Application", "civil_design", "generic", ""),
+    ("Student Assistant (Statewide)", "public_agency", "generic", ""),
+    ("Student Assistant (Region 3 Fleet Administration)", "public_agency", "excluded", ""),
+    ("Field Services Intern", "water_env", "generic", ""),
+    ("Summer Internship & Co-Op Program - Materials", "geotech_materials", "strong", "materials"),
+    ("Waste Management Intern - Summer 2027", "water_env", "strong", "environmental"),
+    ("WPP Nonpoint Source Management Section Intern (Unpaid)", "public_agency", "strong", "environmental"),
+    ("Union Summer Intern: Civil/Structural Drafting Technician", "utility", "strong", "structural"),
+    ("Union - Apprentice Concrete", "construction", "excluded", ""),
+    ("IRATA Apprentice & Journeyperson Pipefitter", "construction", "excluded", ""),
+    ("Materials Management Intern", "utility", "excluded", ""),
+    ("College Aide - Program Reporting and Evaluation", "public_agency", "excluded", ""),
+])
+def test_what_a_student_job_is_called_does_not_decide(title, sector, label, discipline):
+    verdict = classify(title, sector)
+    assert (verdict.label, verdict.discipline) == (label, discipline), verdict.reasons
+
+
+# Agencies and utilities hire across every function, so a title that names one the lists do not know is not kept.
+@pytest.mark.parametrize("title, label", [
+    ("College Aide", "generic"),
+    ("College Aide (Summer 2027)", "generic"),
+    ("Summer Aide / Intern", "generic"),
+    ("Student Intern, Level II", "generic"),
+    ("CAREER DEVELOPMENT INTERN (VARIOUS SPECIALTIES)", "generic"),
+    ("Student Assistant (Statewide)", "generic"),
+    ("Technical Services Intern", "generic"),
+    ("Student Intern, Level III", "generic"),
+    ("Public Service Aide - Associate to Professionals - SFPUC Internship, 2026 (9922)", "generic"),
+    ("Canals Public Engagement Intern", "excluded"),
+    ("Environmental Planning/Public Involvement Intern - Summer 2027", "strong"),
+    ("Revenue Intern (UNPAID)", "excluded"),
+    ("Summer Intern, Labor Relations", "excluded"),
+    ("Summer Intern, Continuous Improvement", "excluded"),
+    ("College Aide, Bureau of Immunization", "excluded"),
+    ("Summer Intern - Wind Development", "excluded"),
+    ("Consumer Examination Unit Summer Intern", "excluded"),
+    ("Policy and Analysis Intern", "excluded"),
+    ("Summer Intern, Civil Engineering", "strong"),
+    ("Engineering Aide Temp Coops - College Students (Engineering Majors)", "strong"),
+])
+def test_agencies_keep_only_bare_student_titles_as_generic(title, label):
+    assert classify(title, "public_agency").label == label, classify(title, "public_agency").reasons
+
+
+@pytest.mark.parametrize("title", ["Diagnostics Intern", "Campus Intern - Portland", "Summer Intern - City Design"])
+def test_engineering_firms_keep_unknown_functions_as_generic(title):
+    assert classify(title, "structural").label == "generic"
+
+
+@pytest.mark.parametrize("title", [
+    "Power Delivery Intern (Summer 2027)", "2027 Summer Power Intern", "Control Systems Intern (Summer 2027)",
+    "Missile Guidance & Control Systems Intern (Summer 2027)", "Hydrometallurgy Process Intern", "Piping Design Intern",
+    "Apprentice Drywaller", "HRIS Intern", "Venture Capital Investment Intern - Summer 2027",
+    "RCRA Intern (University at Buffalo Students ONLY)", "Solar Technician Apprentice", "Deputy Sheriff Cadet - Unclassified",
+])
+def test_more_titles_outside_the_field_at_engineering_firms(title):
+    assert classify(title, "civil_design").label == "excluded"
+
+
+@pytest.mark.parametrize("title, discipline", [
+    ("EH&S Summer 2027 Intern", "construction"), ("Hydrogeology Intern", "water"), ("Geophysics Intern", "geotechnical"),
+    ("Laboratory Intern", "materials"), ("Ecosystem Restoration Intern (Gainesville, VA)", "environmental"),
+    ("Power BI Intern", "data_analytics"),
+])
+def test_more_disciplines(title, discipline):
+    verdict = classify(title, "civil_design")
+    assert verdict.included and verdict.discipline == discipline, verdict.reasons

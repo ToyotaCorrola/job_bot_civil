@@ -177,3 +177,20 @@ def test_a_barred_place_abroad_is_out_of_scope():
 def test_a_county_cannot_be_placed():
     verdict = check("Southern Santa Clara County, CA")
     assert verdict.status == UNKNOWN and "county" in verdict.reason
+
+
+def test_twin_towns_share_their_state():
+    verdict = check("Minneapolis/St Paul, MN")
+    assert (verdict.status, verdict.metro) == (IN_SCOPE, "Minneapolis-St. Paul")
+
+
+def test_a_place_abroad_with_unnamed_others_is_out_of_scope():
+    assert check("Birmingham, United Kingdom +3").status == OUT_OF_SCOPE
+    assert check("Toronto, ON, Canada +1").status == OUT_OF_SCOPE
+    # A US town the map does not cover might still have an in-scope sibling.
+    assert check("College Station, TX +2").status == UNKNOWN
+
+
+def test_new_york_neighbourhoods_and_all_boroughs():
+    assert check("Whitestone, NY +1").tier == 1
+    assert check("Location NYC-ALL BOROS").tier == 1
