@@ -140,3 +140,52 @@ def test_empty_search():
     with patch("phlux.adapters.successfactors.get", return_value=response(NO_RESULTS)) as get:
         assert fetch(URL) == []
     assert get.call_count == 1
+
+
+# --- sites that draw the list by script: read from the page's own search service ---
+
+def _answer(entries, total):
+    mock = MagicMock()
+    mock.json.return_value = {"jobSearchResult": [{"response": e} for e in entries], "totalJobs": total}
+    return mock
+
+
+def _job(job_id, title, *places):
+    return {"id": job_id, "unifiedStandardTitle": title, "jobLocationShort": list(places), "urlTitle": title.replace(" ", "-")}
+
+
+def test_search_place():
+    from phlux.adapters.successfactors import search_place
+    assert search_place("Camden, NJ, USA, 8102<br/>") == "Camden, NJ"
+    assert search_place("Acushnet, Massachusetts, United States ") == "Acushnet, MA"
+    assert search_place("USA, ") == "USA"
+    assert search_place("") == ""
+
+
+def test_script_drawn_site_is_read_from_its_search_service():
+    from phlux.adapters import successfactors
+    shell = MagicMock()
+    shell.text = "<html><body><div id='app'></div></body></html>"
+    first = [_job(str(i), f"Intern {i}", "Camden, NJ, USA, 8102<br/>") for i in range(1, 11)]
+    second = [_job("11", "Engineering  Intern", "Camden, NJ, USA, 8102<br/>", "Voorhees, NJ, USA, 8043<br/>")]
+    with patch.object(successfactors, "get", return_value=shell), \
+         patch.object(successfactors, "post", side_effect=[_answer(first, 11), _answer(second, 11)]) as post:
+        postings = successfactors.fetch("https://jobs.acme.com/search/?q=intern&locationsearch=United+States")
+    assert len(postings) == 11
+    last = postings[-1]
+    assert (last.id, last.title, last.location) == ("successfactors:11", "Engineering Intern", "Camden, NJ; Voorhees, NJ")
+    assert last.url == "https://jobs.acme.com/job/Engineering--Intern/11-en_US"
+    call = post.call_args_list[0]
+    assert call.args == ("https://jobs.acme.com/services/recruiting/v1/jobs",)
+    assert (call.kwargs["json"]["keywords"], call.kwargs["json"]["location"], call.kwargs["json"]["pageNumber"]) == (
+        "intern", "United States", 0)
+    assert post.call_args_list[1].kwargs["json"]["pageNumber"] == 1
+
+
+def test_script_drawn_site_with_no_jobs():
+    from phlux.adapters import successfactors
+    shell = MagicMock()
+    shell.text = "<html><body></body></html>"
+    with patch.object(successfactors, "get", return_value=shell), \
+         patch.object(successfactors, "post", return_value=_answer([], 0)):
+        assert successfactors.fetch("https://jobs.acme.com/search/?q=intern") == []

@@ -25,6 +25,12 @@ when the sort order shifts between pages), another is made, up to
 :data:`WALKS` in all, and the jobs of every walk are kept, so a job never drops
 out of one run only to come back in the next.
 
+Newer sites draw the list by script, and the search page then has no jobs in
+it. Those are read from the service the page itself calls: a POST to
+``/services/recruiting/v1/jobs`` with the search's keywords and place, ten jobs
+an answer (``pageNumber`` from 0), each with its id, title, places and the
+slug of its page (``/job/<slug>/<id>-en_US``).
+
 Places are "City, ST, CC" or "City, CC" with country codes; they are written
 "North Reading, MA" or "Augsburg, Germany", and "San Jose, CA +1" for a job
 with more places.
@@ -38,7 +44,7 @@ from typing import Dict, List, Optional, Tuple
 from urllib.parse import urlencode, urlsplit, urlunsplit
 
 from ..models import Posting
-from .base import adapter, bare_url, format_place, get, query, soup, text, tidy_place
+from .base import adapter, bare_url, format_place, get, post, query, soup, text, tidy_place
 
 logger = logging.getLogger(__name__)
 
@@ -61,6 +67,10 @@ _JOB_ID = re.compile(r"/job/[^/]+/(\d+)/?$")
 _MORE = re.compile(r"\+\s*(\d+)\s*more", re.IGNORECASE)
 _NUMBER = re.compile(r"\d[\d,.]*")
 _CODE = re.compile(r"[A-Z]{2,3}")
+# The search service of the script-drawn template, and the most pages of it read (10 jobs each).
+SEARCH_PATH = "/services/recruiting/v1/jobs"
+SEARCH_MAX_PAGES = 60
+_HOME_COUNTRY = {"usa", "us", "united states", "united states of america"}
 
 
 def page_url(url: str, start: int) -> str:
@@ -112,7 +122,7 @@ def parse_results(html: str, base_url: str) -> Tuple[List[Posting], Optional[int
     total = int(re.sub(r"\D", "", numbers[-1])) if numbers else None
     rows = page.select(ROWS) or [link.parent for link in page.select(TITLE_LINK)]
     if total is None and not rows:
-        raise ValueError("No job list or result count: not a SuccessFactors search page")
+        raise NotServerRendered("No job list or result count: not a SuccessFactors search page")
     postings: Dict[str, Posting] = {}
     for row in rows:
         link = row.select_one(TITLE_LINK)
@@ -154,9 +164,78 @@ def walk(url: str) -> Tuple[Dict[str, Posting], Optional[int]]:
     return jobs, min(total, MAX_PAGES * step)
 
 
+class NotServerRendered(ValueError):
+    """The search page carries no job list: the site is on the script-drawn template."""
+
+
+def search_place(raw: str) -> str:
+    """Return a search-service place ("Camden, NJ, USA, 8102<br/>") as a person writes it ("Camden, NJ")."""
+    parts = [p.strip() for p in re.sub(r"<[^>]+>", " ", raw or "").split(",")]
+    parts = [p for p in parts if p and not p.replace("-", "").isdigit()]
+    if len(parts) > 1 and parts[-1].casefold() in _HOME_COUNTRY:
+        parts.pop()
+    return tidy_place(", ".join(parts))
+
+
+def parse_search(body: dict, base_url: str) -> Tuple[List[Posting], int]:
+    """Return the jobs of one search-service answer and the search's total."""
+    parts = urlsplit(base_url)
+    postings = []
+    for entry in body.get("jobSearchResult") or []:
+        job = entry.get("response") or {}
+        job_id, title = str(job.get("id") or ""), " ".join(str(job.get("unifiedStandardTitle") or "").split())
+        if not (job_id and title):
+            continue
+        places = unique_places(search_place(place) for place in job.get("jobLocationShort") or [])
+        slug = job.get("urlTitle") or job.get("unifiedUrlTitle") or "job"
+        postings.append(Posting(f"{NAME}:{job_id}", title, "; ".join(places),
+                                f"{parts.scheme}://{parts.netloc}/job/{slug}/{job_id}-en_US"))
+    return postings, int(body.get("totalJobs") or 0)
+
+
+def unique_places(places) -> List[str]:
+    seen: List[str] = []
+    for place in places:
+        if place and place not in seen:
+            seen.append(place)
+    return seen
+
+
+def search(url: str) -> List[Posting]:
+    """Return a search's jobs from the site's own search service (the script-drawn template).
+
+    The Link's ``q`` and ``locationsearch`` are sent as the keywords and the place.
+    """
+    parts = urlsplit(url)
+    params = query(url)
+    body = {"locale": "en_US", "pageNumber": 0, "sortBy": "", "keywords": (params.get("q") or [""])[0],
+            "location": (params.get("locationsearch") or [""])[0], "facetFilters": {}, "brand": "", "skills": [],
+            "categoryId": 0, "alertId": "", "rcmCandidateId": ""}
+    jobs: Dict[str, Posting] = {}
+    total = 0
+    for page in range(SEARCH_MAX_PAGES):
+        answer = post(f"{parts.scheme}://{parts.netloc}{SEARCH_PATH}", json=dict(body, pageNumber=page)).json()
+        found, total = parse_search(answer, url)
+        for posting in found:
+            jobs.setdefault(posting.id, posting)
+        if not found or len(jobs) >= total:
+            break
+    # The service counts a job once per place it is filed under, so a few short is usual.
+    if total - len(jobs) > max(3, total // 10):
+        logger.warning("%s lists %d jobs; read %d (give the Link a narrower search)", url, total, len(jobs))
+    return list(jobs.values())
+
+
 @adapter(NAME)
 def fetch(url: str, arg: str = "") -> List[Posting]:
     """Return the jobs a Career Site Builder search URL shows, across all its pages."""
+    try:
+        return _walks(url)
+    except NotServerRendered:
+        return search(url)
+
+
+def _walks(url: str) -> List[Posting]:
     jobs: Dict[str, Posting] = {}
     for attempt in range(WALKS):
         if attempt:
