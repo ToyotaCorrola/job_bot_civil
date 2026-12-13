@@ -5,7 +5,8 @@ A row's Link is the site's results page a person opens,
 Taleo Business Edition has no public JSON API, but that page lists its jobs in
 the HTML (``h4.oracletaleocwsv2-head-title a``) and says how many matched
 ("Positions Matched"). Longer lists load more rows as the visitor scrolls,
-from the link in ``a.jscroll-next``; this module follows those links.
+from the link in ``a.jscroll-next``; this module follows those links, keeping
+the first page's session cookie, without which they answer HTTP 500.
 
 A job's ``rid`` (its requisition id, in its ``viewRequisition`` link) is the
 stable key. That link, kept to the parameters that pick the job (``org``,
@@ -22,6 +23,8 @@ import logging
 import re
 from typing import Dict, List, Optional, Tuple
 from urllib.parse import parse_qs, urlencode, urljoin, urlsplit, urlunsplit
+
+import requests
 
 from ..models import Posting
 from .base import adapter, get, soup, text, tidy_place, unique
@@ -106,11 +109,13 @@ def fetch(url: str, arg: str = "") -> List[Posting]:
     next_url: Optional[str] = url
     seen_urls = set()
     column: Optional[int] = None
+    # The scroll links only answer a visitor who holds the first page's session cookie.
+    session = requests.Session()
     for _ in range(MAX_PAGES):
         if not next_url or next_url in seen_urls:
             break
         seen_urls.add(next_url)
-        html = get(next_url).text
+        html = get(next_url, session=session).text
         if column is None:
             column = location_column(soup(html))
         found, following, count = parse_results(html, next_url, column)

@@ -113,3 +113,11 @@ def test_scrolled_rows_use_the_first_pages_columns():
     with patch("phlux.adapters.taleo.get", side_effect=[response(p) for p in pages]):
         postings = fetch(URL)
     assert [p.location for p in postings] == ["San Jose, CA", "Bridgewater, NJ"]
+
+
+def test_scroll_links_are_read_in_the_first_pages_session():
+    pages = [page([row(1, "A")], 2, "searchResults?org=ACME&cws=47&act=next&rowFrom=1"), page([row(2, "B")])]
+    with patch("phlux.adapters.taleo.get", side_effect=[response(p) for p in pages]) as get:
+        fetch(URL)
+    sessions = [call.kwargs["session"] for call in get.call_args_list]
+    assert len(sessions) == 2 and sessions[0] is sessions[1] and hasattr(sessions[0], "cookies")
