@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://replace_me.github.io/phlux-civil/">
+<a href="https://toyotacorrola.github.io/job_bot_civil/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/phlux-dark.svg">
     <img src="assets/phlux.svg" alt="Phlux Civil" height="56">
@@ -10,18 +10,18 @@
 <p>Internships, co-ops and student roles in civil, environmental, water, structural, geotechnical, transportation and construction engineering, read from employers' own job boards.</p>
 
 <p>
-  <a href="https://replace_me.github.io/phlux-civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
-  <a href="https://github.com/REPLACE_ME/phlux-civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/REPLACE_ME/phlux-civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-0-475467?style=flat-square" alt="0 roles tracked">
+  <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
+  <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
+  <img src="https://img.shields.io/badge/roles_tracked-6k-475467?style=flat-square" alt="6,001 roles tracked">
 </p>
 
-<p><a href="https://replace_me.github.io/phlux-civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
+<p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
 
 </div>
 
 ## Latest roles
 
-Showing the 0 most recent of 0 roles tracked across 0 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 0 most recent of 6,001 roles tracked across 445 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
