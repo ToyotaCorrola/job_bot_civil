@@ -160,7 +160,7 @@ class TestSendEmail:
              patch("builtins.open", mock_open(read_data="{}")), \
              patch.dict(os.environ, {"GMAIL_APP_PASSWORD": "secret"}):
             send_email(intern_message, test=True)
-        smtp_instance.login.assert_called_once_with("REPLACE_ME", "secret")
+        smtp_instance.login.assert_called_once_with(main.load_email_config()["login"], "secret")
 
     def test_calls_send_message(self, intern_message):
         smtp_cls, smtp_instance = _make_smtp_mock()
@@ -211,7 +211,7 @@ class TestEmailThreading:
         msg = self._send(intern_message, threads)
         assert msg["In-Reply-To"] == "<root@phlux>"
         assert msg["References"] == "<root@phlux>"
-        assert msg["Subject"] == "🚀 New Internship Alerts!"  # Gmail threads only on a matching subject
+        assert msg["Subject"] == main.branding.INTERNSHIP_SUBJECT  # Gmail threads only on a matching subject
         assert threads["internship"]["message_id"] == "<root@phlux>"
 
     def test_kinds_keep_separate_threads(self, fulltime_message):
@@ -280,7 +280,7 @@ class TestSendEmailAll:
         msg = self._send(intern_message)
         assert msg["To"] == "all@x.com"  # a missing To header sent it to spam
         assert msg["Bcc"] is None  # "to" gets the usual alert, not a second copy
-        assert msg["Subject"] == "🚀 New Internship Alerts!"
+        assert msg["Subject"] == main.branding.INTERNSHIP_SUBJECT
 
     def test_test_send_goes_to_the_alert_address(self, intern_message):
         msg = self._send(intern_message, test=True)
@@ -343,3 +343,84 @@ class TestMainAlertsByAudience:
         assert list(sends) == ["usual"]
         assert (tmp_path / "storage.json").exists()
 
+
+
+# ── --dry-run ─────────────────────────────────────────────────────────────────
+
+class TestDryRun:
+    """A dry run writes the preview and neither saves storage nor sends anything."""
+
+    def _run(self, tmp_path, monkeypatch, argv, result=None, fixture=None):
+        monkeypatch.chdir(tmp_path)
+        (tmp_path / "icons.json").write_text("{}", encoding="utf-8")
+        if fixture is not None:
+            (tmp_path / "fixture.json").write_text(json.dumps(fixture), encoding="utf-8")
+        listed = [Company("Acme", "https://acme.com/careers", "sel")]
+        manager = MagicMock()
+        manager.return_value.scrape_companies.return_value = result or {
+            "data": {"companies": {}}, "new_jobs": {"companies": {}}}
+        smtp_cls, smtp_instance = _make_smtp_mock()
+        with patch("main.load_config"), patch("main.ScrapeManager", manager), \
+             patch("main.load_company_data", return_value=listed), \
+             patch("main.scrape_scope", return_value=(listed, listed)), \
+             patch("main.smtplib.SMTP_SSL", smtp_cls), \
+             patch("main.send_email") as send:
+            main.main(argv)
+        return manager, send, smtp_instance
+
+    def test_writes_preview_without_saving_or_sending(self, tmp_path, monkeypatch, intern_message):
+        result = {"data": {"companies": {}}, "new_jobs": intern_message}
+        manager, send, smtp = self._run(tmp_path, monkeypatch, ["--dry-run"], result)
+        preview = (tmp_path / "out" / "preview.html").read_text(encoding="utf-8")
+        assert "Software Engineer Intern" in preview
+        assert not (tmp_path / "storage.json").exists()
+        send.assert_not_called()
+        smtp.send_message.assert_not_called()
+
+    def test_seeding_run_previews_what_is_open(self, tmp_path, monkeypatch):
+        data = {"seed_new_companies": True, "companies": {"Acme": [
+            {"title": "Civil Engineering Intern", "date": "N/A"},
+            {"title": "Structural Intern", "date": "N/A", "closed": "2026-12-01"}]}}
+        self._run(tmp_path, monkeypatch, ["--dry-run"], {"data": data, "new_jobs": {"companies": {}}})
+        preview = (tmp_path / "out" / "preview.html").read_text(encoding="utf-8")
+        assert "Civil Engineering Intern" in preview and "Structural Intern" not in preview
+
+    def test_fixture_is_read_instead_of_scraping(self, tmp_path, monkeypatch, intern_message):
+        manager, _, _ = self._run(tmp_path, monkeypatch, ["--dry-run", "--fixture", "fixture.json"],
+                                  fixture=intern_message)
+        manager.return_value.scrape_companies.assert_not_called()
+        assert "Software Engineer Intern" in (tmp_path / "out" / "preview.html").read_text(encoding="utf-8")
+
+    def test_send_test_needs_dry_run(self, tmp_path, monkeypatch):
+        with pytest.raises(SystemExit):
+            self._run(tmp_path, monkeypatch, ["--send-test", "me@example.com"])
+
+    def test_send_test_goes_to_that_address_only(self, tmp_path, monkeypatch, intern_message):
+        sent = []
+        monkeypatch.chdir(tmp_path)
+        (tmp_path / "icons.json").write_text("{}", encoding="utf-8")
+        smtp_cls, smtp_instance = _make_smtp_mock()
+        smtp_instance.send_message.side_effect = lambda msg: sent.append(msg)
+        with patch("main.load_email_config", return_value=ALL_CFG), \
+             patch("main.smtplib.SMTP_SSL", smtp_cls), \
+             patch.dict(os.environ, {"GMAIL_APP_PASSWORD": "secret"}):
+            main.send_test(intern_message, "me@example.com")
+        assert sent[0]["To"] == "me@example.com" and sent[0]["Bcc"] is None
+        assert sent[0]["Subject"].startswith("[TEST] ")
+
+
+class TestUnconfiguredSender:
+    def test_run_stops_before_saving_when_alerts_cannot_be_sent(self, tmp_path, monkeypatch, intern_message):
+        monkeypatch.chdir(tmp_path)
+        listed = [Company("Acme", "https://acme.com/careers", "sel")]
+        manager = MagicMock()
+        manager.return_value.scrape_companies.return_value = {"data": {"companies": {}}, "new_jobs": intern_message}
+        cfg = {**ALL_CFG, "from": "REPLACE_ME", "login": "REPLACE_ME", "all_internships_bcc": []}
+        with patch("main.load_config"), patch("main.ScrapeManager", manager), \
+             patch("main.load_email_config", return_value=cfg), \
+             patch("main.load_company_data", return_value=listed), \
+             patch("main.scrape_scope", return_value=(listed, listed)), \
+             patch("main.send_email") as send, pytest.raises(SystemExit):
+            main.main()
+        send.assert_not_called()
+        assert not (tmp_path / "storage.json").exists()

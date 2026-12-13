@@ -1,11 +1,13 @@
 """Entry point: scrape companies, persist results, and send internship email alerts."""
 from __future__ import annotations
 
+import argparse
 import html
 import json
 import logging
 import os
 import smtplib
+import sys
 from datetime import datetime
 from email.message import EmailMessage
 from email.utils import make_msgid
@@ -14,7 +16,8 @@ from typing import Any, Callable, Dict, List, Optional, Set
 
 import pytz
 
-from phlux.config import load_company_list_setting, load_config, load_email_config
+from phlux import branding
+from phlux.config import load_company_list_setting, load_config, load_email_config, sender_configured
 from phlux.lists import scrape_scope
 from phlux.scraping import ScrapeManager, load_company_data
 from phlux.utils import is_full_time, is_internship, update_icons
@@ -77,22 +80,18 @@ def _format_email_html(message: Dict[str, Any], filter_fn: Callable[[str], bool]
         lines.append("</div>")
         lines.append('<hr style="margin-top: 20px; margin-bottom: 20px;">')
 
-    lines.append(
-        '<p style="font-family: monospace;">💻 View all companies at '
-        '<a href="https://github.com/Ph1so/phlux2.0" target="_blank">'
-        "github.com/Ph1so/phlux2.0</a></p>"
-    )
+    lines.append(branding.footer_html())
     return "\n".join(lines)
 
 
 def format_message_html(message: Dict[str, Any]) -> str:
     """Return the HTML body for the internship-alert email."""
-    return _format_email_html(message, is_internship, "Internships from Phi")
+    return _format_email_html(message, is_internship, branding.INTERNSHIP_HEADING)
 
 
 def format_message_html_fulltime(message: Dict[str, Any]) -> str:
     """Return the HTML body for the full-time-role alert email."""
-    return _format_email_html(message, is_full_time, "Full-Time Roles from Phi")
+    return _format_email_html(message, is_full_time, branding.FULLTIME_HEADING)
 
 
 # Top-level storage.json key holding the day's first alert of each kind, which
@@ -133,7 +132,7 @@ def _send_email_impl(
     today = datetime.now(EASTERN).date().isoformat()
     first = (threads or {}).get(kind)
     replying = bool(first) and first.get("date") == today
-    msg["Message-ID"] = make_msgid(domain="phlux")
+    msg["Message-ID"] = make_msgid(domain=branding.MESSAGE_ID_DOMAIN)
     if replying:
         msg["In-Reply-To"] = first["message_id"]
         msg["References"] = first["message_id"]
@@ -155,7 +154,7 @@ def send_email(message: Dict[str, Any], test: bool = False, threads: Optional[Di
     email_cfg = load_email_config()
     _send_email_impl(
         message,
-        subject="🚀 New Internship Alerts!",
+        subject=branding.INTERNSHIP_SUBJECT,
         bcc=email_cfg["internship_bcc"],
         format_fn=format_message_html,
         test=test,
@@ -175,7 +174,7 @@ def send_email_all(message: Dict[str, Any], test: bool = False, threads: Optiona
     email_cfg = load_email_config()
     _send_email_impl(
         message,
-        subject="🚀 New Internship Alerts!",
+        subject=branding.INTERNSHIP_SUBJECT,
         bcc=[],
         to=", ".join(email_cfg["all_internships_bcc"]),
         format_fn=format_message_html,
@@ -193,7 +192,7 @@ def send_email_fulltime(
     email_cfg = load_email_config()
     _send_email_impl(
         message,
-        subject="💼 New Full-Time Role Alerts!",
+        subject=branding.FULLTIME_SUBJECT,
         bcc=email_cfg["fulltime_bcc"],
         format_fn=format_message_html_fulltime,
         test=test,
@@ -230,11 +229,125 @@ def has_full_time_roles(message: dict) -> bool:
     )
 
 
+# ── Dry run ───────────────────────────────────────────────────────────────────
+
+PREVIEW_PATH = Path("out") / "preview.html"
+
+
+def open_postings(data: Dict[str, Any], companies) -> Dict[str, Any]:
+    """Return every posting in storage *data* that is still open, shaped like ``new_jobs``.
+
+    A dry run on a seeding storage file has nothing "new" (seeding records the
+    backlog silently), so its preview shows what is open instead.
+    """
+    from phlux.utils import board_link
+
+    message: Dict[str, Any] = {"companies": {}}
+    for company in companies:
+        jobs = [j for j in data.get("companies", {}).get(company.name, [])
+                if isinstance(j, dict) and "closed" not in j]
+        if jobs:
+            message["companies"][company.name] = {"jobs": jobs, "link": board_link(company.link)}
+    return message
+
+
+def write_preview(message: Dict[str, Any], note: str = "", path: Path = PREVIEW_PATH) -> Path:
+    """Write the alert email for *message* to *path* as a page to open in a browser; send nothing."""
+    body = format_message_html(message)
+    banner = (f'<p style="font-family: monospace; background: #fff3cd; padding: 8px;">{html.escape(note)}</p>'
+              if note else "")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(
+        f'<!doctype html><html><head><meta charset="utf-8"><title>{html.escape(branding.INTERNSHIP_SUBJECT)}'
+        f"</title></head><body>{banner}{body}</body></html>",
+        encoding="utf-8",
+    )
+    return path
+
+
+def send_test(message: Dict[str, Any], address: str) -> None:
+    """Email the preview of *message* to *address* alone, marked as a test.
+
+    ``EMAIL.to`` and the BCC lists are not used, and the day's alert thread is
+    left alone, so a test can't reach the person the alerts are for.
+    """
+    email_cfg = load_email_config()
+    if not sender_configured(email_cfg):
+        raise SystemExit("Fill in EMAIL.from and EMAIL.login in config.json before sending a test (see SETUP.md).")
+    _send_email_impl(
+        message,
+        subject=f"[TEST] {branding.INTERNSHIP_SUBJECT}",
+        bcc=[],
+        to=address,
+        format_fn=format_message_html,
+        test=False,
+        email_cfg=email_cfg,
+    )
+    print(f"Test email sent to {address} only.")
+
+
+def dry_run(fixture: Optional[str] = None, send_test_to: Optional[str] = None) -> Path:
+    """Scrape (or read *fixture*), build the alert email and write it to ``out/preview.html``.
+
+    ``storage.json`` is not written and nothing goes to ``EMAIL.to``. With
+    *send_test_to*, the preview is also emailed to that one address. *fixture*
+    is a JSON file shaped like a run's new jobs:
+    ``{"companies": {name: {"jobs": [...], "link": ...}}}``.
+    """
+    path, message = _dry_run_preview(fixture)
+    if send_test_to:
+        send_test(message, send_test_to)
+    return path
+
+
+def _dry_run_preview(fixture: Optional[str] = None):
+    """Write the preview and return ``(path, message)``."""
+    if fixture:
+        message = json.loads(Path(fixture).read_text(encoding="utf-8"))
+        path = write_preview(message, f"Dry run from fixture {fixture}: nothing was scraped or sent.")
+        print(f"Dry run: wrote {path} from {fixture}. Nothing sent.")
+        return path, message
+    manager = ScrapeManager()
+    companies, _ = scrape_scope(load_company_data(), load_company_list_setting(), everything=False)
+    if not companies:
+        print("No companies selected — check COMPANY_LIST in config.json.")
+        return write_preview({"companies": {}}, "Dry run: no companies selected."), {"companies": {}}
+    result = manager.scrape_companies(companies=companies)
+    new_jobs = result["new_jobs"]
+    if new_jobs.get("companies"):
+        note = "Dry run: these postings are new since storage.json was last saved. Nothing was sent or saved."
+        message = new_jobs
+    else:
+        note = ("Dry run: nothing is new against storage.json (a seeding run records the backlog silently), "
+                "so this shows every posting open right now. Nothing was sent or saved.")
+        message = open_postings(result["data"], companies)
+    path = write_preview(message, note)
+    print(f"Dry run: wrote {path}. Nothing sent, storage.json untouched.")
+    return path, message
+
+
 # ── Main ──────────────────────────────────────────────────────────────────────
 
-def main() -> None:
-    """Run the full scrape → store → alert pipeline."""
+def build_parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(description="Scrape the company list, save what is new and email it.")
+    parser.add_argument("--dry-run", action="store_true",
+                        help="scrape, write the email to out/preview.html, send and save nothing")
+    parser.add_argument("--fixture", metavar="JSON",
+                        help="with --dry-run: build the preview from this file instead of scraping")
+    parser.add_argument("--send-test", metavar="ADDRESS",
+                        help="with --dry-run: also email the preview to this one address (never to EMAIL.to)")
+    return parser
+
+
+def main(argv: Optional[List[str]] = None) -> None:
+    """Run the full scrape → store → alert pipeline (or, with ``--dry-run``, only preview it)."""
+    args = build_parser().parse_args(argv or [])
     load_config()
+    if args.send_test and not args.dry_run:
+        raise SystemExit("--send-test only works together with --dry-run.")
+    if args.dry_run or args.fixture:
+        dry_run(args.fixture, args.send_test)
+        return
     manager = ScrapeManager()
     email_cfg = load_email_config()
     everyone = bool(email_cfg["all_internships_bcc"])
@@ -250,14 +363,23 @@ def main() -> None:
     data = result["data"]
     storage = Path("storage.json")
 
+    new_jobs = result["new_jobs"]
+    listed_jobs = only_companies(new_jobs, listed_names)
+    if has_internships(listed_jobs) and not sender_configured(email_cfg):
+        # Stop before saving: once storage.json records these postings they are
+        # never "new" again, so an alert that cannot be sent would be lost.
+        raise SystemExit(
+            "config.json still has the REPLACE_ME sender address, so the alert for this run's new "
+            "internships cannot be sent. Fill in EMAIL.from and EMAIL.login (see SETUP.md) and run again; "
+            "storage.json was left untouched so nothing is lost."
+        )
+
     storage.write_text(json.dumps(data, indent=2), encoding="utf-8")
 
-    new_jobs = result["new_jobs"]
     if new_jobs.get("companies"):
         update_icons(companies=companies)
         threads = data.setdefault(THREADS_KEY, {})
         # The usual alerts cover the company list only, as before.
-        listed_jobs = only_companies(new_jobs, listed_names)
         if has_internships(listed_jobs):
             send_email(listed_jobs, test=False, threads=threads)
         else:
@@ -283,4 +405,4 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    main(sys.argv[1:])

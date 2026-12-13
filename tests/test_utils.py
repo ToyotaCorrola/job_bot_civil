@@ -203,3 +203,17 @@ class TestUpdateIcons:
              patch("phlux.utils.json.dump"), \
              patch.dict(os.environ, _ICONS_ID_ENV):
             update_icons([_make_company("EmptyCo")])  # must not raise
+
+
+def test_update_icons_without_a_key_is_skipped_quietly(tmp_path, caplog):
+    """ICONS_ID is optional: no request is made and icons.json is not touched."""
+    import phlux.utils as utils
+    icons = tmp_path / "icons.json"
+    with patch.object(utils, "_ICONS_PATH", icons), patch.object(utils, "_ICONS_KEY_WARNED", False), \
+         patch("phlux.utils.requests.get") as get, patch.dict(os.environ, {"ICONS_ID": ""}), \
+         caplog.at_level("INFO", logger="phlux.utils"):
+        update_icons([_make_company("Acme")])
+        update_icons([_make_company("Acme")])
+    get.assert_not_called()
+    assert not icons.exists()
+    assert sum("ICONS_ID is not set" in r.message for r in caplog.records) == 1

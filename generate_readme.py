@@ -14,6 +14,7 @@ from datetime import date
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
+from phlux import branding
 from phlux.scraping import load_company_data
 from phlux.utils import board_link, update_icons
 
@@ -21,30 +22,47 @@ from phlux.utils import board_link, update_icons
 MAX_PAGE_BYTES = 450_000
 README_MAX_ROWS = 1000
 LISTINGS_DIR = Path("listings")
-# Where the job-scraper workflow deploys python -m phlux.site.
-SITE_URL = "https://ph1so.github.io/phlux2.0/"
-# The README's masthead: the Phlux logo (with a dark-mode version),
+# The README's masthead: the logo (with a dark-mode version),
 # a one-line description, status badges and the main links.
 HEADER = """<div align="center">
 
 <a href="{site}">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/phlux-dark.svg">
-    <img src="assets/phlux.svg" alt="phlux" height="56">
+    <img src="assets/phlux.svg" alt="{name}" height="56">
   </picture>
 </a>
 
-<p>Internship openings from the job boards of robotics and tech companies, checked every hour.</p>
+<p>{tagline}</p>
 
 <p>
   <a href="{site}"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
-  <a href="https://github.com/Ph1so/phlux2.0/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/Ph1so/phlux2.0/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
+  <a href="{repo}/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/{slug}/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
   <img src="https://img.shields.io/badge/roles_tracked-{roles}-475467?style=flat-square" alt="{roles_full} roles tracked">
 </p>
 
-<p><a href="{site}"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a></p>
+<p><a href="{site}"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
 
 </div>
+"""
+
+
+# What the project is, under the table (the README is regenerated on every run).
+ABOUT = """## About
+
+A bot reads the careers boards of the companies in [`lists/civil.json`](lists/civil.json)
+(how each is read is in [`companies.csv`](companies.csv)), records what it finds in
+`storage.json`, and emails the new internships that pass three filters:
+
+- **Field** ([`relevance.json`](relevance.json)): civil, environmental, water, structural,
+  geotechnical, transportation and construction roles, plus data and analytics roles at those
+  employers. Accounting, HR, marketing and the like are dropped.
+- **Location** ([`locations.json`](locations.json)): New York, New Jersey, Boston, Washington DC,
+  the Bay Area and Los Angeles first, then other large metros and smaller cities. Rural sites are dropped.
+- **Class standing**: postings that ask for junior or senior standing are set apart; ones open to
+  first- and second-year students are flagged.
+
+Setting it up is in [`SETUP.md`](SETUP.md); the choices made building it are in [`DECISIONS.md`](DECISIONS.md).
 """
 
 
@@ -202,7 +220,9 @@ def generate_readme(
 
     def render(n: int) -> str:
         lines = [
-            HEADER.format(site=SITE_URL, roles=_compact(len(tracked)), roles_full=f"{len(tracked):,}"),
+            HEADER.format(site=branding.site_url(), repo=branding.repo_url(), slug=branding.repo_slug(),
+                          name=branding.DISPLAY_NAME, tagline=branding.TAGLINE,
+                          roles=_compact(len(tracked)), roles_full=f"{len(tracked):,}"),
             "## Latest roles\n",
             f"Showing the {n:,} most recent of {len(tracked):,} roles tracked across "
             f"{total_companies} companies. ⭐️ marks internships and co-ops. "
@@ -223,9 +243,10 @@ def generate_readme(
   </tbody>
 </table>
 
-<sub>Updated every hour by the <a href=".github/workflows/job-scraper.yml">job scraper</a>. \
+<sub>Updated every three hours, 7am to 10pm Eastern, by the <a href=".github/workflows/job-scraper.yml">job scraper</a>. \
 Roles link straight to their postings where the job board gives one.</sub>
 """,
+            ABOUT,
         ]
         return "\n".join(lines)
 

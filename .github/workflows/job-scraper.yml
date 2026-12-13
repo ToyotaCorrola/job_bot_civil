@@ -7,8 +7,8 @@ on:
   push:
     branches:
       - main
-  # Hourly, 6am-11pm Eastern: hourly.yml starts each run, since GitHub's own
-  # schedule fires only a few of its hourly slots a day.
+  # Every 3 hours, 7am-10pm Eastern: hourly.yml starts each run, since GitHub's
+  # own schedule fires only a few of its slots a day.
   workflow_dispatch:
 
 permissions:
@@ -21,9 +21,13 @@ concurrency:
   cancel-in-progress: false
 
 env:
+  # Required: the sender account's Gmail app password (see SETUP.md).
   GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+  # Optional. Without the USAJOBS pair the federal rows are skipped; without
+  # ICONS_ID (a Brandfetch client id) emails and pages simply carry no logos.
+  USAJOBS_API_KEY: ${{ secrets.USAJOBS_API_KEY }}
+  USAJOBS_USER_AGENT_EMAIL: ${{ secrets.USAJOBS_USER_AGENT_EMAIL }}
   ICONS_ID: ${{ secrets.ICONS_ID }}
-  ICONS_API: ${{ secrets.ICONS_API }}
 
 jobs:
   run:
@@ -34,7 +38,8 @@ jobs:
           # Latest main, not the commit that triggered this run: a run that
           # waited behind another must start from the storage it just saved.
           ref: main
-          token: ${{ secrets.GH_ACTIONS_TOKEN }}
+          # Optional personal token; the run's own token can push the bot's commits too.
+          token: ${{ secrets.GH_ACTIONS_TOKEN || github.token }}
           persist-credentials: true
 
       - uses: actions/setup-python@v4
@@ -52,7 +57,7 @@ jobs:
           python -m venv .venv
           .venv/bin/pip install --upgrade pip
           .venv/bin/pip install -r requirements.txt
-          # A virtual display: Tesla's bot check refuses headless Chrome.
+          # A virtual display, for any row that still needs a real browser.
           sudo apt-get install -y -q xvfb
 
       - name: Scrape jobs
@@ -85,7 +90,7 @@ jobs:
 
       # The site comes after the commit and can't fail the job: a failed job
       # starts the retry job, which scrapes and emails again.
-      - name: Build the Phlux site
+      - name: Build the site
         id: site
         continue-on-error: true
         run: .venv/bin/python -m phlux.site --out site
@@ -127,7 +132,8 @@ jobs:
           # Latest main, not the commit that triggered this run: a run that
           # waited behind another must start from the storage it just saved.
           ref: main
-          token: ${{ secrets.GH_ACTIONS_TOKEN }}
+          # Optional personal token; the run's own token can push the bot's commits too.
+          token: ${{ secrets.GH_ACTIONS_TOKEN || github.token }}
           persist-credentials: true
 
       - uses: actions/setup-python@v4
@@ -145,7 +151,7 @@ jobs:
           python -m venv .venv
           .venv/bin/pip install --upgrade pip
           .venv/bin/pip install -r requirements.txt
-          # A virtual display: Tesla's bot check refuses headless Chrome.
+          # A virtual display, for any row that still needs a real browser.
           sudo apt-get install -y -q xvfb
 
       - name: Scrape jobs (retry)

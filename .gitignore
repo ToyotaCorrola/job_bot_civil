@@ -1,8 +1,14 @@
 venv
+.venv
 .env
 __pycache__
+.pytest_cache
 analysis
-# Real emails used by tracker/test/eval.js; never commit (public repo)
-tracker/test/fixtures/
 # Built by python -m phlux.site and deployed to GitHub Pages, never committed
 /site/
+# Dry-run previews and scrape reports (python main.py --dry-run)
+/out/
+# Personal documents and the build brief stay out of the (public) repository
+*.pdf
+Phlux-Civil-Claude-Code-Prompt.md
+.DS_Store

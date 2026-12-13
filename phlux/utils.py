@@ -24,6 +24,8 @@ logger = logging.getLogger(__name__)
 
 _ICONS_PATH = Path(__file__).resolve().parent.parent / "icons.json"
 _CHROME_DRIVER_PATH: str | None = None
+# Set once the missing-key notice has been logged, so a run says it only once.
+_ICONS_KEY_WARNED = False
 
 
 def _get_chrome_driver_path() -> str:
@@ -151,12 +153,20 @@ def update_icons(companies: List[Company]) -> None:
     """Fetch and cache brand logos for each company via the Brandfetch API.
 
     Existing entries in ``icons.json`` are preserved; only missing companies
-    trigger a network request.
+    trigger a network request. Without an ``ICONS_ID`` key (it is optional)
+    nothing is fetched and ``icons.json`` is left alone; that is logged once.
 
     Args:
         companies: List of Company objects whose names will be looked up.
     """
-    icons_id = os.environ["ICONS_ID"]
+    icons_id = (os.environ.get("ICONS_ID") or "").strip()
+    if not icons_id:
+        # Logos are decoration: without a Brandfetch key the run carries on without them.
+        global _ICONS_KEY_WARNED
+        if not _ICONS_KEY_WARNED:
+            logger.info("ICONS_ID is not set: skipping company logos")
+            _ICONS_KEY_WARNED = True
+        return
 
     try:
         with open(_ICONS_PATH, "r", encoding="utf-8") as f:

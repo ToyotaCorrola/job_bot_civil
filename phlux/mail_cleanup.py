@@ -23,11 +23,13 @@ from email.header import decode_header, make_header
 from email.utils import parseaddr
 from typing import List, Optional
 
+from phlux import branding
 from phlux.config import load_email_config
 
 logger = logging.getLogger(__name__)
 
-INTERNSHIP_SUBJECT = "🚀 New Internship Alerts!"
+# The same constant main.py sends with, so the two can never drift apart.
+INTERNSHIP_SUBJECT = branding.INTERNSHIP_SUBJECT
 MAX_AGE_DAYS = 14
 IMAP_HOST = "imap.gmail.com"
 
@@ -74,7 +76,7 @@ def cleanup_old_alerts(max_age_days: int = MAX_AGE_DAYS, dry_run: bool = False) 
         imap.select(f'"{_find_folder(imap, chr(92) + "All")}"')
 
         # Gmail-side prefilter; every hit is re-verified below before trashing.
-        query = f'from:{sender} subject:(New Internship Alerts) older_than:{max_age_days}d'
+        query = f'from:{sender} subject:({branding.INTERNSHIP_SUBJECT_SEARCH}) older_than:{max_age_days}d'
         _, data = imap.uid("SEARCH", "X-GM-RAW", f'"{query}"')
         uids = data[0].split() if data and data[0] else []
 

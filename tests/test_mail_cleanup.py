@@ -1,7 +1,7 @@
 """Tests for phlux/mail_cleanup.py."""
-from phlux.mail_cleanup import is_bot_internship_alert
+from phlux.mail_cleanup import INTERNSHIP_SUBJECT, is_bot_internship_alert
 
-BOT = "REPLACE_ME"
+BOT = "bot@example.com"
 
 
 def _headers(from_: str, subject: str) -> bytes:
@@ -11,15 +11,15 @@ def _headers(from_: str, subject: str) -> bytes:
 
 
 def test_matches_bot_internship_alert():
-    assert is_bot_internship_alert(_headers(BOT, "🚀 New Internship Alerts!"), BOT)
+    assert is_bot_internship_alert(_headers(BOT, INTERNSHIP_SUBJECT), BOT)
 
 
 def test_matches_display_name_and_case():
-    assert is_bot_internship_alert(_headers(f"Phi <{BOT.upper()}>", "🚀 New Internship Alerts!"), BOT)
+    assert is_bot_internship_alert(_headers(f"Bot <{BOT.upper()}>", INTERNSHIP_SUBJECT), BOT)
 
 
 def test_rejects_other_sender():
-    assert not is_bot_internship_alert(_headers("someone@gmail.com", "🚀 New Internship Alerts!"), BOT)
+    assert not is_bot_internship_alert(_headers("someone@gmail.com", INTERNSHIP_SUBJECT), BOT)
 
 
 def test_rejects_fulltime_alert():
@@ -27,8 +27,8 @@ def test_rejects_fulltime_alert():
 
 
 def test_rejects_reply_and_forward():
-    assert not is_bot_internship_alert(_headers(BOT, "Re: 🚀 New Internship Alerts!"), BOT)
-    assert not is_bot_internship_alert(_headers(BOT, "Fwd: 🚀 New Internship Alerts!"), BOT)
+    assert not is_bot_internship_alert(_headers(BOT, "Re: " + INTERNSHIP_SUBJECT), BOT)
+    assert not is_bot_internship_alert(_headers(BOT, "Fwd: " + INTERNSHIP_SUBJECT), BOT)
 
 
 def test_rejects_other_email_from_self():

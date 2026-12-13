@@ -1,6 +1,7 @@
 name: Scraper Health
 
-# Monday mornings: email the alert address (never the BCC list) which companies'
+# Monday mornings: email the bot's operator (EMAIL.health_to in config.json, else
+# the sender's own address; never the person the alerts are for) which companies'
 # scraping has gone wrong: failing, not checked lately, or stuck on a drop.
 # It reads storage.json only; nothing is scraped or committed.
 on:

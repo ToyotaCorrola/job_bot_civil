@@ -40,10 +40,10 @@ def test_status_for_the_site():
 def test_email_names_the_problems():
     issues = find_issues(storage(), ["Acme", "Beta", "Echo"], TODAY)
     subject, body = render_email(issues, 3, TODAY)
-    assert subject == "phlux health: 1 of 3 companies need a look"
+    assert subject == "phlux-civil health: 1 of 3 companies need a look"
     assert "Scrape failing (1)" in body and "<b>Beta</b> since 2026-11-01: HTTPError: 403 Forbidden" in body
     assert "Nothing listed (1)" in body
-    assert render_email([], 3, TODAY)[0] == "phlux health: all 3 companies scraping fine"
+    assert render_email([], 3, TODAY)[0] == "phlux-civil health: all 3 companies scraping fine"
 
 
 def test_send_goes_to_the_alert_address_only():

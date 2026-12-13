@@ -13,8 +13,9 @@ Storage already holds what's needed to notice, so nothing here scrapes:
 * A company checked recently with nothing open at all is listed too, as a
   board that may have moved; often it simply isn't hiring.
 
-``python -m phlux.health`` prints the report; ``--email`` sends it to the
-address alerts go to (never the BCC list), which the weekly workflow does.
+``python -m phlux.health`` prints the report; ``--email`` sends it to the bot's
+operator (``EMAIL.health_to``, else the sender's own address; never the person
+the alerts are for), which the weekly workflow does.
 """
 from __future__ import annotations
 
@@ -30,6 +31,7 @@ from typing import Dict, Iterable, List, Optional
 
 import pytz
 
+from . import branding
 from .config import load_email_config
 from .lists import REPO_ROOT, scraped_companies
 from .scraping import CHECKED_KEY, FAILING_KEY, PENDING_KEY
@@ -91,9 +93,10 @@ def status(issue: Optional[Issue]) -> Dict:
 def render_email(issues: List[Issue], total: int, today: date) -> tuple[str, str]:
     """Return the weekly email's subject and HTML body."""
     serious = [i for i in issues if i.kind != EMPTY]
-    subject = (f"phlux health: {len(serious)} of {total} companies need a look" if serious
-               else f"phlux health: all {total} companies scraping fine")
-    lines = [f'<h2 style="font-family: sans-serif;">Scraper health, {today:%b %-d}</h2>',
+    subject = (f"{branding.HEALTH_SUBJECT_PREFIX}: {len(serious)} of {total} companies need a look" if serious
+               else f"{branding.HEALTH_SUBJECT_PREFIX}: all {total} companies scraping fine")
+    # "%-d" is not portable (Windows has no such directive), so the day is formatted apart.
+    lines = [f'<h2 style="font-family: sans-serif;">Scraper health, {today:%b} {today.day}</h2>',
              f'<p style="font-family: sans-serif;">{total - len(serious)} of {total} companies scraped fine this week.</p>']
     for kind, title in TITLES.items():
         group = [i for i in issues if i.kind == kind]
@@ -109,10 +112,14 @@ def render_email(issues: List[Issue], total: int, today: date) -> tuple[str, str
 
 
 def send(subject: str, body: str) -> None:
-    """Email *body* to the alert address only (never the BCC list)."""
+    """Email *body* to whoever runs the bot: ``EMAIL.health_to``, else the sender's own address.
+
+    The alert address (``EMAIL.to``) is the person the internships are for, who
+    has no use for a report about broken scrapers.
+    """
     cfg = load_email_config()
     msg = EmailMessage()
-    msg["Subject"], msg["From"], msg["To"] = subject, cfg["from"], cfg["to"]
+    msg["Subject"], msg["From"], msg["To"] = subject, cfg["from"], cfg.get("health_to") or cfg["from"]
     msg.set_content("This email contains HTML. Please view it in an HTML-compatible client.")
     msg.add_alternative(body, subtype="html")
     with smtplib.SMTP_SSL("smtp.gmail.com", 465) as smtp:
@@ -127,7 +134,7 @@ def active_companies() -> List[str]:
 
 def main(argv: Optional[List[str]] = None) -> None:
     parser = argparse.ArgumentParser(prog="python -m phlux.health", description=__doc__.splitlines()[0])
-    parser.add_argument("--email", action="store_true", help="Send the report to the alert address.")
+    parser.add_argument("--email", action="store_true", help="Send the report to the bot's operator.")
     args = parser.parse_args(argv)
     storage = json.loads((REPO_ROOT / "storage.json").read_text(encoding="utf-8"))
     names = active_companies()

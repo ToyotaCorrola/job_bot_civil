@@ -1,6 +1,7 @@
 name: Company Discovery
 
-# Weekly: find robotics companies phlux doesn't track yet and the job board each
+# Weekly: find civil engineering and construction companies phlux-civil doesn't
+# track yet (from discovery/seeds.txt and discovery/enr-seeds.csv) and the job board each
 # uses, and commit discovery/ (candidates.json and README.md). It only suggests
 # rows; companies.csv, lists/ and storage.json are never touched.
 on:

@@ -1,13 +1,21 @@
-name: Hourly Scrape
+name: Scrape Schedule
 
-# Starts the job scraper once an hour, 6am-11pm Eastern. GitHub's schedule on
-# its own fires only 2-4 of its hourly slots a day, so each run of this
-# workflow starts the scraper, waits an hour, then starts its own next run.
+# Starts the job scraper every 3 hours between 7am and 10pm Eastern (about
+# 7am, 10am, 1pm, 4pm, 7pm and 10pm). Fewer runs than an hourly schedule also
+# means fewer rate-limit refusals from Workday boards.
+#
+# GitHub's own schedule fires only a few of its slots a day, so this workflow
+# keeps itself going: each run checks whether a scrape is due, waits an hour,
+# then starts its own next run. A scrape is due when the hour is 7am-10pm
+# Eastern and the last scraper run began at least 170 minutes ago, so a tick
+# that drifts across an hour boundary neither skips a slot nor doubles one.
 #
 # The schedule here is only a backup that restarts the loop if it ever stops
 # (a failed run, or the workflow turned off and on). While the loop is going, a
 # run the schedule adds waits as pending and the loop's next run replaces it, so
 # there is only ever one loop.
+#
+# (The file keeps its old name so links and the loop's own reference still work.)
 on:
   schedule:
     - cron: '17 * * * *'
@@ -17,7 +25,7 @@ permissions:
   actions: write
 
 concurrency:
-  group: hourly-scrape
+  group: scrape-schedule
   cancel-in-progress: false
 
 jobs:
@@ -27,18 +35,31 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
+      # Minutes between scrapes, with slack for the loop's own drift.
+      MIN_GAP_MINUTES: 170
     steps:
-      - name: Start the job scraper
+      - name: Start the job scraper if one is due
         run: |
           hour=$(TZ=America/New_York date +%-H)
-          if [ "$hour" -ge 6 ] && [ "$hour" -le 23 ]; then
+          if [ "$hour" -lt 7 ] || [ "$hour" -gt 22 ]; then
+            echo "Outside 7am-10pm Eastern (hour $hour): no scrape"
+            exit 0
+          fi
+          last=$(gh run list --workflow job-scraper.yml --limit 1 --json createdAt --jq '.[0].createdAt // empty' || true)
+          if [ -n "$last" ]; then
+            since=$(( ( $(date +%s) - $(date -d "$last" +%s) ) / 60 ))
+          else
+            since=$MIN_GAP_MINUTES
+          fi
+          if [ "$since" -ge "$MIN_GAP_MINUTES" ]; then
+            echo "Last scrape began $since minutes ago: starting one"
             gh workflow run job-scraper.yml --ref main
           else
-            echo "Night in Eastern time (hour $hour): no scrape this hour"
+            echo "Last scrape began $since minutes ago: next one is due after $MIN_GAP_MINUTES"
           fi
 
       - name: Wait an hour
         run: sleep 3540
 
-      - name: Start the next hour's run
+      - name: Start the next tick
         run: gh workflow run hourly.yml --ref main
