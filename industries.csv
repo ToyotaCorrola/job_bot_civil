@@ -161,24 +161,37 @@ EXP,civil_design,top,"buildings, infrastructure and transportation engineering"
 Exponent,structural,top,"engineering and scientific consulting, failure analysis (civil and structural practices)"
 Fairfax County,public_agency,top,"county government: public works, stormwater"
 Fehr & Peers,transportation,mid,
+Feldman Geospatial,civil_design,small,"land surveying, 3D laser scanning and geospatial"
 Ferreira Construction,construction,mid,
+First Environment,water_env,small,"environmental engineering, remediation and sustainability consulting"
 Flatiron Dragados,construction,top,
 Fluor,construction,top,
 Foulger-Pratt,construction,mid,developer and general contractor
+Foursquare ITP,transportation,small,transit planning
 Freese and Nichols,water_env,top,
 French & Parrello Associates,civil_design,mid,
+Freyer & Laureta,civil_design,small,civil engineering and surveying for public works
 Froehling & Robertson,geotech_materials,mid,"geotechnical, environmental and materials testing engineering"
 Fugro,geotech_materials,top,geotechnical site investigation and geo-data
+Fuscoe Engineering,civil_design,small,
+Gall Zeidler Consultants,geotech_materials,small,tunnel design and geotechnical engineering
 Gardiner & Theobald,cm_program_mgmt,mid,
 Garney Construction,construction,mid,water and wastewater contractor
 Garver,transportation,top,"aviation, transportation, water"
 GEI Consultants,geotech_materials,mid,"geotechnical, water resources, environmental"
+Geo-Logic Associates,geotech_materials,small,"geotechnical, environmental and solid waste engineering"
 Geo-Technology Associates,geotech_materials,mid,"geotechnical and environmental engineering, materials testing"
+Geocomp,geotech_materials,small,"geotechnical instrumentation, monitoring and lab testing"
 GeoEngineers,geotech_materials,mid,"geotechnical, environmental, pipelines"
 Geosyntec Consultants,water_env,top,"environmental remediation, geotechnical, water resources"
 GFT (Gannett Fleming),transportation,top,"transit, highways, bridges, water, dams"
 GHD,water_env,top,"water, environment, transportation and buildings engineering"
 Gilbane Building Company,construction,top,
+Gilsanz Murray Steficek,structural,small,"building structures, building envelope, inspections"
+Glotman Simpson,structural,small,building structures
+GM2 Associates,transportation,small,"bridge, highway and geotechnical engineering, construction inspection"
+Gordon,civil_design,small,"land development, survey, landscape architecture"
+Gorove Slade,transportation,small,traffic engineering and transportation planning
 GPI (Greenman-Pedersen),transportation,top,transportation design and construction inspection
 Granite Construction,construction,top,
 Graniterock,construction,mid,construction materials and heavy civil contractor
@@ -187,6 +200,8 @@ Great Lakes Dredge & Dock,construction,mid,
 Groundwater & Environmental Services,water_env,mid,environmental remediation and site assessment
 GZA GeoEnvironmental,geotech_materials,mid,"geotechnical, environmental, water"
 Halff,civil_design,top,"water resources, transportation, land development"
+Hamel Builders,construction,small,multifamily general contractor
+Hancock Associates,civil_design,small,"land surveying, civil engineering and wetland science"
 Hardesty & Hanover,transportation,mid,"movable and fixed bridges, highways"
 Harkins Builders,construction,mid,multifamily and commercial general contractor
 Harris & Associates,cm_program_mgmt,mid,"civil engineering, program and construction management"
@@ -196,37 +211,57 @@ HDR,civil_design,top,"multidisciplinary: water, transportation, resources"
 Heidelberg Materials,manufacturer,top,
 Hensel Phelps,construction,top,"general contractor: buildings, aviation, water"
 Hill International,cm_program_mgmt,top,
+Hillis-Carnes Engineering Associates,geotech_materials,small,"geotechnical, construction materials testing"
 Hines,developer_owner,top,"real estate developer, investor and manager"
+Hirani Group,civil_design,small,"engineering, land surveying, construction inspection"
 HITT Contracting,construction,top,
 HNTB,transportation,top,"bridges, highways, transit, aviation"
 Holder Construction,construction,top,
 Holmes,structural,mid,"building structures, fire engineering"
 Holt Construction,construction,mid,"construction manager / general contractor: aviation, healthcare, commercial"
+Howard Stein Hudson,transportation,small,
+Hoyle Tanner,transportation,small,"airports, bridges and municipal engineering"
 Huitt-Zollars,civil_design,mid,"civil engineering, architecture and surveying"
+IEW Construction Group,construction,small,heavy civil and bridge contractor
 IMEG,civil_design,top,"MEP, structural and civil building engineering"
+InSite Engineering,civil_design,small,land development civil engineering and surveying
 Intertek PSI,geotech_materials,top,
 Irvine Ranch Water District,public_agency,mid,water district
 Jacobs,civil_design,top,"multidiscipline infrastructure, water, transportation, federal"
 JE Dunn Construction,construction,top,"general contractor: healthcare, mission critical, education"
 JLL,cm_program_mgmt,top,
+John A. Martin & Associates,structural,small,building structures
 John Moriarty & Associates,construction,mid,"general contractor / construction manager: residential towers, labs, institutional"
 KCI Technologies,civil_design,top,
+Keast & Hood,structural,small,"building structures, historic preservation"
 Keller North America,geotech_materials,top,geotechnical specialty contractor
+Keville Enterprises,cm_program_mgmt,small,construction management and inspection
+Kier + Wright,civil_design,small,
 Kiewit,construction,top,"heavy civil, transportation, water, power and building contractor/engineer"
 Kimley-Horn,civil_design,top,"land development, transportation, water"
 "King County (Metro, Wastewater Treatment)",public_agency,top,"county government, transit, wastewater"
 Kittelson & Associates,transportation,mid,transportation engineering and planning
 Kleinfelder,geotech_materials,top,"geotechnical, materials testing, environmental"
+Kleinschmidt Associates,water_env,small,"hydropower, dams, water resources"
 KPFF,structural,top,
 KPRS Construction,construction,mid,commercial general contractor
 KS Engineers,civil_design,mid,"civil, structural, survey, construction inspection"
+Kumi Construction Management,cm_program_mgmt,small,construction management and inspection
 L.F. Jennings,construction,mid,commercial general contractor
 LA Metro,public_agency,top,transit agency
 LaBella Associates,civil_design,mid,"multidiscipline civil, environmental and buildings engineering"
+Labib Funk + Associates,structural,small,structural and civil engineering
+Lahlaf Geotechnical Consulting,geotech_materials,small,geotechnical engineering and construction materials testing
+Land Design Consultants (LDC),civil_design,small,"land development civil engineering, survey and landscape architecture"
+LandDesign,civil_design,small,landscape architecture and civil engineering for land development
 Langan,geotech_materials,top,
+Larry Walker Associates,water_env,small,
+Lawrence-Lynch,construction,small,paving and site contractor (Cape Cod)
 Layton Construction,construction,top,
 LeChase Construction,construction,mid,general contractor / construction manager
+Lee Kennedy,construction,small,
 Lendlease,construction,top,
+Lettire Construction,construction,small,affordable housing general contractor and builder
 Level 10 Construction,construction,mid,"general contractor: tech, life science, healthcare, education"
 LiRo Group,cm_program_mgmt,mid,
 LJA Engineering,civil_design,top,"land development, transportation, water"
@@ -234,8 +269,10 @@ LJB (Aldea Services),civil_design,mid,"structural, civil, tunnel and safety engi
 Lochner,transportation,mid,"highways, bridges, aviation, construction inspection"
 Los Angeles County (Public Works),public_agency,top,"county government, public works"
 Loudoun County VA,public_agency,mid,county government
+LSA Associates,water_env,small,"environmental, transportation and community planning"
 M&J Engineering,civil_design,mid,"transportation and infrastructure design, construction inspection"
 Mace,cm_program_mgmt,top,program and construction management consultancy
+MacKay & Somps,civil_design,small,land development civil engineering and surveying
 Magnusson Klemencic Associates,structural,mid,
 Malcolm Drilling,geotech_materials,mid,deep foundations and shoring specialty contractor
 Manafort Brothers,construction,mid,"heavy civil, demolition and foundations contractor"
@@ -251,11 +288,14 @@ McCarthy Building Companies,construction,top,"general contractor: buildings, wat
 McCormick Taylor,transportation,mid,"highways, traffic, environmental planning"
 McGuire and Hester,construction,mid,"heavy civil, pipeline and landscape contractor"
 McLean Contracting,construction,mid,"marine and heavy civil contractor (bridges, piers, dredging)"
+MCN Build,construction,small,community and education building contractor
 Mead & Hunt,civil_design,top,"aviation, water, transportation, architecture"
+Meridian Associates,civil_design,small,"civil engineering, land surveying and landscape architecture"
 Metrolink (SCRRA),public_agency,mid,commuter rail
 Metropolitan Washington Airports Authority (MWAA),public_agency,top,airports and Dulles toll road authority
 Metropolitan Water District of Southern California,public_agency,top,regional water wholesaler
 Metropolitan Water Reclamation District of Greater Chicago,public_agency,top,wastewater and stormwater
+MGAC,cm_program_mgmt,small,"project and cost management, owner's representation"
 Michael Baker International,transportation,top,
 Michels,construction,top,"pipeline, tunneling, transmission, foundations and heavy civil contractor"
 Milrose Consultants (Howard L. Zimmerman Architects & Engineers),structural,mid,"building code consulting, facade and restoration engineering"

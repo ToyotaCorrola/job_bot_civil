@@ -1,8 +1,8 @@
 # Civil company list: what was added and what was dropped
 
-400 companies have a row in `companies.csv` that was run and read postings. 366 of them (91%) have an office in a tier 1 metro (New York City, New Jersey, Connecticut, Boston, Washington DC/Baltimore, the Bay Area, Los Angeles/Orange County/San Diego).
+440 companies have a row in `companies.csv` that was run and read postings. 405 of them (92%) have an office in a tier 1 metro (New York City, New Jersey, Connecticut, Boston, Washington DC/Baltimore, the Bay Area, Los Angeles/Orange County/San Diego).
 
-By sector: construction 94, public_agency 70, civil_design 66, water_env 40, geotech_materials 31, transportation 26, structural 19, utility 16, cm_program_mgmt 15, manufacturer 11, developer_owner 7, aec_software 5.
+By sector: construction 100, civil_design 78, public_agency 70, water_env 44, geotech_materials 36, transportation 31, structural 24, cm_program_mgmt 18, utility 16, manufacturer 11, developer_owner 7, aec_software 5.
 
 "Internships now" is what the row read on the day it was verified (December 2026, before most summer postings open), after the row's own `FILTER`. "Read" is the number of postings the row returns.
 
@@ -172,24 +172,37 @@ By sector: construction 94, public_agency 70, civil_design 66, water_env 40, geo
 | Exponent | top | structural | SF, LA, NYC, Boston, DC, Philadelphia | icims | 0 | 0 |  |
 | Fairfax County | top | public_agency | DC | neogov | 0 | 0 |  |
 | Fehr & Peers | mid | transportation | SF, LA, San Diego, Sacramento, Seattle, DC, Denver | lever | 38 | 12 | Transportation Internship (Summer 2027); Transportation Internship (Summer 2027); Transportation Internship (Summer 2027) |
+| Feldman Geospatial | small | civil_design | Boston, Worcester | html (own site) | 6 | 0 |  |
 | Ferreira Construction | mid | construction | NJ, LA, Miami | jazzhr | 9 | 0 |  |
+| First Environment | small | water_env | NJ | paycor | 3 | 0 |  |
 | Flatiron Dragados | top | construction | NYC, SF, LA, Seattle, Denver | icims | 52 | 52 | Construction Engineering Intern; Field Engineer Intern; Field Engineer Intern |
 | Fluor | top | construction | Dallas, Houston, LA | eightfold | 15 | 15 | Structural Engineering Intern (Part-Time); Part Time Civil/Structural Intern; Construction Engineering Aide I- Summer Internship |
 | Foulger-Pratt | mid | construction | DC | paycor | 2 | 0 |  |
+| Foursquare ITP | small | transportation | DC, Boston | jazzhr | 2 | 0 |  |
 | Freese and Nichols | top | water_env | Dallas, Houston, Austin, Raleigh, Denver | workday | 5 | 5 | Summer 2027 Internship - Architecture; Summer 2027 Internships- Structural, Mechanical, Electrical, + Instrumentation & Controls; Summer 2027 Internships - Sout |
 | French & Parrello Associates | mid | civil_design | NJ, NYC, Philadelphia | adp | 29 | 0 |  |
+| Freyer & Laureta | small | civil_design | SF | breezy | 7 | 0 |  |
 | Froehling & Robertson | mid | geotech_materials | Richmond, DC, Baltimore, Raleigh, Charlotte | ukg | 30 | 0 |  |
 | Fugro | top | geotech_materials | Houston, SF, LA | workday | 5 | 5 | Estagiário \ Intern; Apprentice \ Aprendiz; Apprentice \ Aprendiz Em Ocupacoes Administrativas |
+| Fuscoe Engineering | small | civil_design | LA, San Diego, SF | bamboohr | 16 | 0 |  |
+| Gall Zeidler Consultants | small | geotech_materials | DC | html (own site) | 2 | 0 |  |
 | Gardiner & Theobald | mid | cm_program_mgmt | NYC, LA | pinpoint | 5 | 5 | Intern - Project Management; Intern - Cost Management; Intern - Project Management |
 | Garney Construction | mid | construction | Kansas City, DC, Denver, Atlanta, Phoenix | successfactors | 1 | 1 | Corporate Services Intern |
 | Garver | top | transportation | NYC, DC, Dallas, Tampa | html | 0 | 0 |  |
 | GEI Consultants | mid | geotech_materials | NYC, NJ, Boston, SF, LA | jobvite (via html) | 14 | 14 | Intern; Civil Co-Op; Civil Engineer Intern |
+| Geo-Logic Associates | small | geotech_materials | LA, SF, San Diego | adp | 25 | 0 |  |
 | Geo-Technology Associates | mid | geotech_materials | Baltimore, DC, Philadelphia, NJ | workable | 2 | 2 | Geotechnical Engineering Technician Internship; Geotechnical Engineering Technician Internship |
+| Geocomp | small | geotech_materials | Boston, NYC, Atlanta | workday | 5 | 0 |  |
 | GeoEngineers | mid | geotech_materials | Seattle, Portland, Boston | html | 43 | 8 | Geotechnical Intern (Summer 2027); Geotechnical Intern (Summer 2027); Geotechnical Intern (Spring 2027) |
 | Geosyntec Consultants | top | water_env | NYC, NJ, Boston, DC, SF, LA | jibe | 11 | 11 | Intern / Co-Op - Engineering; Geotechnical Engineering Intern; Water Resources Intern |
 | GFT (Gannett Fleming) | top | transportation | NYC, NJ, Boston, DC, LA, Philadelphia | phenom | 11 | 10 | Intern - Electrical Engineering; Intern - Construction Management; Intern - Construction Management |
 | GHD | top | water_env | SF, LA, NYC, Sacramento, Seattle | oraclehcm | 25 | 25 | Consulting Intern; Engineering Intern - Civil/Structural; Indigenous Engineer Intern/co-op |
 | Gilbane Building Company | top | construction | NYC, NJ, Boston, DC, SF, Providence | icims | 6 | 4 | Construction Intern 1 - Japan 2027; Senior Asset Manager - Purpose-Built Student Housing & Market Rate Multifamily; DoD Skillbridge Intern |
+| Gilsanz Murray Steficek | small | structural | NYC | html | 14 | 1 | Intern – Structural Engineer |
+| Glotman Simpson | small | structural | LA, Seattle | html | 5 | 0 |  |
+| GM2 Associates | small | transportation | Hartford | html | 39 | 0 |  |
+| Gordon | small | civil_design | DC | html | 7 | 0 |  |
+| Gorove Slade | small | transportation | DC | bamboohr | 4 | 1 | Transportation Engineering Intern |
 | GPI (Greenman-Pedersen) | top | transportation | NYC, NJ, Boston, DC, Albany | ukgready | 13 | 13 | NYDOT Construction Inspection Internships (2027); NYDOT Construction Inspection Internships (2027); Civil/Structural/Highway/Water Resources Engineering Interns |
 | Granite Construction | top | construction | SF, LA, Sacramento, Seattle | workday | 35 | 35 | Safety Intern - Summer 2027; Human Resources Intern (Spring/Summer 2027); Project Engineer Intern - Summer 2027 |
 | Graniterock | mid | construction | SF | taleo | 8 | 0 |  |
@@ -198,6 +211,8 @@ By sector: construction 94, public_agency 70, civil_design 66, water_env 40, geo
 | Groundwater & Environmental Services | mid | water_env | NJ, Philadelphia, Baltimore | adp | 41 | 0 |  |
 | GZA GeoEnvironmental | mid | geotech_materials | Boston, NYC, NJ, CT, Providence, Philadelphia | ukg | 48 | 0 |  |
 | Halff | top | civil_design | Dallas, Houston, Austin, Tampa, Orlando | ukg | 6 | 6 | Intern, GIS; Intern, Planning; Intern, Planning |
+| Hamel Builders | small | construction | DC, Baltimore | html | 2 | 0 |  |
+| Hancock Associates | small | civil_design | Boston | html (own site) | 4 | 0 |  |
 | Hardesty & Hanover | mid | transportation | NYC, NJ, Boston, DC | html | 0 | 0 |  |
 | Harkins Builders | mid | construction | Baltimore, DC, Philadelphia, Raleigh, Charlotte | html (own site) | 10 | 7 | Summer 2027 Field Intern; Summer 2027 Field Intern; Summer 2027 Field Intern |
 | Harris & Associates | mid | cm_program_mgmt | SF, LA, San Diego, Sacramento | jazzhr | 8 | 0 |  |
@@ -207,37 +222,57 @@ By sector: construction 94, public_agency 70, civil_design 66, water_env 40, geo
 | Heidelberg Materials | top | manufacturer | Dallas, Philadelphia, SF | workday | 53 | 29 | Working Student (f/m/d) Training Digitalisation; Sales Intern; Mining Engineer Intern |
 | Hensel Phelps | top | construction | DC, LA, SF, Denver, Orlando, Austin | successfactors | 10 | 10 | Estimating Intern; Operations Intern; Operations Intern |
 | Hill International | top | cm_program_mgmt | NYC, NJ, DC, Philadelphia, LA | oraclehcm | 0 | 0 |  |
+| Hillis-Carnes Engineering Associates | small | geotech_materials | DC, Baltimore, Philadelphia | applicantpro | 57 | 4 | All Entry Level/Internship Positions - College Students; Geotechnical College Intern - Annapolis Junction, MD; Geotechnical College Intern - Hagerstown, MD |
 | Hines | top | developer_owner | NYC, Boston, DC, SF, LA, Houston | icims | 5 | 5 | REDI Summer Intern - Assistant Construction Manager; REDI Private Wealth Solutions Sales Summer Intern; REDI Americas Management Services Summer Intern |
+| Hirani Group | small | civil_design | NYC, NJ | html (Deltek Talent / hrsmart) | 41 | 0 |  |
 | HITT Contracting | top | construction | DC, Atlanta, Denver, Houston, Seattle | workday | 15 | 15 | Commercial Construction Intern - 2027; Commercial Construction Intern - Summer 2027; Commercial Construction Intern - Summer 2027 |
 | HNTB | top | transportation | NYC, NJ, Boston, DC, SF, LA, Kansas City | workday | 177 | 159 | WED - Intern Civil Engineer (Summer 2027) (For Current & Recent HNTB Interns Only); WED - 2027 New Grad Engineer I (For Current & Recent HNTB Interns Only); Civ |
 | Holder Construction | top | construction | Atlanta, DC, Dallas, Phoenix | greenhouse | 1 | 1 | Student Internship Program |
 | Holmes | mid | structural | SF, LA, Seattle, Portland | jazzhr | 25 | 6 | Structural Engineering Intern; Fire Protection Engineering Intern; Structural Engineering Intern |
 | Holt Construction | mid | construction | NYC, NJ, Philadelphia | bamboohr | 5 | 0 |  |
+| Howard Stein Hudson | small | transportation | Boston | paycor | 3 | 0 |  |
+| Hoyle Tanner | small | transportation | Manchester NH, Boston | paylocity | 0 | 0 |  |
 | Huitt-Zollars | mid | civil_design | LA, Dallas, Houston, Phoenix, Seattle | paylocity | 2 | 2 | College Recruitment - Architecture Internships or CO-OP Opportunities (2027); College Recruitment Internship CO-OP Opportunities (2027) |
+| IEW Construction Group | small | construction | NJ, Philadelphia | applicantpro | 8 | 1 | Accounting Intern |
 | IMEG | top | civil_design | NYC, SF, LA, Chicago | workday | 48 | 47 | Civil Engineering Intern ,  Long Island, NY; Civil Engineering Intern ,  Dallas, TX; Electrical Design Intern ,  Madison, WI |
+| InSite Engineering | small | civil_design | NJ | workable | 7 | 0 |  |
 | Intertek PSI | top | geotech_materials | NYC, NJ, DC, SF, LA | oraclehcm | 10 | 9 | 2027 Internship - Construction Technician; Geotechnical Laboratory Internship - Winter 2026 / Spring 2027; 2027 Internship - Construction Technician |
 | Irvine Ranch Water District | mid | public_agency | LA | neogov | 4 | 0 |  |
 | Jacobs | top | civil_design | NYC, NJ, Boston, DC, SF, LA | directemployers | 142 | 139 | Environmental Remediation Intern - FY27; Highways Intern - Summer 2027; Architecture Intern - Summer 2027 |
 | JE Dunn Construction | top | construction | Kansas City, Atlanta, Denver, Dallas, Houston | successfactors | 9 | 9 | Campus Intern- Marketing; Campus Intern - All Midwest Locations (Except MN); Campus Intern - Denver & Colorado Springs |
 | JLL | top | cm_program_mgmt | NYC, Boston, DC, SF, LA, Chicago | workday | 16 | 16 | Leasing Summer 2027 Internship - New York, NY; Reliability Facility Summer 2027 Internship - St. Louis, MO; Business Support, Intern |
+| John A. Martin & Associates | small | structural | LA, SF | html | 38 | 4 | Summer Intern; Summer Intern; Summer Intern |
 | John Moriarty & Associates | mid | construction | Boston, DC, Miami | html | 11 | 0 |  |
 | KCI Technologies | top | civil_design | DC, Baltimore, Philadelphia, Raleigh, Atlanta | icims | 21 | 21 | Site/Civil Engineer-in-Training (Summer 2027); Site/Civil Engineer-in-Training (Summer 2027); Site/Civil Engineer-in-Training (Summer 2027) |
+| Keast & Hood | small | structural | Philadelphia, DC | html | 4 | 0 |  |
 | Keller North America | top | geotech_materials | NYC, NJ, Boston, DC, SF, LA | icims | 1 | 1 | Co-Op |
+| Keville Enterprises | small | cm_program_mgmt | Boston, Hartford | applicantpro | 8 | 1 | Construction Management Intern , Rocky Hill, CT |
+| Kier + Wright | small | civil_design | SF, Sacramento | bamboohr | 21 | 0 |  |
 | Kiewit | top | construction | NYC, NJ, Boston, DC, SF, LA, Omaha, Denver | successfactors | 47 | 47 | Field Engineer Intern - Weeks Marine Dredging (Summer 2027); Field/Office Engineer Intern - Kiewit Bridge and Marine District (Summer 2027); Commissioning Engin |
 | Kimley-Horn | top | civil_design | NYC, NJ, Boston, DC, SF, LA, Raleigh | jibe | 221 | 221 | Structural Intern; HRIS Intern; Land Surveyor Intern |
 | King County (Metro, Wastewater Treatment) | top | public_agency | Seattle | neogov | 4 | 2 | Advanced Registered Nurse Practitioner - Buprenorphine Pathways Clinic & Mobile Team; Transit Operator Trainee - Part Time |
 | Kittelson & Associates | mid | transportation | Portland, DC, Baltimore, SF, Boston, Tampa | html | 7 | 3 | Transportation Engineering and Planning Intern (Summer 2027); Graphic Design & Cartography Intern (Summer 2027); Technical Writing & Communications Internship ( |
 | Kleinfelder | top | geotech_materials | NYC, NJ, Boston, DC, SF, LA, San Diego | icims | 3 | 3 | Engineering Co-Op or Intern; Mining/Civil Engineering Intern; Geotechnical Engineering Intern/Co-Op |
+| Kleinschmidt Associates | small | water_env | Portland ME, Boston, Denver | applicantpro | 17 | 0 |  |
 | KPFF | top | structural | NYC, DC, SF, LA, Seattle, Portland | smartrecruiters | 19 | 19 | Transportation Engineering Internship; Civil Engineering Intern - 2027; 2027 Structural Engineer Summer Internship - Current Juniors |
 | KPRS Construction | mid | construction | LA | jazzhr | 24 | 0 |  |
 | KS Engineers | mid | civil_design | NYC, NJ, Philadelphia | paylocity | 20 | 0 |  |
+| Kumi Construction Management | small | cm_program_mgmt | NJ, NYC | html | 5 | 0 |  |
 | L.F. Jennings | mid | construction | DC, Richmond | html (own site) | 7 | 0 |  |
 | LA Metro | top | public_agency | LA | neogov | 20 | 0 |  |
 | LaBella Associates | mid | civil_design | NYC, Rochester, Albany | workable | 3 | 3 | Civil Intern; Civil Intern; Mechanical Engineer Intern |
+| Labib Funk + Associates | small | structural | LA | html | 11 | 1 | Intern |
+| Lahlaf Geotechnical Consulting | small | geotech_materials | Boston | html | 1 | 0 |  |
+| Land Design Consultants (LDC) | small | civil_design | DC | html | 5 | 0 |  |
+| LandDesign | small | civil_design | DC, Charlotte, Dallas | greenhouse | 5 | 0 |  |
 | Langan | top | geotech_materials | NYC, NJ, Boston, DC, SF, LA | greenhouse | 106 | 106 | Environmental Intern / Trainee - Summer 2027; Intern/Co-op - Cyber Security (Spring & Summer 2027); Intern/Co-op - Environmental Engineering (Summer 2027) |
+| Larry Walker Associates | small | water_env | SF, Sacramento, LA | adp | 3 | 0 |  |
+| Lawrence-Lynch | small | construction | Boston | applicantpro | 6 | 0 |  |
 | Layton Construction | top | construction | Salt Lake City, Phoenix, Nashville | oraclehcm | 4 | 4 | Intern - MV; Intern; Co-op |
 | LeChase Construction | mid | construction | NYC, Rochester, Albany, Syracuse | html | 41 | 0 |  |
+| Lee Kennedy | small | construction | Boston | bamboohr | 8 | 0 |  |
 | Lendlease | top | construction | NYC, Boston, SF, LA, Chicago | workday | 45 | 1 | Expressions of Interest - Graduates & Undergraduates |
+| Lettire Construction | small | construction | NYC | html (own site) | 7 | 1 | Internship Opportunities |
 | Level 10 Construction | mid | construction | SF, San Diego | html | 13 | 0 |  |
 | LiRo Group | mid | cm_program_mgmt | NYC, NJ | icims | 0 | 0 |  |
 | LJA Engineering | top | civil_design | Houston, Dallas, Austin, Charlotte, Nashville | ukg | 13 | 13 | Intern - Environmental; Civil Engineering Intern - Aviation; Civil Engineering Intern - Transportation |
@@ -245,8 +280,10 @@ By sector: construction 94, public_agency 70, civil_design 66, water_env 40, geo
 | Lochner | mid | transportation | Chicago, Kansas City, Raleigh, Hartford | paycom | 10 | 0 |  |
 | Los Angeles County (Public Works) | top | public_agency | LA | neogov | 10 | 6 | CAREER DEVELOPMENT INTERN (VARIOUS SPECIALTIES); INTERMEDIATE CLERK, CAREER DEVELOPMENT INTERN; INTERMEDIATE CLERK (VETERAN INTERN PROGRAM) |
 | Loudoun County VA | mid | public_agency | DC | neogov | 2 | 0 |  |
+| LSA Associates | small | water_env | LA, SF, San Diego, Sacramento | ukg | 5 | 0 |  |
 | M&J Engineering | mid | civil_design | NYC | icims | 0 | 0 |  |
 | Mace | top | cm_program_mgmt | NYC, LA | phenom | 0 | 0 |  |
+| MacKay & Somps | small | civil_design | SF, Sacramento | lever | 6 | 2 | Student Engineer - Summer 2027; Student Engineer - Summer 2027 |
 | Magnusson Klemencic Associates | mid | structural | Seattle, Chicago | paylocity | 5 | 0 |  |
 | Malcolm Drilling | mid | geotech_materials | SF, LA, Seattle | bamboohr | 19 | 0 |  |
 | Manafort Brothers | mid | construction | Hartford, Boston, Providence | html (WP Job Manager RSS feed) | 9 | 0 |  |
@@ -262,11 +299,14 @@ By sector: construction 94, public_agency 70, civil_design 66, water_env 40, geo
 | McCormick Taylor | mid | transportation | Philadelphia, Baltimore, DC, NJ | html | 5 | 5 | Intern, Structures; Intern, Traffic; Intern, Transportation |
 | McGuire and Hester | mid | construction | SF, Sacramento | breezy | 21 | 1 | Project Engineer Intern |
 | McLean Contracting | mid | construction | Baltimore, Norfolk | html | 26 | 0 |  |
+| MCN Build | small | construction | DC | adp | 10 | 0 |  |
 | Mead & Hunt | top | civil_design | DC, SF, Sacramento, Minneapolis, Denver | jibe | 25 | 25 | Construction Manager Intern; Land Survey Intern; Civil Engineering Intern - Airport Construction |
+| Meridian Associates | small | civil_design | Boston, Worcester | html (own site) | 7 | 1 | Business Management Intern |
 | Metrolink (SCRRA) | mid | public_agency | LA | neogov | 3 | 0 |  |
 | Metropolitan Washington Airports Authority (MWAA) | top | public_agency | DC | workday | 27 | 0 |  |
 | Metropolitan Water District of Southern California | top | public_agency | LA | icims | 10 | 0 |  |
 | Metropolitan Water Reclamation District of Greater Chicago | top | public_agency | Chicago | JobAps (html) | 12 | 0 |  |
+| MGAC | small | cm_program_mgmt | DC, LA, SF, Seattle | greenhouse | 42 | 0 |  |
 | Michael Baker International | top | transportation | NYC, NJ, DC, SF, LA, Pittsburgh | oraclehcm | 47 | 47 | Bridge Engineering Intern, Summer 2027; Aviation - Intern; Bridge Engineering Intern, Summer 2027 |
 | Michels | top | construction | Seattle, NYC, Milwaukee | greenhouse | 1 | 1 | Civil Engineer Intern - Michels Canada |
 | Milrose Consultants (Howard L. Zimmerman Architects & Engineers) | mid | structural | NYC, NJ, Boston, DC, Philadelphia | adp | 17 | 0 |  |
@@ -546,6 +586,7 @@ By sector: construction 94, public_agency 70, civil_design 66, water_env 40, geo
 | Turner Construction | unsupported ATS: Cornerstone OnDemand (csod.com); JS career site backed by us.api.csod.com. Career sites on the tenant: /careersite/1 (default), /2, /3, /4 (linked from turnerconstruction.com/careers for experienced, students/interns, trades). | Cornerstone (CSOD) | https://turnerconstruction.csod.com/ux/ats/careersite/1/home?c=turnerconstruction |
 | Whiting-Turner | no job postings to read: whiting-turner.com/careers/apply embeds a SilkRoad Recruiting portal that only takes a general profile/application (jobs.silkroad.com/WhitingTurner/Careers lists no jobs); interns apply through campus recruiting (whiting-turner.com/careers/interns-co-ops, /career-fairs) | SilkRoad Recruiting (profile only) | https://jobs.silkroad.com/WhitingTurner/Careers/Profile |
 | Wiles Mensch | site fails TLS from scripts and fetch tools; no ATS board found under its name (small DC-area firm) |  | https://wilesmensch.com/ |
+| Windover Construction | careers URL redirects to the home page; no ATS host found; not researched further (small firm) | none found | https://www.windover.com/careers |
 | WorldTech Engineering | acquired by Tighe & Bond (careers link to careers-tighebond.icims.com; Tighe & Bond is on the seed list) | icims | https://careers-tighebond.icims.com/jobs/search?ss=1 |
 | Ysrael A. Seinuk | no job board: openings are plain text on the careers page (Joomla), apply by e-mail | none (email) | https://www.yaseinuk.com/careers |
 | Zachry Construction | unsupported ATS: TalentReef / Mitratech (jobappnetwork.com); also Texas-only footprint, no Tier-1 metro | TalentReef (jobappnetwork) | https://apply.jobappnetwork.com/zachryconstructioncorporation-careers/en |
