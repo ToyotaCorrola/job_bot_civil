@@ -143,6 +143,8 @@ def fetch(url: str, arg: str = "") -> List[Posting]:
         return parse(body, root, section)
 
     postings = paged(fetch_page, max_pages=MAX_PAGES)
-    if total.get("count", 0) > len(postings):
+    # The service's total counts a few postings it then leaves out of the pages, so a
+    # small gap is normal; a large one means the page limit cut the list short.
+    if total.get("count", 0) - len(postings) > max(3, total.get("count", 0) // 10):
         logger.warning("%s lists %d postings; read %d (give the Link a keyword)", url, total["count"], len(postings))
     return postings

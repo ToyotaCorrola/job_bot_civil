@@ -393,3 +393,32 @@ def scrape_report(data: Dict[str, Any], companies: Iterable[Any], sectors: Optio
         cells[9] = cells[9][:120]
         lines.append("| " + " | ".join(cells) + " |")
     return "\n".join(lines) + "\n"
+
+
+DECISION_COLUMNS = ("Company", "Title", "Location", "Decision", "Relevance", "Discipline", "Tier", "Metro", "Standing", "Why")
+
+
+def decisions(data: Dict[str, Any], companies: Iterable[Any], sectors: Optional[Dict[str, str]] = None,
+              settings: Optional[Dict[str, Any]] = None, today: Optional[date] = None) -> List[Tuple[str, ...]]:
+    """Return one row per open internship saying what the filters decided and why.
+
+    The rows follow :data:`DECISION_COLUMNS`; a dry run writes them as a CSV so
+    a wrong decision can be traced to the rule that made it. Postings that are
+    not internships are left out.
+    """
+    sectors = relevance.load_sectors() if sectors is None else sectors
+    settings = load_settings() if settings is None else settings
+    rows: List[Tuple[str, ...]] = []
+    for company in companies:
+        jobs = [j for j in data.get("companies", {}).get(company.name, []) if isinstance(j, dict) and "closed" not in j]
+        picked = select({"companies": {company.name: {"jobs": jobs, "link": company.link}}}, sectors, settings, today)
+        places = {" ".join(j["title"].replace("⭐️", " ").split()): j.get("location") or "" for j in jobs}
+        for alert in picked.alerts:
+            shown = "upperclass section" if alert in picked.upperclass else "kept"
+            rows.append((company.name, alert.title, alert.job.get("location") or "", shown, alert.relevance.label,
+                         alert.relevance.discipline or "", str(alert.place.tier or ""), alert.place.metro or "",
+                         alert.standing, "; ".join(alert.relevance.reasons)))
+        for name, title, reason, why in picked.dropped:
+            if reason != NOT_INTERNSHIP:
+                rows.append((name, title, places.get(title, ""), f"dropped: {reason}", "", "", "", "", "", why))
+    return rows

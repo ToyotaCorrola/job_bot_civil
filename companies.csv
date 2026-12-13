@@ -106,7 +106,6 @@ Martin Marietta,https://martinmarietta.wd5.myworkdayjobs.com/Martin_Marietta_Car
 "Maryland DOT (SHA, MTA, MDTA, Port)",https://www.governmentjobs.com/careers/mdotmd,"@neogov:Baltimore, MD->FILTER:intern|co-op|coop|student|trainee|aide|apprentice|fellow|summer|pathways|cadet|undergraduate"
 Massport (Massachusetts Port Authority),https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs,@oraclehcm
 MBTA,https://www.governmentjobs.com/careers/mbtama,"@neogov:Boston, MA"
-McCarthy Building Companies,https://jobs.jobvite.com/mccarthy-building-co/search?q=intern->https://jobs.jobvite.com/mccarthy-building-co/search?q=co-op,@html:.jv-job-list tr >> .jv-job-list-name a
 Mead & Hunt,https://careers.meadhunt.com/jobs,@jibe->FILTER:intern|co-op|coop|student|trainee|aide|apprentice|fellow|summer|pathways|cadet|undergraduate
 Metropolitan Washington Airports Authority (MWAA),https://mwaa.wd1.myworkdayjobs.com/MWAA,@workday
 Metropolitan Water District of Southern California,https://careers-mwdh2o.icims.com/jobs/search?ss=1,@icims
@@ -204,8 +203,10 @@ Boswell Engineering,https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=4
 Bozzuto,https://job-boards.greenhouse.io/bozzuto,@greenhouse->FILTER:intern|co-op|coop|student|trainee|aide|apprentice|fellow|summer|pathways|cadet|undergraduate
 Branch Group,https://jobs.branchgroup.com/search/?q=,@successfactors->FILTER:intern|co-op|coop|student|trainee|aide|apprentice|fellow|summer|pathways|cadet|undergraduate
 Braun Intertec,https://braunintertec.wd5.myworkdayjobs.com/BraunIntertecCareers,@workday->FILTER:intern|co-op|coop|student|trainee|aide|apprentice|fellow|summer|pathways|cadet|undergraduate
+Buchart Horn,https://www.paycomonline.net/v4/ats/web.php/portal/C4BE4B68B13A542B2BD6CEC6579FDEC9/career-page,@paycom
 Burgess & Niple,https://job-boards.greenhouse.io/burgessniple,@greenhouse->FILTER:intern|co-op|coop|student|trainee|aide|apprentice|fellow|summer|pathways|cadet|undergraduate
 C&S Companies,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=218a86cf-5807-4036-90f8-03874d1c8fb1&ccId=19000101_000001&lang=en_US,@adp
+C.W. Driver Companies,https://secure6.saashr.com/ta/6161184.careers?CareersSearch,@ukgready
 California Water Service (Cal Water),https://calwatergroup.wd5.myworkdayjobs.com/CWSG,@workday
 Callahan Construction Managers,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aa0f8d6-a962-4185-b0eb-73b92617e509&ccId=19000101_000001&lang=en_US,@adp
 CBG Building Company,https://www.cbgbuildingcompany.com/careers/,@html:div.job-title
@@ -257,6 +258,7 @@ Graniterock,https://phg.tbe.taleo.net/phg02/ats/careers/v2/searchResults?org=GRA
 Gray & Son,https://recruiting.paylocity.com/recruiting/jobs/All/45e31a2f-c981-4780-86c9-a6bb094a6af4/GRAY-SON-INC,@paylocity
 Great Lakes Dredge & Dock,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=782c2409-b287-42ca-9268-2ff13f038551&ccId=19000101_000001&lang=en_US,@adp
 Groundwater & Environmental Services,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf9510fa-6c09-4c01-a8b3-ef05d33fe0c4&ccId=19000101_000001&lang=en_US,@adp
+Grunley Construction,https://secure2.entertimeonline.com/ta/Grunley.careers?CareersSearch,@ukgready
 GZA GeoEnvironmental,https://recruiting.ultipro.com/GZA1000GZAE/JobBoard/4e8d2f3c-fad9-4c18-aa44-0e2f64a9bc41/,@ukg
 Hardesty & Hanover,https://www.hardestyhanover.com/current-openings/,@html:.job-item >> .job-title->FILTER:intern|co-op|coop|student|trainee|aide|apprentice|fellow|summer|pathways|cadet|undergraduate
 Harkins Builders,https://harkinsbuilders.com/careers/current-openings/,@html:.job_list_item >> a.job_item_title_link
@@ -331,9 +333,9 @@ STRUCTURAL,https://structural.wd12.myworkdayjobs.com/STRUCTURALCAREERS,@workday-
 SWCA Environmental Consultants,https://careers-swca.icims.com/jobs/search?ss=1,@icims->FILTER:intern|co-op|coop|student|trainee|aide|apprentice|fellow|summer|pathways|cadet|undergraduate
 T&M Associates,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=997c62c3-b91e-420a-885f-913b617c7af2&ccId=19000101_000001&lang=en_US,@adp
 Tectonic Engineering,https://recruitingbypaycor.com/career/CareerHome.action?clientId=8a3b93ee4c1c557a014c2a5497e1653a,@paycor->FILTER:intern|co-op|coop|student|trainee|aide|apprentice|fellow|summer|pathways|cadet|undergraduate
+The Dutra Group,https://recruitingbypaycor.com/career/CareerHome.action?clientId=8a3b93ee46936c9c0146a6b65bd00ffe,@paycor
 Tighe & Bond,https://careers-tighebond.icims.com/jobs/search?ss=1,@icims
 Timmons Group,https://careers.smartrecruiters.com/TimmonsGroup1,@smartrecruiters->FILTER:intern|co-op|coop|student|trainee|aide|apprentice|fellow|summer|pathways|cadet|undergraduate
-Torcon,https://torcon.pinpointhq.com,@pinpoint
 True Environmental (Matrix New World Engineering),https://jobs.lever.co/true-environmental,@lever
 Twining,https://recruitingbypaycor.com/career/CareerHome.action?clientId=8a7883c682f6701e01831a1d99210722,@paycor
 Ulliman Schutte Construction,https://ullimanschutte.bamboohr.com/careers,@bamboohr
@@ -382,6 +384,7 @@ Condon-Johnson & Associates,https://condonjohnson.applytojob.com/apply,@jazzhr
 Coneco Engineers & Scientists,https://coneco.com/careers/,@html:div.page-default-content h3.wp-block-heading
 Converse Consultants,https://www.converseconsultants.com/careers,@html:#careers .career .job-title
 CP Engineers,https://apply.workable.com/cp-engineers/,@workable
+CWE,https://cwecorp.com/careers/,@html:div.eael-accordion-header
 Dellbrook JKS,https://apply.workable.com/dellbrookjks/,@workable
 Delon Hampton & Associates,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eede96e8-adaa-430c-a356-f9c7eab7ce5e&ccId=19000101_000001&lang=en_US,@adp
 Delphi Construction,https://delphiconstruction.bamboohr.com/careers,@bamboohr
@@ -390,7 +393,7 @@ DiPrete Engineering,https://recruitingbypaycor.com/career/CareerHome.action?clie
 DMY Engineering Consultants,https://dmyec.com/openings/,@html:a.opening >> h3.opening-name
 Donohoe Construction,https://jobs-donohoe.icims.com/jobs/search?ss=1,@icims
 Dr. Sauer & Partners,https://www.dr-sauer.com/careers/vacancies,@html:a.node_teaser_details_title
-Dustin Construction,https://dustinconstruction.com/job-openings/,@html:ul.openings li
+Earth Mechanics,https://www.earthmech.com/careers,@html:a >> h2.framer-text
 EBA Engineering,https://ebaengineering.applicantpro.com/jobs/,@applicantpro
 ECCO III Enterprises,https://ecco-iii.com/careers/,@html:.elementor-post__card h3.elementor-post__title a
 Eckersley O'Callaghan,https://www.eocengineers.com/careers,@html:tbody tr td.col-md-4:first-child
@@ -417,7 +420,8 @@ Hancock Associates,https://www.hancockassociates.com/open-positions/,@html:.left
 Hillis-Carnes Engineering Associates,https://hcea.applicantpro.com/jobs/,@applicantpro
 Hirani Group,https://hiranigroup.hua.hrsmart.com/hr/ats/JobSearch/viewAll/jobSearchPaginationExternal_pageSize:100,@html:tbody td a[href*='/Posting/view/']
 Howard Stein Hudson,https://recruitingbypaycor.com/career/CareerHome.action?clientId=8a7883c693dc38f1019447d95efa19e4,@paycor
-Hoyle Tanner,https://recruiting.paylocity.com/recruiting/jobs/All/56e0a387-3756-4b1f-9d6d-465f96501263/Hoyle-Tanner-and-Associates-Inc,@paylocity
+HVEA Engineers,https://hveapc.com/careers/,@html:a.job_card >> div.job_title
+IDA Structural Engineers,https://ida-se.com/careers/,@html:#positions h3
 IEW Construction Group,https://iewconstructiongroup.applicantpro.com/jobs/,@applicantpro
 InSite Engineering,https://apply.workable.com/insite-engineering/,@workable
 John A. Martin & Associates,https://www.johnmartin.com/careers/,@html:table.tablepress tbody tr >> td.column-1 a
@@ -436,6 +440,67 @@ Lee Kennedy,https://leekennedy.bamboohr.com/careers,@bamboohr
 Lettire Construction,https://lettire.com/careers/,@html:h2.fusion-title-heading.title-heading-left
 LSA Associates,https://lsaassoc.rec.pro.ukg.net/LSA1500LSAS/JobBoard/7c453ef1-cb3e-49f6-8cc6-215fde2c8147/,@ukg
 MacKay & Somps,https://jobs.lever.co/msce,@lever
+MARRS Services,https://www.marrscorp.com/careers,@html:h4.panel-title
 MCN Build,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=33719718-bd74-496b-9eb7-d8baee2c8ea7&ccId=19000101_000001&lang=en_US,@adp
 Meridian Associates,https://www.meridianassoc.com/careers,@html:interact-element h5
 MGAC,https://job-boards.greenhouse.io/mgac,@greenhouse
+MHP Structural Engineers,https://www.mhpse.com/careers/,@html:h3[id^='modal-heading-']
+Miller Pacific Engineering Group,https://www.millerpac.com/careers,@html:div.sqs-html-content h4
+Miyamoto International,https://mymiyamoto.rec.pro.ukg.net/MIY1500MOTO/JobBoard/9849ea93-8614-4ac2-a14a-aad11b39ba5f/,@ukg
+Modjeski and Masters,https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=BF658002A0129305455F6888202B70D5,@paycom
+Morabito Consultants,https://morabitoconsultants.com/careers/,@html:li.job-card strong
+Morris & Ritchie Associates,https://apply.workable.com/morrisand-ritchie-associates-inc/,@workable
+Mueser Rutledge Consulting Engineers,https://mrce.com/join-our-firm/,@html:a[href*='/job/']
+Murphy Burr Curry,https://mbcse.com/careers/,@html:article.job-preview h5
+Najarian Associates,https://www.najarian.com/careers/,@html:ul.no-bullets li a[href*='/jobs/']
+NCE,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e90b9dd5-b47c-420b-bf08-59cd211b865a&ccId=19000101_000001&lang=en_US,@adp
+Nelson + Pope,https://nelsonpope.com/careers/,@html:#positions .career-block h3
+Nelson\Nygaard,https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/b9e0921b-1230-465f-9436-edd64e872518/,@ukg
+Nitsch Engineering,https://jobs.jobvite.com/nitscheng/jobs,@html:table.jv-job-list tr >> td.jv-job-list-name
+Nobis Group,https://recruiting.paylocity.com/recruiting/jobs/All/cae22623-66fa-450a-9a4e-d31f664ea3da/Nobis-Group,@paylocity
+Northern Construction Service,https://www.northernconstruction.com/careers/,@html:span.ekit-accordion-title
+Northwest Hydraulic Consultants,https://nhcwater.com/about-us/careers/,@html:li.career >> .title
+Overaa Construction,https://overaa.bamboohr.com/careers,@bamboohr
+P. Flanigan & Sons,https://www.pflanigan.com/career/,@html:table tbody td:first-child
+PACO Group,https://phe.tbe.taleo.net/phe01/ats/careers/v2/searchResults?org=AYYRW5&cws=37,@taleo
+PGH Wong Engineering,https://pghwong.bamboohr.com/careers,@bamboohr
+Pinner Construction,https://www.pinnerconstruction.com/careers,@html:div.job-opening-card h3
+Plano-Coudon Construction,https://recruitingbypaycor.com/career/CareerHome.action?clientId=8a7883c69a5b2f45019a7862f2f707bf,@paycor
+Popli Design Group,https://recruiting.paylocity.com/recruiting/jobs/All/a266f7d5-cb81-4f7a-bc86-2008935b6d5f,@paylocity->FILTER:intern|co-op|coop|student|trainee|aide|apprentice|fellow|summer|pathways|cadet|undergraduate
+PROCON,https://careers.smartrecruiters.com/PROCON,@smartrecruiters
+RAND Engineering & Architecture,https://ats.rippling.com/rand-engineering-architecture-dpc/jobs,@rippling
+Rockridge Geotechnical,https://www.rockridgegeo.com/careers,@html:div.vce-raw-html-wrapper
+Roebbelen Contracting,https://secure6.saashr.com/ta/6176321.careers?CareersSearch,@ukgready
+Rutherford + Chekene,https://www.ruthchek.com/careers,@html:.openings-section >> .career-openings
+S.J. Amoroso Construction,https://sjamoroso.bamboohr.com/careers,@bamboohr
+Saiful Bouquet,https://recruiting.paylocity.com/recruiting/jobs/All/18783f7d-e40f-48d9-b679-c5d6848dcf6f/SAIFUL---BOUQUET-CONSULTING,@paylocity
+Samiotes Consultants,https://www.samiotes.com/open-positions,@html:#PAGES_CONTAINER a span.wixui-button__label
+Sandis,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7ec72dcb-cf60-4c1c-8cfc-2f803e31c918&ccId=19000101_000001&lang=en_US,@adp
+SESI Consulting Engineers,https://app.trinethire.com/companies/1196532-sesi-consulting-engineers/jobs,@html:tr.job >> td a
+Sheladia Associates,https://careers.smartrecruiters.com/SheladiaAssociates,@smartrecruiters
+Sherwood Design Engineers,https://careers.sherwoodengineers.com/apply/,@jazzhr
+Site Resources,https://siteresourcesinc.com/join-our-team/,@html:div.tatsu-text-block-wrap h4
+SK&A Structural Engineers,https://recruiting.paylocity.com/recruiting/jobs/List/3402/The-SKA-Group,@paylocity
+SMMA,https://smma.bamboohr.com/careers,@bamboohr
+Snyder Langston,https://snyderlangston.com/careers/,@html:.job >> .title
+Soltesz,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=83dc9318-3388-4a8d-a7f8-86616a806a8b&ccId=19000101_000001&lang=en_US,@adp
+South Bay Construction,https://recruitingbypaycor.com/career/CareerHome.action?clientId=8a7883d08bd4f76e018bd891a76b0058,@paycor
+SPS New England,https://spsne.com/join-our-team/,@html:.spsne-card-job-title h3
+Stillwater Sciences,https://stillwatersci.bamboohr.com/careers,@bamboohr
+Stonefield Engineering & Design,https://stonefieldeng.pinpointhq.com/,@pinpoint
+Straughan Environmental,https://recruiting.paylocity.com/recruiting/jobs/All/eaffa7f2-a023-4f2a-97b4-a76650f9f3da/Straughan-Environmental-Inc,@paylocity
+Structural Focus,https://www.structuralfocus.com/careers,@html:.careers_item >> h3
+Tait & Associates,https://tait.applytojob.com/apply,@jazzhr->FILTER:intern|co-op|coop|student|trainee|aide|apprentice|fellow|summer|pathways|cadet|undergraduate
+Tata & Howard,https://tataandhoward.com/careers/,@html:.vc_gitem-post-data h5
+Terraphase Engineering,https://job-boards.greenhouse.io/terraphaseengineeringinc,@greenhouse
+Tipping Structural Engineers,https://apply.tippingstructural.com/apply/openPositions.php,@html:h2.posHeader
+Tocci,https://www.tocci.com/join-the-team/,@html:a.group h3
+Toole Design,https://recruiting.paylocity.com/recruiting/jobs/List/3727/Toole-Design-Group-LLC,@paylocity
+Van Cleef Engineering Associates,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fe546596-83b7-4be3-a9a8-3b9a6b02ba01&ccId=19000101_000001&lang=en_US,@adp
+Vanir Construction Management,https://careers-vanir.icims.com/jobs/search?ss=1,@icims
+VIKA,https://www.vika.com/careers,@html:.career-title .body-copy.large
+W.L. Butler,https://wlbutler.bamboohr.com/careers,@bamboohr
+W.M. Schlosser,https://wmschlosser.bamboohr.com/careers,@bamboohr
+Wallace Montgomery,https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=647B0903A28AB807220E8ED0110A40D0,@paycom
+Whitestone Associates,https://job-boards.greenhouse.io/whitestoneassociatesinc,@greenhouse
+Yu & Associates,https://yuassociates.applytojob.com/apply,@jazzhr

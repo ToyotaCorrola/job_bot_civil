@@ -129,7 +129,7 @@ No code changes are needed for any of these:
 - `config.json` → `LOCATION_POLICY`: which tiers to accept, and whether remote and unstated locations are kept.
 - `config.json` → `hide_upperclass_only`: set to `true` to drop postings that need junior or senior standing instead of listing them in the lower section.
 
-How a posting is judged, in order: it must be an internship, co-op or student role; not for a season already under way or over ("Summer 2026" in December 2026); in the field (`relevance.json`); and somewhere `locations.json` covers. `out/scrape-report.md`, written by every `--dry-run`, shows for each company how many postings each of those steps removed.
+How a posting is judged, in order: it must be an internship, co-op or student role; not for a season already under way or over ("Summer 2026" in December 2026); in the field (`relevance.json`); and somewhere `locations.json` covers. Every `--dry-run` writes two files for checking this: `out/scrape-report.md` shows for each company how many postings each step removed, and `out/scrape-decisions.csv` lists every internship read with what was decided about it and why.
 
 Check an edge case from the command line:
 

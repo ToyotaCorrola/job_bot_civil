@@ -191,3 +191,16 @@ def test_scrape_report():
     assert "HTTPError: 404" in report
     # Failing companies are listed first.
     assert report.index("| BuildCo") < report.index("| Acme Engineers")
+
+
+def test_decisions_say_what_happened_to_each_internship_and_why():
+    data = {"companies": {"Acme Engineers": [
+        job("Civil Engineering Intern"), job("Accounting Intern"), job("Civil Engineer"),
+        job("Water Resources Intern", location="Elko, NV")]}}
+    companies = [Company("Acme Engineers", "https://a", "@greenhouse")]
+    rows = {row[1]: row for row in alerts.decisions(data, companies, SECTORS, SETTINGS, TODAY)}
+    assert set(rows) == {"Civil Engineering Intern", "Accounting Intern", "Water Resources Intern"}
+    assert len(alerts.DECISION_COLUMNS) == len(rows["Civil Engineering Intern"])
+    assert rows["Civil Engineering Intern"][3] == "kept" and rows["Civil Engineering Intern"][4] == "strong"
+    assert rows["Accounting Intern"][3] == "dropped: outside the field" and rows["Accounting Intern"][9]
+    assert rows["Water Resources Intern"][2:4] == ("Elko, NV", "dropped: location out of scope")

@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import html
+import csv
 import json
 import logging
 import os
@@ -240,6 +241,9 @@ def has_full_time_roles(message: dict) -> bool:
 PREVIEW_PATH = Path("out") / "preview.html"
 # What each company's board held and what the filters kept, from a dry run's scrape.
 REPORT_PATH = Path("out") / "scrape-report.md"
+# Every internship the dry run read and what the filters decided about it, with the reason.
+DECISIONS_PATH = Path("out") / "scrape-decisions.csv"
+DATA_PATH = Path("out") / "scrape-data.json"
 
 
 def open_postings(data: Dict[str, Any], companies) -> Dict[str, Any]:
@@ -332,7 +336,13 @@ def _dry_run_preview(fixture: Optional[str] = None):
     path = write_preview(message, note)
     REPORT_PATH.parent.mkdir(parents=True, exist_ok=True)
     REPORT_PATH.write_text(alerts.scrape_report(result["data"], companies), encoding="utf-8")
-    print(f"Dry run: wrote {path} and {REPORT_PATH}. Nothing sent, storage.json untouched.")
+    with open(DECISIONS_PATH, "w", newline="", encoding="utf-8") as handle:
+        writer = csv.writer(handle)
+        writer.writerow(alerts.DECISION_COLUMNS)
+        writer.writerows(alerts.decisions(result["data"], companies))
+    # What the scrape read, in storage.json's shape, so filter changes can be tried without scraping again.
+    DATA_PATH.write_text(json.dumps(result["data"], ensure_ascii=False), encoding="utf-8")
+    print(f"Dry run: wrote {path}, {REPORT_PATH} and {DECISIONS_PATH}. Nothing sent, storage.json untouched.")
     return path, message
 
 
