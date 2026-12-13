@@ -3,7 +3,7 @@ import csv
 import json
 from pathlib import Path
 
-from phlux.adapters import ADAPTERS
+from phlux.scraping import board_of
 
 ROOT = Path(__file__).resolve().parent.parent
 SECTORS = {"civil_design", "structural", "water_env", "geotech_materials", "transportation", "construction",
@@ -36,9 +36,8 @@ def test_every_row_is_listed_once_and_tagged_with_a_known_sector_and_tier():
 
 
 def test_every_row_names_a_reader_that_exists():
+    """A misspelt ``@name`` would silently fall back to driving a browser."""
     for row in _rows("companies.csv"):
-        how = row["ClassName"]
         assert row["Link"].startswith("http"), row["Name"]
-        if how.startswith("@"):
-            adapter = how[1:].split("->")[0].split(":")[0]
-            assert adapter in ADAPTERS, (row["Name"], adapter)
+        if row["ClassName"].startswith("@"):
+            assert board_of(row["ClassName"]), (row["Name"], row["ClassName"])
