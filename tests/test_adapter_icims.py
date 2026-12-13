@@ -134,3 +134,13 @@ def test_location_in_a_header_group():
     </div></li>"""], 1, 1)
     postings, _ = parse_results(html)
     assert postings[0].location == "Niles, IL +1"
+
+
+def test_portal_that_only_forwards_is_an_error_not_an_empty_board():
+    stub = ("\n\n\n<script type=\"text/javascript\">\nwindow.top.location.href = "
+            "'https:\\/\\/careers.acme.com\\/jobs';\n</script>\n\n")
+    response = MagicMock()
+    response.text = stub
+    with patch("phlux.adapters.icims.get", return_value=response):
+        with pytest.raises(ValueError, match="hands visitors over to https://careers.acme.com/jobs"):
+            fetch("https://careers-acme.icims.com/jobs/search?ss=1")

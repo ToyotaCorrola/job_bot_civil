@@ -108,16 +108,32 @@ def parse_results(html: str, base_url: str = "") -> tuple[List[Posting], Optiona
     return postings, int(count.group(1)) if count else None
 
 
+# The whole page of a portal that only forwards to the company's own careers site.
+HANDED_OVER = re.compile(r"^\s*<script[^>]*>\s*window\.top\.location\.href\s*=\s*'([^']+)';\s*</script>\s*$")
+
+
 @adapter(NAME)
 def fetch(url: str, arg: str = "") -> List[Posting]:
-    """Return the jobs an iCIMS portal search URL shows, across all its pages."""
+    """Return the jobs an iCIMS portal search URL shows, across all its pages.
+
+    Raises:
+        ValueError: If the portal only forwards to another careers site.
+    """
     pages: Dict[str, int] = {}
 
     def fetch_page(page: int) -> List[Posting]:
         if "count" in pages and page >= pages["count"]:
             return []
         results = page_url(url, page)
-        postings, count = parse_results(get(results).text, results)
+        html = get(results).text
+        moved = HANDED_OVER.search(html) if page == 0 else None
+        if moved:
+            # Some companies keep the portal only to forward visitors to their own
+            # careers site. An empty list here would read as "no jobs", and every
+            # stored posting would be taken for closed.
+            raise ValueError(f"iCIMS portal hands visitors over to {moved.group(1).replace(chr(92), '')}: "
+                             "read that site instead")
+        postings, count = parse_results(html, results)
         if count is not None:
             pages["count"] = count
         return postings
