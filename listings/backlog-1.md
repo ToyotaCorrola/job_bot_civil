@@ -1,6 +1,6 @@
 # Already open when this season began (part 1)
 
-[← All listings](README.md) · 1715 roles
+[← All listings](README.md) · 1718 roles
 
 | Company | Role | Date Found |
 | --- | --- | --- |
@@ -1719,6 +1719,9 @@
 | [Hines][c59] | [⭐️ Intern - Asset Management](<https://careers-hines.icims.com/jobs/14654/intern---asset-management/job>) | N/A |
 | [Holder Construction][c60] | [⭐️ Student Internship Program](<https://job-boards.greenhouse.io/holderconstruction/jobs/4341321009>) | N/A |
 | [IMEG][c61] | [⭐️ Civil Engineering Intern \| Long Island, NY](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Long-Island/Landscape-Architecture-New-Graduate---Long-Island--NY_R-16625>) | N/A |
+| [IMEG][c61] | [⭐️ Civil Engineering Intern \| Dallas, TX](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Dallas-TX/Civil-Engineering-Intern---Houston--TX_R-16337>) | N/A |
+| [IMEG][c61] | [⭐️ Electrical Design Intern \| Madison, WI](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Madison-WI/Electrical-Engineering-Intern---Madison--WI_R-16460>) | N/A |
+| [IMEG][c61] | [⭐️ Structural Engineering Intern \| Naperville, IL/Chicago, IL](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Naperville-IL/Structural-Engineering-Intern---Naperville--IL_R-16480>) | N/A |
 
 [c0]: https://careers.allanmyers.com/jobs
 [c1]: https://jobs.amwater.com/search/?q=intern

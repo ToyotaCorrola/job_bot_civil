@@ -1,12 +1,9 @@
 # Already open when this season began (part 2)
 
-[← All listings](README.md) · 1715 roles
+[← All listings](README.md) · 1718 roles
 
 | Company | Role | Date Found |
 | --- | --- | --- |
-| [IMEG][c0] | [⭐️ Civil Engineering Intern \| Dallas, TX](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Dallas-TX/Civil-Engineering-Intern---Houston--TX_R-16337>) | N/A |
-| [IMEG][c0] | [⭐️ Electrical Design Intern \| Madison, WI](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Madison-WI/Electrical-Engineering-Intern---Madison--WI_R-16460>) | N/A |
-| [IMEG][c0] | [⭐️ Structural Engineering Intern \| Naperville, IL/Chicago, IL](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Naperville-IL/Structural-Engineering-Intern---Naperville--IL_R-16480>) | N/A |
 | [IMEG][c0] | [⭐️ Mechanical Engineering Intern \| Minneapolis, MN](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Minneapolis-MN/Mechanical-Engineering-Intern---Minneapolis--MN_R-16463>) | N/A |
 | [IMEG][c0] | [⭐️ Acoustic and Audiovisual Consultant Intern \| Indianapolis, IN](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Indianapolis-IN/Acoustic-and-Audiovisual-Consultant-Intern---Indianapolis--IN_R-16968>) | N/A |
 | [IMEG][c0] | [⭐️ Civil Engineering Intern \| Dallas, TX](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Dallas-TX/Civil-Engineering-Intern---Dallas--TX_R-16333>) | N/A |
@@ -1719,6 +1716,12 @@
 | [Terracon][c61] | [⭐️ Laboratory Intern](<https://careers.terracon.com/job/columbus/laboratory-intern/37184/103769982576>) | N/A |
 | [Terracon][c61] | [⭐️ Geotechnical Intern](<https://careers.terracon.com/job/columbus/geotechnical-intern/37184/103769978256>) | N/A |
 | [Terracon][c61] | [⭐️ Geotechnical Intern](<https://careers.terracon.com/job/lenexa/geotechnical-intern/37184/103524209568>) | N/A |
+| [Terracon][c61] | [⭐️ Materials Intern](<https://careers.terracon.com/job/st-louis/materials-intern/37184/101649797744>) | N/A |
+| [Terracon][c61] | [⭐️ Environmental Intern](<https://careers.terracon.com/job/fort-lauderdale/environmental-intern/37184/100980962224>) | N/A |
+| [Terracon][c61] | [⭐️ Materials Intern](<https://careers.terracon.com/job/winter-park/materials-intern/37184/104511121984>) | N/A |
+| [Terracon][c61] | [⭐️ Geotechnical Intern](<https://careers.terracon.com/job/harrisburg/geotechnical-intern/37184/104468093664>) | N/A |
+| [Terracon][c61] | [⭐️ Geotechnical Intern](<https://careers.terracon.com/job/colton/geotechnical-intern/37184/104337952432>) | N/A |
+| [Terracon][c61] | [⭐️ Materials Intern](<https://careers.terracon.com/job/lenexa/materials-intern/37184/103816181680>) | N/A |
 
 [c0]: https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers
 [c1]: https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs

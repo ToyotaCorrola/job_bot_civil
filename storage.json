@@ -15575,7 +15575,8 @@
         "date": "N/A",
         "id": "successfactors:1426799500",
         "url": "https://kiewitcareers.kiewit.com/job/Lenexa-Electrical-Engineer-Intern-Kiewit-Power-Engineering-%28Summer-2027%29-KS/1426799500/",
-        "location": "Lenexa, KS"
+        "location": "Lenexa, KS",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Field HR Intern- TIC Power",
@@ -19457,15 +19458,15 @@
         "date": "N/A",
         "id": "html:https://cityjobs.nyc.gov/job/compliance-intern-in-manhattan-jid-49190",
         "url": "https://cityjobs.nyc.gov/job/compliance-intern-in-manhattan-jid-49190",
-        "location": "Location MANHATTAN",
-        "closed": "2026-12-14"
+        "location": "Location MANHATTAN"
       },
       {
         "title": "\u2b50\ufe0f College Aide (Design)",
         "date": "N/A",
         "id": "html:https://cityjobs.nyc.gov/job/college-aide-design-in-queens-jid-48690",
         "url": "https://cityjobs.nyc.gov/job/college-aide-design-in-queens-jid-48690",
-        "location": "Location QUEENS"
+        "location": "Location QUEENS",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f College Aide",
@@ -19487,7 +19488,8 @@
         "date": "N/A",
         "id": "html:https://cityjobs.nyc.gov/job/college-aide-forensic-accounting-in-manhattan-jid-48081",
         "url": "https://cityjobs.nyc.gov/job/college-aide-forensic-accounting-in-manhattan-jid-48081",
-        "location": "Location MANHATTAN"
+        "location": "Location MANHATTAN",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f College Aide - Program Reporting and Evaluation",
@@ -19502,7 +19504,8 @@
         "date": "N/A",
         "id": "html:https://cityjobs.nyc.gov/job/college-aide-bureau-of-immunization-in-queens-jid-48475",
         "url": "https://cityjobs.nyc.gov/job/college-aide-bureau-of-immunization-in-queens-jid-48475",
-        "location": "Location QUEENS"
+        "location": "Location QUEENS",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f College Aide",
@@ -19546,8 +19549,7 @@
         "date": "N/A",
         "id": "html:https://cityjobs.nyc.gov/job/college-aide-executive-in-queens-jid-48568",
         "url": "https://cityjobs.nyc.gov/job/college-aide-executive-in-queens-jid-48568",
-        "location": "Location QUEENS",
-        "closed": "2026-12-14"
+        "location": "Location QUEENS"
       },
       {
         "title": "\u2b50\ufe0f College Aide",
@@ -19589,13 +19591,50 @@
         "date": "2026-12-14",
         "id": "html:https://cityjobs.nyc.gov/job/environmental-engineering-intern-in-nyc-all-boros-jid-44299",
         "url": "https://cityjobs.nyc.gov/job/environmental-engineering-intern-in-nyc-all-boros-jid-44299",
-        "location": "Location NYC-ALL BOROS"
+        "location": "Location NYC-ALL BOROS",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Air Permitting Engineering Intern",
         "date": "2026-12-14",
         "id": "html:https://cityjobs.nyc.gov/job/air-permitting-engineering-intern-in-queens-jid-48375",
         "url": "https://cityjobs.nyc.gov/job/air-permitting-engineering-intern-in-queens-jid-48375",
+        "location": "Location QUEENS",
+        "closed": "2026-12-14"
+      },
+      {
+        "title": "\u2b50\ufe0f College Aide (CR)",
+        "date": "2026-12-14",
+        "id": "html:https://cityjobs.nyc.gov/job/college-aide-cr-in-queens-jid-49125",
+        "url": "https://cityjobs.nyc.gov/job/college-aide-cr-in-queens-jid-49125",
+        "location": "Location QUEENS"
+      },
+      {
+        "title": "\u2b50\ufe0f College Aide - Bureau of Engineering",
+        "date": "2026-12-14",
+        "id": "html:https://cityjobs.nyc.gov/job/college-aide-bureau-of-engineering-in-manhattan-jid-49859",
+        "url": "https://cityjobs.nyc.gov/job/college-aide-bureau-of-engineering-in-manhattan-jid-49859",
+        "location": "Location MANHATTAN"
+      },
+      {
+        "title": "\u2b50\ufe0f Technical College Aide",
+        "date": "2026-12-14",
+        "id": "html:https://cityjobs.nyc.gov/job/technical-college-aide-in-brooklyn-jid-48581",
+        "url": "https://cityjobs.nyc.gov/job/technical-college-aide-in-brooklyn-jid-48581",
+        "location": "Location BROOKLYN"
+      },
+      {
+        "title": "\u2b50\ufe0f QA College Aide",
+        "date": "2026-12-14",
+        "id": "html:https://cityjobs.nyc.gov/job/qa-college-aide-in-manhattan-jid-49949",
+        "url": "https://cityjobs.nyc.gov/job/qa-college-aide-in-manhattan-jid-49949",
+        "location": "Location MANHATTAN"
+      },
+      {
+        "title": "\u2b50\ufe0f Finance & Administration Intern",
+        "date": "2026-12-14",
+        "id": "html:https://cityjobs.nyc.gov/job/finance-and-administration-intern-in-queens-jid-48578",
+        "url": "https://cityjobs.nyc.gov/job/finance-and-administration-intern-in-queens-jid-48578",
         "location": "Location QUEENS"
       }
     ],
@@ -50773,8 +50812,7 @@
         "title": "Technical Pursuit Manager/Design-Build Coordinator",
         "date": "N/A",
         "id": "html:https://ecco-iii.com/jobs/technical-pursuit-manager-design-build-coordinator/",
-        "url": "https://ecco-iii.com/jobs/technical-pursuit-manager-design-build-coordinator/",
-        "closed": "2026-12-14"
+        "url": "https://ecco-iii.com/jobs/technical-pursuit-manager-design-build-coordinator/"
       },
       {
         "title": "Project Engineer (NYCDEP Design-Build-1 Project)",
@@ -59386,7 +59424,92 @@
         "url": "https://apply.tippingstructural.com/apply/openPositions.php#collapse10"
       }
     ],
-    "AES": [],
+    "AES": [
+      {
+        "title": "\u2b50\ufe0f Solar Technician Apprentice",
+        "date": "N/A",
+        "id": "workday:R1065348",
+        "url": "https://aes.wd1.myworkdayjobs.com/AES_US/job/US-Charles-City-County-VA/Solar-Technician-Apprentice_R1065348",
+        "location": "US, Charles City County, VA"
+      },
+      {
+        "title": "\u2b50\ufe0f Co-op - T&D standards Power Systems - (Fall 2027)",
+        "date": "N/A",
+        "id": "workday:R1064780",
+        "url": "https://aes.wd1.myworkdayjobs.com/AES_US/job/US-Dayton-OH/Co-op---T-D-standards-Power-Systems----Fall-2027-_R1064780",
+        "location": "2 Locations"
+      },
+      {
+        "title": "\u2b50\ufe0f Transmission Planning Engineer - Intern (Summer 2027)",
+        "date": "N/A",
+        "id": "workday:R1064789",
+        "url": "https://aes.wd1.myworkdayjobs.com/AES_US/job/US-Dayton-OH/Transmission-Planning-Engineer---Intern--Summer-2027-_R1064789",
+        "location": "US, Dayton, OH"
+      },
+      {
+        "title": "\u2b50\ufe0f Co-op - T&D standards Power Systems - (Fall 2027)",
+        "date": "N/A",
+        "id": "workday:R1064745",
+        "url": "https://aes.wd1.myworkdayjobs.com/AES_US/job/US-Dayton-OH/Co-op---T-D-standards-Power-Systems----Fall-2027-_R1064745",
+        "location": "2 Locations"
+      },
+      {
+        "title": "\u2b50\ufe0f Investment Planning Co-Op Engineer - Fall 2027",
+        "date": "N/A",
+        "id": "workday:R1064787",
+        "url": "https://aes.wd1.myworkdayjobs.com/AES_US/job/US-Dayton-OH/Investment-Planning-Co-Op-Engineer---Fall-2027_R1064787",
+        "location": "US, Dayton, OH"
+      },
+      {
+        "title": "\u2b50\ufe0f Investment Planning Co-Op Engineer - Fall 2027",
+        "date": "N/A",
+        "id": "workday:R1064786",
+        "url": "https://aes.wd1.myworkdayjobs.com/AES_US/job/US-Dayton-OH/Investment-Planning-Co-Op-Engineer---Fall-2027_R1064786",
+        "location": "US, Dayton, OH"
+      },
+      {
+        "title": "\u2b50\ufe0f Investment Planning Intern - Summer 2027",
+        "date": "N/A",
+        "id": "workday:R1064785",
+        "url": "https://aes.wd1.myworkdayjobs.com/AES_US/job/US-Dayton-OH/Investment-Planning-Intern---Summer-2027_R1064785",
+        "location": "US, Dayton, OH"
+      },
+      {
+        "title": "\u2b50\ufe0f Investment Planning-Co-Op Engineer - Spring 2027",
+        "date": "N/A",
+        "id": "workday:R1064782",
+        "url": "https://aes.wd1.myworkdayjobs.com/AES_US/job/US-Dayton-OH/Investment-Planning-Co-Op-Engineer---Spring-2027_R1064782",
+        "location": "2 Locations"
+      },
+      {
+        "title": "\u2b50\ufe0f Transmission Planning Engineer Intern (Summer 2027)",
+        "date": "N/A",
+        "id": "workday:R1064788",
+        "url": "https://aes.wd1.myworkdayjobs.com/AES_US/job/US-Indianapolis-IN/Transmission-Planning-Engineer-Intern--Summer-2027-_R1064788",
+        "location": "US, Indianapolis, IN"
+      },
+      {
+        "title": "\u2b50\ufe0f Co-op - T&D standards Power Systems - (Spring 2027)",
+        "date": "N/A",
+        "id": "workday:R1064779",
+        "url": "https://aes.wd1.myworkdayjobs.com/AES_US/job/US-Indianapolis-IN/Co-op---T-D-standards-Power-Systems----Spring-2027-_R1064779",
+        "location": "US, Indianapolis, IN"
+      },
+      {
+        "title": "\u2b50\ufe0f Intern",
+        "date": "N/A",
+        "id": "workday:R1064639",
+        "url": "https://aes.wd1.myworkdayjobs.com/AES_US/job/US-Arlington-VA/Intern_R1064639",
+        "location": "US, Arlington, VA"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer Intern - Wind Development",
+        "date": "N/A",
+        "id": "workday:R1063534",
+        "url": "https://aes.wd1.myworkdayjobs.com/AES_US/job/US-Louisville-CO/Summer-Intern---Wind-Development_R1063534",
+        "location": "US, Louisville, CO"
+      }
+    ],
     "Autodesk": [
       {
         "title": "\u2b50\ufe0f Apprentice, Talent Acquisition & People Experience",
@@ -59736,7 +59859,7 @@
   "failing": {
     "Commonwealth of Pennsylvania (PennDOT, DEP)": {
       "since": "2026-12-13",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=pabureau&sort=PositionTitle&isDescendingSort=false&page=6 (Cause"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=pabureau&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
     },
     "Los Angeles County (Public Works)": {
       "since": "2026-12-13",
@@ -59749,14 +59872,6 @@
     "San Mateo County": {
       "since": "2026-12-13",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sanmateo&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
-    },
-    "AES": {
-      "since": "2026-12-13",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://aes.wd1.myworkdayjobs.com/wday/cxs/aes/AES_US/jobs"
-    },
-    "Avangrid (Iberdrola group: NYSEG, RG&E, United Illuminating, Central Maine Power)": {
-      "since": "2026-12-13",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://iberdrola.wd3.myworkdayjobs.com/wday/cxs/iberdrola/Iberdrola/jobs"
     },
     "AtkinsRealis": {
       "since": "2026-12-13",
@@ -59908,15 +60023,11 @@
     },
     "SANDAG": {
       "since": "2026-12-14",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sandag&sort=PositionTitle&isDescendingSort=false&page=2 (Caused "
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sandag&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
     },
     "Santa Clara County": {
       "since": "2026-12-14",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=santaclara&sort=PositionTitle&isDescendingSort=false&page=1 (Cau"
-    },
-    "Autodesk": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs"
     },
     "Metropolitan Washington Airports Authority (MWAA)": {
       "since": "2026-12-14",
@@ -59937,6 +60048,206 @@
     "California Water Service (Cal Water)": {
       "since": "2026-12-14",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://calwatergroup.wd5.myworkdayjobs.com/wday/cxs/calwatergroup/CWSG/jobs"
+    },
+    "BART (Bay Area Rapid Transit)": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=bartca&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
+    },
+    "City of Boston": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=boston&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
+    },
+    "City of Long Beach (Port, Public Works, Utilities)": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=longbeach&sort=PositionTitle&isDescendingSort=false&page=1 (Caus"
+    },
+    "City of Los Angeles (LADWP, LA Sanitation, Engineering, Port, LAWA)": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=lacity&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
+    },
+    "City of Philadelphia civil service (Water Department, Streets)": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=phila&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
+    },
+    "City of San Jose": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sanjoseca&sort=PositionTitle&isDescendingSort=false&page=1 (Caus"
+    },
+    "EBMUD (East Bay Municipal Utility District)": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=ebmud&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
+    },
+    "Fairfax County": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=fairfaxcounty&sort=PositionTitle&isDescendingSort=false&page=1 ("
+    },
+    "Halff": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://halff.rec.pro.ukg.net/HAL1501HAIC/JobBoard/44c6b7ed-cc49-4627-8bf6-667350b560ee/JobBoardView/LoadSearchResults"
+    },
+    "LA Metro": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=lametro&sort=PositionTitle&isDescendingSort=false&page=1 (Caused"
+    },
+    "MBTA": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=mbtama&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
+    },
+    "New York State agencies - internships (StateJobsNY)": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='statejobs.ny.gov', port=443): Max retries exceeded with url: /public/vacancyTable.cfm?searchResults=Yes&isInternship=Yes (Caused by ConnectTimeoutError(<HTTPS"
+    },
+    "New York State Thruway Authority": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='statejobs.ny.gov', port=443): Max retries exceeded with url: /public/vacancyTable.cfm?searchResults=Yes&AgID=327 (Caused by ConnectTimeoutError(<HTTPSConnecti"
+    },
+    "NYS Department of Environmental Conservation": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='statejobs.ny.gov', port=443): Max retries exceeded with url: /public/vacancyTable.cfm?searchResults=Yes&AgID=49 (Caused by ConnectTimeoutError(<HTTPSConnectio"
+    },
+    "NYSDOT (New York State Department of Transportation)": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='statejobs.ny.gov', port=443): Max retries exceeded with url: /public/vacancyTable.cfm?searchResults=Yes&AgID=140 (Caused by ConnectTimeoutError(<HTTPSConnecti"
+    },
+    "San Diego County": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sdcounty&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
+    },
+    "Valley Water (Santa Clara Valley Water District)": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=scvwd&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
+    },
+    "AC Transit": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=actransit&sort=PositionTitle&isDescendingSort=false&page=1 (Caus"
+    },
+    "City of Irvine": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=irvine&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
+    },
+    "City of Pasadena": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=pasadena&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
+    },
+    "City of Sacramento": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=saccity&sort=PositionTitle&isDescendingSort=false&page=1 (Caused"
+    },
+    "City of Santa Monica": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=santamonica&sort=PositionTitle&isDescendingSort=false&page=1 (Ca"
+    },
+    "Contra Costa Water District": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=ccwater&sort=PositionTitle&isDescendingSort=false&page=1 (Caused"
+    },
+    "Empire State Development": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='statejobs.ny.gov', port=443): Max retries exceeded with url: /public/vacancyTable.cfm?searchResults=Yes&AgID=188 (Caused by ConnectTimeoutError(<HTTPSConnecti"
+    },
+    "Irvine Ranch Water District": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=irwd&sort=PositionTitle&isDescendingSort=false&page=1 (Caused by"
+    },
+    "Loudoun County VA": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=loudoun&sort=PositionTitle&isDescendingSort=false&page=1 (Caused"
+    },
+    "Metrolink (SCRRA)": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=scrra&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
+    },
+    "Orange County Sanitation District": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=ocsan&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
+    },
+    "Sacramento County": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sacramento&sort=PositionTitle&isDescendingSort=false&page=1 (Cau"
+    },
+    "San Diego County Water Authority": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sdcwa&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
+    },
+    "Battery Park City Authority": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='statejobs.ny.gov', port=443): Max retries exceeded with url: /public/vacancyTable.cfm?searchResults=Yes&AgID=545 (Caused by ConnectTimeoutError(<HTTPSConnecti"
+    },
+    "Capitol Paving of DC": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='capitolpaving.com', port=443): Max retries exceeded with url: /careers/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='capitolpaving.com', port=443) at"
+    },
+    "City of Berkeley": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=berkeley&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
+    },
+    "City of Stamford CT": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=stamfordct&sort=PositionTitle&isDescendingSort=false&page=1 (Cau"
+    },
+    "MHP Structural Engineers": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mhpse.com', port=443): Max retries exceeded with url: /careers/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mhpse.com', port=443) at 0x7f996"
+    },
+    "Snyder Langston": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='snyderlangston.com', port=443): Max retries exceeded with url: /careers/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='snyderlangston.com', port=443) "
+    },
+    "Webcor": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://webcor.wd503.myworkdayjobs.com/wday/cxs/webcor/webcor/jobs"
+    },
+    "Wiss, Janney, Elstner Associates": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://wje.wd1.myworkdayjobs.com/wday/cxs/wje/Careers/jobs"
+    },
+    "BKF Engineers": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/bkfengineers/jobs"
+    },
+    "Consigli Construction": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/consigli-construction-1/jobs"
+    },
+    "DeSilva Gates Construction": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/desilva-gates/jobs"
+    },
+    "Dimeo Construction": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/dimeo/jobs"
+    },
+    "Geo-Technology Associates": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/geo-technology-associates-inc/jobs"
+    },
+    "LaBella Associates": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/labella-associates/jobs"
+    },
+    "Monadnock Construction": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/monadnock-construction/jobs"
+    },
+    "Shirley Contracting": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://clark.wd503.myworkdayjobs.com/wday/cxs/clark/ShirleyExternal/jobs"
+    },
+    "CP Engineers": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/cp-engineers/jobs"
+    },
+    "Dellbrook JKS": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/dellbrookjks/jobs"
+    },
+    "InSite Engineering": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/insite-engineering/jobs"
+    },
+    "Morris & Ritchie Associates": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/morrisand-ritchie-associates-inc/jobs"
     }
   },
   "pending_closures": {},
@@ -60405,12 +60716,14 @@
     "Whitestone Associates": "2026-12-14",
     "Yu & Associates": "2026-12-14",
     "Wallace Montgomery": "2026-12-14",
-    "Autodesk": "2026-12-13",
+    "Autodesk": "2026-12-14",
     "City of Los Angeles (LADWP, LA Sanitation, Engineering, Port, LAWA)": "2026-12-14",
     "Wiss, Janney, Elstner Associates": "2026-12-14",
     "Sacramento County": "2026-12-14",
     "Tipping Structural Engineers": "2026-12-14",
-    "Geocomp": "2026-12-14"
+    "Geocomp": "2026-12-14",
+    "AES": "2026-12-14",
+    "Avangrid (Iberdrola group: NYSEG, RG&E, United Illuminating, Central Maine Power)": "2026-12-14"
   },
   "email_threads": {
     "internship": {

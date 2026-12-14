@@ -1,15 +1,9 @@
 # Already open when this season began (part 3)
 
-[← All listings](README.md) · 1715 roles
+[← All listings](README.md) · 1718 roles
 
 | Company | Role | Date Found |
 | --- | --- | --- |
-| [Terracon][c0] | [⭐️ Materials Intern](<https://careers.terracon.com/job/st-louis/materials-intern/37184/101649797744>) | N/A |
-| [Terracon][c0] | [⭐️ Environmental Intern](<https://careers.terracon.com/job/fort-lauderdale/environmental-intern/37184/100980962224>) | N/A |
-| [Terracon][c0] | [⭐️ Materials Intern](<https://careers.terracon.com/job/winter-park/materials-intern/37184/104511121984>) | N/A |
-| [Terracon][c0] | [⭐️ Geotechnical Intern](<https://careers.terracon.com/job/harrisburg/geotechnical-intern/37184/104468093664>) | N/A |
-| [Terracon][c0] | [⭐️ Geotechnical Intern](<https://careers.terracon.com/job/colton/geotechnical-intern/37184/104337952432>) | N/A |
-| [Terracon][c0] | [⭐️ Materials Intern](<https://careers.terracon.com/job/lenexa/materials-intern/37184/103816181680>) | N/A |
 | [Terracon][c0] | [⭐️ Environmental Intern](<https://careers.terracon.com/job/austin/environmental-intern/37184/103725878016>) | N/A |
 | [Terracon][c0] | [⭐️ Geophysical Intern](<https://careers.terracon.com/job/st-louis/geophysical-intern/37184/103695794176>) | N/A |
 | [Terracon][c0] | [⭐️ Facilities Intern](<https://careers.terracon.com/job/austin/facilities-intern/37184/103554829840>) | N/A |
@@ -1719,6 +1713,15 @@
 | [GeoEngineers][c81] | [Driller](<https://www.geoengineers.com/career-opportunities/4591219/>) | N/A |
 | [GeoEngineers][c81] | [Staff Civil Engineer](<https://www.geoengineers.com/career-opportunities/4447535/>) | N/A |
 | [GeoEngineers][c81] | [⭐️ Civil Engineering Intern (Summer 2027)](<https://www.geoengineers.com/career-opportunities/4447310/>) | N/A |
+| [GeoEngineers][c81] | [Staff Geotechnical Engineer](<https://www.geoengineers.com/career-opportunities/4447242/>) | N/A |
+| [GeoEngineers][c81] | [Project Geotechnical Engineer](<https://www.geoengineers.com/career-opportunities/4263202/>) | N/A |
+| [GeoEngineers][c81] | [Project Geotechnical Engineer](<https://www.geoengineers.com/career-opportunities/4016947/>) | N/A |
+| [GeoEngineers][c81] | [Staff Geotechnical Engineers](<https://www.geoengineers.com/career-opportunities/4711456/>) | N/A |
+| [GeoEngineers][c81] | [Staff Geotechnical Engineers](<https://www.geoengineers.com/career-opportunities/4711441/>) | N/A |
+| [Graniterock][c82] | [Concrete Dispatcher](<https://phg.tbe.taleo.net/phg02/ats/careers/v2/viewRequisition?org=GRANITEROCK&cws=38&rid=1424>) | N/A |
+| [Graniterock][c82] | [Engineer](<https://phg.tbe.taleo.net/phg02/ats/careers/v2/viewRequisition?org=GRANITEROCK&cws=38&rid=1411>) | N/A |
+| [Graniterock][c82] | [Payroll Specialist](<https://phg.tbe.taleo.net/phg02/ats/careers/v2/viewRequisition?org=GRANITEROCK&cws=38&rid=1385>) | N/A |
+| [Graniterock][c82] | [Project Engineer](<https://phg.tbe.taleo.net/phg02/ats/careers/v2/viewRequisition?org=GRANITEROCK&cws=38&rid=1412>) | N/A |
 
 [c0]: https://careers.terracon.com/search-jobs?k=intern
 [c1]: https://tt.wd503.myworkdayjobs.com/ThorntonTomasetti
@@ -1802,3 +1805,4 @@
 [c79]: https://careers.garney.com/search/?q=intern
 [c80]: https://jobs.jobvite.com/gei-consultants/jobs
 [c81]: https://www.geoengineers.com/career-opportunities/
+[c82]: https://phg.tbe.taleo.net/phg02/ats/careers/v2/searchResults?org=GRANITEROCK&cws=38
