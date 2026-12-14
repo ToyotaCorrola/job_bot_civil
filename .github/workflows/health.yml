@@ -41,4 +41,4 @@ jobs:
           .venv/bin/pip install -r requirements.txt
 
       - name: Email the health report
-        run: .venv/bin/python -m phlux.health --email
+        run: .venv/bin/python -m dustpan.health --email

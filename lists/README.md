@@ -29,7 +29,7 @@ breaking the run.
 ## Building a list
 
 ```bash
-python -m phlux.picker
+python -m dustpan.picker
 ```
 
 No virtualenv needed — the picker only reads `companies.csv`, `icons.json` and

@@ -1,10 +1,10 @@
-"""Tests for phlux/adapters/teamtailor.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/teamtailor.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.teamtailor import feed_url, fetch, job_id, location
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.teamtailor import feed_url, fetch, job_id, location
 
 
 def response(payload):
@@ -50,7 +50,7 @@ def test_reads_json_feed():
         item(8447974, "Robot Technician", address("Hamburg", "Germany", "DE")),
         item(7552490, "Robotics  Intern", address("Tallinn", "Estonia", "EE")),
     ]}
-    with patch("phlux.adapters.teamtailor.get", return_value=response(payload)) as get:
+    with patch("dustpan.adapters.teamtailor.get", return_value=response(payload)) as get:
         postings = fetch("https://acme.teamtailor.com/jobs")
     assert [(p.id, p.title, p.location, p.url) for p in postings] == [
         ("teamtailor:8447974", "Robot Technician", "Hamburg, Germany",
@@ -63,7 +63,7 @@ def test_reads_json_feed():
 
 
 def test_empty_feed():
-    with patch("phlux.adapters.teamtailor.get", return_value=response({"items": []})):
+    with patch("dustpan.adapters.teamtailor.get", return_value=response({"items": []})):
         assert fetch("https://acme.teamtailor.com/jobs") == []
 
 

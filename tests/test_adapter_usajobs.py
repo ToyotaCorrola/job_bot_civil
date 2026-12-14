@@ -1,15 +1,15 @@
-"""Tests for phlux/adapters/usajobs.py (HTTP mocked with recorded-shape API responses)."""
+"""Tests for dustpan/adapters/usajobs.py (HTTP mocked with recorded-shape API responses)."""
 import json
 from pathlib import Path
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS, usajobs
-from phlux.adapters.base import missing_env
-from phlux.adapters.usajobs import MissingKey, api_params, fetch, parse
-from phlux.models import Company
-from phlux.scraping import board_of, get_board_jobs, runnable
+from dustpan.adapters import ADAPTERS, usajobs
+from dustpan.adapters.base import missing_env
+from dustpan.adapters.usajobs import MissingKey, api_params, fetch, parse
+from dustpan.models import Company
+from dustpan.scraping import board_of, get_board_jobs, runnable
 
 FIXTURES = Path(__file__).parent / "fixtures"
 SITE = "https://www.usajobs.gov/search/results/?a=ARCE&hp=student"
@@ -92,7 +92,7 @@ class TestParse:
 
 class TestFetch:
     def test_reads_every_page_once_with_the_key(self, key):
-        with patch("phlux.adapters.usajobs.get", side_effect=[response(page(1)), response(page(2))]) as get:
+        with patch("dustpan.adapters.usajobs.get", side_effect=[response(page(1)), response(page(2))]) as get:
             postings = fetch(SITE)
         assert [p.id for p in postings] == ["usajobs:801234500", "usajobs:801234777", "usajobs:801239999"]
         assert get.call_count == 2
@@ -107,12 +107,12 @@ class TestFetch:
     def test_one_page_is_one_request(self, key):
         body = page(2)
         body["SearchResult"]["UserArea"]["NumberOfPages"] = "1"
-        with patch("phlux.adapters.usajobs.get", return_value=response(body)) as get:
+        with patch("dustpan.adapters.usajobs.get", return_value=response(body)) as get:
             fetch(SITE)
         assert get.call_count == 1
 
     def test_metros_argument_narrows_by_location(self, key):
-        with patch("phlux.adapters.usajobs.get", return_value=response({})) as get:
+        with patch("dustpan.adapters.usajobs.get", return_value=response({})) as get:
             fetch(SITE, "metros")
         params = get.call_args.kwargs["params"]
         assert params["Radius"] == str(usajobs.METRO_RADIUS)
@@ -121,19 +121,19 @@ class TestFetch:
         assert "Albany, New York" not in names  # a tier 3 metro
 
     def test_a_row_location_wins_over_metros(self, key):
-        with patch("phlux.adapters.usajobs.get", return_value=response({})) as get:
+        with patch("dustpan.adapters.usajobs.get", return_value=response({})) as get:
             fetch(SITE + "&l=Boston", "metros")
         assert get.call_args.kwargs["params"]["LocationName"] == "Boston"
 
     def test_without_a_key_it_refuses(self, no_key):
-        with patch("phlux.adapters.usajobs.get") as get:
+        with patch("dustpan.adapters.usajobs.get") as get:
             with pytest.raises(MissingKey):
                 fetch(SITE)
         get.assert_not_called()
 
     def test_row_runs_through_the_board_reader(self, key):
         notes = []
-        with patch("phlux.adapters.usajobs.get", side_effect=[response(page(1)), response(page(2))]):
+        with patch("dustpan.adapters.usajobs.get", side_effect=[response(page(1)), response(page(2))]):
             titles, ids, locations, urls, _ = get_board_jobs("USACE", SITE, "@usajobs->FILTER:student|pathways", notes)
         assert titles == ["⭐️ Student Trainee (Civil Engineering)", "⭐️ Student Trainee (Administrative Support)",
                           "⭐️ Pathways Intern (Hydrology)"]
@@ -160,7 +160,7 @@ class TestSkippedWithoutKey:
         assert runnable(self.ROWS) == self.ROWS
 
     def test_a_skipped_row_is_neither_a_failure_nor_a_closure(self, no_key, tmp_path):
-        from phlux.scraping import ScrapeManager
+        from dustpan.scraping import ScrapeManager
 
         storage = tmp_path / "storage.json"
         stored = {"companies": {"USACE": [{"title": "⭐️ Student Trainee", "date": "2026-12-01", "id": "usajobs:1"}]}}
@@ -177,7 +177,7 @@ class TestCheckCommand:
     def test_reports_each_row(self, key, tmp_path, capsys):
         rows = tmp_path / "rows.csv"
         rows.write_text(f"Name,Link,ClassName\nUSACE,{SITE},@usajobs\nNobody,{SITE}&a=ZZ99,@usajobs\n", encoding="utf-8")
-        with patch("phlux.adapters.usajobs.get", side_effect=[response(page(1)), response(page(2)), response({})]):
+        with patch("dustpan.adapters.usajobs.get", side_effect=[response(page(1)), response(page(2)), response({})]):
             assert usajobs.main([str(rows)]) == 0
         out = capsys.readouterr().out
         assert "ok     USACE: 3 postings, 3 student roles" in out

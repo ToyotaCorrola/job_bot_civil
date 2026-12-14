@@ -1,11 +1,11 @@
-"""Tests for phlux/adapters/deshaw.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/deshaw.py (HTTP mocked)."""
 import json
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.deshaw import fetch
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.deshaw import fetch
 
 URL = "https://www.deshaw.com/careers/internships"
 
@@ -31,7 +31,7 @@ def test_reads_every_internship():
          "data": {"id": 5890, "jobUrl": "Quantitative-Analyst-Intern-New-York-Summer-2027-5890"}},
         {"id": "5925", "displayName": "Systems Engineering Intern (London) - Summer 2027"},
     ], "regularJobs": [{"id": "1", "displayName": "Not an internship"}], "jobsFetchingError": False})
-    with patch("phlux.adapters.deshaw.get", return_value=response(html)):
+    with patch("dustpan.adapters.deshaw.get", return_value=response(html)):
         postings = fetch(URL)
     assert [(p.id, p.title) for p in postings] == [
         ("deshaw:5890", "Quantitative Analyst Intern (New York) – Summer 2027"),
@@ -43,13 +43,13 @@ def test_reads_every_internship():
 
 
 def test_no_internships():
-    with patch("phlux.adapters.deshaw.get", return_value=response(page({"internships": []}))):
+    with patch("dustpan.adapters.deshaw.get", return_value=response(page({"internships": []}))):
         assert fetch(URL) == []
 
 
 @pytest.mark.parametrize("html", [page({"internships": [], "jobsFetchingError": True}), page({}), "<html></html>"])
 def test_failed_page_raises(html):
-    with patch("phlux.adapters.deshaw.get", return_value=response(html)):
+    with patch("dustpan.adapters.deshaw.get", return_value=response(html)):
         with pytest.raises(RuntimeError):
             fetch(URL)
 
@@ -63,6 +63,6 @@ def test_location_from_the_office():
          "data": {"jobMetadata": {"jobLocations": [{"name": "Singapore", "abbreviation": "SG"}]}}},
         {"id": "5", "displayName": "Intern"},
     ]})
-    with patch("phlux.adapters.deshaw.get", return_value=response(html)):
+    with patch("dustpan.adapters.deshaw.get", return_value=response(html)):
         postings = fetch(URL)
     assert [p.location for p in postings] == ["New York, NY", "London", "New York, NY +1", "Singapore", ""]

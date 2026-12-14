@@ -467,7 +467,7 @@ tbody tr.clickable { cursor: pointer; }
   <header class="masthead">
     <div style="display:flex; flex-direction:column; gap:6px;">
       <h1>__DISPLAY_NAME__ intern radar</h1>
-      <p class="lede">Every posting phlux has watched appear on the careers pages of the __FIELD__ companies it tracks — who opens first, who hires most, and which scrapers you can trust.</p>
+      <p class="lede">Every posting dustpan has watched appear on the careers pages of the __FIELD__ companies it tracks — who opens first, who hires most, and which scrapers you can trust.</p>
     </div>
     <div class="stamp" id="stamp"></div>
   </header>
@@ -537,7 +537,7 @@ tbody tr.clickable { cursor: pointer; }
     </div>
     <div class="chart" id="race-chart"></div>
     <div id="race-table" hidden class="table-scroll"></div>
-    <p class="footnote">Backlog days are excluded: when phlux starts watching a company it records that whole careers page at once, which dates the scraper rather than the job. A company appears here only once it has posted something after that.</p>
+    <p class="footnote">Backlog days are excluded: when dustpan starts watching a company it records that whole careers page at once, which dates the scraper rather than the job. A company appears here only once it has posted something after that.</p>
   </section>
 
   <section class="panel">
@@ -679,7 +679,7 @@ tbody tr.clickable { cursor: pointer; }
   for (let m = MONTH_MIN; m <= MONTH_MAX; m++) ALL_MONTHS.push(m);
 
   // Days on which a company's whole backlog landed because the scraper had just
-  // started watching it. Those postings are real, but the date records phlux's
+  // started watching it. Those postings are real, but the date records dustpan's
   // arrival, not an opening — so timing views skip them.
   const BACKLOG = new Set((RAW.backlogDays || []).map((d) => d[0] + ":" + d[1]));
   const isOpening = (i) => !BACKLOG.has(P.company[i] + ":" + P.day[i]);
@@ -938,7 +938,7 @@ tbody tr.clickable { cursor: pointer; }
 
   function raceData() {
     // Earliest internship sighting per company that is an opening rather than a
-    // backlog dump from the day phlux started watching that company.
+    // backlog dump from the day dustpan started watching that company.
     const first = new Map();
     for (const i of ROWS) {
       if (P.level[i] !== LVL_INTERN) continue;
@@ -1663,7 +1663,7 @@ tbody tr.clickable { cursor: pointer; }
     document.getElementById("stamp").textContent =
       fmt(N) + " postings · " + fmt(CO.length) + " companies · " + SECTORS.length + " sectors";
     document.getElementById("provenance").textContent =
-      "Built from phlux's own scrape history (" + RAW.origin + " onward). A posting's date is the day the " +
+      "Built from dustpan's own scrape history (" + RAW.origin + " onward). A posting's date is the day the " +
       "scraper first saw the title, so it measures when a job appeared, not when it closed — nothing here " +
       "knows whether a role is still open. Duplicate titles, first-sighting backlogs, mass re-detection days " +
       "and junk scrapes are excluded before anything is counted.";

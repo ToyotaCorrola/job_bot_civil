@@ -1,11 +1,11 @@
-"""Tests for phlux/adapters/paylocity.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/paylocity.py (HTTP mocked)."""
 import json
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.paylocity import fetch, page_data
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.paylocity import fetch, page_data
 
 URL = "https://recruiting.paylocity.com/recruiting/jobs/All/3a4d8744-ab51-41d9-a0cf-43de316c7dca/Acme"
 
@@ -30,7 +30,7 @@ def test_reads_jobs_from_page_data():
         {"JobId": 4586493, "JobTitle": "Shuttle Attendant; Part-Time", "IsInternal": False},
         {"JobId": 1, "JobTitle": "Robotics Intern {Summer}", "IsInternal": False},
     ])
-    with patch("phlux.adapters.paylocity.get", return_value=response(html)) as get:
+    with patch("dustpan.adapters.paylocity.get", return_value=response(html)) as get:
         postings = fetch(URL)
     assert [(p.id, p.title, p.url) for p in postings] == [
         ("paylocity:4586493", "Shuttle Attendant; Part-Time",
@@ -41,7 +41,7 @@ def test_reads_jobs_from_page_data():
 
 
 def test_empty_board():
-    with patch("phlux.adapters.paylocity.get", return_value=response(page([]))):
+    with patch("dustpan.adapters.paylocity.get", return_value=response(page([]))):
         assert fetch(URL) == []
 
 
@@ -67,5 +67,5 @@ def where(city=None, state=None, country="USA"):
 ])
 def test_location(job, expected):
     html = page([{"JobId": 1, "JobTitle": "Intern", **job}])
-    with patch("phlux.adapters.paylocity.get", return_value=response(html)):
+    with patch("dustpan.adapters.paylocity.get", return_value=response(html)):
         assert fetch(URL)[0].location == expected

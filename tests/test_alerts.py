@@ -1,11 +1,11 @@
-"""Tests for phlux/alerts.py: which new postings an alert shows, and how."""
+"""Tests for dustpan/alerts.py: which new postings an alert shows, and how."""
 from datetime import date
 
 import pytest
 
-from phlux import alerts
-from phlux.alerts import HIDDEN_STANDING, NOT_INTERNSHIP, OFF_FIELD, OFF_MAP, PAST_SEASON, past_season, select
-from phlux.models import Company
+from dustpan import alerts
+from dustpan.alerts import HIDDEN_STANDING, NOT_INTERNSHIP, OFF_FIELD, OFF_MAP, PAST_SEASON, past_season, select
+from dustpan.models import Company
 
 TODAY = date(2026, 12, 13)
 SETTINGS = {"policy": {"tiers": [1, 2, 3], "allow_remote": True, "allow_unknown": True, "drop_out_of_scope": True},

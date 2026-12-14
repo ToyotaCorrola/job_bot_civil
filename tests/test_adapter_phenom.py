@@ -1,11 +1,11 @@
-"""Tests for phlux/adapters/phenom.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/phenom.py (HTTP mocked)."""
 import json
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.phenom import PAGE_SIZE, close_enough, fetch, location, parse_page, slug, to_posting
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.phenom import PAGE_SIZE, close_enough, fetch, location, parse_page, slug, to_posting
 
 URL = "https://careers.acme.com/us/en/search-results?keywords=intern"
 APP = {
@@ -93,8 +93,8 @@ def test_location_from_fields_when_text_is_missing():
 
 
 def test_whole_result_on_the_page_needs_no_api():
-    with patch("phlux.adapters.phenom.get", return_value=response(page([job(1), job(2)], 2))) as get, \
-            patch("phlux.adapters.phenom.post") as post:
+    with patch("dustpan.adapters.phenom.get", return_value=response(page([job(1), job(2)], 2))) as get, \
+            patch("dustpan.adapters.phenom.post") as post:
         postings = fetch(URL)
     assert [p.id for p in postings] == ["phenom:R1", "phenom:R2"]
     get.assert_called_once_with(URL)
@@ -104,8 +104,8 @@ def test_whole_result_on_the_page_needs_no_api():
 def test_longer_result_is_read_from_the_api_in_one_request():
     first_page = page([job(i) for i in range(10)], 12, selections={"country": ["United States of America"]})
     jobs = [job(i) for i in range(12)]
-    with patch("phlux.adapters.phenom.get", return_value=response(first_page)), \
-            patch("phlux.adapters.phenom.post", return_value=response(payload=answer(jobs, 12))) as post:
+    with patch("dustpan.adapters.phenom.get", return_value=response(first_page)), \
+            patch("dustpan.adapters.phenom.post", return_value=response(payload=answer(jobs, 12))) as post:
         postings = fetch(URL)
     assert len(postings) == 12
     body = post.call_args.kwargs["json"]
@@ -119,9 +119,9 @@ def test_a_search_bigger_than_one_request_is_paged(caplog):
     first_page = page([job(i) for i in range(10)], total)
     answers = [answer([job(i) for i in range(PAGE_SIZE)], total),
                answer([job(i) for i in range(PAGE_SIZE, total)], total)]
-    with patch("phlux.adapters.phenom.get", return_value=response(first_page)), \
-            patch("phlux.adapters.phenom.post", side_effect=[response(payload=a) for a in answers]) as post, \
-            patch("phlux.adapters.phenom.time.sleep"):
+    with patch("dustpan.adapters.phenom.get", return_value=response(first_page)), \
+            patch("dustpan.adapters.phenom.post", side_effect=[response(payload=a) for a in answers]) as post, \
+            patch("dustpan.adapters.phenom.time.sleep"):
         postings = fetch(URL)
     assert len(postings) == total
     assert [c.kwargs["json"]["from"] for c in post.call_args_list] == [0, PAGE_SIZE]
@@ -130,16 +130,16 @@ def test_a_search_bigger_than_one_request_is_paged(caplog):
 
 def test_an_api_answering_another_search_raises():
     landing = page([job(i) for i in range(10)], 11, page_type="landingPage")
-    with patch("phlux.adapters.phenom.get", return_value=response(landing)), \
-            patch("phlux.adapters.phenom.post", return_value=response(payload=answer([job(1)], 45))):
+    with patch("dustpan.adapters.phenom.get", return_value=response(landing)), \
+            patch("dustpan.adapters.phenom.post", return_value=response(payload=answer([job(1)], 45))):
         with pytest.raises(ValueError, match="landing page"):
             fetch(URL)
 
 
 def test_unexpected_api_answer_raises():
     first_page = page([job(i) for i in range(10)], 12)
-    with patch("phlux.adapters.phenom.get", return_value=response(first_page)), \
-            patch("phlux.adapters.phenom.post", return_value=response(payload={"error": "nope"})):
+    with patch("dustpan.adapters.phenom.get", return_value=response(first_page)), \
+            patch("dustpan.adapters.phenom.post", return_value=response(payload={"error": "nope"})):
         with pytest.raises(ValueError):
             fetch(URL)
 

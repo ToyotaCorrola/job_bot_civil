@@ -1,11 +1,11 @@
-"""Tests for phlux/adapters/amazon.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/amazon.py (HTTP mocked)."""
 import json
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.amazon import coded_place, fetch, location, search_json_params, team_search_body
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.amazon import coded_place, fetch, location, search_json_params, team_search_body
 
 SEARCH = ("https://www.amazon.jobs/en/search?offset=0&result_limit=10&sort=recent"
           "&country%5B%5D=USA&base_query=intern&loc_query=")
@@ -64,7 +64,7 @@ class TestSearchPage:
             {"error": None, "hits": 150, "jobs": [job(i, f"Intern  {i}") for i in range(100)]},
             {"error": None, "hits": 150, "jobs": [job(i, f"Intern {i}") for i in range(100, 150)]},
         ]
-        with patch("phlux.adapters.amazon.get", side_effect=[response(p) for p in pages]) as get:
+        with patch("dustpan.adapters.amazon.get", side_effect=[response(p) for p in pages]) as get:
             postings = fetch(SEARCH)
         assert len(postings) == 150
         assert postings[0].id == "amazon:0" and postings[0].title == "Intern 0"
@@ -77,16 +77,16 @@ class TestSearchPage:
 
     def test_a_job_without_a_path_links_by_id(self):
         page = {"error": None, "hits": 1, "jobs": [{"id_icims": "7", "title": "Intern"}]}
-        with patch("phlux.adapters.amazon.get", return_value=response(page)):
+        with patch("dustpan.adapters.amazon.get", return_value=response(page)):
             postings = fetch("https://www.amazon.jobs/es/search?base_query=intern")
         assert postings[0].url == "https://www.amazon.jobs/es/jobs/7"
 
     def test_no_hits(self):
-        with patch("phlux.adapters.amazon.get", return_value=response({"error": None, "hits": 0, "jobs": []})):
+        with patch("dustpan.adapters.amazon.get", return_value=response({"error": None, "hits": 0, "jobs": []})):
             assert fetch(SEARCH) == []
 
     def test_ignored_filter_widening_to_whole_site_is_refused(self):
-        with patch("phlux.adapters.amazon.get", return_value=response({"error": None, "hits": 10000, "jobs": [job(1, "x")]})):
+        with patch("dustpan.adapters.amazon.get", return_value=response({"error": None, "hits": 10000, "jobs": [job(1, "x")]})):
             with pytest.raises(RuntimeError, match="ignored"):
                 fetch("https://www.amazon.jobs/en/search?base_qery=intern")
 
@@ -117,8 +117,8 @@ class TestTeamPage:
     def test_reads_postings_with_key_from_page(self):
         page = response(text=team_page([{"teams": [{"identifier": "t", "children": []}]}]), url=TEAM)
         result = {"found": 2, "searchHits": [hit(11, "Robotics  Intern"), hit(12, "Co-op")], "facets": [], "start": 0}
-        with patch("phlux.adapters.amazon.get", return_value=page), \
-                patch("phlux.adapters.amazon.post", return_value=response(result)) as post:
+        with patch("dustpan.adapters.amazon.get", return_value=page), \
+                patch("dustpan.adapters.amazon.post", return_value=response(result)) as post:
             postings = fetch(TEAM)
         assert [(p.id, p.title) for p in postings] == [("amazon:11", "Robotics Intern"), ("amazon:12", "Co-op")]
         # Hits name no page; the job's id under the team page's site and locale is one.
@@ -132,8 +132,8 @@ class TestTeamPage:
             {"found": 150, "searchHits": [hit(i, f"Job {i}") for i in range(100)]},
             {"found": 150, "searchHits": [hit(i, f"Job {i}") for i in range(100, 150)]},
         ]
-        with patch("phlux.adapters.amazon.get", return_value=page), \
-                patch("phlux.adapters.amazon.post", side_effect=[response(r) for r in results]) as post:
+        with patch("dustpan.adapters.amazon.get", return_value=page), \
+                patch("dustpan.adapters.amazon.post", side_effect=[response(r) for r in results]) as post:
             postings = fetch(TEAM)
         assert len(postings) == 150
         assert [c.kwargs["json"]["start"] for c in post.call_args_list] == [0, 100]
@@ -141,14 +141,14 @@ class TestTeamPage:
     def test_no_hits_answer_is_all_null(self):
         page = response(text=team_page([]), url=TEAM)
         empty = {"found": None, "searchHits": None, "facets": None, "start": None}
-        with patch("phlux.adapters.amazon.get", return_value=page), \
-                patch("phlux.adapters.amazon.post", return_value=response(empty)):
+        with patch("dustpan.adapters.amazon.get", return_value=page), \
+                patch("dustpan.adapters.amazon.post", return_value=response(empty)):
             assert fetch(TEAM) == []
 
     def test_whole_site_answer_is_refused(self):
         page = response(text=team_page([]), url=TEAM)
-        with patch("phlux.adapters.amazon.get", return_value=page), \
-                patch("phlux.adapters.amazon.post", return_value=response({"found": 22436, "searchHits": []})):
+        with patch("dustpan.adapters.amazon.get", return_value=page), \
+                patch("dustpan.adapters.amazon.post", return_value=response({"found": 22436, "searchHits": []})):
             with pytest.raises(RuntimeError):
                 fetch(TEAM)
 
@@ -183,7 +183,7 @@ class TestLocation:
             {**job(1, "Intern"), "location": "US, WA, Seattle", "locations": [loc("US, WA, Seattle")]},
             {**job(2, "Intern"), "location": "US, IN, Plainfield", "locations": [loc("US, NH, Manchester")]},
         ]}
-        with patch("phlux.adapters.amazon.get", return_value=response(page)):
+        with patch("dustpan.adapters.amazon.get", return_value=response(page)):
             postings = fetch(SEARCH)
         assert [p.location for p in postings] == ["Seattle, WA", "Plainfield, IN +1"]
 
@@ -193,8 +193,8 @@ class TestLocation:
         found["fields"].update({"location": ["US, MA, North Reading"],
                                 "locations": [loc("US, MA, North Reading"), loc("US, MA, Westboro")]})
         result = {"found": 2, "searchHits": [found, hit(12, "Co-op")]}
-        with patch("phlux.adapters.amazon.get", return_value=page), \
-                patch("phlux.adapters.amazon.post", return_value=response(result)):
+        with patch("dustpan.adapters.amazon.get", return_value=page), \
+                patch("dustpan.adapters.amazon.post", return_value=response(result)):
             postings = fetch(TEAM)
         assert [p.location for p in postings] == ["North Reading, MA +1", ""]
 

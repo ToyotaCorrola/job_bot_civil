@@ -1,12 +1,12 @@
-"""Tests for phlux/adapters/apple.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/apple.py (HTTP mocked)."""
 import json
 from unittest.mock import MagicMock, patch
 from urllib.parse import parse_qsl, urlsplit
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.apple import fetch, job_url, parse
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.apple import fetch, job_url, parse
 
 URL = "https://jobs.apple.com/en-us/search?location=united-states-USA&team=internships-STDNT-INTRN"
 
@@ -31,7 +31,7 @@ def page_of(url):
 
 @pytest.fixture(autouse=True)
 def no_sleep():
-    with patch("phlux.adapters.apple.time.sleep"):
+    with patch("dustpan.adapters.apple.time.sleep"):
         yield
 
 
@@ -63,7 +63,7 @@ def test_parse_without_data():
 def test_reads_every_page():
     pages = {1: search_page([(f"{i}-1", f"Job {i}") for i in range(20)], 25),
              2: search_page([(f"{i}-1", f"Job {i}") for i in range(20, 25)], 25)}
-    with patch("phlux.adapters.apple.get", side_effect=lambda url, **kw: response(pages[page_of(url)])) as get:
+    with patch("dustpan.adapters.apple.get", side_effect=lambda url, **kw: response(pages[page_of(url)])) as get:
         postings = fetch(URL + "&page=3")
     assert len(postings) == 25
     assert postings[0].url == "https://jobs.apple.com/en-us/details/0-1"
@@ -73,19 +73,19 @@ def test_reads_every_page():
 
 def test_empty_answer_is_asked_again():
     answers = [response(search_page([], 0)), response(search_page([("1-1", "Intern")], 1))]
-    with patch("phlux.adapters.apple.get", side_effect=answers):
+    with patch("dustpan.adapters.apple.get", side_effect=answers):
         assert [p.id for p in fetch(URL)] == ["apple:1-1"]
 
 
 def test_empty_search():
-    with patch("phlux.adapters.apple.get", return_value=response(search_page([], 0))) as get:
+    with patch("dustpan.adapters.apple.get", return_value=response(search_page([], 0))) as get:
         assert fetch(URL) == []
     assert get.call_count == 4
 
 
 def test_later_page_empty_raises():
     pages = {1: search_page([(f"{i}-1", f"Job {i}") for i in range(20)], 25), 2: search_page([], 0)}
-    with patch("phlux.adapters.apple.get", side_effect=lambda url, **kw: response(pages[page_of(url)])):
+    with patch("dustpan.adapters.apple.get", side_effect=lambda url, **kw: response(pages[page_of(url)])):
         with pytest.raises(RuntimeError):
             fetch(URL)
 

@@ -1,10 +1,10 @@
-"""Tests for phlux/adapters/uber.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/uber.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.uber import API, fetch, job_url
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.uber import API, fetch, job_url
 
 URL = "https://jobs.uber.com/en/jobs/?countries=United+States&team=University"
 
@@ -27,7 +27,7 @@ def test_registered():
 
 def test_reads_every_page_with_the_links_filters():
     pages = {1: page(1, range(10)), 2: page(2, range(10, 12))}
-    with patch("phlux.adapters.uber.get",
+    with patch("dustpan.adapters.uber.get",
                side_effect=lambda url, params, **kw: response(pages[dict(params)["page"]])) as get:
         postings = fetch(URL + "&page=4")
     assert [p.id for p in postings] == [f"uber:{i}" for i in range(12)]
@@ -49,12 +49,12 @@ def test_job_url_prefers_the_default_page(urls, expected):
 
 
 def test_no_jobs():
-    with patch("phlux.adapters.uber.get", return_value=response({"totalPages": 1, "totalJobs": 0, "jobs": []})):
+    with patch("dustpan.adapters.uber.get", return_value=response({"totalPages": 1, "totalJobs": 0, "jobs": []})):
         assert fetch(URL) == []
 
 
 def test_huge_search_is_refused():
-    with patch("phlux.adapters.uber.get", return_value=response(page(1, range(10), pages=72))):
+    with patch("dustpan.adapters.uber.get", return_value=response(page(1, range(10), pages=72))):
         with pytest.raises(RuntimeError):
             fetch("https://jobs.uber.com/en/jobs/")
 
@@ -73,5 +73,5 @@ def where(city, region, country="United States"):
 ])
 def test_location(job, expected):
     answer = {"totalPages": 1, "jobs": [{"Id": "1", "Title": "Intern", **job}]}
-    with patch("phlux.adapters.uber.get", return_value=response(answer)):
+    with patch("dustpan.adapters.uber.get", return_value=response(answer)):
         assert fetch(URL)[0].location == expected

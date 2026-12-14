@@ -1,11 +1,11 @@
-"""Tests for phlux/adapters/atlassian.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/atlassian.py (HTTP mocked)."""
 import json
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.atlassian import fetch, gallery, location
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.atlassian import fetch, gallery, location
 
 SF = "San Francisco - United States -   San Francisco, California 94104 United States"
 SEATTLE = "Seattle - United States -   Seattle, Washington  United States"
@@ -40,7 +40,7 @@ def test_registered():
 
 
 def test_reads_whole_page_without_filters():
-    with patch("phlux.adapters.atlassian.get", return_value=page(*JOBS)) as get:
+    with patch("dustpan.adapters.atlassian.get", return_value=page(*JOBS)) as get:
         postings = fetch("https://www.atlassian.com/company/careers/all-jobs")
     assert [(p.id, p.title, p.location, p.url) for p in postings] == [
         ("atlassian:26266", "Software Engineer Intern, 2027 Summer U.S.", "San Francisco, CA +1",
@@ -61,7 +61,7 @@ def test_reads_whole_page_without_filters():
     ("https://www.atlassian.com/company/careers/all-jobs?location=United%20States&search=social", ["27223"]),
 ])
 def test_filters_like_the_page(url, ids):
-    with patch("phlux.adapters.atlassian.get", return_value=page(*JOBS)):
+    with patch("dustpan.adapters.atlassian.get", return_value=page(*JOBS)):
         assert [p.id.split(":")[1] for p in fetch(url)] == ids
 
 

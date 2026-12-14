@@ -1,15 +1,15 @@
-"""Tests for phlux/adapters/workday.py (the Workday API is mocked)."""
+"""Tests for dustpan/adapters/workday.py (the Workday API is mocked)."""
 import logging
 from unittest.mock import MagicMock, patch
 
 import pytest
 import requests
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters import workday
-from phlux.adapters.workday import MAX_PAGES, fetch, job_id, parse_board
-from phlux.boards import BOARDS
-from phlux.scraping import board_of, get_board_jobs
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters import workday
+from dustpan.adapters.workday import MAX_PAGES, fetch, job_id, parse_board
+from dustpan.boards import BOARDS
+from dustpan.scraping import board_of, get_board_jobs
 
 US = "bc33aa3152ec42d4995f4791a106ed09"
 INTERN = "0c40f6bd1d8f10adf6dae42e46d44a17"
@@ -46,7 +46,7 @@ def board(jobs, total=None, later_total=None, page_size=20):
         response.json.return_value = page(chunk, total if offset == 0 or later_total is None else later_total)
         return response
 
-    return patch("phlux.adapters.workday.post", side_effect=post), calls
+    return patch("dustpan.adapters.workday.post", side_effect=post), calls
 
 
 class TestParseBoard:
@@ -217,7 +217,7 @@ class TestFetch:
             return response
 
         url = f"https://acme.wd1.myworkdayjobs.com/Careers?trk=abc&locationCountry={US}"
-        with patch("phlux.adapters.workday.post", side_effect=post), caplog.at_level(logging.WARNING):
+        with patch("dustpan.adapters.workday.post", side_effect=post), caplog.at_level(logging.WARNING):
             postings = fetch(url)
         assert [p.id for p in postings] == ["workday:JR0001"]
         assert [c["appliedFacets"] for c in calls] == [
@@ -230,7 +230,7 @@ class TestFetch:
     def test_other_errors_propagate(self):
         response = MagicMock(status_code=500)
         error = requests.HTTPError("500", response=response)
-        with patch("phlux.adapters.workday.post", side_effect=error):
+        with patch("dustpan.adapters.workday.post", side_effect=error):
             with pytest.raises(requests.HTTPError):
                 fetch(self.URL)
 
@@ -245,7 +245,7 @@ class TestFetch:
                 raise requests.HTTPError("400", response=bad)
             return good
 
-        with patch("phlux.adapters.workday.post", side_effect=post):
+        with patch("dustpan.adapters.workday.post", side_effect=post):
             with pytest.raises(requests.HTTPError):
                 fetch(self.URL)
 

@@ -1,6 +1,6 @@
-"""Tests for phlux/discovery/sources.py — the two hand-kept seed files."""
-from phlux.discovery.run import default_sources
-from phlux.discovery.sources import Candidate, EnrSeedFile, SeedFile, candidate_key, gather, parse_rank
+"""Tests for dustpan/discovery/sources.py — the two hand-kept seed files."""
+from dustpan.discovery.run import default_sources
+from dustpan.discovery.sources import Candidate, EnrSeedFile, SeedFile, candidate_key, gather, parse_rank
 
 ENR_HEADER = "name,website,enr_list,rank,hq,offices\n"
 

@@ -1,11 +1,11 @@
-"""Tests for phlux/adapters/html.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/html.py (HTTP mocked)."""
 import logging
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.html import fetch, postings
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.html import fetch, postings
 
 URL = "https://www.example.com/careers/internships"
 
@@ -77,14 +77,14 @@ def test_repeated_postings_kept_once():
 
 def test_fetch_uses_selector_with_colons():
     html = '<ul><li><a class="job" href="/1">First</a></li><li><a class="job" href="/2">Second</a></li></ul>'
-    with patch("phlux.adapters.html.get", return_value=response(html)) as get:
+    with patch("dustpan.adapters.html.get", return_value=response(html)) as get:
         found = fetch(URL, arg="li:first-child a.job")
     assert [p.title for p in found] == ["First"]
     assert get.call_args.args == (URL,)
 
 
 def test_fetch_resolves_against_final_url():
-    with patch("phlux.adapters.html.get", return_value=response('<a class="j" href="a">A</a>', url="https://new.example.com/c/")):
+    with patch("dustpan.adapters.html.get", return_value=response('<a class="j" href="a">A</a>', url="https://new.example.com/c/")):
         assert fetch(URL, arg=".j")[0].id == "html:https://new.example.com/c/a"
 
 
@@ -95,7 +95,7 @@ def test_fetch_needs_a_selector():
 
 def test_webflow_cap_is_flagged(caplog):
     html = '<html data-wf-site="x">' + "".join(f'<a class="j" href="/careers/jd{i}">Job {i}</a>' for i in range(100))
-    with patch("phlux.adapters.html.get", return_value=response(html)), caplog.at_level(logging.WARNING):
+    with patch("dustpan.adapters.html.get", return_value=response(html)), caplog.at_level(logging.WARNING):
         assert len(fetch(URL, arg=".j")) == 100
     assert "Webflow" in caplog.text
 

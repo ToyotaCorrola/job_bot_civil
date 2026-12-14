@@ -1,10 +1,10 @@
-"""Tests for phlux/adapters/adp.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/adp.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.adp import fetch, job_url, location
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.adp import fetch, job_url, location
 
 CID = "b0e24f83-6e4d-492d-9d6a-bc0fea197d6a"
 URL = (f"https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html"
@@ -69,8 +69,8 @@ def test_reads_every_page_until_the_total():
               job("9207519358072_42", "575456", "Logistics &  Operations Engineer")], 3),
         page([job("9207469300448_26", "575203", "Senior Space Flight Engineer", [where(), where()])], 3),
     ]
-    with patch("phlux.adapters.adp.PAGE_SIZE", 2), patch("phlux.adapters.adp.DELAY", 0), \
-         patch("phlux.adapters.adp.get", side_effect=[response(p) for p in pages]) as get:
+    with patch("dustpan.adapters.adp.PAGE_SIZE", 2), patch("dustpan.adapters.adp.DELAY", 0), \
+         patch("dustpan.adapters.adp.get", side_effect=[response(p) for p in pages]) as get:
         postings = fetch(URL)
     assert [(p.id, p.title, p.location) for p in postings] == [
         ("adp:575114", "Intern", "Houston, TX"),
@@ -86,22 +86,22 @@ def test_reads_every_page_until_the_total():
 
 def test_a_short_first_page_still_reads_on():
     pages = [page([job("a", "1", "A")], 3), page([job("b", "2", "B"), job("c", "3", "C")], 3)]
-    with patch("phlux.adapters.adp.PAGE_SIZE", 2), patch("phlux.adapters.adp.DELAY", 0), \
-         patch("phlux.adapters.adp.get", side_effect=[response(p) for p in pages]):
+    with patch("dustpan.adapters.adp.PAGE_SIZE", 2), patch("dustpan.adapters.adp.DELAY", 0), \
+         patch("dustpan.adapters.adp.get", side_effect=[response(p) for p in pages]):
         assert [p.id for p in fetch(URL)] == ["adp:1", "adp:2", "adp:3"]
 
 
 def test_stops_on_an_empty_page():
     pages = [page([job("a", "1", "A")], 50), page([], 50)]
-    with patch("phlux.adapters.adp.PAGE_SIZE", 1), patch("phlux.adapters.adp.DELAY", 0), \
-         patch("phlux.adapters.adp.get", side_effect=[response(p) for p in pages]) as get:
+    with patch("dustpan.adapters.adp.PAGE_SIZE", 1), patch("dustpan.adapters.adp.DELAY", 0), \
+         patch("dustpan.adapters.adp.get", side_effect=[response(p) for p in pages]) as get:
         assert [p.id for p in fetch(URL)] == ["adp:1"]
     assert get.call_count == 2
 
 
 def test_falls_back_to_the_item_id():
     raw = job("9207467720225_106", "", "Intern")
-    with patch("phlux.adapters.adp.get", return_value=response(page([raw], 1))):
+    with patch("dustpan.adapters.adp.get", return_value=response(page([raw], 1))):
         [posting] = fetch(URL)
     assert posting.id == "adp:9207467720225_106" and posting.url == ""
 
@@ -136,7 +136,7 @@ def test_myjobs_reads_the_site_then_searches_once():
         req("5001234535106", "Process  Engineer", [("Rochester Hills", "MI", "USA")]),
         req("5001232866406", "Senior Accountant", [("Mississauga", "ON", "CAN"), ("Rochester Hills", "MI", "USA")]),
     ]}
-    with patch("phlux.adapters.adp.get", side_effect=[response(site()), response(jobs)]) as get:
+    with patch("dustpan.adapters.adp.get", side_effect=[response(site()), response(jobs)]) as get:
         postings = fetch(MYJOBS)
     assert [(p.id, p.title, p.location, p.url) for p in postings] == [
         ("adp:5001234535106", "Process Engineer", "Rochester Hills, MI",
@@ -155,7 +155,7 @@ def test_myjobs_reads_the_site_then_searches_once():
 
 
 def test_myjobs_plain_search_without_custom_filters():
-    with patch("phlux.adapters.adp.get", side_effect=[response(site(custom_filters=False)),
+    with patch("dustpan.adapters.adp.get", side_effect=[response(site(custom_filters=False)),
                                                       response({"count": 0, "jobRequisitions": []})]) as get:
         assert fetch(MYJOBS) == []
     assert get.call_args_list[1].args == (SEARCH,)
@@ -164,7 +164,7 @@ def test_myjobs_plain_search_without_custom_filters():
 def test_myjobs_falls_back_to_the_job_title():
     raw = req("1", None, [("Indianapolis", "IN", "")], code="Robotic/CNC Field Service Engineer")
     jobs = {"count": 1, "jobRequisitions": [raw]}
-    with patch("phlux.adapters.adp.get", side_effect=[response(site()), response(jobs)]):
+    with patch("dustpan.adapters.adp.get", side_effect=[response(site()), response(jobs)]):
         [posting] = fetch(MYJOBS)
     assert posting.title == "Robotic/CNC Field Service Engineer" and posting.location == "Indianapolis, IN"
 
@@ -172,12 +172,12 @@ def test_myjobs_falls_back_to_the_job_title():
 def test_myjobs_reads_on_when_the_count_is_larger():
     first = {"count": 3, "jobRequisitions": [req("1", "A", []), req("2", "B", [])]}
     second = {"count": 3, "jobRequisitions": [req("2", "B", []), req("3", "C", [])]}
-    with patch("phlux.adapters.adp.get", side_effect=[response(site()), response(first), response(second)]) as get:
+    with patch("dustpan.adapters.adp.get", side_effect=[response(site()), response(first), response(second)]) as get:
         assert [p.id for p in fetch(MYJOBS)] == ["adp:1", "adp:2", "adp:3"]
     assert get.call_args_list[2].kwargs["params"]["$skip"] == "2"
 
 
 def test_myjobs_needs_a_token():
-    with patch("phlux.adapters.adp.get", return_value=response(site(token=None))):
+    with patch("dustpan.adapters.adp.get", return_value=response(site(token=None))):
         with pytest.raises(ValueError):
             fetch(MYJOBS)

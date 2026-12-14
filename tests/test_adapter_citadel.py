@@ -1,9 +1,9 @@
-"""Tests for phlux/adapters/citadel.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/citadel.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import citadel
+from dustpan.adapters import citadel
 
 SITEMAP = """<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -29,7 +29,7 @@ PAGES = {"https://www.citadel.com/sitemap.xml": INDEX, "https://www.citadel.com/
 
 
 def fetch(url, pages=PAGES):
-    with patch("phlux.adapters.citadel.get", side_effect=lambda u: MagicMock(text=pages[u])) as get:
+    with patch("dustpan.adapters.citadel.get", side_effect=lambda u: MagicMock(text=pages[u])) as get:
         postings = citadel.fetch(url)
     assert [c.args[0] for c in get.call_args_list] == list(pages)
     return postings
@@ -77,17 +77,17 @@ class TestFetch:
 
 class TestCareerSitemaps:
     def test_found_in_the_index_without_career_stories(self):
-        with patch("phlux.adapters.citadel.get", return_value=MagicMock(text=INDEX)):
+        with patch("dustpan.adapters.citadel.get", return_value=MagicMock(text=INDEX)):
             assert citadel.career_sitemaps("www.citadel.com") == ["https://www.citadel.com/sitemap/career.xml"]
 
     def test_old_name_still_found(self):
         index = "<sitemapindex><sitemap><loc>https://www.citadel.com/career-sitemap.xml</loc></sitemap></sitemapindex>"
-        with patch("phlux.adapters.citadel.get", return_value=MagicMock(text=index)):
+        with patch("dustpan.adapters.citadel.get", return_value=MagicMock(text=index)):
             assert citadel.career_sitemaps("www.citadel.com") == ["https://www.citadel.com/career-sitemap.xml"]
 
     def test_missing_career_sitemap_is_an_error(self):
         index = "<sitemapindex><sitemap><loc>https://www.citadel.com/sitemap/page.xml</loc></sitemap></sitemapindex>"
-        with patch("phlux.adapters.citadel.get", return_value=MagicMock(text=index)):
+        with patch("dustpan.adapters.citadel.get", return_value=MagicMock(text=index)):
             with pytest.raises(ValueError, match="No career sitemap"):
                 citadel.career_sitemaps("www.citadel.com")
 

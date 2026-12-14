@@ -1,16 +1,16 @@
-"""Tests for phlux/site/build.py."""
+"""Tests for dustpan/site/build.py."""
 import json
 import re
 from datetime import date, datetime
 
 import pytest
 
-from phlux import branding, location_filter, relevance
-from phlux.alerts import Alert, badges
-from phlux.models import Company
-from phlux.site.build import (NO_ALERT_FIELDS, OTHER_FIELDS, TEMPLATE, alert_fields, build_payload, discipline_label,
+from dustpan import branding, location_filter, relevance
+from dustpan.alerts import Alert, badges
+from dustpan.models import Company
+from dustpan.site.build import (NO_ALERT_FIELDS, OTHER_FIELDS, TEMPLATE, alert_fields, build_payload, discipline_label,
                               internship_rows, new_grad_rows, other_jobs, other_rows, render)
-from phlux.site.forecast import SOON, Forecast, Opening
+from dustpan.site.forecast import SOON, Forecast, Opening
 
 TODAY = date(2026, 11, 1)
 
@@ -262,14 +262,14 @@ class TestLoadHistory:
     def test_a_deployment_with_no_history_yet_has_no_forecasts(self):
         import pandas as pd
         from unittest.mock import patch
-        from phlux.site.build import load_history
-        with patch("phlux.analytics.build_dataset", return_value=pd.DataFrame()):
+        from dustpan.site.build import load_history
+        with patch("dustpan.analytics.build_dataset", return_value=pd.DataFrame()):
             assert load_history(["Acme"], TODAY) == ({}, [])
 
 
 class TestMapData:
     def test_postings_carry_where_and_the_page_gets_the_map(self):
-        from phlux.site.places import Gazetteer
+        from dustpan.site.places import Gazetteer
         storage = {"companies": {"Acme": [
             {"title": "⭐️ Civil Engineering Intern", "date": "2026-10-30", "location": "Santa Clara, CA +1"},
             {"title": "⭐️ Structural Intern", "date": "2026-10-30", "location": "Remote"},
@@ -311,10 +311,10 @@ class TestRender:
         template = TEMPLATE.read_text(encoding="utf-8")
         assert template.count("__DATA__") == 1
         assert template.startswith("<title>__DISPLAY_NAME__</title>")
-        json.loads(render({"x": 1}, template, document=False).split('id="phlux-data">')[1].split("</script>")[0])
+        json.loads(render({"x": 1}, template, document=False).split('id="dustpan-data">')[1].split("</script>")[0])
 
     def test_page_takes_its_name_and_links_from_branding(self, monkeypatch):
-        monkeypatch.setenv("PHLUX_REPO", "example-owner/example-repo")
+        monkeypatch.setenv("DUSTPAN_REPO", "example-owner/example-repo")
         page = render({"x": 1}, TEMPLATE.read_text(encoding="utf-8"), document=False)
         assert page.startswith(f"<title>{branding.DISPLAY_NAME}</title>")
         assert not re.search(r"__[A-Z_]+__", page)  # every marker filled

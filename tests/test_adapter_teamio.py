@@ -1,10 +1,10 @@
-"""Tests for phlux/adapters/teamio.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/teamio.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.teamio import API, fetch, job_url, widget_config
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.teamio import API, fetch, job_url, widget_config
 
 PAGE = ('<div id="capybara"></div><script>window.__LMC_CAREER_WIDGET__ = '
         '{"apiKey":"pubkey","widgetId":"w-1","selector":"#capybara","themes":["base"]};</script>')
@@ -40,8 +40,8 @@ def test_reads_ungrouped_and_grouped_ads_across_pages():
             groups=[[{"id": "2", "title": "QA Engineer"}]], last=2),
         ads([{"id": "3", "title": "Intern"}, {"id": "1", "title": "Robotics  Warehouse Coordinator [Austin, TX]"}], last=2),
     ]
-    with patch("phlux.adapters.teamio.get", return_value=response(text=PAGE)) as get, \
-         patch("phlux.adapters.teamio.post", side_effect=[response(p) for p in pages]) as post:
+    with patch("dustpan.adapters.teamio.get", return_value=response(text=PAGE)) as get, \
+         patch("dustpan.adapters.teamio.post", side_effect=[response(p) for p in pages]) as post:
         postings = fetch("https://acme.ai/careers/#openpositions")
     assert [(p.id, p.title) for p in postings] == [
         ("teamio:1", "Robotics  Warehouse Coordinator [Austin, TX]"),
@@ -69,15 +69,15 @@ def test_job_url_follows_the_widgets_routing(config, expected):
 
 
 def test_graphql_errors_raise():
-    with patch("phlux.adapters.teamio.get", return_value=response(text=PAGE)), \
-         patch("phlux.adapters.teamio.post", return_value=response({"errors": [{"message": "bad key"}]})):
+    with patch("dustpan.adapters.teamio.get", return_value=response(text=PAGE)), \
+         patch("dustpan.adapters.teamio.post", return_value=response({"errors": [{"message": "bad key"}]})):
         with pytest.raises(RuntimeError):
             fetch("https://acme.ai/careers/")
 
 
 def test_query_asks_for_locations():
-    with patch("phlux.adapters.teamio.get", return_value=response(text=PAGE)), \
-         patch("phlux.adapters.teamio.post", return_value=response(ads([]))) as post:
+    with patch("dustpan.adapters.teamio.get", return_value=response(text=PAGE)), \
+         patch("dustpan.adapters.teamio.post", return_value=response(ads([]))) as post:
         fetch("https://acme.ai/careers/")
     assert "locations { city region country }" in post.call_args.kwargs["json"]["query"]
 
@@ -96,7 +96,7 @@ def test_query_asks_for_locations():
     ("Intern", [], ""),
 ])
 def test_location(title, locations, expected):
-    with patch("phlux.adapters.teamio.get", return_value=response(text=PAGE)), \
-         patch("phlux.adapters.teamio.post", return_value=response(ads([{"id": "1", "title": title,
+    with patch("dustpan.adapters.teamio.get", return_value=response(text=PAGE)), \
+         patch("dustpan.adapters.teamio.post", return_value=response(ads([{"id": "1", "title": title,
                                                                            "locations": locations}]))):
         assert fetch("https://acme.ai/careers/")[0].location == expected

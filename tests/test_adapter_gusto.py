@@ -1,8 +1,8 @@
-"""Tests for phlux/adapters/gusto.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/gusto.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.gusto import fetch
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.gusto import fetch
 
 URL = "https://jobs.gusto.com/boards/acme-e7cbbd33-db1c-470e-93b3-020992d24e20"
 HTML = """
@@ -25,7 +25,7 @@ def test_registered():
 
 
 def test_reads_postings_with_uuid_ids():
-    with patch("phlux.adapters.gusto.get", return_value=response(HTML)) as get:
+    with patch("dustpan.adapters.gusto.get", return_value=response(HTML)) as get:
         postings = fetch(URL)
     assert [(p.id, p.title) for p in postings] == [
         ("gusto:4c883caa-7a7e-445b-9241-c01fcf60bd3f", "Deployment Engineer"),
@@ -39,7 +39,7 @@ def test_reads_postings_with_uuid_ids():
 
 
 def test_empty_board():
-    with patch("phlux.adapters.gusto.get", return_value=response("<p>No open positions</p>")):
+    with patch("dustpan.adapters.gusto.get", return_value=response("<p>No open positions</p>")):
         assert fetch(URL) == []
 
 
@@ -61,6 +61,6 @@ def test_locations_beside_the_map_pin():
       <p class="text-gray-500 flex">{PIN} San Jose, California </br></p>{SALARY}</div></a>
     <a href="/postings/acme-c-11111111-5331-44b9-bed1-181e1d9eddd6"><div><h3>No location</h3>{SALARY}</div></a>
     """
-    with patch("phlux.adapters.gusto.get", return_value=response(html)):
+    with patch("dustpan.adapters.gusto.get", return_value=response(html)):
         postings = fetch(URL)
     assert [p.location for p in postings] == ["Fremont, CA +1", "San Jose, CA", ""]

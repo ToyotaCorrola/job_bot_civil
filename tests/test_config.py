@@ -1,9 +1,9 @@
-"""Tests for phlux/config.py."""
+"""Tests for dustpan/config.py."""
 import json
 
 import pytest
 
-from phlux.config import load_config, load_email_config, sender_configured
+from dustpan.config import load_config, load_email_config, sender_configured
 
 
 def test_load_config_returns_dict(tmp_path):

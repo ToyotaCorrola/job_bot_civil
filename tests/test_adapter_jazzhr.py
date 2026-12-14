@@ -1,8 +1,8 @@
-"""Tests for phlux/adapters/jazzhr.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/jazzhr.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.jazzhr import fetch
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.jazzhr import fetch
 
 HTML = """
 <a href="https://acme.applytojob.com/apply">Home</a>
@@ -26,7 +26,7 @@ def test_registered():
 
 
 def test_reads_job_links_with_codes_as_ids():
-    with patch("phlux.adapters.jazzhr.get", return_value=response(HTML)) as get:
+    with patch("dustpan.adapters.jazzhr.get", return_value=response(HTML)) as get:
         postings = fetch("https://acme.applytojob.com/apply")
     assert [(p.id, p.title, p.url) for p in postings] == [
         ("jazzhr:xWoufwUdo4", "Join Team Acme", "https://acme.applytojob.com/apply/xWoufwUdo4/Join-Team"),
@@ -36,7 +36,7 @@ def test_reads_job_links_with_codes_as_ids():
 
 
 def test_empty_board():
-    with patch("phlux.adapters.jazzhr.get", return_value=response("<p>No openings</p>")):
+    with patch("dustpan.adapters.jazzhr.get", return_value=response("<p>No openings</p>")):
         assert fetch("https://acme.applytojob.com/") == []
 
 
@@ -50,6 +50,6 @@ def test_location_beside_the_map_marker():
         <ul class="list-inline list-group-item-text"><li><i class="fa fa-map-marker"></i>Pittsburgh, Pennsylvania</li></ul></li>
       <li class="list-group-item"><h3><a href="/apply/ccc/C">C</a></h3></li>
     </ul>"""
-    with patch("phlux.adapters.jazzhr.get", return_value=response(html)):
+    with patch("dustpan.adapters.jazzhr.get", return_value=response(html)):
         postings = fetch("https://acme.applytojob.com/apply")
     assert [p.location for p in postings] == ["Los Angeles, CA", "Pittsburgh, PA", ""]

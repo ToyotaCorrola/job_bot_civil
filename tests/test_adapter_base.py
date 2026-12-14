@@ -1,7 +1,7 @@
-"""Tests for the location helpers in phlux/adapters/base.py."""
+"""Tests for the location helpers in dustpan/adapters/base.py."""
 import pytest
 
-from phlux.adapters.base import country_name, format_place, is_us, place, tidy_place, us_state
+from dustpan.adapters.base import country_name, format_place, is_us, place, tidy_place, us_state
 
 
 @pytest.mark.parametrize("primary, others, expected", [
@@ -15,7 +15,7 @@ def test_place(primary, others, expected):
 
 
 def test_boards_use_the_same_place():
-    from phlux import boards
+    from dustpan import boards
     assert boards.place is place
 
 

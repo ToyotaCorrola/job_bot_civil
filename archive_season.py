@@ -6,11 +6,11 @@ Usage::
 
 writes ``prev_years/2026_internships.json`` and resets ``storage.json``. Any bare
 ``M/D`` dates are converted to ISO on the way out, using the epoch registered for
-``storage.json`` in :mod:`phlux.analytics.sources` to recover the year.
+``storage.json`` in :mod:`dustpan.analytics.sources` to recover the year.
 
 The fresh storage file has seeding turned on, so the first scrape records every
 posting already live as backlog (dated ``"N/A"``) instead of emailing all of them
-as new. Afterwards, register the archive in ``phlux/analytics/sources.py`` and move
+as new. Afterwards, register the archive in ``dustpan/analytics/sources.py`` and move
 ``STORAGE.epoch_start`` to today.
 """
 from __future__ import annotations
@@ -21,9 +21,9 @@ from datetime import date
 from pathlib import Path
 from typing import Any, Dict
 
-from phlux.analytics.dates import resolve_company_dates
-from phlux.analytics.sources import PREV_YEARS_DIR, STORAGE
-from phlux.scraping import NA_DATE, SEED_FLAG
+from dustpan.analytics.dates import resolve_company_dates
+from dustpan.analytics.sources import PREV_YEARS_DIR, STORAGE
+from dustpan.scraping import NA_DATE, SEED_FLAG
 
 
 def to_iso(companies: Dict[str, Any], epoch_start: date, epoch_end: date) -> Dict[str, Any]:
@@ -75,7 +75,7 @@ def main() -> None:
     args = parser.parse_args()
     target = archive(args.label)
     print(f"Archived to {target}; storage.json reset with seeding on.")
-    print("Next: register it in phlux/analytics/sources.py and move STORAGE.epoch_start to today.")
+    print("Next: register it in dustpan/analytics/sources.py and move STORAGE.epoch_start to today.")
 
 
 if __name__ == "__main__":

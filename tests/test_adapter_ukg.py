@@ -1,11 +1,11 @@
-"""Tests for phlux/adapters/ukg.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/ukg.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.ukg import PAGE_SIZE, board_base, fetch, location, search_body
-from phlux.scraping import board_of, get_board_jobs
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.ukg import PAGE_SIZE, board_base, fetch, location, search_body
+from dustpan.scraping import board_of, get_board_jobs
 
 BOARD = "https://recruiting.ultipro.com/ACM1000ACME/JobBoard/e91a4e74-901c-48b2-bc05-892991d3ef15/"
 
@@ -88,7 +88,7 @@ class TestFetch:
                         brief="Open to  all class years."),
             opportunity("", "No id"), opportunity("aaa1", ""),
         ]}
-        with patch("phlux.adapters.ukg.post", return_value=response(payload)) as post:
+        with patch("dustpan.adapters.ukg.post", return_value=response(payload)) as post:
             postings = fetch(BOARD + "?q=intern")
         assert [(p.id, p.title, p.location, p.url, p.description) for p in postings] == [
             ("ukg:ffe9", "Structural Engineering Internship", "Portland, ME",
@@ -101,13 +101,13 @@ class TestFetch:
             {"totalCount": PAGE_SIZE + 1, "opportunities": [opportunity(f"a{i}", f"Job {i}") for i in range(PAGE_SIZE)]},
             {"totalCount": PAGE_SIZE + 1, "opportunities": [opportunity("last", "Last Job")]},
         ]
-        with patch("phlux.adapters.ukg.post", side_effect=[response(p) for p in pages]) as post:
+        with patch("dustpan.adapters.ukg.post", side_effect=[response(p) for p in pages]) as post:
             postings = fetch(BOARD)
         assert len(postings) == PAGE_SIZE + 1 and postings[-1].id == "ukg:last"
         assert [c.kwargs["json"]["opportunitySearch"]["Skip"] for c in post.call_args_list] == [0, PAGE_SIZE]
 
     def test_empty_board(self):
-        with patch("phlux.adapters.ukg.post", return_value=response({"totalCount": 0, "opportunities": []})):
+        with patch("dustpan.adapters.ukg.post", return_value=response({"totalCount": 0, "opportunities": []})):
             assert fetch(BOARD) == []
 
     def test_row_reads_both_boards_and_notes_standing(self):
@@ -116,7 +116,7 @@ class TestFetch:
             "i1", "Civil Engineering Intern", office("Newark", "NJ"), brief="Rising juniors and seniors only.")]}
         second = {"totalCount": 1, "opportunities": [opportunity("e1", "Project Engineer", office("Tampa", "FL"))]}
         notes = []
-        with patch("phlux.adapters.ukg.post", side_effect=[response(first), response(second)]):
+        with patch("dustpan.adapters.ukg.post", side_effect=[response(first), response(second)]):
             titles, ids, locations, _, _ = get_board_jobs("Acme", f"{BOARD}->{other}", "@ukg", notes)
         assert titles == ["⭐️ Civil Engineering Intern", "Project Engineer"]
         assert ids == ["ukg:i1", "ukg:e1"] and locations == ["Newark, NJ", "Tampa, FL"]

@@ -1,4 +1,4 @@
-"""Tests for phlux/scraping.py."""
+"""Tests for dustpan/scraping.py."""
 import copy
 import os
 from datetime import datetime
@@ -8,8 +8,8 @@ from unittest.mock import MagicMock, patch
 import pytest
 import pytz
 
-from phlux.models import Company, ScrapeResult
-from phlux.scraping import (
+from dustpan.models import Company, ScrapeResult
+from dustpan.scraping import (
     MAX_PAGES,
     PRESETS,
     Actions,
@@ -21,7 +21,7 @@ from phlux.scraping import (
     process_jobs,
     scrape_company,
 )
-from phlux.boards import Posting
+from dustpan.boards import Posting
 
 
 # ── Actions ───────────────────────────────────────────────────────────────────
@@ -59,8 +59,8 @@ class FakePager:
 @pytest.fixture(autouse=False)
 def no_sleep():
     clock = iter(range(0, 10**6))
-    with patch("phlux.scraping.time.sleep"), \
-         patch("phlux.scraping.time.monotonic", side_effect=lambda: next(clock)):
+    with patch("dustpan.scraping.time.sleep"), \
+         patch("dustpan.scraping.time.monotonic", side_effect=lambda: next(clock)):
         yield
 
 
@@ -265,7 +265,7 @@ class TestProcessJobs:
         fixed_dt = datetime(2026, 5, 31, 12, 0)
 
         data = {"companies": {}}
-        with patch("phlux.scraping.datetime") as mock_dt:
+        with patch("dustpan.scraping.datetime") as mock_dt:
             mock_dt.now.return_value = fixed_dt
             self._run(data, ["Engineer"])
 
@@ -416,7 +416,7 @@ class TestBoardRouting:
             Posting("lever:2", "Senior  Recruiter", "Remote"),
             Posting("lever:3", "Perception Intern, Whats New"),
         ]
-        with patch("phlux.scraping.board_postings", return_value=postings) as fetch:
+        with patch("dustpan.scraping.board_postings", return_value=postings) as fetch:
             titles, ids, locations, urls, early = get_board_jobs(
                 "Acme", "https://jobs.lever.co/acme", "@lever->FILTER:intern")
         fetch.assert_called_once_with("lever", "https://jobs.lever.co/acme", "")
@@ -433,7 +433,7 @@ class TestBoardRouting:
             Posting("ashby:2", "Controls Intern", description="Summer role. " + welcome),
             Posting("ashby:3", "Perception Engineer", description="5+ years of experience in C++."),
         ]
-        with patch("phlux.scraping.board_postings", return_value=postings):
+        with patch("dustpan.scraping.board_postings", return_value=postings):
             titles, ids, _, _, early = get_board_jobs("Acme", "https://jobs.ashbyhq.com/acme", "@ashby")
         assert dict(zip(ids, early)) == {"ashby:1": welcome, "ashby:2": "", "ashby:3": ""}
 
@@ -444,22 +444,22 @@ class TestBoardRouting:
             Posting("workday:3", "Senior Staff Engineer"),
             Posting("workday:4", "Winter Co-op, Controls"),
         ]
-        with patch("phlux.scraping.board_postings", return_value=postings):
+        with patch("dustpan.scraping.board_postings", return_value=postings):
             _, ids, _, _, _ = get_board_jobs("Acme", "https://x.wd5.myworkdayjobs.com/Acme",
                                     "@workday->FILTER:intern|co-op|early career")
         assert ids == ["workday:1", "workday:2", "workday:4"]
 
     def test_scrape_company_uses_api_for_boards(self):
         posting = Posting("ashby:1", "Planner", "Austin", "https://jobs.ashbyhq.com/acme/1")
-        with patch("phlux.scraping.board_postings", return_value=[posting]), \
-             patch("phlux.scraping.get_jobs_headless") as headless:
+        with patch("dustpan.scraping.board_postings", return_value=[posting]), \
+             patch("dustpan.scraping.get_jobs_headless") as headless:
             result = scrape_company(Company("Acme", "https://jobs.ashbyhq.com/acme", "@ashby"))
         headless.assert_not_called()
         assert (result.jobs, result.ids, result.locations, result.urls) == (
             ["Planner"], ["ashby:1"], ["Austin"], ["https://jobs.ashbyhq.com/acme/1"])
 
     def test_scrape_company_uses_browser_otherwise(self):
-        with patch("phlux.scraping.get_jobs_headless", return_value=["Planner"]) as headless:
+        with patch("dustpan.scraping.get_jobs_headless", return_value=["Planner"]) as headless:
             result = scrape_company(Company("Acme", "https://acme.com/jobs", "CSS:h3"))
         headless.assert_called_once_with("Acme", "https://acme.com/jobs", "CSS:h3")
         assert (result.jobs, result.ids) == (["Planner"], [])
@@ -472,14 +472,14 @@ class TestScrapeCompaniesSeeding:
         import json
         from concurrent.futures import ThreadPoolExecutor
 
-        from phlux.scraping import ScrapeManager
+        from dustpan.scraping import ScrapeManager
 
         path = tmp_path / "storage.json"
         path.write_text(json.dumps(storage), encoding="utf-8")
         companies = [Company("Acme", "https://acme.com", "sel"), Company("Beta", "https://beta.com", "sel")]
-        with patch("phlux.scraping.ProcessPoolExecutor", ThreadPoolExecutor), \
-             patch("phlux.scraping.get_jobs_headless", return_value=["Old Role", "New Role"]), \
-             patch("phlux.config.load_config", return_value={}):
+        with patch("dustpan.scraping.ProcessPoolExecutor", ThreadPoolExecutor), \
+             patch("dustpan.scraping.get_jobs_headless", return_value=["Old Role", "New Role"]), \
+             patch("dustpan.config.load_config", return_value={}):
             return ScrapeManager().scrape_companies(companies, storage_path=str(path), max_workers=2, **kwargs)
 
     def test_quiet_company_records_silently_until_checked(self, tmp_path):
@@ -536,8 +536,8 @@ class TestBoardErrors:
 
         import requests
 
-        with patch("phlux.scraping.board_postings", side_effect=requests.HTTPError("404 Not Found")), \
-             patch("phlux.scraping.get_board_jobs.retry.sleep"):
+        with patch("dustpan.scraping.board_postings", side_effect=requests.HTTPError("404 Not Found")), \
+             patch("dustpan.scraping.get_board_jobs.retry.sleep"):
             with pytest.raises(RuntimeError, match="HTTPError: 404 Not Found") as exc:
                 scrape_company(Company("Gone", "https://job-boards.greenhouse.io/gone", "@greenhouse"))
         pickle.dumps(exc.value)
@@ -547,8 +547,8 @@ class TestBoardErrors:
 
         from selenium.common.exceptions import WebDriverException
 
-        with patch("phlux.scraping.get_driver", side_effect=WebDriverException("chrome crashed")), \
-             patch("phlux.scraping.get_jobs_headless.retry.sleep"):
+        with patch("dustpan.scraping.get_driver", side_effect=WebDriverException("chrome crashed")), \
+             patch("dustpan.scraping.get_jobs_headless.retry.sleep"):
             with pytest.raises(RuntimeError, match="WebDriverException: Message: chrome crashed") as exc:
                 scrape_company(Company("Acme", "https://acme.com/jobs", "CSS:h3"))
         pickle.dumps(exc.value)
@@ -573,7 +573,7 @@ class TestTrackClosures:
         return ScrapeResult(name, [f"Role {i}" for i in indices], "https://acme.com", [f"x:{i}" for i in indices])
 
     def _track(self, data, result, when, trust_empty=False):
-        from phlux.scraping import track_closures
+        from dustpan.scraping import track_closures
         track_closures(data, result, trust_empty=trust_empty, now=when)
 
     def test_missing_posting_closes_and_company_is_checked(self):
@@ -687,13 +687,13 @@ class TestScrapeCompaniesClosures:
         import json
         from concurrent.futures import ThreadPoolExecutor
 
-        from phlux.scraping import ScrapeManager
+        from dustpan.scraping import ScrapeManager
 
         path = tmp_path / "storage.json"
         path.write_text(json.dumps(storage), encoding="utf-8")
-        with patch("phlux.scraping.ProcessPoolExecutor", ThreadPoolExecutor), \
-             patch("phlux.config.load_config", return_value={}), \
-             patch("phlux.scraping.scrape_company", **patches):
+        with patch("dustpan.scraping.ProcessPoolExecutor", ThreadPoolExecutor), \
+             patch("dustpan.config.load_config", return_value={}), \
+             patch("dustpan.scraping.scrape_company", **patches):
             return ScrapeManager().scrape_companies(companies, storage_path=str(path), max_workers=2,
                                                     unlisted=unlisted)["data"]
 
@@ -741,7 +741,7 @@ class TestTrackFailures:
     WHEN = pytz.timezone("US/Eastern").localize(datetime(2026, 11, 2, 9, 0))
 
     def test_same_error_again_changes_nothing(self):
-        from phlux.scraping import track_failures
+        from dustpan.scraping import track_failures
         data = {}
         track_failures(data, "Uber", "HTTPError: 403 Client Error:\n Forbidden", now=self.WHEN)
         first = copy.deepcopy(data)
@@ -749,14 +749,14 @@ class TestTrackFailures:
         assert data == first == {"failing": {"Uber": {"since": "2026-11-02", "error": "HTTPError: 403 Client Error: Forbidden"}}}
 
     def test_new_error_replaces_the_old_one_but_keeps_the_date(self):
-        from phlux.scraping import track_failures
+        from dustpan.scraping import track_failures
         data = {}
         track_failures(data, "Uber", "HTTPError: 404 Client Error", now=self.WHEN)
         track_failures(data, "Uber", "HTTPError: 403 Client Error", now=self.WHEN.replace(day=3))
         assert data == {"failing": {"Uber": {"since": "2026-11-02", "error": "HTTPError: 403 Client Error"}}}
 
     def test_success_clears_it(self):
-        from phlux.scraping import track_failures
+        from dustpan.scraping import track_failures
         data = {"failing": {"Uber": {"since": "2026-11-02", "error": "403"}}}
         track_failures(data, "Uber", now=self.WHEN)
         track_failures(data, "Acme", now=self.WHEN)
@@ -766,7 +766,7 @@ class TestTrackFailures:
         import json
         from concurrent.futures import ThreadPoolExecutor
 
-        from phlux.scraping import ScrapeManager
+        from dustpan.scraping import ScrapeManager
 
         path = tmp_path / "storage.json"
         path.write_text(json.dumps({"companies": {}, "failing": {"Beta": {"since": "2026-10-30", "error": "x"}}}))
@@ -776,9 +776,9 @@ class TestTrackFailures:
                 raise RuntimeError("HTTPError: 403 Forbidden")
             return ScrapeResult(company.name, ["Planner"], company.link, ["ashby:1"])
 
-        with patch("phlux.scraping.ProcessPoolExecutor", ThreadPoolExecutor), \
-             patch("phlux.config.load_config", return_value={}), \
-             patch("phlux.scraping.scrape_company", side_effect=scrape):
+        with patch("dustpan.scraping.ProcessPoolExecutor", ThreadPoolExecutor), \
+             patch("dustpan.config.load_config", return_value={}), \
+             patch("dustpan.scraping.scrape_company", side_effect=scrape):
             data = ScrapeManager().scrape_companies(
                 [Company("Acme", "https://a", "@ashby"), Company("Beta", "https://b", "@ashby")],
                 storage_path=str(path), max_workers=2)["data"]
@@ -789,7 +789,7 @@ class TestTrackFailures:
         import json
         from concurrent.futures import ThreadPoolExecutor
 
-        from phlux.scraping import ScrapeManager
+        from dustpan.scraping import ScrapeManager
 
         path = tmp_path / "storage.json"
         path.write_text(json.dumps({"companies": {}}))
@@ -804,10 +804,10 @@ class TestTrackFailures:
                 raise RuntimeError(too_many)
             return ScrapeResult(company.name, ["Planner"], company.link, [f"workday:{company.name}"])
 
-        with patch("phlux.scraping.ProcessPoolExecutor", ThreadPoolExecutor), \
-             patch("phlux.config.load_config", return_value={}), \
-             patch("phlux.scraping.time.sleep") as sleep, \
-             patch("phlux.scraping.scrape_company", side_effect=scrape):
+        with patch("dustpan.scraping.ProcessPoolExecutor", ThreadPoolExecutor), \
+             patch("dustpan.config.load_config", return_value={}), \
+             patch("dustpan.scraping.time.sleep") as sleep, \
+             patch("dustpan.scraping.scrape_company", side_effect=scrape):
             result = ScrapeManager().scrape_companies(
                 [Company(n, f"https://{n}", "@workday") for n in ("Acme", "Beta", "Gamma")],
                 storage_path=str(path), max_workers=2)
@@ -825,14 +825,14 @@ class TestTrackFailures:
         import json
         from concurrent.futures import ThreadPoolExecutor
 
-        from phlux.scraping import ScrapeManager
+        from dustpan.scraping import ScrapeManager
 
         path = tmp_path / "storage.json"
         path.write_text(json.dumps({"companies": {}}))
-        with patch("phlux.scraping.ProcessPoolExecutor", ThreadPoolExecutor), \
-             patch("phlux.config.load_config", return_value={}), \
-             patch("phlux.scraping.time.sleep") as sleep, \
-             patch("phlux.scraping.scrape_company", side_effect=RuntimeError("HTTPError: 404 Client Error")) as scrape:
+        with patch("dustpan.scraping.ProcessPoolExecutor", ThreadPoolExecutor), \
+             patch("dustpan.config.load_config", return_value={}), \
+             patch("dustpan.scraping.time.sleep") as sleep, \
+             patch("dustpan.scraping.scrape_company", side_effect=RuntimeError("HTTPError: 404 Client Error")) as scrape:
             data = ScrapeManager().scrape_companies([Company("Acme", "https://a", "@greenhouse")],
                                                     storage_path=str(path), max_workers=1)["data"]
         assert scrape.call_count == 1
@@ -843,7 +843,7 @@ class TestTrackFailures:
         import json
         from concurrent.futures import ThreadPoolExecutor
 
-        from phlux.scraping import ScrapeManager
+        from dustpan.scraping import ScrapeManager
 
         path = tmp_path / "storage.json"
         path.write_text(json.dumps({"companies": {}}))
@@ -854,10 +854,10 @@ class TestTrackFailures:
             calls.append(company.name)
             raise RuntimeError(f"HTTPError: 429 Client Error: Too Many Requests for url: https://{company.name}")
 
-        with patch("phlux.scraping.ProcessPoolExecutor", ThreadPoolExecutor), \
-             patch("phlux.config.load_config", return_value={}), \
-             patch("phlux.scraping.time.sleep"), \
-             patch("phlux.scraping.scrape_company", side_effect=scrape):
+        with patch("dustpan.scraping.ProcessPoolExecutor", ThreadPoolExecutor), \
+             patch("dustpan.config.load_config", return_value={}), \
+             patch("dustpan.scraping.time.sleep"), \
+             patch("dustpan.scraping.scrape_company", side_effect=scrape):
             data = ScrapeManager().scrape_companies([Company(n, f"https://{n}", "@workday") for n in names],
                                                     storage_path=str(path), max_workers=1)["data"]
         # Each company once in the pool, then two retries before giving up.
@@ -880,7 +880,7 @@ class TestInternshipNotes:
     ]
 
     def test_note_reads_standing_and_degree_fields(self):
-        from phlux.scraping import internship_note
+        from dustpan.scraping import internship_note
 
         assert internship_note("Summer Intern", "Join us. " + self.UPPER) == {
             "standing": "upperclass", "standing_line": self.UPPER, "fields": "civil"}
@@ -889,7 +889,7 @@ class TestInternshipNotes:
 
     def test_get_board_jobs_fills_notes_in_step_with_titles(self):
         notes = []
-        with patch("phlux.scraping.board_postings", return_value=self.POSTINGS):
+        with patch("dustpan.scraping.board_postings", return_value=self.POSTINGS):
             titles, ids, _, _, _ = get_board_jobs("Acme", "https://job-boards.greenhouse.io/acme",
                                                   "@greenhouse->FILTER:intern|civil", notes)
         assert ids == ["greenhouse:1", "greenhouse:2", "greenhouse:3", "greenhouse:4"]
@@ -897,7 +897,7 @@ class TestInternshipNotes:
         assert [n.get("fields", "") for n in notes] == ["civil", "construction", "", ""]
 
     def test_scrape_company_carries_notes(self):
-        with patch("phlux.scraping.board_postings", return_value=self.POSTINGS):
+        with patch("dustpan.scraping.board_postings", return_value=self.POSTINGS):
             result = scrape_company(Company("Acme", "https://job-boards.greenhouse.io/acme", "@greenhouse"))
         assert len(result.notes) == len(result.jobs) == 5
         assert result.notes[0]["standing"] == "upperclass"

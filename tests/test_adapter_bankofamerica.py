@@ -1,10 +1,10 @@
-"""Tests for phlux/adapters/bankofamerica.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/bankofamerica.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.bankofamerica import CAMPUS_API, CAREERS_API, PAGE_SIZE, api_for, fetch, to_posting
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.bankofamerica import CAMPUS_API, CAREERS_API, PAGE_SIZE, api_for, fetch, to_posting
 
 URL = ("https://careers.bankofamerica.com/en-us/students/job-search"
        "?ref=search&rows=24&search=jobsByLocation&searchstring=United+States")
@@ -43,8 +43,8 @@ def test_posting():
 def test_sends_the_search_and_pages():
     pages = [{"jobsList": [job(i) for i in range(PAGE_SIZE)], "totalMatches": PAGE_SIZE + 1},
              {"jobsList": [job(PAGE_SIZE)], "totalMatches": PAGE_SIZE + 1}]
-    with patch("phlux.adapters.bankofamerica.get", side_effect=[response(p) for p in pages]) as get, \
-            patch("phlux.adapters.base.time.sleep"):
+    with patch("dustpan.adapters.bankofamerica.get", side_effect=[response(p) for p in pages]) as get, \
+            patch("dustpan.adapters.base.time.sleep"):
         postings = fetch(URL)
     assert len(postings) == PAGE_SIZE + 1
     assert get.call_args_list[0].args[0] == CAMPUS_API
@@ -54,18 +54,18 @@ def test_sends_the_search_and_pages():
 
 
 def test_stops_at_the_total():
-    with patch("phlux.adapters.bankofamerica.get",
+    with patch("dustpan.adapters.bankofamerica.get",
                return_value=response({"jobsList": [job(1), job(2)], "totalMatches": 2})) as get:
         assert [p.id for p in fetch(URL)] == ["bankofamerica:1", "bankofamerica:2"]
     assert get.call_count == 1
 
 
 def test_empty_search():
-    with patch("phlux.adapters.bankofamerica.get", return_value=response({"jobsList": [], "totalMatches": 0})):
+    with patch("dustpan.adapters.bankofamerica.get", return_value=response({"jobsList": [], "totalMatches": 0})):
         assert fetch(URL) == []
 
 
 def test_unexpected_answer_raises():
-    with patch("phlux.adapters.bankofamerica.get", return_value=response({"error": "x"})):
+    with patch("dustpan.adapters.bankofamerica.get", return_value=response({"error": "x"})):
         with pytest.raises(ValueError):
             fetch(URL)

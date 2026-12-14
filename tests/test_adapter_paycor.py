@@ -1,8 +1,8 @@
-"""Tests for phlux/adapters/paycor.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/paycor.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.paycor import fetch
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.paycor import fetch
 
 URL = "https://recruitingbypaycor.com/career/CareerHome.action?clientId=abc&m=t"
 HTML = """
@@ -25,7 +25,7 @@ def test_registered():
 
 
 def test_reads_job_links_with_ids():
-    with patch("phlux.adapters.paycor.get", return_value=response(HTML)) as get:
+    with patch("dustpan.adapters.paycor.get", return_value=response(HTML)) as get:
         postings = fetch(URL)
     assert [(p.id, p.title) for p in postings] == [
         ("paycor:8a78839f", "Senior Strategic Account Executive"),
@@ -41,14 +41,14 @@ def test_reads_job_links_with_ids():
 
 def test_a_link_without_an_id_is_kept_whole():
     html = '<a href="JobIntroduction.action?clientId=abc&amp;job=9">Intern</a>'
-    with patch("phlux.adapters.paycor.get", return_value=response(html)):
+    with patch("dustpan.adapters.paycor.get", return_value=response(html)):
         postings = fetch(URL)
     link = "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=abc&job=9"
     assert [(p.id, p.url) for p in postings] == [(f"paycor:{link}", link)]
 
 
 def test_empty_board():
-    with patch("phlux.adapters.paycor.get", return_value=response("<table></table>")):
+    with patch("dustpan.adapters.paycor.get", return_value=response("<table></table>")):
         assert fetch(URL) == []
 
 
@@ -67,6 +67,6 @@ def test_location_from_the_rows_description():
       <div class="gnewtonCareerGroupJobDescriptionClass">Waltham, Massachusetts</div></div>
     <a href="JobIntroduction.action?clientId=abc&amp;id=4">D</a>
     """
-    with patch("phlux.adapters.paycor.get", return_value=response(html)):
+    with patch("dustpan.adapters.paycor.get", return_value=response(html)):
         postings = fetch(URL)
     assert [p.location for p in postings] == ["Detroit, MI", "Remote", "Waltham, MA", ""]

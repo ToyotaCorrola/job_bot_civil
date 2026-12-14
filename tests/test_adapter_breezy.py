@@ -1,10 +1,10 @@
-"""Tests for phlux/adapters/breezy.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/breezy.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.breezy import fetch, location, portal_slug
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.breezy import fetch, location, portal_slug
 
 
 def response(payload):
@@ -39,7 +39,7 @@ def test_reads_portal_json():
          "url": "https://acme.breezy.hr/p/7faefc00059e-data-science-intern", "location": where()},
         {"id": "b279ca27eb53", "friendly_id": "b279ca27eb53-engineer", "name": "Engineer", "location": where()},
     ]
-    with patch("phlux.adapters.breezy.get", return_value=response(payload)) as get:
+    with patch("dustpan.adapters.breezy.get", return_value=response(payload)) as get:
         postings = fetch("https://acme.breezy.hr/")
     assert [(p.id, p.title, p.location, p.url) for p in postings] == [
         ("breezy:7faefc00059e", "Data Science Intern", "New York, NY",
@@ -50,7 +50,7 @@ def test_reads_portal_json():
 
 
 def test_empty_portal():
-    with patch("phlux.adapters.breezy.get", return_value=response([])):
+    with patch("dustpan.adapters.breezy.get", return_value=response([])):
         assert fetch("https://acme.breezy.hr/") == []
 
 

@@ -1,14 +1,14 @@
-"""Tests for phlux/discovery crawl.py, identify.py and detect.py (HTTP mocked)."""
+"""Tests for dustpan/discovery crawl.py, identify.py and detect.py (HTTP mocked)."""
 import json
 from unittest.mock import MagicMock, patch
 
 import pytest
 import requests
 
-from phlux.discovery.crawl import Crawler, site_name, wall_of
-from phlux.discovery.detect import FILTER_ABOVE, Detection, detect
-from phlux.discovery.fingerprints import Hit
-from phlux.discovery.identify import (
+from dustpan.discovery.crawl import Crawler, site_name, wall_of
+from dustpan.discovery.detect import FILTER_ABOVE, Detection, detect
+from dustpan.discovery.fingerprints import Hit
+from dustpan.discovery.identify import (
     ASHBY_GRAPHQL,
     CONFIRMED,
     NAME_ONLY,
@@ -22,7 +22,7 @@ from phlux.discovery.identify import (
     resolve_lead,
     resolve_workable_account,
 )
-from phlux.models import Posting
+from dustpan.models import Posting
 
 GH = "https://boards-api.greenhouse.io/v1/boards/"
 JOBS = "/jobs?content=true"
@@ -85,9 +85,9 @@ class FakeWeb:
 @pytest.fixture
 def web():
     fake = FakeWeb()
-    with patch("phlux.discovery.crawl.get", fake.get), patch("phlux.discovery.identify.get", fake.get), \
-            patch("phlux.discovery.identify.post", fake.post), \
-            patch("phlux.discovery.detect.board_postings", fake.board_postings):
+    with patch("dustpan.discovery.crawl.get", fake.get), patch("dustpan.discovery.identify.get", fake.get), \
+            patch("dustpan.discovery.identify.post", fake.post), \
+            patch("dustpan.discovery.detect.board_postings", fake.board_postings):
         yield fake
 
 
@@ -226,9 +226,9 @@ def test_careerpuck_without_a_token_is_matched_by_job_id(web):
     assert hit == Hit("greenhouse", "welchsinc", "https://job-boards.greenhouse.io/welchsinc")
 
 
-def test_careerpuck_on_a_system_phlux_cannot_read(web):
+def test_careerpuck_on_a_system_dustpan_cannot_read(web):
     web.routes["https://api.careerpuck.com/v1/public/job-boards/acme"] = careerpuck(platform="jobvite", token="x")
-    assert resolve_careerpuck("acme") == (None, "CareerPuck board 'acme' mirrors jobvite, which phlux cannot read")
+    assert resolve_careerpuck("acme") == (None, "CareerPuck board 'acme' mirrors jobvite, which dustpan cannot read")
 
 
 def test_dover_apply_link_resolves_to_the_board_slug(web):
@@ -373,7 +373,7 @@ def test_a_blocked_site_is_reported_not_worked_around(web):
 def test_an_unsupported_job_system_is_the_reason(web):
     web.routes["https://acme.com/"] = response('<a href="https://jobs.jobvite.com/acme">Careers</a>')
     found = detect("Acme", "https://acme.com")
-    assert found.reason == "uses Jobvite, which phlux has no reader for"
+    assert found.reason == "uses Jobvite, which dustpan has no reader for"
 
 
 def test_a_board_with_postings_beats_an_empty_one(web):

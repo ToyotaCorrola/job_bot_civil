@@ -6,7 +6,7 @@ from unittest.mock import MagicMock, mock_open, patch
 import pytest
 
 import main
-from phlux.models import Company
+from dustpan.models import Company
 from main import (
     format_message_html,
     format_message_html_fulltime,
@@ -206,21 +206,21 @@ class TestEmailThreading:
         return main.datetime.now(main.EASTERN).date().isoformat()
 
     def test_first_alert_of_the_day_starts_the_thread(self, intern_message):
-        threads = {"internship": {"date": "2026-01-01", "message_id": "<old@phlux>"}}
+        threads = {"internship": {"date": "2026-01-01", "message_id": "<old@dustpan>"}}
         msg = self._send(intern_message, threads)
         assert "In-Reply-To" not in msg and "References" not in msg
         assert threads["internship"] == {"date": self._today(), "message_id": msg["Message-ID"]}
 
     def test_later_alerts_reply_to_the_first(self, intern_message):
-        threads = {"internship": {"date": self._today(), "message_id": "<root@phlux>"}}
+        threads = {"internship": {"date": self._today(), "message_id": "<root@dustpan>"}}
         msg = self._send(intern_message, threads)
-        assert msg["In-Reply-To"] == "<root@phlux>"
-        assert msg["References"] == "<root@phlux>"
+        assert msg["In-Reply-To"] == "<root@dustpan>"
+        assert msg["References"] == "<root@dustpan>"
         assert msg["Subject"] == main.branding.INTERNSHIP_SUBJECT  # Gmail threads only on a matching subject
-        assert threads["internship"]["message_id"] == "<root@phlux>"
+        assert threads["internship"]["message_id"] == "<root@dustpan>"
 
     def test_kinds_keep_separate_threads(self, fulltime_message):
-        threads = {"internship": {"date": self._today(), "message_id": "<root@phlux>"}}
+        threads = {"internship": {"date": self._today(), "message_id": "<root@dustpan>"}}
         msg = self._send(fulltime_message, threads, fn=send_email_fulltime)
         assert "In-Reply-To" not in msg
         assert threads["fulltime"]["message_id"] == msg["Message-ID"]
@@ -293,7 +293,7 @@ class TestSendEmailAll:
 
     def test_keeps_its_own_thread(self, intern_message):
         today = main.datetime.now(main.EASTERN).date().isoformat()
-        threads = {"internship": {"date": today, "message_id": "<root@phlux>"}}
+        threads = {"internship": {"date": today, "message_id": "<root@dustpan>"}}
         msg = self._send(intern_message, threads=threads)
         assert "In-Reply-To" not in msg
         assert threads["internship_all"]["message_id"] == msg["Message-ID"]

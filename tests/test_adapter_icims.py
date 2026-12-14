@@ -1,10 +1,10 @@
-"""Tests for phlux/adapters/icims.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/icims.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.icims import fetch, page_url, parse_results
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.icims import fetch, page_url, parse_results
 
 PORTAL = "https://careers-acme.icims.com/jobs/search"
 
@@ -63,7 +63,7 @@ def test_parse_makes_relative_links_absolute():
 
 def test_reads_every_page_and_stops_at_count():
     pages = [results([row(1, "A"), row(2, "B")], 1, 2), results([row(3, "C")], 2, 2)]
-    with patch("phlux.adapters.icims.get", side_effect=[response(p) for p in pages]) as get:
+    with patch("dustpan.adapters.icims.get", side_effect=[response(p) for p in pages]) as get:
         postings = fetch(PORTAL + "?ss=1&searchKeyword=intern")
     assert [p.id for p in postings] == ["icims:1", "icims:2", "icims:3"]
     # The iframe view's in_iframe=1 is not part of the job's page.
@@ -75,7 +75,7 @@ def test_reads_every_page_and_stops_at_count():
 
 
 def test_no_results():
-    with patch("phlux.adapters.icims.get", return_value=response("<html><body>No jobs</body></html>")) as get:
+    with patch("dustpan.adapters.icims.get", return_value=response("<html><body>No jobs</body></html>")) as get:
         assert fetch(PORTAL) == []
     assert get.call_count == 1
 
@@ -141,6 +141,6 @@ def test_portal_that_only_forwards_is_an_error_not_an_empty_board():
             "'https:\\/\\/careers.acme.com\\/jobs';\n</script>\n\n")
     response = MagicMock()
     response.text = stub
-    with patch("phlux.adapters.icims.get", return_value=response):
+    with patch("dustpan.adapters.icims.get", return_value=response):
         with pytest.raises(ValueError, match="hands visitors over to https://careers.acme.com/jobs"):
             fetch("https://careers-acme.icims.com/jobs/search?ss=1")

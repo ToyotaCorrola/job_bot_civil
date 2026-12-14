@@ -1,4 +1,4 @@
-"""Tests for phlux/utils.py."""
+"""Tests for dustpan/utils.py."""
 import json
 import os
 from unittest.mock import MagicMock, mock_open, patch
@@ -6,8 +6,8 @@ from unittest.mock import MagicMock, mock_open, patch
 import pytest
 import requests
 
-from phlux.models import Company
-from phlux.utils import board_link, is_full_time, is_internship, update_icons
+from dustpan.models import Company
+from dustpan.utils import board_link, is_full_time, is_internship, update_icons
 
 
 # ── is_internship / is_full_time ──────────────────────────────────────────────
@@ -190,7 +190,7 @@ class TestUpdateIcons:
     def test_skips_existing_companies(self):
         icons_data = json.dumps({"Acme": "https://cdn.example.com/acme.png"})
         with patch("builtins.open", mock_open(read_data=icons_data)), \
-             patch("phlux.utils.requests.get") as mock_get, \
+             patch("dustpan.utils.requests.get") as mock_get, \
              patch.dict(os.environ, _ICONS_ID_ENV):
             update_icons([_make_company("Acme")])
         mock_get.assert_not_called()
@@ -205,8 +205,8 @@ class TestUpdateIcons:
             captured["data"] = data
 
         with patch("builtins.open", mock_open(read_data="{}")), \
-             patch("phlux.utils.requests.get", return_value=mock_response), \
-             patch("phlux.utils.json.dump", side_effect=capture_dump), \
+             patch("dustpan.utils.requests.get", return_value=mock_response), \
+             patch("dustpan.utils.json.dump", side_effect=capture_dump), \
              patch.dict(os.environ, _ICONS_ID_ENV):
             update_icons([_make_company("NewCo")])
 
@@ -215,8 +215,8 @@ class TestUpdateIcons:
 
     def test_handles_request_exception_gracefully(self):
         with patch("builtins.open", mock_open(read_data="{}")), \
-             patch("phlux.utils.requests.get", side_effect=requests.RequestException("timeout")), \
-             patch("phlux.utils.json.dump"), \
+             patch("dustpan.utils.requests.get", side_effect=requests.RequestException("timeout")), \
+             patch("dustpan.utils.json.dump"), \
              patch.dict(os.environ, _ICONS_ID_ENV):
             update_icons([_make_company("BrokenCo")])  # must not raise
 
@@ -233,8 +233,8 @@ class TestUpdateIcons:
             captured["data"] = data
 
         with patch("builtins.open", read_mock), \
-             patch("phlux.utils.requests.get", return_value=mock_response), \
-             patch("phlux.utils.json.dump", side_effect=capture_dump), \
+             patch("dustpan.utils.requests.get", return_value=mock_response), \
+             patch("dustpan.utils.json.dump", side_effect=capture_dump), \
              patch.dict(os.environ, _ICONS_ID_ENV):
             update_icons([_make_company("NewCo")])
 
@@ -246,19 +246,19 @@ class TestUpdateIcons:
         mock_response.raise_for_status = MagicMock()
 
         with patch("builtins.open", mock_open(read_data="{}")), \
-             patch("phlux.utils.requests.get", return_value=mock_response), \
-             patch("phlux.utils.json.dump"), \
+             patch("dustpan.utils.requests.get", return_value=mock_response), \
+             patch("dustpan.utils.json.dump"), \
              patch.dict(os.environ, _ICONS_ID_ENV):
             update_icons([_make_company("EmptyCo")])  # must not raise
 
 
 def test_update_icons_without_a_key_is_skipped_quietly(tmp_path, caplog):
     """ICONS_ID is optional: no request is made and icons.json is not touched."""
-    import phlux.utils as utils
+    import dustpan.utils as utils
     icons = tmp_path / "icons.json"
     with patch.object(utils, "_ICONS_PATH", icons), patch.object(utils, "_ICONS_KEY_WARNED", False), \
-         patch("phlux.utils.requests.get") as get, patch.dict(os.environ, {"ICONS_ID": ""}), \
-         caplog.at_level("INFO", logger="phlux.utils"):
+         patch("dustpan.utils.requests.get") as get, patch.dict(os.environ, {"ICONS_ID": ""}), \
+         caplog.at_level("INFO", logger="dustpan.utils"):
         update_icons([_make_company("Acme")])
         update_icons([_make_company("Acme")])
     get.assert_not_called()

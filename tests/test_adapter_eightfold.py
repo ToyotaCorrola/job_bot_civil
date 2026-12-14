@@ -1,12 +1,12 @@
-"""Tests for phlux/adapters/eightfold.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/eightfold.py (HTTP mocked)."""
 import json
 from html import escape
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.eightfold import WALKS, api_request, fetch, pcsx_filters, position_url, snake_case
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.eightfold import WALKS, api_request, fetch, pcsx_filters, position_url, snake_case
 
 OPTIONS = {
     "seniority": {"displayName": "Seniority", "options": {"labelMap": {"0": "Intern", "1": "Entry"}}},
@@ -96,7 +96,7 @@ def test_not_an_eightfold_page():
         api_request("https://acme.com/careers", "<html></html>")
 
 
-@patch("phlux.adapters.base.time.sleep")
+@patch("dustpan.adapters.base.time.sleep")
 def test_pcsx_pages_until_count(sleep):
     url = "https://careers.acme.com/careers?seniority=Intern"
     calls = []
@@ -108,7 +108,7 @@ def test_pcsx_pages_until_count(sleep):
         start = int(dict(kwargs["params"])["start"])
         return response({"status": 200, "data": {"count": 12, "positions": positions(start, 10, 12)}})
 
-    with patch("phlux.adapters.eightfold.get", side_effect=get):
+    with patch("dustpan.adapters.eightfold.get", side_effect=get):
         postings = fetch(url)
     assert [p.id for p in postings] == [f"eightfold:{n}" for n in range(12)]
     assert postings[0].title == "Intern 0"
@@ -122,7 +122,7 @@ def test_pcsx_pages_until_count(sleep):
     assert len({id(c[1]["session"]) for c in calls}) == 1
 
 
-@patch("phlux.adapters.base.time.sleep")
+@patch("dustpan.adapters.base.time.sleep")
 def test_walks_again_when_pages_overlap(sleep):
     """Qualcomm from CI: page 2 repeated page 1's positions, so a walk read 12 of 18."""
     url = "https://careers.acme.com/careers?seniority=Intern"
@@ -138,13 +138,13 @@ def test_walks_again_when_pages_overlap(sleep):
         page = positions(2, 10, 18) if start == 10 and len(walks) == 1 else positions(start, 10, 18)
         return response({"data": {"count": 18, "positions": page}})
 
-    with patch("phlux.adapters.eightfold.get", side_effect=get):
+    with patch("dustpan.adapters.eightfold.get", side_effect=get):
         postings = fetch(url)
     assert sorted(int(p.id.split(":")[1]) for p in postings) == list(range(18))
     assert len(walks) == 2
 
 
-@patch("phlux.adapters.base.time.sleep")
+@patch("dustpan.adapters.base.time.sleep")
 def test_settles_for_fewer_after_every_walk(sleep):
     url = "https://careers.acme.com/careers?seniority=Intern"
 
@@ -154,14 +154,14 @@ def test_settles_for_fewer_after_every_walk(sleep):
         # The count says 18, but no walk ever shows more than the first 10.
         return response({"data": {"count": 18, "positions": positions(0, 10, 18)}})
 
-    with patch("phlux.adapters.eightfold.get", side_effect=get) as mock:
+    with patch("dustpan.adapters.eightfold.get", side_effect=get) as mock:
         postings = fetch(url)
     assert [p.id for p in postings] == [f"eightfold:{n}" for n in range(10)]
     # The page, then both API pages a walk, three times.
     assert mock.call_count == 1 + 2 * WALKS
 
 
-@patch("phlux.adapters.base.time.sleep")
+@patch("dustpan.adapters.base.time.sleep")
 def test_legacy_reads_top_level_positions(sleep):
     url = "https://jobs.acme.com/careers?query=intern"
 
@@ -171,7 +171,7 @@ def test_legacy_reads_top_level_positions(sleep):
         return response({"count": 1, "positions": [{
             "id": 7, "name": "Video Intern", "canonicalPositionUrl": "https://jobs.acme.com/careers/job/7"}]})
 
-    with patch("phlux.adapters.eightfold.get", side_effect=get) as mock:
+    with patch("dustpan.adapters.eightfold.get", side_effect=get) as mock:
         postings = fetch(url)
     assert [(p.id, p.title, p.url) for p in postings] == [
         ("eightfold:7", "Video Intern", "https://jobs.acme.com/careers/job/7")]
@@ -190,7 +190,7 @@ def test_position_url(position, expected):
     assert position_url("https://careers.acme.com", position) == expected
 
 
-@patch("phlux.adapters.base.time.sleep")
+@patch("dustpan.adapters.base.time.sleep")
 def test_empty_search(sleep):
     url = "https://careers.acme.com/careers?query=zzz"
 
@@ -199,12 +199,12 @@ def test_empty_search(sleep):
             return response(text=pcsx_page())
         return response({"data": {"count": 0, "positions": []}})
 
-    with patch("phlux.adapters.eightfold.get", side_effect=get) as mock:
+    with patch("dustpan.adapters.eightfold.get", side_effect=get) as mock:
         assert fetch(url) == []
     assert mock.call_count == 2
 
 
-@patch("phlux.adapters.base.time.sleep")
+@patch("dustpan.adapters.base.time.sleep")
 def test_locations_written_city_state_with_a_count(sleep):
     url = "https://careers.acme.com/careers?seniority=Intern"
     found = [
@@ -223,16 +223,16 @@ def test_locations_written_city_state_with_a_count(sleep):
             return response(text=pcsx_page())
         return response({"data": {"count": len(found), "positions": found}})
 
-    with patch("phlux.adapters.eightfold.get", side_effect=get):
+    with patch("dustpan.adapters.eightfold.get", side_effect=get):
         postings = fetch(url)
     assert [p.location for p in postings] == [
         "San Diego, CA", "San Diego, CA +2", "Boxborough, MA", "Munich, Bavaria, Germany", ""]
 
 
-@patch("phlux.adapters.base.time.sleep")
+@patch("dustpan.adapters.base.time.sleep")
 def test_raw_ats_locations_give_way_to_standardized_ones(sleep):
     # Boston Scientific's tenant puts its ATS's own text in "locations".
-    from phlux.adapters.eightfold import location
+    from dustpan.adapters.eightfold import location
     assert location({"locations": ["United States | US-MN-Maple Grove", "Arden Hills US-MN, United States |  N/A"],
                      "standardizedLocations": ["Maple Grove, MN, US", "US"]}) == "Maple Grove, MN +1"
     assert location({"locations": ["United States | US-MN-Maple Grove"],
@@ -241,7 +241,7 @@ def test_raw_ats_locations_give_way_to_standardized_ones(sleep):
     assert location({"locations": ["United States | US-MN-Maple Grove"]}) == "United States | US-MN-Maple Grove"
 
 
-@patch("phlux.adapters.base.time.sleep")
+@patch("dustpan.adapters.base.time.sleep")
 def test_legacy_location_comes_first(sleep):
     url = "https://jobs.acme.com/careers?query=intern"
 
@@ -252,5 +252,5 @@ def test_legacy_location_comes_first(sleep):
             "id": 7, "name": "Video Intern", "location": "Boston, Massachusetts, United States",
             "locations": ["Austin, Texas, United States", "Boston, Massachusetts, United States"]}]})
 
-    with patch("phlux.adapters.eightfold.get", side_effect=get):
+    with patch("dustpan.adapters.eightfold.get", side_effect=get):
         assert fetch(url)[0].location == "Boston, MA +1"

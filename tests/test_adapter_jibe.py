@@ -1,10 +1,10 @@
-"""Tests for phlux/adapters/jibe.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/jibe.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
-from phlux.adapters import ADAPTERS
+from dustpan.adapters import ADAPTERS
 import pytest
 
-from phlux.adapters.jibe import api_request, fetch, jobs_page
+from dustpan.adapters.jibe import api_request, fetch, jobs_page
 
 PAGE = "https://careers.acme.com/careers-home/jobs"
 API = "https://careers.acme.com/api/jobs"
@@ -31,7 +31,7 @@ def test_search_params_pass_through():
 
 def test_pages_from_one_until_total():
     pages = [{"totalCount": 101, "jobs": jobs(range(100))}, {"totalCount": 101, "jobs": jobs([100])}]
-    with patch("phlux.adapters.jibe.get", side_effect=[response(p) for p in pages]) as get:
+    with patch("dustpan.adapters.jibe.get", side_effect=[response(p) for p in pages]) as get:
         postings = fetch(PAGE + "?categories=Interns")
     assert len(postings) == 101
     assert (postings[0].id, postings[0].title) == ("jibe:0", "Intern 0")
@@ -45,7 +45,7 @@ def test_pages_from_one_until_total():
 
 def test_falls_back_to_slug():
     payload = {"totalCount": 1, "jobs": [{"data": {"slug": "abc", "title": "Co-op"}}]}
-    with patch("phlux.adapters.jibe.get", return_value=response(payload)):
+    with patch("dustpan.adapters.jibe.get", return_value=response(payload)):
         assert [(p.id, p.url) for p in fetch(PAGE)] == [("jibe:abc", "https://careers.acme.com/careers-home/jobs/abc")]
 
 
@@ -59,7 +59,7 @@ def test_job_pages_sit_under_the_search_page(url, expected):
 
 
 def test_no_jobs():
-    with patch("phlux.adapters.jibe.get", return_value=response({"totalCount": 0, "jobs": []})) as get:
+    with patch("dustpan.adapters.jibe.get", return_value=response({"totalCount": 0, "jobs": []})) as get:
         assert fetch(PAGE) == []
     assert get.call_count == 1
 
@@ -78,6 +78,6 @@ def test_main_location_then_a_count_of_additional_ones():
                   "country_code": "DE"}},
         {"data": {"req_id": "4", "title": "D", "short_location": "Normal, Illinois; Irvine, California"}},
     ]}
-    with patch("phlux.adapters.jibe.get", return_value=response(payload)):
+    with patch("dustpan.adapters.jibe.get", return_value=response(payload)):
         postings = fetch(PAGE)
     assert [p.location for p in postings] == ["Palo Alto, CA", "Seattle, WA +2", "Munich, Germany", "Normal, IL"]

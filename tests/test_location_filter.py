@@ -1,9 +1,9 @@
-"""Tests for phlux/location_filter.py and the shipped locations.json."""
+"""Tests for dustpan/location_filter.py and the shipped locations.json."""
 import pytest
 
-from phlux import location_filter
-from phlux.location_filter import IN_SCOPE, OUT_OF_SCOPE, REMOTE, UNKNOWN, LocationFilter, check
-from phlux.site.places import Gazetteer
+from dustpan import location_filter
+from dustpan.location_filter import IN_SCOPE, OUT_OF_SCOPE, REMOTE, UNKNOWN, LocationFilter, check
+from dustpan.site.places import Gazetteer
 
 
 @pytest.mark.parametrize("text, tier, metro", [

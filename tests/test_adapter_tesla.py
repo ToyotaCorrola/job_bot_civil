@@ -1,9 +1,9 @@
-"""Tests for phlux/adapters/tesla.py (browsers mocked)."""
+"""Tests for dustpan/adapters/tesla.py (browsers mocked)."""
 from unittest.mock import patch
 
 import pytest
 
-from phlux.adapters import tesla
+from dustpan.adapters import tesla
 
 STATE = {
     "lookup": {

@@ -1,12 +1,12 @@
-"""Tests for phlux/adapters/google.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/google.py (HTTP mocked)."""
 import json
 from unittest.mock import MagicMock, patch
 from urllib.parse import parse_qsl, urlsplit
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.google import fetch, page_url, parse
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.google import fetch, page_url, parse
 
 URL = ("https://www.google.com/about/careers/applications/jobs/results/?category=SOFTWARE_ENGINEERING"
        "&category=HARDWARE_ENGINEERING&location=United%20States&employment_type=INTERN")
@@ -60,7 +60,7 @@ def test_reads_every_page_from_total():
     def get(url, **kwargs):
         return response(pages[int(dict(parse_qsl(urlsplit(url).query))["page"])])
 
-    with patch("phlux.adapters.google.get", side_effect=get) as mock:
+    with patch("dustpan.adapters.google.get", side_effect=get) as mock:
         postings = fetch("https://www.google.com/about/careers/applications/jobs/results?company=DeepMind&page=2")
     assert [p.id for p in postings] == [f"google:{i}" for i in range(45)]
     assert postings[0].url == "https://www.google.com/about/careers/applications/jobs/results/0"
@@ -68,7 +68,7 @@ def test_reads_every_page_from_total():
 
 
 def test_huge_search_is_refused():
-    with patch("phlux.adapters.google.get", return_value=response(results_page([("1", "x")], 5000))):
+    with patch("dustpan.adapters.google.get", return_value=response(results_page([("1", "x")], 5000))):
         with pytest.raises(RuntimeError):
             fetch(URL)
 

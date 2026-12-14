@@ -1,6 +1,6 @@
 # Decisions
 
-Short notes on choices made while turning the robotics scraper into phlux-civil, so they can be revisited.
+Short notes on choices made while turning the robotics scraper into dustpan-civil, so they can be revisited.
 
 ## Vocabulary
 
@@ -11,7 +11,7 @@ Short notes on choices made while turning the robotics scraper into phlux-civil,
 
 ## Foundation
 
-- **Branding lives in `phlux/branding.py`.** The repository and site links are derived from `GITHUB_REPOSITORY`, which GitHub Actions sets, so no file needs editing once the repository exists. Locally they show a `REPLACE_ME` placeholder.
+- **Branding lives in `dustpan/branding.py`.** The repository and site links are derived from `GITHUB_REPOSITORY`, which GitHub Actions sets, so no file needs editing once the repository exists. Locally they show a `REPLACE_ME` placeholder.
 - **A real run refuses to save when it cannot email.** If new internships are found while `config.json` still has the `REPLACE_ME` sender, the run stops before writing `storage.json`. Saving first would mark those postings as seen and the alert would be lost for good.
 - **The weekly health report goes to the operator, not to Maysara.** It is sent to `EMAIL.health_to` if set, otherwise to the sender's own address. The original sent it to `EMAIL.to`.
 - **`tracker/` was removed**, not moved. It was an Apps Script tied to another person's spreadsheet and nothing here uses it.
@@ -19,7 +19,7 @@ Short notes on choices made while turning the robotics scraper into phlux-civil,
 - **Schedule.** `hourly.yml` keeps its file name (the loop refers to itself by it) but is now "Scrape Schedule": it ticks hourly and starts a scrape only between 7am and 10pm Eastern when the last one began at least 170 minutes ago. That gives about six runs a day (7, 10, 1, 4, 7, 10). The self-restarting loop was kept because the original's notes say GitHub's own cron fires only a few slots a day; the cost is a job that is always sleeping, which is free on a public repository only.
 - **`--dry-run` on a seeding storage shows what is open.** A seeding run has nothing "new" by design, so the preview lists every open posting instead, with a banner saying so. `--send-test ADDRESS` emails that preview to the one address given and never to `EMAIL.to`.
 - **The resume PDF and the build brief are git-ignored.** The repository is meant to be public and both hold personal details.
-- **One pre-existing test failure was a Windows portability bug** (`%-d` in a date format in `phlux/health.py`); it is fixed rather than skipped.
+- **One pre-existing test failure was a Windows portability bug** (`%-d` in a date format in `dustpan/health.py`); it is fixed rather than skipped.
 
 ## Company list
 
@@ -42,7 +42,7 @@ Short notes on choices made while turning the robotics scraper into phlux-civil,
 - **Architecture, MEP and electrical/mechanical internships are excluded.** They are real AEC roles but not what was asked for. Move the words out of `other_disciplines` in `relevance.json` to include them.
 - **Trade apprenticeships are excluded** (electrician, lineworker, carpenter, union apprentice). "Apprentice" is kept as an internship word because some agencies use it for engineering students.
 - **Descriptions are read at scrape time and not stored.** Only what alerts need is kept with the posting: `standing`, `standing_line` and `fields` (the in-scope degree fields asked for). Only boards that send descriptions with their list (Greenhouse, Lever, Ashby, Pinpoint, Teamtailor, USAJOBS) give these; for Workday, iCIMS, Oracle and ADP boards the title alone decides, so most of their postings carry no class-standing badge. Fetching each posting's page would fix that at the cost of one request per new internship; it was left out to keep runs light.
-- **Class standing.** Maysara graduates in May 2029 (`GRADUATION_YEAR` in `phlux/standing.py`). A graduation window that ends before 2029 ("graduating in 2027 or 2028") counts as upperclass-only; one that reaches 2029 counts as open to her. "Must have completed your sophomore year" is upperclass-only, since she will have finished only her first year by Summer 2027. When a posting names both ("sophomores, juniors and seniors"), it is open to underclassmen.
+- **Class standing.** Maysara graduates in May 2029 (`GRADUATION_YEAR` in `dustpan/standing.py`). A graduation window that ends before 2029 ("graduating in 2027 or 2028") counts as upperclass-only; one that reaches 2029 counts as open to her. "Must have completed your sophomore year" is upperclass-only, since she will have finished only her first year by Summer 2027. When a posting names both ("sophomores, juniors and seniors"), it is open to underclassmen.
 - **Past seasons.** A season counts as past once it has begun: Spring on March 1, Summer on July 1, Fall on October 1 of its year. A title with no year is never past; one naming several seasons is past only when all of them are. A year with no season is past once that year is over.
 - **Location matching uses distance, not only lists.** A metro accepts a town on its list, a town within a set number of miles of one of its centres (measured on the Census place data the site map already ships), or any town in a listed state (New Jersey, Rhode Island, DC). That keeps suburbs in without listing every one, and still drops rural places: Watertown NY and Ithaca NY are out of scope.
 - **Tier 1 is generous**, as asked: all of New Jersey; Long Island, Westchester and Fairfield County with New York; Hartford and New Haven; Worcester and Lowell with Boston; Baltimore, Columbia and Annapolis with Washington; Sacramento with the Bay Area; Orange County, the Inland Empire and San Diego with Los Angeles.

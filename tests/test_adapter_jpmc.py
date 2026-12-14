@@ -1,10 +1,10 @@
-"""Tests for phlux/adapters/jpmc.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/jpmc.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.jpmc import fetch, program_ids, to_posting
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.jpmc import fetch, program_ids, to_posting
 
 ORIGIN = "https://www.jpmorganchase.com"
 URL = f"{ORIGIN}/careers/explore-opportunities/programs/quant-fin-programs"
@@ -51,7 +51,7 @@ def test_reads_the_programs_gate():
                   ["Chicago, IL, United States", "Columbus, OH, United States", "New York, NY, United States"]),
         ]}),
     }
-    with patch("phlux.adapters.jpmc.get", side_effect=serve(pages)):
+    with patch("dustpan.adapters.jpmc.get", side_effect=serve(pages)):
         postings = fetch(URL)
     assert [p.id for p in postings] == ["jpmc:210784061", "jpmc:210773869"]
     assert postings[0].title == "2027 Markets Quantitative Trading & Research – Off-Cycle Internship - Singapore"
@@ -63,7 +63,7 @@ def test_reads_the_programs_gate():
 def test_closed_program_has_no_postings():
     gate = f"{ORIGIN}/services/json/v1/careers/gate/programs.1320540459061.json"
     pages = {URL: response(page("1320540459061")), gate: response(payload={"1320540459061": []})}
-    with patch("phlux.adapters.jpmc.get", side_effect=serve(pages)):
+    with patch("dustpan.adapters.jpmc.get", side_effect=serve(pages)):
         assert fetch(URL) == []
 
 
@@ -74,14 +74,14 @@ def test_every_program_on_the_page_once():
         gates["abc1"]: response(payload={"abc1": [entry(1, "Intern A", ["Paris"])]}),
         gates["def2"]: response(payload={"def2": [entry(2, "Intern B", ["Zurich"]), entry(1, "Intern A", ["Paris"])]}),
     }
-    with patch("phlux.adapters.jpmc.get", side_effect=serve(pages)) as get:
+    with patch("dustpan.adapters.jpmc.get", side_effect=serve(pages)) as get:
         postings = fetch(URL)
     assert [p.id for p in postings] == ["jpmc:1", "jpmc:2"]
     assert get.call_count == 3
 
 
 def test_page_without_program_raises():
-    with patch("phlux.adapters.jpmc.get", return_value=response("<html><body>Programs</body></html>")):
+    with patch("dustpan.adapters.jpmc.get", return_value=response("<html><body>Programs</body></html>")):
         with pytest.raises(ValueError):
             fetch(URL)
 
@@ -89,7 +89,7 @@ def test_page_without_program_raises():
 def test_answer_without_the_program_raises():
     gate = f"{ORIGIN}/services/json/v1/careers/gate/programs.abc1.json"
     pages = {URL: response(page("abc1")), gate: response(payload={"other": []})}
-    with patch("phlux.adapters.jpmc.get", side_effect=serve(pages)):
+    with patch("dustpan.adapters.jpmc.get", side_effect=serve(pages)):
         with pytest.raises(ValueError):
             fetch(URL)
 

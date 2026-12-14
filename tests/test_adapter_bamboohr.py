@@ -1,10 +1,10 @@
-"""Tests for phlux/adapters/bamboohr.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/bamboohr.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.bamboohr import board_slug, fetch
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.bamboohr import board_slug, fetch
 
 
 def response(payload=None, redirect=None):
@@ -38,7 +38,7 @@ def test_reads_careers_list():
         {"id": "112", "jobOpeningName": "Controls Engineer"},
         {"id": "7", "jobOpeningName": "Software Intern"},
     ]}
-    with patch("phlux.adapters.bamboohr.get", return_value=response(payload)) as get:
+    with patch("dustpan.adapters.bamboohr.get", return_value=response(payload)) as get:
         postings = fetch("https://acme.bamboohr.com/careers")
     assert [(p.id, p.title, p.url) for p in postings] == [
         ("bamboohr:112", "Controls Engineer", "https://acme.bamboohr.com/careers/112"),
@@ -48,7 +48,7 @@ def test_reads_careers_list():
 
 
 def test_gone_board_raises():
-    with patch("phlux.adapters.bamboohr.get", return_value=response(redirect="https://www.bamboohr.com")):
+    with patch("dustpan.adapters.bamboohr.get", return_value=response(redirect="https://www.bamboohr.com")):
         with pytest.raises(RuntimeError, match="gone"):
             fetch("https://acme.bamboohr.com/careers")
 
@@ -62,5 +62,5 @@ def test_gone_board_raises():
 ])
 def test_location(job, expected):
     payload = {"result": [{"id": "1", "jobOpeningName": "Intern", **job}]}
-    with patch("phlux.adapters.bamboohr.get", return_value=response(payload)):
+    with patch("dustpan.adapters.bamboohr.get", return_value=response(payload)):
         assert fetch("https://acme.bamboohr.com/careers")[0].location == expected

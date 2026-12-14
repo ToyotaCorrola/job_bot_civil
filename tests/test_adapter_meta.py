@@ -1,12 +1,12 @@
-"""Tests for phlux/adapters/meta.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/meta.py (HTTP mocked)."""
 import json
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters import meta
-from phlux.adapters.meta import fetch, search_input
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters import meta
+from dustpan.adapters.meta import fetch, search_input
 
 URL = "https://www.metacareers.com/jobsearch/?roles[0]=Internship"
 SCRIPT = "https://static.xx.fbcdn.net/rsrc.php/v4/yA/r/abc.js"
@@ -49,8 +49,8 @@ def test_search_input_from_url():
 
 
 def test_reads_results_not_featured_jobs():
-    with patch("phlux.adapters.meta.get", return_value=response(PAGE)), \
-            patch("phlux.adapters.meta.post", return_value=response(results(("1", "Software  Engineer Intern")))) as post:
+    with patch("dustpan.adapters.meta.get", return_value=response(PAGE)), \
+            patch("dustpan.adapters.meta.post", return_value=response(results(("1", "Software  Engineer Intern")))) as post:
         postings = fetch(URL)
     assert [(p.id, p.title, p.url) for p in postings] == [
         ("meta:1", "Software Engineer Intern", "https://www.metacareers.com/profile/job_details/1/")]
@@ -71,8 +71,8 @@ def test_stale_doc_id_is_found_again_in_the_page_scripts():
             return response(PAGE)
         return response(module if url == SCRIPT else "/* other code */")
 
-    with patch("phlux.adapters.meta.get", side_effect=get), \
-            patch("phlux.adapters.meta.post", side_effect=[response(stale), response(results(("2", "Intern")))]) as post:
+    with patch("dustpan.adapters.meta.get", side_effect=get), \
+            patch("dustpan.adapters.meta.post", side_effect=[response(stale), response(results(("2", "Intern")))]) as post:
         postings = fetch(URL)
     assert [p.id for p in postings] == ["meta:2"]
     assert post.call_args.kwargs["data"]["doc_id"] == "4242"
@@ -81,14 +81,14 @@ def test_stale_doc_id_is_found_again_in_the_page_scripts():
 
 def test_other_graphql_errors_raise():
     error = json.dumps({"errors": [{"message": "Rate limited"}]})
-    with patch("phlux.adapters.meta.get", return_value=response(PAGE)), \
-            patch("phlux.adapters.meta.post", return_value=response(error)):
+    with patch("dustpan.adapters.meta.get", return_value=response(PAGE)), \
+            patch("dustpan.adapters.meta.post", return_value=response(error)):
         with pytest.raises(RuntimeError, match="Rate limited"):
             fetch(URL)
 
 
 def test_page_without_token_raises():
-    with patch("phlux.adapters.meta.get", return_value=response("<html></html>")):
+    with patch("dustpan.adapters.meta.get", return_value=response("<html></html>")):
         with pytest.raises(RuntimeError):
             fetch(URL)
 
@@ -100,7 +100,7 @@ def test_first_location_with_a_count_of_the_rest():
         {"id": "3", "title": "C", "locations": ["Zurich, Switzerland", "London, UK"]},
         {"id": "4", "title": "D", "locations": []},
     ]}}})
-    with patch("phlux.adapters.meta.get", return_value=response(PAGE)), \
-            patch("phlux.adapters.meta.post", return_value=response(answer)):
+    with patch("dustpan.adapters.meta.get", return_value=response(PAGE)), \
+            patch("dustpan.adapters.meta.post", return_value=response(answer)):
         postings = fetch(URL)
     assert [p.location for p in postings] == ["Menlo Park, CA", "Sunnyvale, CA +2", "Zurich, Switzerland +1", ""]

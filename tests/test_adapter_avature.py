@@ -1,10 +1,10 @@
-"""Tests for phlux/adapters/avature.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/avature.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.avature import avature_place, fetch, job_id, job_url, parse_results
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.avature import avature_place, fetch, job_id, job_url, parse_results
 
 URL = "https://jobs.acme.com/en_US/careers/SearchJobs/?542=13100&542_format=486&listFilterMode=1"
 
@@ -101,8 +101,8 @@ def test_several_location_elements_are_counted():
 def test_follows_next_links_until_none():
     pages = [page([article(1, "A Intern"), article(2, "B Intern")], "1-2 of 3 results", URL + "&jobOffset=2"),
              page([article(3, "C Intern")], "3-3 of 3 results")]
-    with patch("phlux.adapters.avature.get", side_effect=[response(p) for p in pages]) as get, \
-            patch("phlux.adapters.avature.time.sleep"):
+    with patch("dustpan.adapters.avature.get", side_effect=[response(p) for p in pages]) as get, \
+            patch("dustpan.adapters.avature.time.sleep"):
         postings = fetch(URL)
     assert [p.id for p in postings] == ["avature:1", "avature:2", "avature:3"]
     assert [c.args[0] for c in get.call_args_list] == [URL, URL + "&jobOffset=2"]
@@ -110,12 +110,12 @@ def test_follows_next_links_until_none():
 
 def test_stops_when_a_page_repeats():
     same = page([article(1, "A Intern")], "1 results", URL + "&jobOffset=1")
-    with patch("phlux.adapters.avature.get", side_effect=[response(same), response(same)]) as get, \
-            patch("phlux.adapters.avature.time.sleep"):
+    with patch("dustpan.adapters.avature.get", side_effect=[response(same), response(same)]) as get, \
+            patch("dustpan.adapters.avature.time.sleep"):
         assert [p.id for p in fetch(URL)] == ["avature:1"]
     assert get.call_count == 2
 
 
 def test_no_results():
-    with patch("phlux.adapters.avature.get", return_value=response(page([], "0 results"))):
+    with patch("dustpan.adapters.avature.get", return_value=response(page([], "0 results"))):
         assert fetch(URL) == []

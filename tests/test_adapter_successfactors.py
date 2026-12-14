@@ -1,17 +1,17 @@
-"""Tests for phlux/adapters/successfactors.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/successfactors.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.successfactors import fetch, format_location, page_url, parse_results
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.successfactors import fetch, format_location, page_url, parse_results
 
 URL = "https://jobs.acme.com/acme/search/?q=&locationsearch=United+States&sortColumn=referencedate"
 
 
 @pytest.fixture(autouse=True)
 def no_sleep():
-    with patch("phlux.adapters.successfactors.time.sleep"):
+    with patch("dustpan.adapters.successfactors.time.sleep"):
         yield
 
 
@@ -104,7 +104,7 @@ def test_not_a_successfactors_page():
 
 def test_reads_pages_up_to_the_total():
     pages = [table([(1, "A", "X, CA, US"), (2, "B", "X, CA, US")], 3), table([(3, "C", "X, CA, US")], 3, first=3)]
-    with patch("phlux.adapters.successfactors.get", side_effect=[response(p) for p in pages]) as get:
+    with patch("dustpan.adapters.successfactors.get", side_effect=[response(p) for p in pages]) as get:
         postings = fetch(URL)
     assert [p.id for p in postings] == ["successfactors:1", "successfactors:2", "successfactors:3"]
     assert [c.args[0] for c in get.call_args_list] == [URL, URL + "&startrow=2"]
@@ -113,7 +113,7 @@ def test_reads_pages_up_to_the_total():
 def test_page_with_another_total_is_skipped_and_the_walk_repeated():
     walk1 = [table([(1, "A", ""), (2, "B", "")], 4), NO_RESULTS]
     walk2 = [table([(1, "A", ""), (2, "B", "")], 4), table([(3, "C", ""), (4, "D", "")], 4, first=3)]
-    with patch("phlux.adapters.successfactors.get", side_effect=[response(p) for p in walk1 + walk2]) as get:
+    with patch("dustpan.adapters.successfactors.get", side_effect=[response(p) for p in walk1 + walk2]) as get:
         postings = fetch(URL)
     assert [p.id for p in postings] == [f"successfactors:{i}" for i in (1, 2, 3, 4)]
     assert get.call_count == 4
@@ -123,7 +123,7 @@ def test_short_walks_keep_every_job_seen():
     # The sort order shifts: each walk repeats one job and misses another.
     walk1 = [table([(1, "A", ""), (2, "B", "")], 4), table([(2, "B", ""), (3, "C", "")], 4, first=3)]
     walk2 = [table([(1, "A", ""), (2, "B", "")], 4), table([(4, "D", ""), (2, "B", "")], 4, first=3)]
-    with patch("phlux.adapters.successfactors.get", side_effect=[response(p) for p in walk1 + walk2]):
+    with patch("dustpan.adapters.successfactors.get", side_effect=[response(p) for p in walk1 + walk2]):
         postings = fetch(URL)
     assert sorted(p.id for p in postings) == [f"successfactors:{i}" for i in (1, 2, 3, 4)]
 
@@ -131,13 +131,13 @@ def test_short_walks_keep_every_job_seen():
 def test_gives_up_after_three_short_walks():
     walk = [table([(1, "A", ""), (2, "B", "")], 5), table([(2, "B", ""), (3, "C", "")], 5, first=3),
             table([(3, "C", "")], 5, first=5)]
-    with patch("phlux.adapters.successfactors.get", side_effect=[response(p) for p in walk * 3]) as get:
+    with patch("dustpan.adapters.successfactors.get", side_effect=[response(p) for p in walk * 3]) as get:
         postings = fetch(URL)
     assert len(postings) == 3 and get.call_count == 9
 
 
 def test_empty_search():
-    with patch("phlux.adapters.successfactors.get", return_value=response(NO_RESULTS)) as get:
+    with patch("dustpan.adapters.successfactors.get", return_value=response(NO_RESULTS)) as get:
         assert fetch(URL) == []
     assert get.call_count == 1
 
@@ -155,7 +155,7 @@ def _job(job_id, title, *places):
 
 
 def test_search_place():
-    from phlux.adapters.successfactors import search_place
+    from dustpan.adapters.successfactors import search_place
     assert search_place("Camden, NJ, USA, 8102<br/>") == "Camden, NJ"
     assert search_place("Acushnet, Massachusetts, United States ") == "Acushnet, MA"
     assert search_place("USA, ") == "USA"
@@ -163,7 +163,7 @@ def test_search_place():
 
 
 def test_script_drawn_site_is_read_from_its_search_service():
-    from phlux.adapters import successfactors
+    from dustpan.adapters import successfactors
     shell = MagicMock()
     shell.text = "<html><body><div id='app'></div></body></html>"
     first = [_job(str(i), f"Intern {i}", "Camden, NJ, USA, 8102<br/>") for i in range(1, 11)]
@@ -183,7 +183,7 @@ def test_script_drawn_site_is_read_from_its_search_service():
 
 
 def test_script_drawn_site_with_no_jobs():
-    from phlux.adapters import successfactors
+    from dustpan.adapters import successfactors
     shell = MagicMock()
     shell.text = "<html><body></body></html>"
     with patch.object(successfactors, "get", return_value=shell), \

@@ -7,8 +7,8 @@ import time
 
 from selenium.webdriver.common.by import By
 
-from phlux.scraping import get_jobs_headless
-from phlux.utils import get_driver
+from dustpan.scraping import get_jobs_headless
+from dustpan.utils import get_driver
 
 logging.getLogger().setLevel(logging.ERROR)
 

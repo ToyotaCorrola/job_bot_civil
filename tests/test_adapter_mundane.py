@@ -1,12 +1,12 @@
-"""Tests for phlux/adapters/mundane.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/mundane.py (HTTP mocked)."""
 import json
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters import mundane
-from phlux.adapters.mundane import fetch, job_posting, location, role_links
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters import mundane
+from dustpan.adapters.mundane import fetch, job_posting, location, role_links
 
 CAREERS = """
 <nav><a href="/careers">Careers</a></nav>

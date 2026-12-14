@@ -1,10 +1,10 @@
-"""Tests for phlux/adapters/ibm.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/ibm.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.ibm import API, PAGE_SIZE, fetch, filters, ibm_place, search_body
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.ibm import API, PAGE_SIZE, fetch, filters, ibm_place, search_body
 
 URL = "https://www.ibm.com/careers/search?field_keyword_18[0]=Internship&field_keyword_05[0]=United%20States"
 
@@ -60,8 +60,8 @@ def test_ibm_place(raw, expected):
 
 def test_pages_until_total():
     pages = [hits(range(PAGE_SIZE), PAGE_SIZE + 1), hits([PAGE_SIZE], PAGE_SIZE + 1)]
-    with patch("phlux.adapters.ibm.post", side_effect=[response(p) for p in pages]) as post, \
-            patch("phlux.adapters.ibm.time.sleep"):
+    with patch("dustpan.adapters.ibm.post", side_effect=[response(p) for p in pages]) as post, \
+            patch("dustpan.adapters.ibm.time.sleep"):
         postings = fetch(URL)
     assert len(postings) == PAGE_SIZE + 1
     first = postings[0]
@@ -72,12 +72,12 @@ def test_pages_until_total():
 
 
 def test_one_page_is_one_request():
-    with patch("phlux.adapters.ibm.post", return_value=response(hits([1, 2], 2))) as post:
+    with patch("dustpan.adapters.ibm.post", return_value=response(hits([1, 2], 2))) as post:
         assert [p.id for p in fetch(URL)] == ["ibm:1", "ibm:2"]
     assert post.call_count == 1
 
 
 def test_empty_page_stops():
-    with patch("phlux.adapters.ibm.post", return_value=response(hits([], 5))) as post:
+    with patch("dustpan.adapters.ibm.post", return_value=response(hits([], 5))) as post:
         assert fetch(URL) == []
     assert post.call_count == 1

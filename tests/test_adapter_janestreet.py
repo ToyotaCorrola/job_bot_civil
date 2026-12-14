@@ -1,10 +1,10 @@
-"""Tests for phlux/adapters/janestreet.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/janestreet.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.janestreet import DIRECTORY, MAIN, fetch, location, paramify, paramify_strict
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.janestreet import DIRECTORY, MAIN, fetch, location, paramify, paramify_strict
 
 OPEN_ROLES = "https://www.janestreet.com/join-jane-street/open-roles/"
 JOBS = [
@@ -34,7 +34,7 @@ def response(payload):
 
 def run(query):
     routes = {MAIN: JOBS, DIRECTORY: LISTED}
-    with patch("phlux.adapters.janestreet.get", side_effect=lambda url, **kw: response(routes[url])):
+    with patch("dustpan.adapters.janestreet.get", side_effect=lambda url, **kw: response(routes[url])):
         return fetch(OPEN_ROLES + query)
 
 

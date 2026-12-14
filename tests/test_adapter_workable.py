@@ -1,10 +1,10 @@
-"""Tests for phlux/adapters/workable.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/workable.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.workable import fetch, search_body
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.workable import fetch, search_body
 
 API = "https://apply.workable.com/api/v3/accounts/acme/jobs"
 EMPTY = {"query": "", "location": [], "department": [], "worktype": [], "workplace": [], "remote": []}
@@ -12,14 +12,14 @@ EMPTY = {"query": "", "location": [], "department": [], "worktype": [], "workpla
 
 @pytest.fixture(autouse=True)
 def no_wait():
-    with patch("phlux.adapters.workable.time.sleep") as sleep:
+    with patch("dustpan.adapters.workable.time.sleep") as sleep:
         yield sleep
 
 
 def test_pages_are_spaced_out(no_wait):
     pages = [{"results": [{"shortcode": "A1", "title": "Intern"}], "nextPage": "t"},
              {"results": [{"shortcode": "B2", "title": "Engineer"}]}]
-    with patch("phlux.adapters.workable.post", side_effect=[MagicMock(json=MagicMock(return_value=p)) for p in pages]):
+    with patch("dustpan.adapters.workable.post", side_effect=[MagicMock(json=MagicMock(return_value=p)) for p in pages]):
         assert [p.id for p in fetch("https://apply.workable.com/acme/")] == ["workable:A1", "workable:B2"]
     no_wait.assert_called_once()
 
@@ -50,7 +50,7 @@ def test_pages_with_next_page_token():
         {"total": 2, "results": [{"shortcode": "AAA", "title": "Engineer"}], "nextPage": "tok"},
         {"total": 2, "results": [{"shortcode": "BBB", "title": "Research Intern"}]},
     ]
-    with patch("phlux.adapters.workable.post", side_effect=[response(p) for p in pages]) as post:
+    with patch("dustpan.adapters.workable.post", side_effect=[response(p) for p in pages]) as post:
         postings = fetch("https://apply.workable.com/acme/")
     assert [(p.id, p.title, p.url) for p in postings] == [
         ("workable:AAA", "Engineer", "https://apply.workable.com/acme/j/AAA/"),
@@ -62,7 +62,7 @@ def test_pages_with_next_page_token():
 
 
 def test_empty_board():
-    with patch("phlux.adapters.workable.post", return_value=response({"total": 0, "results": []})) as post:
+    with patch("dustpan.adapters.workable.post", return_value=response({"total": 0, "results": []})) as post:
         assert fetch("https://apply.workable.com/acme") == []
     assert post.call_count == 1
 
@@ -83,5 +83,5 @@ def where(city, region, country="United States", code="US", **extra):
 ])
 def test_location(job, expected):
     payload = {"total": 1, "results": [{"shortcode": "AAA", "title": "Intern", **job}]}
-    with patch("phlux.adapters.workable.post", return_value=response(payload)):
+    with patch("dustpan.adapters.workable.post", return_value=response(payload)):
         assert fetch("https://apply.workable.com/acme/")[0].location == expected

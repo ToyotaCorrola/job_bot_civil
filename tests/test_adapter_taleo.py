@@ -1,8 +1,8 @@
-"""Tests for phlux/adapters/taleo.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/taleo.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.taleo import fetch, parse_results
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.taleo import fetch, parse_results
 
 BASE = "https://phf.tbe.taleo.net/phf01/ats/careers/v2/"
 URL = BASE + "searchResults?org=ACME&cws=47"
@@ -55,7 +55,7 @@ def test_follows_scroll_links():
         page([row(1, "A"), row(2, "B")], 3, "searchResults?org=ACME&cws=47&act=next&rowFrom=2"),
         page([row(3, "C")]),
     ]
-    with patch("phlux.adapters.taleo.get", side_effect=[response(p) for p in pages]) as get:
+    with patch("dustpan.adapters.taleo.get", side_effect=[response(p) for p in pages]) as get:
         postings = fetch(URL)
     assert [p.id for p in postings] == ["taleo:1", "taleo:2", "taleo:3"]
     assert get.call_args_list[1].args == (BASE + "searchResults?org=ACME&cws=47&act=next&rowFrom=2",)
@@ -63,13 +63,13 @@ def test_follows_scroll_links():
 
 def test_stops_when_scroll_link_repeats_page():
     looping = page([row(1, "A")], 5, URL)
-    with patch("phlux.adapters.taleo.get", return_value=response(looping)) as get:
+    with patch("dustpan.adapters.taleo.get", return_value=response(looping)) as get:
         assert [p.id for p in fetch(URL)] == ["taleo:1"]
     assert get.call_count == 1
 
 
 def test_no_jobs():
-    with patch("phlux.adapters.taleo.get", return_value=response(page([], 0))):
+    with patch("dustpan.adapters.taleo.get", return_value=response(page([], 0))):
         assert fetch(URL) == []
 
 
@@ -110,14 +110,14 @@ def test_scrolled_rows_use_the_first_pages_columns():
         + page([detailed_row(1, "Other", "San Jose, CA", "1")], 2, "searchResults?org=ACME&cws=47&act=next&rowFrom=1"),
         page([detailed_row(2, "Other", "Bridgewater, NJ", "2")]),
     ]
-    with patch("phlux.adapters.taleo.get", side_effect=[response(p) for p in pages]):
+    with patch("dustpan.adapters.taleo.get", side_effect=[response(p) for p in pages]):
         postings = fetch(URL)
     assert [p.location for p in postings] == ["San Jose, CA", "Bridgewater, NJ"]
 
 
 def test_scroll_links_are_read_in_the_first_pages_session():
     pages = [page([row(1, "A")], 2, "searchResults?org=ACME&cws=47&act=next&rowFrom=1"), page([row(2, "B")])]
-    with patch("phlux.adapters.taleo.get", side_effect=[response(p) for p in pages]) as get:
+    with patch("dustpan.adapters.taleo.get", side_effect=[response(p) for p in pages]) as get:
         fetch(URL)
     sessions = [call.kwargs["session"] for call in get.call_args_list]
     assert len(sessions) == 2 and sessions[0] is sessions[1] and hasattr(sessions[0], "cookies")

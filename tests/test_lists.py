@@ -1,10 +1,10 @@
-"""Tests for phlux/lists.py and the picker's server-side helpers."""
+"""Tests for dustpan/lists.py and the picker's server-side helpers."""
 import json
 
 import pytest
 
-from phlux.config import load_company_list_setting
-from phlux.lists import (
+from dustpan.config import load_company_list_setting
+from dustpan.lists import (
     CompanyList,
     available_lists,
     filter_companies,
@@ -15,9 +15,9 @@ from phlux.lists import (
     select_companies,
     slugify,
 )
-from phlux.models import Company
-from phlux.picker import activate_list, build_session, save_list_payload
-from phlux.scraping import load_company_data
+from dustpan.models import Company
+from dustpan.picker import activate_list, build_session, save_list_payload
+from dustpan.scraping import load_company_data
 
 
 @pytest.fixture
@@ -391,19 +391,19 @@ print("ok")
             [sys.executable, "-c", script], capture_output=True, text=True, cwd=repo_root
         )
 
-    def test_phlux_package_imports(self):
-        result = self._import_with_deps_blocked("phlux")
+    def test_dustpan_package_imports(self):
+        result = self._import_with_deps_blocked("dustpan")
         assert result.returncode == 0, result.stderr
 
     def test_picker_imports(self):
-        result = self._import_with_deps_blocked("phlux.picker")
+        result = self._import_with_deps_blocked("dustpan.picker")
         assert result.returncode == 0, result.stderr
 
     def test_picker_main_imports(self):
-        result = self._import_with_deps_blocked("phlux.picker.__main__")
+        result = self._import_with_deps_blocked("dustpan.picker.__main__")
         assert result.returncode == 0, result.stderr
 
     def test_blocker_actually_blocks(self):
         """Guard against the test passing because the blocker does nothing."""
-        result = self._import_with_deps_blocked("phlux.scraping")
+        result = self._import_with_deps_blocked("dustpan.scraping")
         assert result.returncode != 0

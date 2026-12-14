@@ -1,6 +1,6 @@
-# Job boards phlux-civil cannot read yet
+# Job boards dustpan-civil cannot read yet
 
-Companies worth tracking whose job system has no reader (or blocks automated reads). Each needs either a new adapter in `phlux/adapters/` or a person to check the page. The URL is the job search page found.
+Companies worth tracking whose job system has no reader (or blocks automated reads). Each needs either a new adapter in `dustpan/adapters/` or a person to check the page. The URL is the job search page found.
 
 | Company | Tier | Sector | Job system | URL | Why |
 |---|---|---|---|---|---|

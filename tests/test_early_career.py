@@ -1,7 +1,7 @@
-"""Tests for phlux/early_career.py."""
+"""Tests for dustpan/early_career.py."""
 import pytest
 
-from phlux.early_career import early_career_line, early_career_lines, html_text
+from dustpan.early_career import early_career_line, early_career_lines, html_text
 
 
 @pytest.mark.parametrize("description, expected", [

@@ -3,7 +3,7 @@ import csv
 import json
 from pathlib import Path
 
-from phlux.scraping import board_of
+from dustpan.scraping import board_of
 
 ROOT = Path(__file__).resolve().parent.parent
 SECTORS = {"civil_design", "structural", "water_env", "geotech_materials", "transportation", "construction",

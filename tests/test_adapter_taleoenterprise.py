@@ -1,10 +1,10 @@
-"""Tests for phlux/adapters/taleoenterprise.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/taleoenterprise.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.taleoenterprise import (PAGE_SIZE, fetch, location, parse, portal_number, search_body,
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.taleoenterprise import (PAGE_SIZE, fetch, location, parse, portal_number, search_body,
                                             section_request, tidy_location)
 
 URL = "https://acme.taleo.net/careersection/ex/jobsearch.ftl?lang=en&keyword=intern"
@@ -82,8 +82,8 @@ def test_parse_uses_the_linked_column_for_the_title():
 
 def test_fetch_sends_the_pages_own_search_and_pages_to_the_total():
     first = [entry(str(i), f"Intern {i}", "United States-Nebraska-Omaha") for i in range(1, PAGE_SIZE + 1)]
-    with patch("phlux.adapters.taleoenterprise.get", return_value=page_response()) as get, \
-         patch("phlux.adapters.taleoenterprise.post", side_effect=[
+    with patch("dustpan.adapters.taleoenterprise.get", return_value=page_response()) as get, \
+         patch("dustpan.adapters.taleoenterprise.post", side_effect=[
              response(first, PAGE_SIZE + 1), response([entry("900", "Co-op", "United States-New York-Albany")], PAGE_SIZE + 1)]) as post:
         postings = fetch(URL)
     assert len(postings) == PAGE_SIZE + 1 and postings[-1].location == "Albany, New York"
@@ -96,6 +96,6 @@ def test_fetch_sends_the_pages_own_search_and_pages_to_the_total():
 
 
 def test_fetch_empty_search():
-    with patch("phlux.adapters.taleoenterprise.get", return_value=page_response()), \
-         patch("phlux.adapters.taleoenterprise.post", return_value=response([], 0)):
+    with patch("dustpan.adapters.taleoenterprise.get", return_value=page_response()), \
+         patch("dustpan.adapters.taleoenterprise.post", return_value=response([], 0)):
         assert fetch(URL) == []

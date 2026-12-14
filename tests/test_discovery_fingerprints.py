@@ -1,8 +1,8 @@
-"""Tests for phlux/discovery/fingerprints.py — recognizing job boards in HTML."""
+"""Tests for dustpan/discovery/fingerprints.py — recognizing job boards in HTML."""
 import pytest
 
-from phlux.boards import BOARDS
-from phlux.discovery.fingerprints import (
+from dustpan.boards import BOARDS
+from dustpan.discovery.fingerprints import (
     CAREERPUCK,
     DOVER_CLIENT,
     FINGERPRINTS,
@@ -88,7 +88,7 @@ def test_leads_that_need_resolving(html, lead):
     assert find_boards(html) == [lead]
 
 
-def test_every_board_named_is_one_phlux_reads():
+def test_every_board_named_is_one_dustpan_reads():
     assert {fp.board for fp in FINGERPRINTS} - set(LEADS) <= set(BOARDS)
 
 

@@ -14,9 +14,9 @@ from datetime import date
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
-from phlux import branding
-from phlux.scraping import load_company_data
-from phlux.utils import board_link, update_icons
+from dustpan import branding
+from dustpan.scraping import load_company_data
+from dustpan.utils import board_link, update_icons
 
 # GitHub renders up to 512 KiB; stay well clear of it.
 MAX_PAGE_BYTES = 450_000
@@ -28,8 +28,8 @@ HEADER = """<div align="center">
 
 <a href="{site}">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/phlux-dark.svg">
-    <img src="assets/phlux.svg" alt="{name}" height="56">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/dustpan-dark.svg">
+    <img src="assets/dustpan.svg" alt="{name}" height="56">
   </picture>
 </a>
 
@@ -147,7 +147,7 @@ def newest_first(rows: List[Row]) -> List[Row]:
 
 def _load_icons() -> Dict[str, Any]:
     try:
-        from phlux.utils import _ICONS_PATH
+        from dustpan.utils import _ICONS_PATH
         with open(_ICONS_PATH, "r", encoding="utf-8") as f:
             return json.load(f)
     except (FileNotFoundError, json.JSONDecodeError):

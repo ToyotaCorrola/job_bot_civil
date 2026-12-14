@@ -1,10 +1,10 @@
-"""Tests for phlux/adapters/dassault.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/dassault.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.dassault import API, PAGE_SIZE, fetch, filters, search_query, to_posting
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.dassault import API, PAGE_SIZE, fetch, filters, search_query, to_posting
 
 URL = ("https://www.3ds.com/careers/jobs?woc=%257B%2522type%2522%253A%255B%2522type%252FInternship%2522%255D"
        "%252C%2522country%2522%253A%255B%2522country%252FUnited%2520States%2522%255D%257D")
@@ -59,8 +59,8 @@ def test_posting(where, expected):
 def test_sends_the_query_and_pages():
     total = PAGE_SIZE + 1
     pages = [{"nhits": total, "hits": [hit(i) for i in range(PAGE_SIZE)]}, {"nhits": total, "hits": [hit(PAGE_SIZE)]}]
-    with patch("phlux.adapters.dassault.get", side_effect=[response(p) for p in pages]) as get, \
-            patch("phlux.adapters.base.time.sleep"):
+    with patch("dustpan.adapters.dassault.get", side_effect=[response(p) for p in pages]) as get, \
+            patch("dustpan.adapters.base.time.sleep"):
         postings = fetch(URL)
     assert len(postings) == total
     assert get.call_args_list[0].args[0] == API
@@ -70,12 +70,12 @@ def test_sends_the_query_and_pages():
 
 
 def test_no_hits():
-    with patch("phlux.adapters.dassault.get", return_value=response({"nhits": 0, "hits": []})) as get:
+    with patch("dustpan.adapters.dassault.get", return_value=response({"nhits": 0, "hits": []})) as get:
         assert fetch(URL) == []
     assert get.call_count == 1
 
 
 def test_unexpected_answer_raises():
-    with patch("phlux.adapters.dassault.get", return_value=response({"error": "x"})):
+    with patch("dustpan.adapters.dassault.get", return_value=response({"error": "x"})):
         with pytest.raises(ValueError):
             fetch(URL)

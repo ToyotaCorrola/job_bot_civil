@@ -1,8 +1,8 @@
-"""Tests for phlux/adapters/kula.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/kula.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.kula import API, fetch
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.kula import API, fetch
 
 
 def response(payload):
@@ -26,7 +26,7 @@ def test_listed_posts_across_pages():
             {"id": 4, "title": "Head of Hardware", "listed": True, "kind": "external"},
         ], "meta": {"count": 4, "page": 2, "items": 99, "pages": 2}},
     ]
-    with patch("phlux.adapters.kula.get", side_effect=[response(p) for p in pages]) as get:
+    with patch("dustpan.adapters.kula.get", side_effect=[response(p) for p in pages]) as get:
         postings = fetch("https://careers.kula.ai/acme-ai")
     assert [(p.id, p.title, p.url) for p in postings] == [
         ("kula:1", "ML Research Intern", "https://careers.kula.ai/acme-ai/1"),
@@ -41,7 +41,7 @@ def test_listed_posts_across_pages():
 
 def test_empty_board():
     payload = {"data": [], "meta": {"count": 0, "page": 1, "items": 99, "pages": 0}, "errors": []}
-    with patch("phlux.adapters.kula.get", return_value=response(payload)) as get:
+    with patch("dustpan.adapters.kula.get", return_value=response(payload)) as get:
         assert fetch("https://careers.kula.ai/acme-ai") == []
     assert get.call_count == 1
 
@@ -61,6 +61,6 @@ def test_location_from_the_jobs_offices():
         post(3, [office(None, None, "United States", "US", remote=True)]),
         post(4, []),
     ], "meta": {"pages": 1}}
-    with patch("phlux.adapters.kula.get", return_value=response(payload)):
+    with patch("dustpan.adapters.kula.get", return_value=response(payload)):
         postings = fetch("https://careers.kula.ai/acme-ai")
     assert [p.location for p in postings] == ["Vancouver, Canada", "Austin, TX +1", "Remote, United States", ""]

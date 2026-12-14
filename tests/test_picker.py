@@ -1,9 +1,9 @@
-"""Tests for the picker's prune mode (phlux/picker)."""
+"""Tests for the picker's prune mode (dustpan/picker)."""
 import json
 
 import pytest
 
-from phlux.picker import build_session, prune_list_payload
+from dustpan.picker import build_session, prune_list_payload
 
 
 @pytest.fixture

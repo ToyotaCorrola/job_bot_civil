@@ -1,10 +1,10 @@
-"""Tests for phlux/adapters/applicantpro.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/applicantpro.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.applicantpro import fetch, location, site_id, site_root
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.applicantpro import fetch, location, site_id, site_root
 
 PAGE = ('<script>window.config = {"root_domain_title":"isolved Talent Acquisition","root_domain_id":"4",'
         '"organization_id":"3377","domain_id":"4243"};</script>')
@@ -56,7 +56,7 @@ def test_fetch_reads_the_whole_board_in_one_request():
     payload = {"success": True, "data": {"jobCount": 2, "jobs": [
         job(4115260, "Co-op  Program Machine Shop Assistant"), job(4115300, "Intern, Water Quality Sampling", "Southborough"),
         {"id": None, "title": "Broken"}]}}
-    with patch("phlux.adapters.applicantpro.get", side_effect=responses(PAGE, payload)) as get:
+    with patch("dustpan.adapters.applicantpro.get", side_effect=responses(PAGE, payload)) as get:
         postings = fetch("https://acme.applicantpro.com/jobs/")
     assert [(p.id, p.title, p.location, p.url) for p in postings] == [
         ("applicantpro:4115260", "Co-op Program Machine Shop Assistant", "Winthrop, MA",
@@ -69,5 +69,5 @@ def test_fetch_reads_the_whole_board_in_one_request():
 
 
 def test_fetch_empty_board():
-    with patch("phlux.adapters.applicantpro.get", side_effect=responses(PAGE, {"data": {"jobs": []}})):
+    with patch("dustpan.adapters.applicantpro.get", side_effect=responses(PAGE, {"data": {"jobs": []}})):
         assert fetch("https://acme.applicantpro.com/jobs/") == []

@@ -1,10 +1,10 @@
-"""Tests for phlux/adapters/talentbrew.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/talentbrew.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.talentbrew import fetch, page_url, parse_results
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.talentbrew import fetch, page_url, parse_results
 
 URL = "https://careers.acme.com/search-jobs?k=intern"
 
@@ -64,7 +64,7 @@ def test_not_a_talentbrew_page():
 
 def test_reads_all_pages():
     pages = [page([(1, "A"), (2, "B")], 3, 2), page([(3, "C")], 3, 2, current=2)]
-    with patch("phlux.adapters.talentbrew.get", side_effect=[response(p) for p in pages]) as get:
+    with patch("dustpan.adapters.talentbrew.get", side_effect=[response(p) for p in pages]) as get:
         postings = fetch(URL)
     assert [p.id for p in postings] == ["talentbrew:1", "talentbrew:2", "talentbrew:3"]
     assert [p.url for p in postings] == [f"https://careers.acme.com/job/x/{i}" for i in (1, 2, 3)]
@@ -73,13 +73,13 @@ def test_reads_all_pages():
 
 def test_stops_when_a_page_loses_the_search():
     pages = [page([(1, "A"), (2, "B")], 3, 2), page([(8, "Other")], 900, 450, keywords="")]
-    with patch("phlux.adapters.talentbrew.get", side_effect=[response(p) for p in pages]):
+    with patch("dustpan.adapters.talentbrew.get", side_effect=[response(p) for p in pages]):
         assert [p.id for p in fetch(URL)] == ["talentbrew:1", "talentbrew:2"]
 
 
 def test_total_drift_is_tolerated():
     pages = [page([(1, "A"), (2, "B")], 60, 2), page([(3, "C")], 59, 2)]
-    with patch("phlux.adapters.talentbrew.get", side_effect=[response(p) for p in pages]):
+    with patch("dustpan.adapters.talentbrew.get", side_effect=[response(p) for p in pages]):
         assert len(fetch(URL)) == 3
 
 
@@ -97,7 +97,7 @@ def test_location_inside_the_job_link(markup, expected):
 
 
 def test_fetch_keeps_locations():
-    with patch("phlux.adapters.talentbrew.get", return_value=response(page([(1, "A")], 1, 1))):
+    with patch("dustpan.adapters.talentbrew.get", return_value=response(page([(1, "A")], 1, 1))):
         assert [p.location for p in fetch(URL)] == ["Bedford, MA"]
 
 
@@ -112,7 +112,7 @@ def test_location_beside_the_link_in_its_list_item():
 
 
 def test_several_places_and_other_locations():
-    from phlux.adapters.talentbrew import job_place
+    from dustpan.adapters.talentbrew import job_place
     assert job_place("Glendale, California / Orlando, Florida") == "Glendale, CA +1"
     assert job_place("Everett, Washington; and other locations") == "Everett, WA"
     assert job_place("Bedford, Massachusetts") == "Bedford, MA"

@@ -1,4 +1,4 @@
-# Setting up phlux-civil
+# Setting up dustpan-civil
 
 Everything is prepared locally. Nothing has been pushed, no GitHub repository exists yet, and no email has been sent. These are the steps only you can do, in order.
 
@@ -19,7 +19,7 @@ Optional: add `"health_to": "you@example.com"` to get the Monday scraper-health 
 ## 2. Get a Gmail app password
 
 1. Sign in to the sender account and turn on 2-Step Verification: <https://myaccount.google.com/security>.
-2. Open <https://myaccount.google.com/apppasswords>, create an app password named `phlux-civil`, and copy the 16 characters.
+2. Open <https://myaccount.google.com/apppasswords>, create an app password named `dustpan-civil`, and copy the 16 characters.
 
 The bot reads it from the `GMAIL_APP_PASSWORD` environment variable. It is never written to a file.
 
@@ -35,7 +35,7 @@ The federal rows are **not in `companies.csv` yet**, because they could not be r
 ```bash
 export USAJOBS_API_KEY=...            # PowerShell: $env:USAJOBS_API_KEY = "..."
 export USAJOBS_USER_AGENT_EMAIL=...   # the address the key was issued to
-python -m phlux.adapters.usajobs discovery/usajobs-rows.csv
+python -m dustpan.adapters.usajobs discovery/usajobs-rows.csv
 ```
 
 That runs every row and prints what it read. A row marked `EMPTY` most likely has a wrong agency code (they were written from memory): look the agency up at <https://data.usajobs.gov/api/codelist/agencysubelements> and fix the `a=` value. Then, for each row that reads postings, copy `Name,Link,ClassName` into `companies.csv`, `Name,Sector,Tier,Segment` into `industries.csv`, and the name into `lists/civil.json`, as in step 9.
@@ -45,9 +45,9 @@ That runs every row and prints what it read. A row marked `EMPTY` most likely ha
 Create the repository as **private** if you want the project visible only to you and its collaborators. GitHub Actions usage for private repositories counts against your account's included minutes and storage.
 
 ```bash
-# In this directory. Create an empty repo named phlux-civil on github.com first (no README, no licence).
+# In this directory. Create an empty repo named dustpan-civil on github.com first (no README, no licence).
 git branch -M main
-git remote add origin https://github.com/<your-username>/phlux-civil.git
+git remote add origin https://github.com/<your-username>/dustpan-civil.git
 git push -u origin main
 ```
 
@@ -109,7 +109,7 @@ If Maysara should also see what is open right now (the backlog the first run rec
 ## 9. Adding a company later
 
 ```bash
-python -m phlux.discovery detect https://www.example-engineers.com
+python -m dustpan.discovery detect https://www.example-engineers.com
 ```
 
 This prints the board it found and a ready-made row. Then:
@@ -135,6 +135,6 @@ How a posting is judged, in order: it must be an internship, co-op or student ro
 Check an edge case from the command line:
 
 ```bash
-python -m phlux.location_filter "Hauppauge, NY"
-python -m phlux.relevance "Project Controls Intern" --sector construction
+python -m dustpan.location_filter "Hauppauge, NY"
+python -m dustpan.relevance "Project Controls Intern" --sector construction
 ```

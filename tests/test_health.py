@@ -1,9 +1,9 @@
-"""Tests for phlux/health.py."""
+"""Tests for dustpan/health.py."""
 from datetime import date
 from unittest.mock import MagicMock, patch
 
-from phlux import health
-from phlux.health import EMPTY, FAILING, STALE, STUCK, Issue, find_issues, render_email, status
+from dustpan import health
+from dustpan.health import EMPTY, FAILING, STALE, STUCK, Issue, find_issues, render_email, status
 
 TODAY = date(2026, 11, 2)
 OPEN = [{"title": "Planner", "date": "2026-10-01"}]
@@ -40,17 +40,17 @@ def test_status_for_the_site():
 def test_email_names_the_problems():
     issues = find_issues(storage(), ["Acme", "Beta", "Echo"], TODAY)
     subject, body = render_email(issues, 3, TODAY)
-    assert subject == "phlux-civil health: 1 of 3 companies need a look"
+    assert subject == "dustpan-civil health: 1 of 3 companies need a look"
     assert "Scrape failing (1)" in body and "<b>Beta</b> since 2026-11-01: HTTPError: 403 Forbidden" in body
     assert "Nothing listed (1)" in body
-    assert render_email([], 3, TODAY)[0] == "phlux-civil health: all 3 companies scraping fine"
+    assert render_email([], 3, TODAY)[0] == "dustpan-civil health: all 3 companies scraping fine"
 
 
 def test_send_goes_to_the_alert_address_only():
     cfg = {"from": "me@x.com", "to": "me@x.com", "login": "me@x.com", "internship_bcc": ["friend@x.com"]}
     smtp = MagicMock()
-    with patch("phlux.health.load_email_config", return_value=cfg), \
-         patch("phlux.health.smtplib.SMTP_SSL") as ssl, \
+    with patch("dustpan.health.load_email_config", return_value=cfg), \
+         patch("dustpan.health.smtplib.SMTP_SSL") as ssl, \
          patch.dict("os.environ", {"GMAIL_APP_PASSWORD": "pw"}):
         ssl.return_value.__enter__.return_value = smtp
         health.send("subject", "<p>body</p>")

@@ -1,9 +1,9 @@
-"""Tests for phlux/relevance.py and the shipped relevance.json."""
+"""Tests for dustpan/relevance.py and the shipped relevance.json."""
 import pytest
 
-from phlux import relevance
-from phlux.models import Posting
-from phlux.relevance import ADJACENT, EXCLUDED, GENERIC, STRONG, classify
+from dustpan import relevance
+from dustpan.models import Posting
+from dustpan.relevance import ADJACENT, EXCLUDED, GENERIC, STRONG, classify
 
 
 @pytest.mark.parametrize("title, sector, discipline", [

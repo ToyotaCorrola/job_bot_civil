@@ -1,7 +1,7 @@
-"""Tests for phlux/standing.py."""
+"""Tests for dustpan/standing.py."""
 import pytest
 
-from phlux.standing import UNDERCLASS, UPPERCLASS, standing
+from dustpan.standing import UNDERCLASS, UPPERCLASS, standing
 
 
 @pytest.mark.parametrize("text", [

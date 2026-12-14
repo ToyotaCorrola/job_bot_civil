@@ -1,10 +1,10 @@
-"""Tests for phlux/scrapers/tesla.py."""
+"""Tests for dustpan/scrapers/tesla.py."""
 import json
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.scrapers.tesla import filter_listings, location_ids, tesla_jobs
+from dustpan.scrapers.tesla import filter_listings, location_ids, tesla_jobs
 
 STATE = {
     "lookup": {
@@ -50,12 +50,12 @@ class TestTeslaJobs:
         driver.execute_async_script.side_effect = responses
         return driver
 
-    @patch("phlux.scrapers.tesla.time.sleep")
+    @patch("dustpan.scrapers.tesla.time.sleep")
     def test_retries_until_challenge_clears(self, _sleep):
         driver = self._driver("HTTP 429", json.dumps(STATE))
         assert tesla_jobs(driver, "Vehicle Software") == ["Internship, Autopilot"]
 
-    @patch("phlux.scrapers.tesla.time.sleep")
+    @patch("dustpan.scrapers.tesla.time.sleep")
     def test_raises_when_api_stays_blocked(self, _sleep):
         driver = self._driver(*["HTTP 403"] * 5)
         with pytest.raises(RuntimeError, match="HTTP 403"):

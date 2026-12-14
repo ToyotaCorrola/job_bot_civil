@@ -1,9 +1,9 @@
-"""Tests for phlux/discovery/tracked.py — skipping companies companies.csv already has."""
+"""Tests for dustpan/discovery/tracked.py — skipping companies companies.csv already has."""
 import json
 
-from phlux.discovery.sources import Candidate
-from phlux.discovery.tracked import TrackedIndex
-from phlux.models import Company
+from dustpan.discovery.sources import Candidate
+from dustpan.discovery.tracked import TrackedIndex
+from dustpan.models import Company
 
 COMPANIES = [
     Company("Summit", "https://job-boards.greenhouse.io/summit?keyword=intern", "@greenhouse"),

@@ -1,9 +1,9 @@
 {
   "_about": [
     "Which places count for alerts, by tier. Tier 1 is where Maysara most wants to work; tier 2 is other large metros; tier 3 is smaller but urban cities.",
-    "A metro accepts a town when (a) the town is in its 'towns' list for that state, (b) the town is within 'radius_miles' of one of its 'centers' (measured with the Census place data in phlux/site/geo), or (c) its state is in 'states' (the whole state counts).",
+    "A metro accepts a town when (a) the town is in its 'towns' list for that state, (b) the town is within 'radius_miles' of one of its 'centers' (measured with the Census place data in dustpan/site/geo), or (c) its state is in 'states' (the whole state counts).",
     "List a town under 'towns' when the Census data does not know it (a neighbourhood, an office park) or it sits just outside a radius. Names are matched case-insensitively.",
-    "A US town that no metro accepts is out of scope (rural or simply elsewhere). Check any text with: python -m phlux.location_filter \"Hauppauge, NY\""
+    "A US town that no metro accepts is out of scope (rural or simply elsewhere). Check any text with: python -m dustpan.location_filter \"Hauppauge, NY\""
   ],
   "metros": [
     {

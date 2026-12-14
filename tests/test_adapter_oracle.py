@@ -1,10 +1,10 @@
-"""Tests for phlux/adapters/oracle.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/oracle.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.oracle import fetch, finder_terms, site_page
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.oracle import fetch, finder_terms, site_page
 
 SITE = "https://acme.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs"
 API = "https://acme.fa.em5.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions"
@@ -48,7 +48,7 @@ def test_not_a_site_url():
 
 def test_pages_by_offset_until_total():
     pages = [page(201, range(200)), page(201, [200])]
-    with patch("phlux.adapters.oracle.get", side_effect=[response(p) for p in pages]) as get:
+    with patch("dustpan.adapters.oracle.get", side_effect=[response(p) for p in pages]) as get:
         postings = fetch(SITE + "?keyword=intern")
     assert len(postings) == 201
     assert (postings[0].id, postings[0].title) == ("oraclehcm:0", "Job 0")
@@ -72,7 +72,7 @@ def test_site_page_drops_the_search():
 
 
 def test_no_jobs():
-    with patch("phlux.adapters.oracle.get", return_value=response(page(0, []))) as get:
+    with patch("dustpan.adapters.oracle.get", return_value=response(page(0, []))) as get:
         assert fetch(SITE) == []
     assert get.call_count == 1
 
@@ -89,7 +89,7 @@ def test_primary_location_then_a_count_of_secondary_ones():
         {"Id": "5", "Title": "E", "PrimaryLocation": "Cologne, North Rhine-Westphalia, Germany"},
         {"Id": "6", "Title": "F"},
     ]
-    with patch("phlux.adapters.oracle.get", return_value=response({"items": [{"TotalJobsCount": 6, "requisitionList": jobs}]})):
+    with patch("dustpan.adapters.oracle.get", return_value=response({"items": [{"TotalJobsCount": 6, "requisitionList": jobs}]})):
         postings = fetch(SITE)
     assert [p.location for p in postings] == [
         "Dearborn, MI", "Dearborn, MI +2", "Michigan", "United States", "Cologne, North Rhine-Westphalia, Germany", ""]

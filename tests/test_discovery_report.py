@@ -1,13 +1,13 @@
-"""Tests for phlux/discovery/report.py and run.py — records, first_seen, README, the run."""
+"""Tests for dustpan/discovery/report.py and run.py — records, first_seen, README, the run."""
 import json
 from unittest.mock import patch
 
-from phlux.discovery import run as discovery_run
-from phlux.discovery.detect import Detection
-from phlux.discovery.report import build, load, record, render, skipped_record, stamp, write
-from phlux.discovery.sources import Candidate
-from phlux.discovery.tracked import Match, Tracked, TrackedIndex
-from phlux.models import Company
+from dustpan.discovery import run as discovery_run
+from dustpan.discovery.detect import Detection
+from dustpan.discovery.report import build, load, record, render, skipped_record, stamp, write
+from dustpan.discovery.sources import Candidate
+from dustpan.discovery.tracked import Match, Tracked, TrackedIndex
+from dustpan.models import Company
 
 TODAY = "2026-11-08"
 

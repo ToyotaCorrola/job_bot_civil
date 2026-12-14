@@ -1,7 +1,7 @@
-"""Tests for phlux/discovery/names.py — name keys, domains and slug guesses."""
+"""Tests for dustpan/discovery/names.py — name keys, domains and slug guesses."""
 import pytest
 
-from phlux.discovery.names import (
+from dustpan.discovery.names import (
     bare_label,
     core_key,
     display_name,

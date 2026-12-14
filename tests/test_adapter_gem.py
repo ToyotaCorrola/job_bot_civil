@@ -1,8 +1,8 @@
-"""Tests for phlux/adapters/gem.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/gem.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.gem import fetch
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.gem import fetch
 
 
 def response(payload):
@@ -20,7 +20,7 @@ def test_reads_job_posts():
         {"id": "am9icG9zdDpx", "title": "Forward Deployed Engineer", "absolute_url": "https://jobs.gem.com/acme/am9icG9zdDpx"},
         {"id": "am9icG9zdDpM", "title": "Robotics Intern"},
     ]
-    with patch("phlux.adapters.gem.get", return_value=response(payload)) as get:
+    with patch("dustpan.adapters.gem.get", return_value=response(payload)) as get:
         postings = fetch("https://jobs.gem.com/acme")
     assert [(p.id, p.title, p.url) for p in postings] == [
         ("gem:am9icG9zdDpx", "Forward Deployed Engineer", "https://jobs.gem.com/acme/am9icG9zdDpx"),
@@ -41,6 +41,6 @@ def test_location_from_offices_else_the_posts_location():
         {"id": "c", "title": "C", "location": {"name": "Munich, Germany"}, "offices": []},
         {"id": "d", "title": "D"},
     ]
-    with patch("phlux.adapters.gem.get", return_value=response(payload)):
+    with patch("dustpan.adapters.gem.get", return_value=response(payload)):
         postings = fetch("https://jobs.gem.com/acme")
     assert [p.location for p in postings] == ["San Francisco, CA", "Remote, United States +1", "Munich, Germany", ""]

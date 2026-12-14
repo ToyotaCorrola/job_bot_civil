@@ -2,8 +2,8 @@
 
 <a href="https://toyotacorrola.github.io/job_bot_civil/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/phlux-dark.svg">
-    <img src="assets/phlux.svg" alt="Phlux Civil" height="56">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/dustpan-dark.svg">
+    <img src="assets/dustpan.svg" alt="Dustpan Civil" height="56">
   </picture>
 </a>
 

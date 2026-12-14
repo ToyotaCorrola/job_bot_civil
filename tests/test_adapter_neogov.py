@@ -1,11 +1,11 @@
-"""Tests for phlux/adapters/neogov.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/neogov.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.neogov import LIST, agency_request, fetch, location, parse
-from phlux.scraping import board_of, get_board_jobs
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.neogov import LIST, agency_request, fetch, location, parse
+from dustpan.scraping import board_of, get_board_jobs
 
 SITE = "https://www.governmentjobs.com/careers/mbtama"
 
@@ -106,8 +106,8 @@ class TestParse:
 class TestFetch:
     def test_pages_until_one_is_empty(self):
         pages = [page(item("1", "Track Engineer"), item("2", "Summer Intern")), page(item("3", "Planner")), page()]
-        with patch("phlux.adapters.neogov.get", side_effect=[response(p) for p in pages]) as get, \
-             patch("phlux.adapters.base.time.sleep"):
+        with patch("dustpan.adapters.neogov.get", side_effect=[response(p) for p in pages]) as get, \
+             patch("dustpan.adapters.base.time.sleep"):
             postings = fetch(SITE + "?keyword=engineer", "Boston, MA")
         assert [p.id for p in postings] == ["neogov:1", "neogov:2", "neogov:3"]
         assert [dict(c.kwargs["params"])["page"] for c in get.call_args_list] == ["1", "2", "3"]
@@ -120,15 +120,15 @@ class TestFetch:
 
     def test_a_repeated_last_page_ends_the_walk(self):
         same = page(item("1", "Track Engineer"))
-        with patch("phlux.adapters.neogov.get", side_effect=[response(same), response(same)]) as get, \
-             patch("phlux.adapters.base.time.sleep"):
+        with patch("dustpan.adapters.neogov.get", side_effect=[response(same), response(same)]) as get, \
+             patch("dustpan.adapters.base.time.sleep"):
             assert len(fetch(SITE)) == 1
         assert get.call_count == 2
 
     def test_row_with_home_and_filter(self):
         pages = [page(item("1", "TRACK ENGINEER"), item("2", "ENGINEERING AIDE", place="Countywide")), page()]
-        with patch("phlux.adapters.neogov.get", side_effect=[response(p) for p in pages]), \
-             patch("phlux.adapters.base.time.sleep"):
+        with patch("dustpan.adapters.neogov.get", side_effect=[response(p) for p in pages]), \
+             patch("dustpan.adapters.base.time.sleep"):
             titles, ids, locations, urls, _ = get_board_jobs(
                 "LA County", "https://www.governmentjobs.com/careers/lacounty",
                 "@neogov:Los Angeles, CA->FILTER:intern|aide")

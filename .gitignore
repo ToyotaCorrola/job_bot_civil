@@ -4,11 +4,11 @@ venv
 __pycache__
 .pytest_cache
 analysis
-# Built by python -m phlux.site and deployed to GitHub Pages, never committed
+# Built by python -m dustpan.site and deployed to GitHub Pages, never committed
 /site/
 # Dry-run previews and scrape reports (python main.py --dry-run)
 /out/
 # Personal documents and the build brief stay out of the (public) repository
 *.pdf
-Phlux-Civil-Claude-Code-Prompt.md
+*Claude-Code-Prompt.md
 .DS_Store

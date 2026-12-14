@@ -1,10 +1,10 @@
-"""Tests for phlux/adapters/pinpoint.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/pinpoint.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.pinpoint import api_url, fetch, location
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.pinpoint import api_url, fetch, location
 
 
 def response(payload):
@@ -48,7 +48,7 @@ def test_reads_postings_json():
         job(290785, "Senior Development Test Engineer"),
         job(568562, "Avionics  Engineering Intern", url=None),
     ]}
-    with patch("phlux.adapters.pinpoint.get", return_value=response(payload)) as get:
+    with patch("dustpan.adapters.pinpoint.get", return_value=response(payload)) as get:
         postings = fetch("https://acme.pinpointhq.com/")
     assert [(p.id, p.title, p.location, p.url) for p in postings] == [
         ("pinpoint:290785", "Senior Development Test Engineer", "Redondo Beach, CA",
@@ -61,7 +61,7 @@ def test_reads_postings_json():
 
 
 def test_empty_site():
-    with patch("phlux.adapters.pinpoint.get", return_value=response({"data": []})):
+    with patch("dustpan.adapters.pinpoint.get", return_value=response({"data": []})):
         assert fetch("https://acme.pinpointhq.com/") == []
 
 

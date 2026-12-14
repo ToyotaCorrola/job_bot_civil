@@ -1,10 +1,10 @@
-"""Tests for phlux/adapters/smartrecruiters.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/smartrecruiters.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.smartrecruiters import api_request, fetch
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.smartrecruiters import api_request, fetch
 
 API = "https://api.smartrecruiters.com/v1/companies/Acme/postings"
 
@@ -50,7 +50,7 @@ def test_postings_link_to_their_career_page():
         {"id": "744000158406669", "name": "System Engineer Intern", "company": {"identifier": "AcmeInc"}},
         {"id": "744000158334809", "name": "Design Intern"},
     ]}
-    with patch("phlux.adapters.smartrecruiters.get", return_value=response(payload)):
+    with patch("dustpan.adapters.smartrecruiters.get", return_value=response(payload)):
         postings = fetch("https://careers.smartrecruiters.com/Acme?search=intern")
     assert [p.url for p in postings] == [
         "https://jobs.smartrecruiters.com/AcmeInc/744000158406669",
@@ -63,7 +63,7 @@ def test_pages_by_offset_until_total():
         {"totalFound": 101, "content": [{"id": str(n), "name": f"Intern  {n}"} for n in range(100)]},
         {"totalFound": 101, "content": [{"id": "100", "name": "Last Intern "}]},
     ]
-    with patch("phlux.adapters.smartrecruiters.get", side_effect=[response(p) for p in pages]) as get:
+    with patch("dustpan.adapters.smartrecruiters.get", side_effect=[response(p) for p in pages]) as get:
         postings = fetch(API + "?country=us")
     assert len(postings) == 101
     assert (postings[0].id, postings[0].title) == ("smartrecruiters:0", "Intern 0")
@@ -76,7 +76,7 @@ def test_pages_by_offset_until_total():
 
 
 def test_empty_board():
-    with patch("phlux.adapters.smartrecruiters.get", return_value=response({"totalFound": 0, "content": []})) as get:
+    with patch("dustpan.adapters.smartrecruiters.get", return_value=response({"totalFound": 0, "content": []})) as get:
         assert fetch(API) == []
     assert get.call_count == 1
 
@@ -92,5 +92,5 @@ def test_empty_board():
 ])
 def test_location(where, expected):
     payload = {"totalFound": 1, "content": [{"id": "1", "name": "Intern", "location": where}]}
-    with patch("phlux.adapters.smartrecruiters.get", return_value=response(payload)):
+    with patch("dustpan.adapters.smartrecruiters.get", return_value=response(payload)):
         assert fetch(API)[0].location == expected

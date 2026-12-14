@@ -1,10 +1,10 @@
-"""Tests for phlux/adapters/ukgready.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/ukgready.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.ukgready import PAGE_SIZE, company_request, fetch, location
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.ukgready import PAGE_SIZE, company_request, fetch, location
 
 URL = "https://secure4.saashr.com/ta/6162827.careers?CareersSearch&ein_id=68164544"
 API = "https://secure4.saashr.com/ta/rest/ui/recruitment/companies/%7C6162827/job-requisitions"
@@ -52,7 +52,7 @@ def test_location():
 
 
 def test_fetch_reads_title_place_page_and_description():
-    with patch("phlux.adapters.ukgready.get", return_value=response(
+    with patch("dustpan.adapters.ukgready.get", return_value=response(
             [requisition(2185063232, "Summer  Aide / Intern", text="Open to  all class years."),
              {"id": 5, "job_title": ""}], 1)) as get:
         postings = fetch(URL)
@@ -66,12 +66,12 @@ def test_fetch_reads_title_place_page_and_description():
 def test_pages_are_numbered_from_one_until_the_total():
     pages = [response([requisition(i, f"Job {i}") for i in range(1, PAGE_SIZE + 1)], PAGE_SIZE + 2),
              response([requisition(900, "Intern"), requisition(901, "Co-op")], PAGE_SIZE + 2)]
-    with patch("phlux.adapters.ukgready.get", side_effect=pages) as get:
+    with patch("dustpan.adapters.ukgready.get", side_effect=pages) as get:
         postings = fetch(URL)
     assert len(postings) == PAGE_SIZE + 2
     assert [c.kwargs["params"]["offset"] for c in get.call_args_list] == [1, 2]
 
 
 def test_empty_board():
-    with patch("phlux.adapters.ukgready.get", return_value=response([], 0)):
+    with patch("dustpan.adapters.ukgready.get", return_value=response([], 0)):
         assert fetch(URL) == []

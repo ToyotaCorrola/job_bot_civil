@@ -17,12 +17,12 @@ from typing import Any, Callable, Dict, List, Optional, Set
 
 import pytz
 
-from phlux import branding
-from phlux import alerts
-from phlux.config import load_company_list_setting, load_config, load_email_config, sender_configured
-from phlux.lists import scrape_scope
-from phlux.scraping import ScrapeManager, load_company_data
-from phlux.utils import is_full_time, is_internship, update_icons
+from dustpan import branding
+from dustpan import alerts
+from dustpan.config import load_company_list_setting, load_config, load_email_config, sender_configured
+from dustpan.lists import scrape_scope
+from dustpan.scraping import ScrapeManager, load_company_data
+from dustpan.utils import is_full_time, is_internship, update_icons
 
 logger = logging.getLogger(__name__)
 
@@ -89,7 +89,7 @@ def _format_email_html(message: Dict[str, Any], filter_fn: Callable[[str], bool]
 def format_message_html(message: Dict[str, Any]) -> str:
     """Return the HTML body for the internship-alert email.
 
-    Only postings that pass :func:`phlux.alerts.select` appear: internships in
+    Only postings that pass :func:`dustpan.alerts.select` appear: internships in
     the field, for a season still ahead, somewhere ``locations.json`` covers.
     """
     return alerts.format_message(message)
@@ -213,7 +213,7 @@ def has_internships(message: dict) -> bool:
 
     That is narrower than "an internship title": the posting must also be in
     the field, for a season still ahead and in a covered location
-    (:func:`phlux.alerts.select`), so a run that only found accounting interns
+    (:func:`dustpan.alerts.select`), so a run that only found accounting interns
     or rural postings sends nothing.
 
     Args:
@@ -252,7 +252,7 @@ def open_postings(data: Dict[str, Any], companies) -> Dict[str, Any]:
     A dry run on a seeding storage file has nothing "new" (seeding records the
     backlog silently), so its preview shows what is open instead.
     """
-    from phlux.utils import board_link
+    from dustpan.utils import board_link
 
     message: Dict[str, Any] = {"companies": {}}
     for company in companies:

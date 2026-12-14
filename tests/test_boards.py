@@ -1,10 +1,10 @@
-"""Tests for phlux/boards.py (board APIs are mocked)."""
+"""Tests for dustpan/boards.py (board APIs are mocked)."""
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux import boards
-from phlux.boards import (
+from dustpan import boards
+from dustpan.boards import (
     ashby_postings,
     board_postings,
     greenhouse_postings,
@@ -32,7 +32,7 @@ def fake_get(routes):
                 return response(payload)
         raise AssertionError(f"unexpected GET {url}")
 
-    return patch("phlux.boards.requests.get", side_effect=get), calls
+    return patch("dustpan.boards.requests.get", side_effect=get), calls
 
 
 GH_JOBS = {"jobs": [
@@ -191,7 +191,7 @@ class TestAshby:
             {"id": "z", "locationId": "loc2", "secondaryLocations": [{"locationId": "loc1"}]},
         ]}}})
         mock, _ = fake_get({"https://api.ashbyhq.com/posting-api/job-board/acme": self.JOBS})
-        with mock, patch("phlux.boards.requests.post", return_value=graph) as post:
+        with mock, patch("dustpan.boards.requests.post", return_value=graph) as post:
             postings = ashby_postings("https://jobs.ashbyhq.com/acme?locationId=loc1")
         assert [p.id for p in postings] == ["ashby:x", "ashby:z"]
         assert post.call_args.kwargs["json"]["variables"] == {"organizationHostedJobsPageName": "acme"}
@@ -210,7 +210,7 @@ class TestBoardPostings:
     def test_http_errors_propagate(self):
         error = MagicMock()
         error.raise_for_status.side_effect = boards.requests.HTTPError("404")
-        with patch("phlux.boards.requests.get", return_value=error):
+        with patch("dustpan.boards.requests.get", return_value=error):
             with pytest.raises(boards.requests.HTTPError):
                 board_postings("greenhouse", "https://job-boards.greenhouse.io/gone")
 

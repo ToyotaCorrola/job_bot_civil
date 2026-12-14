@@ -1,5 +1,5 @@
-from phlux.models import Company
-from phlux.scraping import load_company_data
+from dustpan.models import Company
+from dustpan.scraping import load_company_data
 
 
 def test_load_company_data(tmp_path):

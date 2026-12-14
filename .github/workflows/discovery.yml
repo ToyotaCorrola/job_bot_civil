@@ -1,6 +1,6 @@
 name: Company Discovery
 
-# Weekly: find civil engineering and construction companies phlux-civil doesn't
+# Weekly: find civil engineering and construction companies dustpan-civil doesn't
 # track yet (from discovery/seeds.txt and discovery/enr-seeds.csv) and the job board each
 # uses, and commit discovery/ (candidates.json and README.md). It only suggests
 # rows; companies.csv, lists/ and storage.json are never touched.
@@ -44,7 +44,7 @@ jobs:
           .venv/bin/pip install -r requirements.txt
 
       - name: Discover companies
-        run: .venv/bin/python -m phlux.discovery
+        run: .venv/bin/python -m dustpan.discovery
 
       - name: Commit results
         run: |

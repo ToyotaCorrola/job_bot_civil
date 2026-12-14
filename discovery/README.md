@@ -1,10 +1,10 @@
 # Discovered companies
 
-The civil engineering and construction companies in the seed files that phlux-civil does not track yet,
-and the job board each one uses. Written by `python -m phlux.discovery` (weekly,
+The civil engineering and construction companies in the seed files that dustpan-civil does not track yet,
+and the job board each one uses. Written by `python -m dustpan.discovery` (weekly,
 `.github/workflows/discovery.yml`); the full data is in [`candidates.json`](candidates.json).
 
-**Last run 2026-12-13:** 0 candidates from enr, seeds · 0 already in `companies.csv` (skipped) · 0 with a job board phlux can read · 0 with internships open now · 0 boards matched by name only · 0 unresolved.
+**Last run 2026-12-13:** 0 candidates from enr, seeds · 0 already in `companies.csv` (skipped) · 0 with a job board dustpan can read · 0 with internships open now · 0 boards matched by name only · 0 unresolved.
 
 **new** marks companies first seen in this run (0).
 
@@ -16,7 +16,7 @@ and the job board each one uses. Written by `python -m phlux.discovery` (weekly,
 3. Check `seed_new_companies` in `storage.json`: while it is false, the first scrape treats every
    current posting as new (only internships are emailed).
 
-To check a company by hand: `python -m phlux.discovery detect <careers-or-company-url>`.
+To check a company by hand: `python -m dustpan.discovery detect <careers-or-company-url>`.
 To have one checked every run, add a `Name,website` line to [`seeds.txt`](seeds.txt), or a row to
 [`enr-seeds.csv`](enr-seeds.csv) (`name,website,enr_list,rank,hq,offices`) when it comes from a
 published ranking.

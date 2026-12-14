@@ -1,10 +1,10 @@
-"""Tests for phlux/adapters/bytedance.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/bytedance.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.bytedance import fetch, location, search_body, site_of
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.bytedance import fetch, location, search_body, site_of
 
 TIKTOK = ("https://lifeattiktok.com/search?keyword=&recruitment_id_list=202%2C301&job_category_id_list="
           "&subject_id_list=111%2C222&location_code_list=CT_157%2CCT_94&limit=12&offset=0")
@@ -62,7 +62,7 @@ def test_location(city, expected):
 
 
 def test_reads_postings_with_ids_links_places_and_text():
-    with patch("phlux.adapters.bytedance.post", return_value=page([job(7670874691332212997)], 1)) as post:
+    with patch("dustpan.adapters.bytedance.post", return_value=page([job(7670874691332212997)], 1)) as post:
         postings = fetch(TIKTOK)
     [p] = postings
     assert p.id == "bytedance:7670874691332212997"
@@ -78,7 +78,7 @@ def test_reads_postings_with_ids_links_places_and_text():
 
 
 def test_bytedance_site_links_to_its_own_pages():
-    with patch("phlux.adapters.bytedance.post", return_value=page([job(5)], 1)) as post:
+    with patch("dustpan.adapters.bytedance.post", return_value=page([job(5)], 1)) as post:
         [p] = fetch(BYTEDANCE)
     assert p.url == "https://joinbytedance.com/search/5"
     assert post.call_args.kwargs["headers"]["website-path"] == "en"
@@ -86,8 +86,8 @@ def test_bytedance_site_links_to_its_own_pages():
 
 def test_pages_until_the_count_is_read():
     pages = [page([job(i) for i in range(100)], 150), page([job(i) for i in range(100, 150)], 150)]
-    with patch("phlux.adapters.bytedance.post", side_effect=pages) as post, \
-            patch("phlux.adapters.bytedance.time.sleep"):
+    with patch("dustpan.adapters.bytedance.post", side_effect=pages) as post, \
+            patch("dustpan.adapters.bytedance.time.sleep"):
         postings = fetch(TIKTOK)
     assert len(postings) == 150 and len({p.id for p in postings}) == 150
     assert [c.kwargs["json"]["offset"] for c in post.call_args_list] == [0, 100]
@@ -95,12 +95,12 @@ def test_pages_until_the_count_is_read():
 
 def test_stops_on_a_repeated_page():
     pages = [page([job(1), job(2)], 9), page([job(1), job(2)], 9)]
-    with patch("phlux.adapters.bytedance.post", side_effect=pages), \
-            patch("phlux.adapters.bytedance.time.sleep"):
+    with patch("dustpan.adapters.bytedance.post", side_effect=pages), \
+            patch("dustpan.adapters.bytedance.time.sleep"):
         assert [p.id for p in fetch(TIKTOK)] == ["bytedance:1", "bytedance:2"]
 
 
 def test_api_error_raises():
-    with patch("phlux.adapters.bytedance.post", return_value=response({"code": 1, "message": "invalid request"})):
+    with patch("dustpan.adapters.bytedance.post", return_value=response({"code": 1, "message": "invalid request"})):
         with pytest.raises(ValueError):
             fetch(TIKTOK)

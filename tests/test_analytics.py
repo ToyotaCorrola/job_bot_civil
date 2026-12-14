@@ -1,12 +1,12 @@
-"""Tests for phlux/analytics — date reconstruction, title parsing, artifact flags."""
+"""Tests for dustpan/analytics — date reconstruction, title parsing, artifact flags."""
 from datetime import date
 
 import pandas as pd
 import pytest
 
-from phlux.analytics import clean, titles
-from phlux.analytics.dates import parse_month_day, resolve_company_dates
-from phlux.analytics.sources import Source
+from dustpan.analytics import clean, titles
+from dustpan.analytics.dates import parse_month_day, resolve_company_dates
+from dustpan.analytics.sources import Source
 
 
 # ── Date reconstruction ───────────────────────────────────────────────────────
@@ -125,7 +125,7 @@ class TestIsInternship:
         "Senior Software Engineer",
     ])
     def test_does_not_match_lookalikes(self, title):
-        # phlux.utils.is_internship matches the bare substring "ship" and fires on
+        # dustpan.utils.is_internship matches the bare substring "ship" and fires on
         # these; the analytics parser uses word boundaries so charts stay clean.
         assert titles.is_internship(title) is False
 
@@ -439,7 +439,7 @@ class TestIsoDates:
     def test_iso_dates_pass_through_and_anchor_later_md_rows(self):
         from datetime import date
 
-        from phlux.analytics.dates import resolve_company_dates
+        from dustpan.analytics.dates import resolve_company_dates
 
         out = resolve_company_dates(
             ["2026-12-30", "1/2"], date(2026, 9, 27), date(2027, 6, 1)
@@ -452,7 +452,7 @@ class TestIsoDates:
 
 class TestLoadIndustries:
     def test_reads_sector_tier_and_segment(self, tmp_path):
-        from phlux.analytics.dataset import load_industries
+        from dustpan.analytics.dataset import load_industries
         path = tmp_path / "industries.csv"
         path.write_text("Name,Sector,Tier,Segment\n"
                         "Acme,civil_design,top,multidisciplinary\n"
@@ -465,15 +465,15 @@ class TestLoadIndustries:
         }
 
     def test_missing_file_tags_nothing(self, tmp_path):
-        from phlux.analytics.dataset import UNTAGGED, load_industries
+        from dustpan.analytics.dataset import UNTAGGED, load_industries
         assert load_industries(tmp_path / "industries.csv") == {}
         assert UNTAGGED == {"sector": "unknown", "tier": "", "segment": ""}
 
 
 class TestBuildDashboard:
     def test_fills_the_payload_and_the_projects_name(self, tmp_path):
-        from phlux import branding
-        from phlux.analytics.dataset import build_dashboard
+        from dustpan import branding
+        from dustpan.analytics.dataset import build_dashboard
         template = tmp_path / "template.html"
         template.write_text("<title>__DISPLAY_NAME__</title><p>__FIELD__</p><script>__DATA__</script>",
                             encoding="utf-8")
@@ -485,7 +485,7 @@ class TestBuildDashboard:
                         '<script>{"title":"__FIELD__ <\\/script>"}</script>')  # the payload's text is left alone
 
     def test_real_template_names_no_other_project(self):
-        from phlux.analytics.dataset import DASHBOARD_TEMPLATE, DATA_MARKER
+        from dustpan.analytics.dataset import DASHBOARD_TEMPLATE, DATA_MARKER
         template = DASHBOARD_TEMPLATE.read_text(encoding="utf-8")
         assert template.count(DATA_MARKER) == 1
         assert template.startswith("<title>__DISPLAY_NAME__")

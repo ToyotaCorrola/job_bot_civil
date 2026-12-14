@@ -1,10 +1,10 @@
-"""Tests for phlux/adapters/greyorange.py (HTTP mocked)."""
+"""Tests for dustpan/adapters/greyorange.py (HTTP mocked)."""
 from unittest.mock import MagicMock, patch
 
 import pytest
 
-from phlux.adapters import ADAPTERS
-from phlux.adapters.greyorange import API, fetch
+from dustpan.adapters import ADAPTERS
+from dustpan.adapters.greyorange import API, fetch
 
 URL = "https://www.greyorange.com/company/careers/#th-job-section"
 
@@ -27,7 +27,7 @@ def test_registered():
 
 def test_reads_every_page():
     pages = {1: page(1, range(5)), 2: page(2, range(5, 10)), 3: page(3, range(10, 12))}
-    with patch("phlux.adapters.greyorange.post",
+    with patch("dustpan.adapters.greyorange.post",
                side_effect=lambda url, data, **kw: response(pages[data["page"]])) as post:
         postings = fetch(URL)
     assert [p.id for p in postings] == [f"greyorange:{i}" for i in range(12)]
@@ -40,12 +40,12 @@ def test_reads_every_page():
 
 def test_no_jobs():
     empty = {"success": True, "data": {"html": "", "totalCount": 0, "pageSize": 0, "page": 1, "jobs": []}}
-    with patch("phlux.adapters.greyorange.post", return_value=response(empty)):
+    with patch("dustpan.adapters.greyorange.post", return_value=response(empty)):
         assert fetch(URL) == []
 
 
 def test_failure_raises():
-    with patch("phlux.adapters.greyorange.post", return_value=response({"success": False, "data": None})):
+    with patch("dustpan.adapters.greyorange.post", return_value=response({"success": False, "data": None})):
         with pytest.raises(RuntimeError):
             fetch(URL)
 
@@ -61,5 +61,5 @@ def test_failure_raises():
 def test_location(text, expected):
     data = {"success": True, "data": {"totalCount": 1, "pageSize": 10,
                                       "jobs": [{"id": "1", "jobTitle": "Engineer", "location": text}]}}
-    with patch("phlux.adapters.greyorange.post", return_value=response(data)):
+    with patch("dustpan.adapters.greyorange.post", return_value=response(data)):
         assert fetch(URL)[0].location == expected

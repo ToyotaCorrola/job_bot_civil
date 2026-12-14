@@ -1,5 +1,5 @@
-"""Tests for phlux/mail_cleanup.py."""
-from phlux.mail_cleanup import INTERNSHIP_SUBJECT, is_bot_internship_alert
+"""Tests for dustpan/mail_cleanup.py."""
+from dustpan.mail_cleanup import INTERNSHIP_SUBJECT, is_bot_internship_alert
 
 BOT = "bot@example.com"
 
