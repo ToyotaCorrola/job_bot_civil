@@ -1,39 +1,9 @@
 # Already open when this season began (part 2)
 
-[← All listings](README.md) · 1718 roles
+[← All listings](README.md) · 1748 roles
 
 | Company | Role | Date Found |
 | --- | --- | --- |
-| [IMEG][c0] | [⭐️ Mechanical Engineering Intern \| Minneapolis, MN](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Minneapolis-MN/Mechanical-Engineering-Intern---Minneapolis--MN_R-16463>) | N/A |
-| [IMEG][c0] | [⭐️ Acoustic and Audiovisual Consultant Intern \| Indianapolis, IN](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Indianapolis-IN/Acoustic-and-Audiovisual-Consultant-Intern---Indianapolis--IN_R-16968>) | N/A |
-| [IMEG][c0] | [⭐️ Civil Engineering Intern \| Dallas, TX](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Dallas-TX/Civil-Engineering-Intern---Dallas--TX_R-16333>) | N/A |
-| [IMEG][c0] | [⭐️ Mechanical Engineering Intern \| Columbus, OH](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Columbus--North-High-Street/Mechanical-Engineering-Intern---Columbus--OH_R-16494>) | N/A |
-| [IMEG][c0] | [⭐️ Electrical Engineering Intern \| Idaho Falls, ID](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Idaho-Falls-ID/Electrical-Engineering-Intern---Idaho-Falls--ID_R-17029>) | N/A |
-| [IMEG][c0] | [⭐️ Electrical Engineering Intern \| Independence, OH](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Cleveland-OH/Electrical-Engineering-Intern---Independence--OH_R-17031>) | N/A |
-| [IMEG][c0] | [⭐️ Civil Engineering Intern \| Hardin, MT](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Hardin-MT/Civil-Engineering-Intern---Hardin--MT_R-16994>) | N/A |
-| [IMEG][c0] | [⭐️ Civil Engineering Intern \| Havre, MT](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Havre-MT/Civil-Engineering-Intern---Havre--MT_R-16993>) | N/A |
-| [IMEG][c0] | [⭐️ Student - Civil Projects Assistant](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Hardin-MT/Student---Civil-Projects-Assistant_R-16971>) | N/A |
-| [IMEG][c0] | [⭐️ Sustainability & Energy Engineering Intern](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/St-Louis-MO/Sustainability---Energy-Engineering-Intern_R-16761>) | N/A |
-| [IMEG][c0] | [⭐️ Virtual Design Construction Intern \| Germantown, MD](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Germantown-MD/Virtual-Design-Construction-Intern---Germantown--MD_R-16967>) | N/A |
-| [IMEG][c0] | [⭐️ Structural Engineering Intern \| San Francisco, CA](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/San-Francisco-CA/Structural-Engineering-Intern---San-Francisco--CA_R-16875>) | N/A |
-| [IMEG][c0] | [⭐️ Structural Engineering Intern \| Los Angeles, CA](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Los-Angeles-CA/Structural-Engineering-Intern---Los-Angeles--CA_R-16905>) | N/A |
-| [IMEG][c0] | [⭐️ Structural Engineering Intern \| Ontario, CA](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Ontario-California/Structural-Engineering-Intern---Ontario--CA_R-16906>) | N/A |
-| [IMEG][c0] | [⭐️ Surveying Intern \| Palmetto Bay, FL](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Palmetto-Bay-FL/Surveying-Intern---Palmetto-Bay--FL_R-16922>) | N/A |
-| [IMEG][c0] | [⭐️ Innovation Services Intern \| Naperville, IL](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Naperville-IL/Innovation-Services-Intern---Naperville--IL_R-16448>) | N/A |
-| [IMEG][c0] | [⭐️ Mechanical Engineering Co-op \| Philadelphia, PA](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Philadelphia-PA/Mechanical-Engineering-Co-op---Philadelphia--PA_R-16908>) | N/A |
-| [IMEG][c0] | [⭐️ Electrical Engineering Co-op \| Philadelphia, PA](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Philadelphia-PA/Electrical-Engineering-Co-op---Philadelphia--PA_R-16907>) | N/A |
-| [IMEG][c0] | [⭐️ Civil Engineering Intern \| Sioux Falls, SD](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Sioux-Falls-SD/Civil-Engineering-Intern---Sioux-Falls--SD_R-16357>) | N/A |
-| [IMEG][c0] | [⭐️ Technology Design Intern - St. Louis, MO](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/St-Louis-MO/Technology-Design-Intern---St-Louis--MO_R-16440>) | N/A |
-| [IMEG][c0] | [⭐️ Civil Engineering Intern \| Melbourne, FL](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Melbourne-FL/Civil-Engineering-Intern---Melbourne--FL_R-16840>) | N/A |
-| [IMEG][c0] | [⭐️ Civil Engineering Intern \| Ontario, CA](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Ontario-California/Civil-Engineering-Intern---Ontario--CA_R-16408>) | N/A |
-| [IMEG][c0] | [⭐️ Structural Engineering Intern \| Idaho Falls, ID](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Idaho-Falls-ID/Structural-Engineering-Intern---Idaho-Falls--ID_R-16754>) | N/A |
-| [IMEG][c0] | [⭐️ Structural Engineering Intern \| Fairfax, VA](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Washington-DC/Structural-Intern---Fairfax--VA_R-16618>) | N/A |
-| [IMEG][c0] | [⭐️ Structural Engineering Intern \| Pasadena, CA](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Pasadena-CA/Structural-Engineering-Intern---Pasadena--CA_R-16756>) | N/A |
-| [IMEG][c0] | [⭐️ Electrical Engineering Intern \| Scottsdale, AZ](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Phoenix-AZ/Electrical-Engineering-Intern---Scottsdale--AZ_R-16745>) | N/A |
-| [IMEG][c0] | [⭐️ Electrical Engineering Intern \| Cincinnati, OH](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Cincinnati-OH/Electrical-Engineering-Intern---Cincinnati--OH_R-16734>) | N/A |
-| [IMEG][c0] | [⭐️ Civil Engineering Intern](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Rock-Island-IL/Civil-Engineering-Intern_R-16700>) | N/A |
-| [IMEG][c0] | [⭐️ Civil Survey Intern \| Rock Island, IL](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Rock-Island-IL/Civil-Survey-Intern---Rock-Island--IL_R-16704>) | N/A |
-| [IMEG][c0] | [⭐️ Structural Engineering Intern \| Pensacola, FL](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Pensacola-FL/Structural-Engineering-Intern---Pensacola--FL_R-16600>) | N/A |
 | [IMEG][c0] | [⭐️ Process Controls Co-Op \| Utica, MI](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Detroit-Metro-MI/Process-Controls-Co-Op---Utica--MI_R-16673>) | N/A |
 | [IMEG][c0] | [⭐️ Civil Engineering Intern \| Manassas, VA](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Washington-DC/Intern---Civil-Engineering_R-16561>) | N/A |
 | [IMEG][c0] | [⭐️ Civil Engineering Intern \| Macomb, IL](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Macomb-IL/Intern---Civil-Engineering_R-16399>) | N/A |
@@ -1722,6 +1692,66 @@
 | [Terracon][c61] | [⭐️ Geotechnical Intern](<https://careers.terracon.com/job/harrisburg/geotechnical-intern/37184/104468093664>) | N/A |
 | [Terracon][c61] | [⭐️ Geotechnical Intern](<https://careers.terracon.com/job/colton/geotechnical-intern/37184/104337952432>) | N/A |
 | [Terracon][c61] | [⭐️ Materials Intern](<https://careers.terracon.com/job/lenexa/materials-intern/37184/103816181680>) | N/A |
+| [Terracon][c61] | [⭐️ Environmental Intern](<https://careers.terracon.com/job/austin/environmental-intern/37184/103725878016>) | N/A |
+| [Terracon][c61] | [⭐️ Geophysical Intern](<https://careers.terracon.com/job/st-louis/geophysical-intern/37184/103695794176>) | N/A |
+| [Terracon][c61] | [⭐️ Facilities Intern](<https://careers.terracon.com/job/austin/facilities-intern/37184/103554829840>) | N/A |
+| [Terracon][c61] | [⭐️ Laboratory Intern](<https://careers.terracon.com/job/chattanooga/laboratory-intern/37184/103463393248>) | N/A |
+| [Terracon][c61] | [⭐️ Laboratory Intern](<https://careers.terracon.com/job/bartlett/laboratory-intern/37184/103463393200>) | N/A |
+| [Terracon][c61] | [⭐️ Environmental Intern](<https://careers.terracon.com/job/columbia/environmental-intern/37184/102891642192>) | N/A |
+| [Terracon][c61] | [⭐️ Geotechnical Intern](<https://careers.terracon.com/job/columbia/geotechnical-intern/37184/102891639696>) | N/A |
+| [Terracon][c61] | [⭐️ Environmental Intern](<https://careers.terracon.com/job/savannah/environmental-intern/37184/102589804448>) | N/A |
+| [Terracon][c61] | [⭐️ Geotechnical Intern](<https://careers.terracon.com/job/greenville/geotechnical-intern/37184/102559221120>) | N/A |
+| [Terracon][c61] | [⭐️ Environmental Intern](<https://careers.terracon.com/job/greenville/environmental-intern/37184/102559214816>) | N/A |
+| [Terracon][c61] | [⭐️ Geotechnical Intern](<https://careers.terracon.com/job/north-charleston/geotechnical-intern/37184/102546515648>) | N/A |
+| [Terracon][c61] | [⭐️ Geotechnical Intern](<https://careers.terracon.com/job/savannah/geotechnical-intern/37184/102336477872>) | N/A |
+| [Terracon][c61] | [⭐️ Materials Intern](<https://careers.terracon.com/job/houston/materials-intern/37184/102029786848>) | N/A |
+| [Terracon][c61] | [⭐️ Geotechnical Intern](<https://careers.terracon.com/job/st-louis/geotechnical-intern/37184/101393957904>) | N/A |
+| [Terracon][c61] | [⭐️ Geotechnical Intern](<https://careers.terracon.com/job/lawrenceville/geotechnical-intern/37184/103424550304>) | N/A |
+| [Terracon][c61] | [⭐️ Geotechnical Intern](<https://careers.terracon.com/job/mountlake-terrace/geotechnical-intern/37184/101437150896>) | N/A |
+| [Terracon][c61] | [⭐️ Construction Materials Intern](<https://careers.terracon.com/job/united-states/construction-materials-intern/37184/103998422304>) | N/A |
+| [Terracon][c61] | [⭐️ Geotechnical Engineering Intern](<https://careers.terracon.com/job/rochester/geotechnical-engineering-intern/37184/104130543792>) | N/A |
+| [Terracon][c61] | [⭐️ Materials Intern 2027](<https://careers.terracon.com/job/springfield/materials-intern-2027/37184/104211062448>) | N/A |
+| [Terracon][c61] | [⭐️ Intern - Environmental](<https://careers.terracon.com/job/dallas/intern-environmental/37184/104092153696>) | N/A |
+| [Terracon][c61] | [⭐️ Intern - Geotechnical](<https://careers.terracon.com/job/dallas/intern-geotechnical/37184/104092140656>) | N/A |
+| [Terracon][c61] | [⭐️ Environmental Summer Intern](<https://careers.terracon.com/job/houston/environmental-summer-intern/37184/103816165216>) | N/A |
+| [Terracon][c61] | [⭐️ Geotechnical Summer Intern](<https://careers.terracon.com/job/lufkin/geotechnical-summer-intern/37184/103816165184>) | N/A |
+| [Terracon][c61] | [⭐️ Intern - Facilities](<https://careers.terracon.com/job/dallas/intern-facilities/37184/103554838912>) | N/A |
+| [Terracon][c61] | [⭐️ Environmental Department Intern](<https://careers.terracon.com/job/nashville/environmental-department-intern/37184/103524212048>) | N/A |
+| [Terracon][c61] | [⭐️ Materials Department Intern](<https://careers.terracon.com/job/nashville/materials-department-intern/37184/103520352800>) | N/A |
+| [Terracon][c61] | [⭐️ Geophysical Department Intern](<https://careers.terracon.com/job/nashville/geophysical-department-intern/37184/103510926160>) | N/A |
+| [Terracon][c61] | [⭐️ Environmental Department Intern](<https://careers.terracon.com/job/chattanooga/environmental-department-intern/37184/103463413680>) | N/A |
+| [Terracon][c61] | [⭐️ Geotechnical Department Intern](<https://careers.terracon.com/job/nashville/geotechnical-department-intern/37184/103463407408>) | N/A |
+| [Terracon][c61] | [⭐️ Environmental Department Intern](<https://careers.terracon.com/job/powell-valley/environmental-department-intern/37184/103463407376>) | N/A |
+| [Terracon][c61] | [⭐️ Materials Department Intern](<https://careers.terracon.com/job/bartlett/materials-department-intern/37184/103463403584>) | N/A |
+| [Terracon][c61] | [⭐️ Intern - MAT](<https://careers.terracon.com/job/el-paso/intern-mat/37184/103248042544>) | N/A |
+| [Terracon][c61] | [⭐️ Intern - GEO](<https://careers.terracon.com/job/el-paso/intern-geo/37184/103248039568>) | N/A |
+| [Terracon][c61] | [⭐️ Intern - Materials](<https://careers.terracon.com/job/lubbock/intern-materials/37184/103248039552>) | N/A |
+| [Terracon][c61] | [⭐️ Intern - Geotechnical](<https://careers.terracon.com/job/lubbock/intern-geotechnical/37184/103248034496>) | N/A |
+| [Terracon][c61] | [⭐️ Intern - Materials](<https://careers.terracon.com/job/midland/intern-materials/37184/103248034480>) | N/A |
+| [Terracon][c61] | [⭐️ Intern - ENV](<https://careers.terracon.com/job/el-paso/intern-env/37184/103248031616>) | N/A |
+| [Terracon][c61] | [⭐️ Intern - Materials](<https://careers.terracon.com/job/amarillo/intern-materials/37184/103248031584>) | N/A |
+| [Terracon][c61] | [⭐️ Intern - Environmental](<https://careers.terracon.com/job/lubbock/intern-environmental/37184/103248020960>) | N/A |
+| [Terracon][c61] | [⭐️ Intern - ENV](<https://careers.terracon.com/job/midland/intern-env/37184/103248020880>) | N/A |
+| [Terracon][c61] | [⭐️ Intern - GEO](<https://careers.terracon.com/job/midland/intern-geo/37184/103248020816>) | N/A |
+| [Terracon][c61] | [⭐️ Intern - Geotechnical](<https://careers.terracon.com/job/portland/intern-geotechnical/37184/102935943792>) | N/A |
+| [Terracon][c61] | [⭐️ Materials Testing Intern](<https://careers.terracon.com/job/columbia/materials-testing-intern/37184/102891642176>) | N/A |
+| [Terracon][c61] | [⭐️ Environmental Planning Intern](<https://careers.terracon.com/job/savannah/environmental-planning-intern/37184/102589795040>) | N/A |
+| [Terracon][c61] | [⭐️ Materials Testing Intern](<https://careers.terracon.com/job/greenville/materials-testing-intern/37184/102559223584>) | N/A |
+| [Terracon][c61] | [⭐️ Materials Testing Intern](<https://careers.terracon.com/job/savannah/materials-testing-intern/37184/102336477904>) | N/A |
+| [Terracon][c61] | [⭐️ Geotechnical Intern 2027](<https://careers.terracon.com/job/springfield/geotechnical-intern-2027/37184/100661461216>) | N/A |
+| [Terracon][c61] | [⭐️ Materials Engineering Intern 2027](<https://careers.terracon.com/job/rochester/materials-engineering-intern-2027/37184/101867830880>) | N/A |
+| [Terracon][c61] | [⭐️ Materials Engineering Intern 2027](<https://careers.terracon.com/job/minneapolis-st-paul-bloomington/materials-engineering-intern-2027/37184/101169944368>) | N/A |
+| [Terracon][c61] | [⭐️ Specialty Engineering and Consulting Intern](<https://careers.terracon.com/job/wheat-ridge/specialty-engineering-and-consulting-intern/37184/101987110368>) | N/A |
+| [Terracon][c61] | [⭐️ Construction Materials Testing Intern](<https://careers.terracon.com/job/pittsburgh/construction-materials-testing-intern/37184/104181564736>) | N/A |
+| [Terracon][c61] | [⭐️ Construction Materials Testing Intern](<https://careers.terracon.com/job/morgantown/construction-materials-testing-intern/37184/104181554752>) | N/A |
+| [Terracon][c61] | [⭐️ Intern - Construction Materials](<https://careers.terracon.com/job/dallas/intern-construction-materials/37184/104092153664>) | N/A |
+| [Terracon][c61] | [⭐️ Environmental & Geotechnical Intern](<https://careers.terracon.com/job/auburn/environmental-and-geotechnical-intern/37184/103769999920>) | N/A |
+| [Terracon][c61] | [⭐️ Environmental 2027 Summer Intern](<https://careers.terracon.com/job/midvale/environmental-2027-summer-intern/37184/103554839024>) | N/A |
+| [Terracon][c61] | [⭐️ Construction Materials Services Intern](<https://careers.terracon.com/job/austin/construction-materials-services-intern/37184/103476193776>) | N/A |
+| [Terracon][c61] | [⭐️ Geotechnical/Geophysical Department Intern](<https://careers.terracon.com/job/chattanooga/geotechnical-geophysical-department-intern/37184/103463420016>) | N/A |
+| [Terracon][c61] | [⭐️ Geotechnical/Geophysical Department Intern](<https://careers.terracon.com/job/powell-valley/geotechnical-geophysical-department-intern/37184/103463413664>) | N/A |
+| [Terracon][c61] | [⭐️ Construction Materials Engineering Intern](<https://careers.terracon.com/job/waco/construction-materials-engineering-intern/37184/102856732400>) | N/A |
+| [Terracon][c61] | [⭐️ Geotechnical Intern - Summer 2027](<https://careers.terracon.com/job/bettendorf/geotechnical-intern-summer-2027/37184/100720218064>) | N/A |
 
 [c0]: https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers
 [c1]: https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs
