@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-6.7k-475467?style=flat-square" alt="6,709 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-6.8k-475467?style=flat-square" alt="6,756 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 44 most recent of 6,709 roles tracked across 482 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 91 most recent of 6,756 roles tracked across 482 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -36,6 +36,62 @@ Showing the 44 most recent of 6,709 roles tracked across 482 companies. ⭐️ m
 
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://aecom.jobs/locations/usa/jobs/?q=intern">AECOM</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://aecom.jobs/chicago-il/electrical-engineering-intern/F8037421EF8E411FB53D2A22610D19DF/job/">⭐️ Electrical Engineering Intern</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://aecom.jobs/locations/usa/jobs/?q=intern">AECOM</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://aecom.jobs/austin-tx/program-project-management-intern/532A0C73AFB043AEB41BA31D77966CB0/job/">⭐️ Program & Project Management Intern</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://aecom.jobs/locations/usa/jobs/?q=intern">AECOM</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://aecom.jobs/los-angeles-ca/design-intern-calpoly-la-metro/9BC1AA0F875D4F54BED3E57BD29A6A27/job/">⭐️ Design Intern – CalPoly LA-Metro</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.amentumcareers.com/jobs/search?query=intern">Amentum</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.amentumcareers.com/jobs/medical-services-manager-intern-skillbridge-el-paso-texas-united-states">⭐️ Medical Services Manager Intern (Skillbridge)</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/bartca">BART (Bay Area Rapid Transit)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/bartca/jobs/5572021/section-manager-systems-maintenance-afscme">Section Manager, Systems Maintenance (AFSCME)</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/bartca">BART (Bay Area Rapid Transit)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/bartca/jobs/5569019/track-equipment-operator-external">Track Equipment Operator (External)</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.cdmsmith.com/cdmsmith/jobs?keywords=intern">CDM Smith</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.cdmsmith.com/cdmsmith/jobs/9818">⭐️ Masters - Environmental Engineering COOP</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.smartrecruiters.com/CityAndCountyOfSanFrancisco1">City and County of San Francisco (SFPUC, SFMTA, Public Works, Airport, Port)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017429286">⭐️ San Francisco International Airport Fellows Internship (9910)-SFO</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://burnsmcd.jobs/jobs/?q=intern">Burns & McDonnell</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://burnsmcd.jobs/kansas-city-mo/instrument-controls-engineering-intern-kansas-city/6718EA0E368E4ADABF0C2313078F488F/job/">⭐️ Instrument & Controls Engineering Intern (Kansas City)</a></div></td>
@@ -43,9 +99,142 @@ Showing the 44 most recent of 6,709 roles tracked across 482 companies. ⭐️ m
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://burnsmcd.jobs/jobs/?q=intern">Burns & McDonnell</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://burnsmcd.jobs/toronto-on/preconstruction-estimating-intern-calgary/682412497B8F40D0934312AF86D86EAE/job/">⭐️ Preconstruction & Estimating Intern (Calgary)</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://burnsmcd.jobs/jobs/?q=intern">Burns & McDonnell</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://burnsmcd.jobs/orlando-fl/fire-protection-engineering-intern-co-op-global-facilities-orlando/C5089BC36EC74A52BE9D92AE234B446B/job/">⭐️ Fire Protection Engineering Intern (Co-Op) - Global Facilities (Orlando)</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/phila">City of Philadelphia civil service (Water Department, Streets)</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/phila/jobs/5525364/medical-specialist-pediatrics">Medical Specialist (Pediatrics)</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/sanjoseca">City of San Jose</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/sanjoseca/jobs/5579251/senior-analyst-contracts-airport">Senior Analyst (Contracts) - Airport</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.colliersengineering.com/careers-home/jobs?keywords=intern">Colliers Engineering & Design</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.colliersengineering.com/careers-home/jobs/15358">⭐️ Land Survey/Geomatics Intern</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://massanf.taleo.net/careersection/ex/jobsearch.ftl?lang=en">Commonwealth of Massachusetts (MassDOT, MassDEP, DCR)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260006UY">⭐️ Highway Operations Internship Summer 2027</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://massanf.taleo.net/careersection/ex/jobsearch.ftl?lang=en">Commonwealth of Massachusetts (MassDOT, MassDEP, DCR)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U1">⭐️ IT Application Business Analyst Developer Intern Summer 2027</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://massanf.taleo.net/careersection/ex/jobsearch.ftl?lang=en">Commonwealth of Massachusetts (MassDOT, MassDEP, DCR)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007US">⭐️ Highway Digital Services Internship Summer 2027</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://massanf.taleo.net/careersection/ex/jobsearch.ftl?lang=en">Commonwealth of Massachusetts (MassDOT, MassDEP, DCR)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007UR">⭐️ Highway Digital Services Co-op Spring 2027</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://massanf.taleo.net/careersection/ex/jobsearch.ftl?lang=en">Commonwealth of Massachusetts (MassDOT, MassDEP, DCR)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007UP">⭐️ Transit Intern Summer 2027</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://massanf.taleo.net/careersection/ex/jobsearch.ftl?lang=en">Commonwealth of Massachusetts (MassDOT, MassDEP, DCR)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007UF">⭐️ IT Service Delivery Co-op Spring 2027</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://massanf.taleo.net/careersection/ex/jobsearch.ftl?lang=en">Commonwealth of Massachusetts (MassDOT, MassDEP, DCR)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U3">⭐️ IT Service Delivery Internship Summer 2027</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://massanf.taleo.net/careersection/ex/jobsearch.ftl?lang=en">Commonwealth of Massachusetts (MassDOT, MassDEP, DCR)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007TM">⭐️ GIS AI Data Engineer Co-op Spring 2027</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://massanf.taleo.net/careersection/ex/jobsearch.ftl?lang=en">Commonwealth of Massachusetts (MassDOT, MassDEP, DCR)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007UI">⭐️ MassDOT Transportation Policy Co-op Spring 2027</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://massanf.taleo.net/careersection/ex/jobsearch.ftl?lang=en">Commonwealth of Massachusetts (MassDOT, MassDEP, DCR)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U0">⭐️ IT Application Business Analyst Developer Co-op Spring 2027</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://massanf.taleo.net/careersection/ex/jobsearch.ftl?lang=en">Commonwealth of Massachusetts (MassDOT, MassDEP, DCR)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007UO">⭐️ Rail Internship Summer 2027</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://massanf.taleo.net/careersection/ex/jobsearch.ftl?lang=en">Commonwealth of Massachusetts (MassDOT, MassDEP, DCR)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007UN">⭐️ Communications Co-op Spring 2027</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://massanf.taleo.net/careersection/ex/jobsearch.ftl?lang=en">Commonwealth of Massachusetts (MassDOT, MassDEP, DCR)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007TY">⭐️ Office of Transportation Planning Environmental, Social, and Governance Co-op Spring 2027</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://massanf.taleo.net/careersection/ex/jobsearch.ftl?lang=en">Commonwealth of Massachusetts (MassDOT, MassDEP, DCR)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007TQ">⭐️ GIS Data Analyst Co-op Spring 2027</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://massanf.taleo.net/careersection/ex/jobsearch.ftl?lang=en">Commonwealth of Massachusetts (MassDOT, MassDEP, DCR)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007TG">⭐️ GIS Technical Writer Co-op Spring 2027</a></div></td>
   <td>2026-12-14</td>
 </tr>
   <tr>
@@ -95,6 +284,34 @@ Showing the 44 most recent of 6,709 roles tracked across 482 companies. ⭐️ m
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers-kci.icims.com/jobs/search?ss=1">KCI Technologies</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers-kci.icims.com/jobs/8806/construction-management-intern-%28summer-2027%29/job">⭐️ Construction Management Intern (Summer 2027)</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers-kleinfelder.icims.com/jobs/search?ss=1">Kleinfelder</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers-kleinfelder.icims.com/jobs/12419/water-%26-wastewater-intern/job">⭐️ Water & Wastewater Intern</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/mbtama">MBTA</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/mbtama/jobs/5528831/assistant-machinist-foreperson">Assistant Machinist Foreperson</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/mbtama">MBTA</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/mbtama/jobs/5391132/director-of-administration-business-processes-for-coo">Director of Administration & Business Processes for COO</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.nucor.com/search/?q=intern">Nucor</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.nucor.com/job/Memphis-NSMEM-Level-2-Automation-&amp;-Controls-Engineering-Post-Grad-Apprenticeship-TN-38109/1458431300/">⭐️ NSMEM Level 2 Automation & Controls Engineering Post Grad Apprenticeship</a></div></td>
   <td>2026-12-14</td>
 </tr>
   <tr>
@@ -274,6 +491,20 @@ Showing the 44 most recent of 6,709 roles tracked across 482 companies. ⭐️ m
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.pcl.com/search/?q=student&locationsearch=US">PCL Construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.pcl.com/job/Glendale-Community-Outreach-Intern-CA-91201/1458396700/">⭐️ Community Outreach Intern</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.pseg.com/search/?q=intern">PSEG</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.pseg.com/job/Newark-Summer-2027-Technical-Intern-Gas-Planning-and-Design-Group-NH-07101/1458424600/">⭐️ Summer 2027 Technical Intern - Gas Planning and Design Group</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://southlandholdings.applytojob.com/apply">Southland Holdings</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://southlandholdings.applytojob.com/apply/6xLdHElpvj/Estimator">Estimator</a></div></td>
@@ -288,6 +519,27 @@ Showing the 44 most recent of 6,709 roles tracked across 482 companies. ⭐️ m
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://southlandholdings.applytojob.com/apply">Southland Holdings</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://southlandholdings.applytojob.com/apply/VVVZzlpeK1/Survey-Party-Chief">Survey Party Chief</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://southlandholdings.applytojob.com/apply">Southland Holdings</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://southlandholdings.applytojob.com/apply/swfwRAzWcD/Survey-Rodman">Survey Rodman</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.terracon.com/search-jobs?k=intern">Terracon</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.terracon.com/job/springfield/environmental-intern-2027/37184/104600998800">⭐️ Environmental Intern 2027</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://tt.wd503.myworkdayjobs.com/ThorntonTomasetti">Thornton Tomasetti</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://tt.wd503.myworkdayjobs.com/ThorntonTomasetti/job/Boston-MA-USA/Structrual-Engineer-Intern_R7629">⭐️ Structrual Engineer Intern</a></div></td>
@@ -295,9 +547,79 @@ Showing the 44 most recent of 6,709 roles tracked across 482 companies. ⭐️ m
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/scvwd">Valley Water (Santa Clara Valley Water District)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/scvwd/jobs/5578342/senior-biologist-mitigation-coordinator-limited-term">Senior Biologist Mitigation Coordinator (Limited Term)</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/santamonica">City of Santa Monica</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/santamonica/jobs/5578978/building-inspector-ii">Building Inspector II</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/ccwater">Contra Costa Water District</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/ccwater/jobs/5513257/water-systems-technician-i">Water Systems Technician I</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting.ultipro.com/GZA1000GZAE/JobBoard/4e8d2f3c-fad9-4c18-aa44-0e2f64a9bc41/">GZA GeoEnvironmental</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting.ultipro.com/GZA1000GZAE/JobBoard/4e8d2f3c-fad9-4c18-aa44-0e2f64a9bc41/OpportunityDetail?opportunityId=c275757f-ed77-4fe0-93a2-e2a5a8c46617">Geotechnical Assistant Project Manager</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting.paylocity.com/recruiting/jobs/All/a3be3afc-bb0c-4ccf-99f4-7c6c22ac1e98/KS-Engineers-PC">KS Engineers</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4731570">IT Help Desk Technician</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/irwd">Irvine Ranch Water District</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/irwd/jobs/5574532/temporary-student-intern-microbiology">⭐️ Temporary Student Intern - Microbiology</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4cd0ed49-a098-4d7e-89ec-a1207c6fb05b&ccId=9200637700125_2&lang=en_US">Nicholson Construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4cd0ed49-a098-4d7e-89ec-a1207c6fb05b&amp;ccId=9200637700125_2&amp;jobId=567851&amp;lang=en_US">Project Manager - Central Division (Oak Ridge, TN)</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://wd1.myworkdaysite.com/recruiting/octa/OCTA_Careers">OCTA (Orange County Transportation Authority)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://wd1.myworkdaysite.com/recruiting/octa/OCTA_Careers/job/Orange-CA/Executive-Director--People--Safety-and-Risk-Management_JR333">Executive Director, People, Safety and Risk Management</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://api.smartrecruiters.com/v1/companies/Socotec/postings?country=us">SOCOTEC USA</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.smartrecruiters.com/Socotec/744000166988849">⭐️ Construction Materials Engineering Technician Co-Op/Internship</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://phh.tbe.taleo.net/phh03/ats/careers/v2/searchResults?org=WAGMAN&cws=37">Wagman</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://phh.tbe.taleo.net/phh03/ats/careers/v2/viewRequisition?org=WAGMAN&amp;cws=37&amp;rid=3157">Assistant Project Manager</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2ac04128-bcdc-4f9a-a089-79c4da84e4e5&ccId=19000101_000001&lang=en_US">EKI Environment & Water</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2ac04128-bcdc-4f9a-a089-79c4da84e4e5&amp;ccId=19000101_000001&amp;jobId=564760&amp;lang=en_US">Texas Environmental Growth Area Lead</a></div></td>
   <td>2026-12-14</td>
 </tr>
   <tr>
@@ -312,6 +634,13 @@ Showing the 44 most recent of 6,709 roles tracked across 482 companies. ⭐️ m
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/stamfordct">City of Stamford CT</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/stamfordct/jobs/5578107/equipment-operator-road-maintenance">Equipment Operator - Road Maintenance</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=BF658002A0129305455F6888202B70D5">Modjeski and Masters</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;">Mechanical Engineer - Movable Bridge Design (57208)</div></td>
   <td>2026-12-14</td>
 </tr>
   <tr>
