@@ -1,9 +1,36 @@
 # Already open when this season began (part 2)
 
-[← All listings](README.md) · 1696 roles
+[← All listings](README.md) · 1715 roles
 
 | Company | Role | Date Found |
 | --- | --- | --- |
+| [IMEG][c0] | [⭐️ Civil Engineering Intern \| Dallas, TX](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Dallas-TX/Civil-Engineering-Intern---Houston--TX_R-16337>) | N/A |
+| [IMEG][c0] | [⭐️ Electrical Design Intern \| Madison, WI](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Madison-WI/Electrical-Engineering-Intern---Madison--WI_R-16460>) | N/A |
+| [IMEG][c0] | [⭐️ Structural Engineering Intern \| Naperville, IL/Chicago, IL](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Naperville-IL/Structural-Engineering-Intern---Naperville--IL_R-16480>) | N/A |
+| [IMEG][c0] | [⭐️ Mechanical Engineering Intern \| Minneapolis, MN](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Minneapolis-MN/Mechanical-Engineering-Intern---Minneapolis--MN_R-16463>) | N/A |
+| [IMEG][c0] | [⭐️ Acoustic and Audiovisual Consultant Intern \| Indianapolis, IN](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Indianapolis-IN/Acoustic-and-Audiovisual-Consultant-Intern---Indianapolis--IN_R-16968>) | N/A |
+| [IMEG][c0] | [⭐️ Civil Engineering Intern \| Dallas, TX](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Dallas-TX/Civil-Engineering-Intern---Dallas--TX_R-16333>) | N/A |
+| [IMEG][c0] | [⭐️ Mechanical Engineering Intern \| Columbus, OH](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Columbus--North-High-Street/Mechanical-Engineering-Intern---Columbus--OH_R-16494>) | N/A |
+| [IMEG][c0] | [⭐️ Electrical Engineering Intern \| Idaho Falls, ID](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Idaho-Falls-ID/Electrical-Engineering-Intern---Idaho-Falls--ID_R-17029>) | N/A |
+| [IMEG][c0] | [⭐️ Electrical Engineering Intern \| Independence, OH](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Cleveland-OH/Electrical-Engineering-Intern---Independence--OH_R-17031>) | N/A |
+| [IMEG][c0] | [⭐️ Civil Engineering Intern \| Hardin, MT](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Hardin-MT/Civil-Engineering-Intern---Hardin--MT_R-16994>) | N/A |
+| [IMEG][c0] | [⭐️ Civil Engineering Intern \| Havre, MT](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Havre-MT/Civil-Engineering-Intern---Havre--MT_R-16993>) | N/A |
+| [IMEG][c0] | [⭐️ Student - Civil Projects Assistant](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Hardin-MT/Student---Civil-Projects-Assistant_R-16971>) | N/A |
+| [IMEG][c0] | [⭐️ Sustainability & Energy Engineering Intern](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/St-Louis-MO/Sustainability---Energy-Engineering-Intern_R-16761>) | N/A |
+| [IMEG][c0] | [⭐️ Virtual Design Construction Intern \| Germantown, MD](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Germantown-MD/Virtual-Design-Construction-Intern---Germantown--MD_R-16967>) | N/A |
+| [IMEG][c0] | [⭐️ Structural Engineering Intern \| San Francisco, CA](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/San-Francisco-CA/Structural-Engineering-Intern---San-Francisco--CA_R-16875>) | N/A |
+| [IMEG][c0] | [⭐️ Structural Engineering Intern \| Los Angeles, CA](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Los-Angeles-CA/Structural-Engineering-Intern---Los-Angeles--CA_R-16905>) | N/A |
+| [IMEG][c0] | [⭐️ Structural Engineering Intern \| Ontario, CA](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Ontario-California/Structural-Engineering-Intern---Ontario--CA_R-16906>) | N/A |
+| [IMEG][c0] | [⭐️ Surveying Intern \| Palmetto Bay, FL](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Palmetto-Bay-FL/Surveying-Intern---Palmetto-Bay--FL_R-16922>) | N/A |
+| [IMEG][c0] | [⭐️ Innovation Services Intern \| Naperville, IL](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Naperville-IL/Innovation-Services-Intern---Naperville--IL_R-16448>) | N/A |
+| [IMEG][c0] | [⭐️ Mechanical Engineering Co-op \| Philadelphia, PA](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Philadelphia-PA/Mechanical-Engineering-Co-op---Philadelphia--PA_R-16908>) | N/A |
+| [IMEG][c0] | [⭐️ Electrical Engineering Co-op \| Philadelphia, PA](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Philadelphia-PA/Electrical-Engineering-Co-op---Philadelphia--PA_R-16907>) | N/A |
+| [IMEG][c0] | [⭐️ Civil Engineering Intern \| Sioux Falls, SD](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Sioux-Falls-SD/Civil-Engineering-Intern---Sioux-Falls--SD_R-16357>) | N/A |
+| [IMEG][c0] | [⭐️ Technology Design Intern - St. Louis, MO](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/St-Louis-MO/Technology-Design-Intern---St-Louis--MO_R-16440>) | N/A |
+| [IMEG][c0] | [⭐️ Civil Engineering Intern \| Melbourne, FL](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Melbourne-FL/Civil-Engineering-Intern---Melbourne--FL_R-16840>) | N/A |
+| [IMEG][c0] | [⭐️ Civil Engineering Intern \| Ontario, CA](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Ontario-California/Civil-Engineering-Intern---Ontario--CA_R-16408>) | N/A |
+| [IMEG][c0] | [⭐️ Structural Engineering Intern \| Idaho Falls, ID](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Idaho-Falls-ID/Structural-Engineering-Intern---Idaho-Falls--ID_R-16754>) | N/A |
+| [IMEG][c0] | [⭐️ Structural Engineering Intern \| Fairfax, VA](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Washington-DC/Structural-Intern---Fairfax--VA_R-16618>) | N/A |
 | [IMEG][c0] | [⭐️ Structural Engineering Intern \| Pasadena, CA](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Pasadena-CA/Structural-Engineering-Intern---Pasadena--CA_R-16756>) | N/A |
 | [IMEG][c0] | [⭐️ Electrical Engineering Intern \| Scottsdale, AZ](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Phoenix-AZ/Electrical-Engineering-Intern---Scottsdale--AZ_R-16745>) | N/A |
 | [IMEG][c0] | [⭐️ Electrical Engineering Intern \| Cincinnati, OH](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Cincinnati-OH/Electrical-Engineering-Intern---Cincinnati--OH_R-16734>) | N/A |
@@ -1692,14 +1719,6 @@
 | [Terracon][c61] | [⭐️ Laboratory Intern](<https://careers.terracon.com/job/columbus/laboratory-intern/37184/103769982576>) | N/A |
 | [Terracon][c61] | [⭐️ Geotechnical Intern](<https://careers.terracon.com/job/columbus/geotechnical-intern/37184/103769978256>) | N/A |
 | [Terracon][c61] | [⭐️ Geotechnical Intern](<https://careers.terracon.com/job/lenexa/geotechnical-intern/37184/103524209568>) | N/A |
-| [Terracon][c61] | [⭐️ Materials Intern](<https://careers.terracon.com/job/st-louis/materials-intern/37184/101649797744>) | N/A |
-| [Terracon][c61] | [⭐️ Environmental Intern](<https://careers.terracon.com/job/fort-lauderdale/environmental-intern/37184/100980962224>) | N/A |
-| [Terracon][c61] | [⭐️ Materials Intern](<https://careers.terracon.com/job/winter-park/materials-intern/37184/104511121984>) | N/A |
-| [Terracon][c61] | [⭐️ Geotechnical Intern](<https://careers.terracon.com/job/harrisburg/geotechnical-intern/37184/104468093664>) | N/A |
-| [Terracon][c61] | [⭐️ Geotechnical Intern](<https://careers.terracon.com/job/colton/geotechnical-intern/37184/104337952432>) | N/A |
-| [Terracon][c61] | [⭐️ Materials Intern](<https://careers.terracon.com/job/lenexa/materials-intern/37184/103816181680>) | N/A |
-| [Terracon][c61] | [⭐️ Environmental Intern](<https://careers.terracon.com/job/austin/environmental-intern/37184/103725878016>) | N/A |
-| [Terracon][c61] | [⭐️ Geophysical Intern](<https://careers.terracon.com/job/st-louis/geophysical-intern/37184/103695794176>) | N/A |
 
 [c0]: https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers
 [c1]: https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs

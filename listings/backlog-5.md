@@ -1,47 +1,19 @@
 # Already open when this season began (part 5)
 
-[← All listings](README.md) · 1695 roles
+[← All listings](README.md) · 1715 roles
 
 | Company | Role | Date Found |
 | --- | --- | --- |
-| [William A. Hazel][c0] | Dozer Operator | N/A |
-| [William A. Hazel][c0] | Roller Operator | N/A |
-| [William A. Hazel][c0] | Heavy Haul Truck Drivers – Volvo | N/A |
-| [William A. Hazel][c0] | Flatbed Driver | N/A |
-| [William A. Hazel][c0] | Assistant Superintendent | N/A |
-| [William A. Hazel][c0] | Superintendent | N/A |
-| [William A. Hazel][c0] | Senior Superintendent | N/A |
-| [William A. Hazel][c0] | Project Engineer | N/A |
-| [William A. Hazel][c0] | Assistant Project Manager | N/A |
-| [William A. Hazel][c0] | Project Manager | N/A |
-| [William A. Hazel][c0] | Senior Project Manager | N/A |
-| [William A. Hazel][c0] | Construction Manager | N/A |
-| [William A. Hazel][c0] | Earthwork Analyst | N/A |
-| [Wood Rodgers][c1] | [Engineer](<https://woodrodgers.pinpointhq.com/en/postings/9d85610d-6691-4316-9e42-98817b966bc7>) | N/A |
-| [Wood Rodgers][c1] | [Project Engineer](<https://woodrodgers.pinpointhq.com/en/postings/ffa4ba80-a2d4-464b-bfe9-de7654694195>) | N/A |
-| [Wood Rodgers][c1] | [Project Engineer](<https://woodrodgers.pinpointhq.com/en/postings/35ed1122-7006-4ebe-ad78-741983474422>) | N/A |
-| [Wood Rodgers][c1] | [Inspector](<https://woodrodgers.pinpointhq.com/en/postings/933cae71-a30a-4f4f-b7ac-78fc3fb7c382>) | N/A |
-| [Wood Rodgers][c1] | [Senior Inspector](<https://woodrodgers.pinpointhq.com/en/postings/6046ca2a-5c19-4533-92d5-9886a50a114e>) | N/A |
-| [Wood Rodgers][c1] | [Project Surveyor](<https://woodrodgers.pinpointhq.com/en/postings/97d4a37e-b8c2-4e9c-9654-aa5e7c39c536>) | N/A |
-| [Wood Rodgers][c1] | [Project Surveyor](<https://woodrodgers.pinpointhq.com/en/postings/990d300c-0d7c-427a-a183-737e5178a9f7>) | N/A |
-| [Wood Rodgers][c1] | [Senior Engineer](<https://woodrodgers.pinpointhq.com/en/postings/455fd2a3-6dca-4847-8e83-b7e08df70caf>) | N/A |
-| [Wood Rodgers][c1] | [Project Surveyor](<https://woodrodgers.pinpointhq.com/en/postings/bdfe0c86-1cd2-41fb-8687-a1b8d108bc1e>) | N/A |
-| [Wood Rodgers][c1] | [Survey Crew Party Chief](<https://woodrodgers.pinpointhq.com/en/postings/c004be1a-ddf9-4ce8-a727-ab1294faf972>) | N/A |
-| [Wood Rodgers][c1] | [Surveyor](<https://woodrodgers.pinpointhq.com/en/postings/a429851e-f371-471e-8d27-7feeafec0f32>) | N/A |
-| [Wood Rodgers][c1] | [Assistant Surveyor](<https://woodrodgers.pinpointhq.com/en/postings/c34c3a65-dbd4-4ddd-9562-069f7230c8be>) | N/A |
-| [Wood Rodgers][c1] | [Senior Systems Engineer](<https://woodrodgers.pinpointhq.com/en/postings/6f32b0cd-ccdd-44df-a1af-52f151677154>) | N/A |
-| [Wood Rodgers][c1] | [Principal Engineer](<https://woodrodgers.pinpointhq.com/en/postings/d11e654d-34f6-4972-8656-f67b4df8d47b>) | N/A |
-| [Wood Rodgers][c1] | [Principal Engineer](<https://woodrodgers.pinpointhq.com/en/postings/5f3fcc0b-3719-421a-a92a-6b7ec3739df7>) | N/A |
-| [Wood Rodgers][c1] | [Laboratory Manager](<https://woodrodgers.pinpointhq.com/en/postings/4e5f3d1d-0c9e-4b6d-82aa-0c44616acf1c>) | N/A |
-| [Wood Rodgers][c1] | [Engineer](<https://woodrodgers.pinpointhq.com/en/postings/3296b8e8-9523-4be3-afe6-34e28e651c66>) | N/A |
-| [Wood Rodgers][c1] | [Engineer](<https://woodrodgers.pinpointhq.com/en/postings/76745cf6-81fb-44b6-a2d3-959ada02a12c>) | N/A |
-| [Wood Rodgers][c1] | [Project Engineer](<https://woodrodgers.pinpointhq.com/en/postings/ea3c7b12-2d13-455b-abe3-986d1db9402a>) | N/A |
-| [Wood Rodgers][c1] | [Project Engineer](<https://woodrodgers.pinpointhq.com/en/postings/2cefb5f2-d1a6-42ff-a948-d0bd885cd264>) | N/A |
-| [Wood Rodgers][c1] | [Project Engineer](<https://woodrodgers.pinpointhq.com/en/postings/275a2653-9834-455e-8e6a-1ced2ac48dfb>) | N/A |
-| [Woodard & Curran][c2] | [⭐️ 2027 Summer Internship - Electrical Engineering](<https://jobs.lever.co/woodardcurran/d81ef1f3-e923-4be9-a86e-c0388ee5a2a6>) | N/A |
-| [Woodard & Curran][c2] | [Wastewater Treatment Operator (or Trainee)](<https://jobs.lever.co/woodardcurran/7330c69b-5e71-4980-bd62-b82c1ecb6c58>) | N/A |
-| [Woodard & Curran][c2] | [Water & Wastewater Operator Trainee](<https://jobs.lever.co/woodardcurran/5e2f215f-38fd-4a26-9926-3f579b5b3f83>) | N/A |
-| [Woodard & Curran][c2] | [Water Operator or Operator Trainee](<https://jobs.lever.co/woodardcurran/4bd5158b-88e9-48b4-9037-578d066c1eb9>) | N/A |
+| [Wood Rodgers][c0] | [Engineer](<https://woodrodgers.pinpointhq.com/en/postings/76745cf6-81fb-44b6-a2d3-959ada02a12c>) | N/A |
+| [Wood Rodgers][c0] | [Project Engineer](<https://woodrodgers.pinpointhq.com/en/postings/ea3c7b12-2d13-455b-abe3-986d1db9402a>) | N/A |
+| [Wood Rodgers][c0] | [Project Engineer](<https://woodrodgers.pinpointhq.com/en/postings/2cefb5f2-d1a6-42ff-a948-d0bd885cd264>) | N/A |
+| [Wood Rodgers][c0] | [Project Engineer](<https://woodrodgers.pinpointhq.com/en/postings/275a2653-9834-455e-8e6a-1ced2ac48dfb>) | N/A |
+| [Woodard & Curran][c1] | [⭐️ 2027 Summer Internship - Electrical Engineering](<https://jobs.lever.co/woodardcurran/d81ef1f3-e923-4be9-a86e-c0388ee5a2a6>) | N/A |
+| [Woodard & Curran][c1] | [Wastewater Treatment Operator (or Trainee)](<https://jobs.lever.co/woodardcurran/7330c69b-5e71-4980-bd62-b82c1ecb6c58>) | N/A |
+| [Woodard & Curran][c1] | [Water & Wastewater Operator Trainee](<https://jobs.lever.co/woodardcurran/5e2f215f-38fd-4a26-9926-3f579b5b3f83>) | N/A |
+| [Woodard & Curran][c1] | [Water Operator or Operator Trainee](<https://jobs.lever.co/woodardcurran/4bd5158b-88e9-48b4-9037-578d066c1eb9>) | N/A |
+| [Sacramento County][c2] | [Agricultural and Standards Program Aide](<https://www.governmentjobs.com/careers/sacramento/jobs/4299523/agricultural-and-standards-program-aide>) | N/A |
+| [Sacramento County][c2] | [Probation Aide](<https://www.governmentjobs.com/careers/sacramento/jobs/960712/probation-aide>) | N/A |
 | [Wright-Pierce][c3] | [Administrative Assistant - Maine](<https://recruiting.ultipro.com/WRI1004WRPI/JobBoard/e91a4e74-901c-48b2-bc05-892991d3ef15/OpportunityDetail?opportunityId=ffe994b7-f68a-48d4-98b0-587f39d9a6fd>) | N/A |
 | [Wright-Pierce][c3] | [⭐️ Structural Engineering Internship](<https://recruiting.ultipro.com/WRI1004WRPI/JobBoard/e91a4e74-901c-48b2-bc05-892991d3ef15/OpportunityDetail?opportunityId=7dcc1379-33f7-48ee-a240-364f6a7eb862>) | N/A |
 | [Wright-Pierce][c3] | [Senior Hydrogeologist](<https://recruiting.ultipro.com/WRI1004WRPI/JobBoard/e91a4e74-901c-48b2-bc05-892991d3ef15/OpportunityDetail?opportunityId=b532cd65-4f6e-4867-aab6-612954654daa>) | N/A |
@@ -1698,11 +1670,59 @@
 | [Wallace Montgomery][c150] | Transportation Construction Inspector I | N/A |
 | [Wallace Montgomery][c150] | Transportation Construction Inspector II | N/A |
 | [Wallace Montgomery][c150] | Transportation Construction Inspector III | N/A |
-| [Autodesk][c151] | [⭐️ Apprentice, Talent Acquisition & People Experience](<https://autodesk.wd1.myworkdayjobs.com/Ext/job/Bengaluru-IND/Apprentice--Talent-Acquisition---People-Experience_23WD73769-1>) | N/A |
+| [Tipping Structural Engineers][c151] | [CAD / BIM Specialist](<https://apply.tippingstructural.com/apply/openPositions.php#collapse11>) | N/A |
+| [Tipping Structural Engineers][c151] | [Project Engineer](<https://apply.tippingstructural.com/apply/openPositions.php#collapse5>) | N/A |
+| [Tipping Structural Engineers][c151] | [Senior Project Engineer](<https://apply.tippingstructural.com/apply/openPositions.php#collapse15>) | N/A |
+| [Tipping Structural Engineers][c151] | [Structural Designer](<https://apply.tippingstructural.com/apply/openPositions.php#collapse6>) | N/A |
+| [Tipping Structural Engineers][c151] | [⭐️ Structural Intern (Summer 2027)](<https://apply.tippingstructural.com/apply/openPositions.php#collapse10>) | N/A |
+| [Autodesk][c152] | [⭐️ Apprentice, Talent Acquisition & People Experience](<https://autodesk.wd1.myworkdayjobs.com/Ext/job/Bengaluru-IND/Apprentice--Talent-Acquisition---People-Experience_23WD73769-1>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Structural Engineer (Bridges & Civil Infrastructure) \| Associate Principal](<https://wje.wd1.myworkdayjobs.com/Careers/job/Austin-TX/Bridge-Engineer---15--Years_WJE0169>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Electrical Engineer (Power and Control Systems) \| 15+ Years](<https://wje.wd1.myworkdayjobs.com/Careers/job/Doylestown-PA/Electrical-Engineer--Power-or-Control-Systems----15--Years_WJE0174>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Director of Finance](<https://wje.wd1.myworkdayjobs.com/Careers/job/Northbrook-IL/Director-of-Finance_WJE0263>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Structural Engineer \| 15+ years](<https://wje.wd1.myworkdayjobs.com/Careers/job/Seattle-WA/Structural-Engineer---20--years_WJE0044>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Structural Engineer \| 8+ Years](<https://wje.wd1.myworkdayjobs.com/Careers/job/Honolulu-HI/Structural-Engineer_WJE0234>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Building Enclosure Consultant \| 8+ Years](<https://wje.wd1.myworkdayjobs.com/Careers/job/Honolulu-HI/Building-Enclosure-Consultant_WJE0233>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [⭐️ Summer 2027 Internship - Bridges (Northbrook, IL)](<https://wje.wd1.myworkdayjobs.com/Careers/job/Northbrook-IL/Summer-2027-Internship---Bridges--Northbrook--IL-_WJE0354>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Legal Compliance Assistant](<https://wje.wd1.myworkdayjobs.com/Careers/job/Northbrook-IL/Legal-Compliance-Assistant_WJE0344>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Billing Associate](<https://wje.wd1.myworkdayjobs.com/Careers/job/Northbrook-IL/Accounting-Associate-II_WJE0300>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Specialized Billing Associate](<https://wje.wd1.myworkdayjobs.com/Careers/job/Northbrook-IL/Specialized-Billing-Associate_WJE0345>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Workday PSA Contracts Specialist](<https://wje.wd1.myworkdayjobs.com/Careers/job/Northbrook-IL/Workday-PSA-Contracts-Specialist_WJE0351>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [HR Coordinator](<https://wje.wd1.myworkdayjobs.com/Careers/job/Northbrook-IL/HR-Coordinator_WJE0352>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Fire Protection Engineer \| 10+ years](<https://wje.wd1.myworkdayjobs.com/Careers/job/San-Diego/Senior-Associate---Fire-Protection_WJE0246>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Administrative Associate](<https://wje.wd1.myworkdayjobs.com/Careers/job/Washington-DC-Falls-Church-VA/Administrative-Associate_WJE0322>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Entry-Level Architect/Architectural Engineer (Houston, TX)](<https://wje.wd1.myworkdayjobs.com/Careers/job/Houston-TX/Entry-Level-Architect-Architectural-Engineer--Houston--TX-_WJE0318>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Petrographer](<https://wje.wd1.myworkdayjobs.com/Careers/job/Austin-TX/Petrographer---2--Years_WJE0282>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Entry-Level Architect/Architectural Engineer (Washington, D.C.)](<https://wje.wd1.myworkdayjobs.com/Careers/job/Washington-DC-Falls-Church-VA/Entry-Level-Architect-Architectural-Engineer--Washington--DC-_WJE0315>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Not Seeing What You're Looking For - Building Enclosures (PE, RA, RRC)](<https://wje.wd1.myworkdayjobs.com/Careers/job/Northbrook-IL/Not-Seeing-What-You-re-Looking-For---Building-Enclosures--PE--RA--RRC-_WJE0130>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Not Seeing What You're Looking For - Structural Engineers (PE, SE)](<https://wje.wd1.myworkdayjobs.com/Careers/job/Northbrook-IL/Not-Seeing-What-You-re-Looking-For---Structural-Engineers--PE--SE-_WJE0117>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Entry-Level Civil/Structural Engineer - Concrete Materials (Northbrook, IL)](<https://wje.wd1.myworkdayjobs.com/Careers/job/Northbrook-IL/Entry-Level-Civil-Structural-Engineer---Concrete-Materials--Northbrook--IL-_WJE0310>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Metallurgical Engineer \| 15+ Years](<https://wje.wd1.myworkdayjobs.com/Careers/job/Northbrook-IL/Metallurgical-Engineer---15--Years_WJE0305>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Entry-Level Associate (General Application)](<https://wje.wd1.myworkdayjobs.com/Careers/job/Northbrook-IL/Entry-Level-Associate--General-Application-_WJE0285>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [⭐️ Summer 2027 Internship (Fire Protection Engineering Students)](<https://wje.wd1.myworkdayjobs.com/Careers/job/Northbrook-IL/Summer-2027-Internship--Fire-Protection-Engineering-Students-_WJE0297>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [⭐️ Summer 2027 Internship (Janney Technical Center)](<https://wje.wd1.myworkdayjobs.com/Careers/job/Northbrook-IL/Summer-2027-Internship--Janney-Technical-Center-_WJE0295>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [⭐️ Summer 2027 Internship (Multiple locations)](<https://wje.wd1.myworkdayjobs.com/Careers/job/Atlanta-GA-Duluth/Summer-2027-Internship--Multiple-locations-_WJE0294>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Building Enclosure Consultant (Curtain Wall) \| 10+ Years](<https://wje.wd1.myworkdayjobs.com/Careers/job/Houston-TX/Building-Enclosure-Consultant--Curtain-Wall----10--Years_WJE0278>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Fitness For Service - FEA Engineer \| 15+ Years](<https://wje.wd1.myworkdayjobs.com/Careers/job/Houston-TX/Mechanical-Integrity-Engineer---15--Years_WJE0198>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Bridge Field Technician](<https://wje.wd1.myworkdayjobs.com/Careers/job/Northbrook-IL/Bridge-Field-Technician_WJE0262>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Fire Protection Engineer \| 10+ years](<https://wje.wd1.myworkdayjobs.com/Careers/job/Northbrook-IL/Senior-Associate---Fire-Protection_WJE0245>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Technical Director - Fire Engineer](<https://wje.wd1.myworkdayjobs.com/Careers/job/London-UK/Technical-Director---Fire-Engineer_WJE0075>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Structural Engineer \| 15+ Years](<https://wje.wd1.myworkdayjobs.com/Careers/job/Los-Angeles-CA-Pasadena/Structural-Engineer---15--Years_WJE0236>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Senior Structural Engineer](<https://wje.wd1.myworkdayjobs.com/Careers/job/Raleigh-NC-Cary/Senior-Structural-Engineer_WJE0164>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Geotechnical Engineer \| 10+ Years](<https://wje.wd1.myworkdayjobs.com/Careers/job/Northbrook-IL/Geotechnical-Engineer---10--Years_WJE0119>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Geotechnical Engineer \| 20+ Years](<https://wje.wd1.myworkdayjobs.com/Careers/job/Denver-CO-Golden/Geotechnical-Engineer---Associate-Principal---Principal_WJE0143>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Building Enclosure Associate \| 5+ Years](<https://wje.wd1.myworkdayjobs.com/Careers/job/Honolulu-HI/Building-Enclosure-Associate---5--Years_WJE0128>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Building Enclosure Consultant \| 15+ Years](<https://wje.wd1.myworkdayjobs.com/Careers/job/Los-Angeles-CA-Pasadena/Building-Enclosure-Consultant---15--Years_WJE0176>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Building Enclosure Consultant \| 8+ Years](<https://wje.wd1.myworkdayjobs.com/Careers/job/Washington-DC-Falls-Church-VA/Building-Enclosure-Consultant---8--Years_WJE0055>) | N/A |
+| [Wiss, Janney, Elstner Associates][c153] | [Experienced Structural Engineer \| Associate Principal](<https://wje.wd1.myworkdayjobs.com/Careers/job/Philadelphia-PA/Experienced-Structural-Engineer---Associate-Principal_WJE0043>) | N/A |
+| [Geocomp][c154] | [Inventory and Logistics Coordinator](<https://cgg.wd103.myworkdayjobs.com/geocompcareers/job/Acton-United-States-of-America/Inventory-and-Logistics-Coordinator_JR101603>) | N/A |
+| [Geocomp][c154] | [Technical Sales & Account Manager – Geotechnical](<https://cgg.wd103.myworkdayjobs.com/geocompcareers/job/Acton-United-States-of-America/Product-Sales-Manager_JR101541>) | N/A |
+| [Geocomp][c154] | [Instrumentation Project Manager (New York, NY or Baltimore, MD)](<https://cgg.wd103.myworkdayjobs.com/geocompcareers/job/New-York-United-States-of-America/Instrumentation-Project-Manager--New-York--NY-or-Baltimore--MD-_JR101592>) | N/A |
+| [Geocomp][c154] | [Director Consulting](<https://cgg.wd103.myworkdayjobs.com/geocompcareers/job/Acton-United-States-of-America/Director-Consulting_JR101562-2>) | N/A |
+| [Geocomp][c154] | [HSE and Facilities Manager](<https://cgg.wd103.myworkdayjobs.com/geocompcareers/job/Acton-United-States-of-America/HSE-and-Facilities-Manager_JR101561-2>) | N/A |
 
-[c0]: https://www.wahazel.com/careers
-[c1]: https://woodrodgers.pinpointhq.com
-[c2]: https://jobs.lever.co/woodardcurran
+[c0]: https://woodrodgers.pinpointhq.com
+[c1]: https://jobs.lever.co/woodardcurran
+[c2]: https://www.governmentjobs.com/careers/sacramento
 [c3]: https://recruiting.ultipro.com/WRI1004WRPI/JobBoard/e91a4e74-901c-48b2-bc05-892991d3ef15/
 [c4]: https://www.xlconstruction.com/careers/open-positions/
 [c5]: https://yonkerscontracting.bamboohr.com/careers
@@ -1851,4 +1871,7 @@
 [c148]: https://job-boards.greenhouse.io/whitestoneassociatesinc
 [c149]: https://yuassociates.applytojob.com/apply
 [c150]: https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=647B0903A28AB807220E8ED0110A40D0
-[c151]: https://autodesk.wd1.myworkdayjobs.com/Ext?q=intern
+[c151]: https://apply.tippingstructural.com/apply/openPositions.php
+[c152]: https://autodesk.wd1.myworkdayjobs.com/Ext?q=intern
+[c153]: https://wje.wd1.myworkdayjobs.com/Careers
+[c154]: https://cgg.wd103.myworkdayjobs.com/geocompcareers

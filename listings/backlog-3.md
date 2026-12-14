@@ -1,9 +1,17 @@
 # Already open when this season began (part 3)
 
-[← All listings](README.md) · 1696 roles
+[← All listings](README.md) · 1715 roles
 
 | Company | Role | Date Found |
 | --- | --- | --- |
+| [Terracon][c0] | [⭐️ Materials Intern](<https://careers.terracon.com/job/st-louis/materials-intern/37184/101649797744>) | N/A |
+| [Terracon][c0] | [⭐️ Environmental Intern](<https://careers.terracon.com/job/fort-lauderdale/environmental-intern/37184/100980962224>) | N/A |
+| [Terracon][c0] | [⭐️ Materials Intern](<https://careers.terracon.com/job/winter-park/materials-intern/37184/104511121984>) | N/A |
+| [Terracon][c0] | [⭐️ Geotechnical Intern](<https://careers.terracon.com/job/harrisburg/geotechnical-intern/37184/104468093664>) | N/A |
+| [Terracon][c0] | [⭐️ Geotechnical Intern](<https://careers.terracon.com/job/colton/geotechnical-intern/37184/104337952432>) | N/A |
+| [Terracon][c0] | [⭐️ Materials Intern](<https://careers.terracon.com/job/lenexa/materials-intern/37184/103816181680>) | N/A |
+| [Terracon][c0] | [⭐️ Environmental Intern](<https://careers.terracon.com/job/austin/environmental-intern/37184/103725878016>) | N/A |
+| [Terracon][c0] | [⭐️ Geophysical Intern](<https://careers.terracon.com/job/st-louis/geophysical-intern/37184/103695794176>) | N/A |
 | [Terracon][c0] | [⭐️ Facilities Intern](<https://careers.terracon.com/job/austin/facilities-intern/37184/103554829840>) | N/A |
 | [Terracon][c0] | [⭐️ Laboratory Intern](<https://careers.terracon.com/job/chattanooga/laboratory-intern/37184/103463393248>) | N/A |
 | [Terracon][c0] | [⭐️ Laboratory Intern](<https://careers.terracon.com/job/bartlett/laboratory-intern/37184/103463393200>) | N/A |
@@ -1700,6 +1708,17 @@
 | [GeoEngineers][c81] | [Senior Geotechnical Engineer](<https://www.geoengineers.com/career-opportunities/4189422/>) | N/A |
 | [GeoEngineers][c81] | [Senior Geotechnical Engineer](<https://www.geoengineers.com/career-opportunities/4260153/>) | N/A |
 | [GeoEngineers][c81] | [Senior Environmental Engineer or Scientist](<https://www.geoengineers.com/career-opportunities/4410760/>) | N/A |
+| [GeoEngineers][c81] | [Staff Geotechnical Engineer](<https://www.geoengineers.com/career-opportunities/4447165/>) | N/A |
+| [GeoEngineers][c81] | [Staff Geotechnical Engineer](<https://www.geoengineers.com/career-opportunities/4447256/>) | N/A |
+| [GeoEngineers][c81] | [Staff Civil Engineer](<https://www.geoengineers.com/career-opportunities/4447532/>) | N/A |
+| [GeoEngineers][c81] | [Staff Civil Engineer](<https://www.geoengineers.com/career-opportunities/4447536/>) | N/A |
+| [GeoEngineers][c81] | [⭐️ Geotechnical Intern (Summer 2027)](<https://www.geoengineers.com/career-opportunities/4447543/>) | N/A |
+| [GeoEngineers][c81] | [⭐️ Geotechnical Intern (Summer 2027)](<https://www.geoengineers.com/career-opportunities/4447550/>) | N/A |
+| [GeoEngineers][c81] | [CAD Designer](<https://www.geoengineers.com/career-opportunities/4684215/>) | N/A |
+| [GeoEngineers][c81] | [⭐️ Environmental Engineering Intern (Summer 2027)](<https://www.geoengineers.com/career-opportunities/4642561/>) | N/A |
+| [GeoEngineers][c81] | [Driller](<https://www.geoengineers.com/career-opportunities/4591219/>) | N/A |
+| [GeoEngineers][c81] | [Staff Civil Engineer](<https://www.geoengineers.com/career-opportunities/4447535/>) | N/A |
+| [GeoEngineers][c81] | [⭐️ Civil Engineering Intern (Summer 2027)](<https://www.geoengineers.com/career-opportunities/4447310/>) | N/A |
 
 [c0]: https://careers.terracon.com/search-jobs?k=intern
 [c1]: https://tt.wd503.myworkdayjobs.com/ThorntonTomasetti

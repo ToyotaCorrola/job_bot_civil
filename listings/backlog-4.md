@@ -1,20 +1,9 @@
 # Already open when this season began (part 4)
 
-[← All listings](README.md) · 1696 roles
+[← All listings](README.md) · 1715 roles
 
 | Company | Role | Date Found |
 | --- | --- | --- |
-| [GeoEngineers][c0] | [Staff Geotechnical Engineer](<https://www.geoengineers.com/career-opportunities/4447165/>) | N/A |
-| [GeoEngineers][c0] | [Staff Geotechnical Engineer](<https://www.geoengineers.com/career-opportunities/4447256/>) | N/A |
-| [GeoEngineers][c0] | [Staff Civil Engineer](<https://www.geoengineers.com/career-opportunities/4447532/>) | N/A |
-| [GeoEngineers][c0] | [Staff Civil Engineer](<https://www.geoengineers.com/career-opportunities/4447536/>) | N/A |
-| [GeoEngineers][c0] | [⭐️ Geotechnical Intern (Summer 2027)](<https://www.geoengineers.com/career-opportunities/4447543/>) | N/A |
-| [GeoEngineers][c0] | [⭐️ Geotechnical Intern (Summer 2027)](<https://www.geoengineers.com/career-opportunities/4447550/>) | N/A |
-| [GeoEngineers][c0] | [CAD Designer](<https://www.geoengineers.com/career-opportunities/4684215/>) | N/A |
-| [GeoEngineers][c0] | [⭐️ Environmental Engineering Intern (Summer 2027)](<https://www.geoengineers.com/career-opportunities/4642561/>) | N/A |
-| [GeoEngineers][c0] | [Driller](<https://www.geoengineers.com/career-opportunities/4591219/>) | N/A |
-| [GeoEngineers][c0] | [Staff Civil Engineer](<https://www.geoengineers.com/career-opportunities/4447535/>) | N/A |
-| [GeoEngineers][c0] | [⭐️ Civil Engineering Intern (Summer 2027)](<https://www.geoengineers.com/career-opportunities/4447310/>) | N/A |
 | [GeoEngineers][c0] | [Staff Geotechnical Engineer](<https://www.geoengineers.com/career-opportunities/4447242/>) | N/A |
 | [GeoEngineers][c0] | [Project Geotechnical Engineer](<https://www.geoengineers.com/career-opportunities/4263202/>) | N/A |
 | [GeoEngineers][c0] | [Project Geotechnical Engineer](<https://www.geoengineers.com/career-opportunities/4016947/>) | N/A |
@@ -1700,6 +1689,36 @@
 | [William A. Hazel][c91] | Dump Truck Driver | N/A |
 | [William A. Hazel][c91] | GPS Dozer Operator | N/A |
 | [William A. Hazel][c91] | Foreman | N/A |
+| [William A. Hazel][c91] | Dozer Operator | N/A |
+| [William A. Hazel][c91] | Roller Operator | N/A |
+| [William A. Hazel][c91] | Heavy Haul Truck Drivers – Volvo | N/A |
+| [William A. Hazel][c91] | Flatbed Driver | N/A |
+| [William A. Hazel][c91] | Assistant Superintendent | N/A |
+| [William A. Hazel][c91] | Superintendent | N/A |
+| [William A. Hazel][c91] | Senior Superintendent | N/A |
+| [William A. Hazel][c91] | Project Engineer | N/A |
+| [William A. Hazel][c91] | Assistant Project Manager | N/A |
+| [William A. Hazel][c91] | Project Manager | N/A |
+| [William A. Hazel][c91] | Senior Project Manager | N/A |
+| [William A. Hazel][c91] | Construction Manager | N/A |
+| [William A. Hazel][c91] | Earthwork Analyst | N/A |
+| [Wood Rodgers][c92] | [Engineer](<https://woodrodgers.pinpointhq.com/en/postings/9d85610d-6691-4316-9e42-98817b966bc7>) | N/A |
+| [Wood Rodgers][c92] | [Project Engineer](<https://woodrodgers.pinpointhq.com/en/postings/ffa4ba80-a2d4-464b-bfe9-de7654694195>) | N/A |
+| [Wood Rodgers][c92] | [Project Engineer](<https://woodrodgers.pinpointhq.com/en/postings/35ed1122-7006-4ebe-ad78-741983474422>) | N/A |
+| [Wood Rodgers][c92] | [Inspector](<https://woodrodgers.pinpointhq.com/en/postings/933cae71-a30a-4f4f-b7ac-78fc3fb7c382>) | N/A |
+| [Wood Rodgers][c92] | [Senior Inspector](<https://woodrodgers.pinpointhq.com/en/postings/6046ca2a-5c19-4533-92d5-9886a50a114e>) | N/A |
+| [Wood Rodgers][c92] | [Project Surveyor](<https://woodrodgers.pinpointhq.com/en/postings/97d4a37e-b8c2-4e9c-9654-aa5e7c39c536>) | N/A |
+| [Wood Rodgers][c92] | [Project Surveyor](<https://woodrodgers.pinpointhq.com/en/postings/990d300c-0d7c-427a-a183-737e5178a9f7>) | N/A |
+| [Wood Rodgers][c92] | [Senior Engineer](<https://woodrodgers.pinpointhq.com/en/postings/455fd2a3-6dca-4847-8e83-b7e08df70caf>) | N/A |
+| [Wood Rodgers][c92] | [Project Surveyor](<https://woodrodgers.pinpointhq.com/en/postings/bdfe0c86-1cd2-41fb-8687-a1b8d108bc1e>) | N/A |
+| [Wood Rodgers][c92] | [Survey Crew Party Chief](<https://woodrodgers.pinpointhq.com/en/postings/c004be1a-ddf9-4ce8-a727-ab1294faf972>) | N/A |
+| [Wood Rodgers][c92] | [Surveyor](<https://woodrodgers.pinpointhq.com/en/postings/a429851e-f371-471e-8d27-7feeafec0f32>) | N/A |
+| [Wood Rodgers][c92] | [Assistant Surveyor](<https://woodrodgers.pinpointhq.com/en/postings/c34c3a65-dbd4-4ddd-9562-069f7230c8be>) | N/A |
+| [Wood Rodgers][c92] | [Senior Systems Engineer](<https://woodrodgers.pinpointhq.com/en/postings/6f32b0cd-ccdd-44df-a1af-52f151677154>) | N/A |
+| [Wood Rodgers][c92] | [Principal Engineer](<https://woodrodgers.pinpointhq.com/en/postings/d11e654d-34f6-4972-8656-f67b4df8d47b>) | N/A |
+| [Wood Rodgers][c92] | [Principal Engineer](<https://woodrodgers.pinpointhq.com/en/postings/5f3fcc0b-3719-421a-a92a-6b7ec3739df7>) | N/A |
+| [Wood Rodgers][c92] | [Laboratory Manager](<https://woodrodgers.pinpointhq.com/en/postings/4e5f3d1d-0c9e-4b6d-82aa-0c44616acf1c>) | N/A |
+| [Wood Rodgers][c92] | [Engineer](<https://woodrodgers.pinpointhq.com/en/postings/3296b8e8-9523-4be3-afe6-34e28e651c66>) | N/A |
 
 [c0]: https://www.geoengineers.com/career-opportunities/
 [c1]: https://phg.tbe.taleo.net/phg02/ats/careers/v2/searchResults?org=GRANITEROCK&cws=38
@@ -1793,3 +1812,4 @@
 [c89]: https://www.wetlands.com/careers/current-openings/
 [c90]: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=02161b08-cb15-42c3-bce4-f772c36f668c&ccId=19000101_000001&lang=en_US
 [c91]: https://www.wahazel.com/careers
+[c92]: https://woodrodgers.pinpointhq.com
