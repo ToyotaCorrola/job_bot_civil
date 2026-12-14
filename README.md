@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-6.8k-475467?style=flat-square" alt="6,756 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-6.8k-475467?style=flat-square" alt="6,788 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 91 most recent of 6,756 roles tracked across 482 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 126 most recent of 6,788 roles tracked across 482 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -239,6 +239,13 @@ Showing the 91 most recent of 6,756 roles tracked across 482 companies. ⭐️ m
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://massanf.taleo.net/careersection/ex/jobsearch.ftl?lang=en">Commonwealth of Massachusetts (MassDOT, MassDEP, DCR)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260008LK">⭐️ Law Student Internship – Summer 2027</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.dominionenergy.com/search/?q=intern">Dominion Energy</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.dominionenergy.com/job/HERNDON-Intern-System-Protection-Technician-%28HerndonLoudoun%2C-VA%29-VA-20171/1426024900/">⭐️ Intern - System Protection Technician (Herndon/Loudoun, VA)</a></div></td>
@@ -274,6 +281,13 @@ Showing the 91 most recent of 6,756 roles tracked across 482 companies. ⭐️ m
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers-hines.icims.com/jobs/search?ss=1&searchKeyword=intern">Hines</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers-hines.icims.com/jobs/16602/redi-brazil-real-estate-summer-analyst---development-acquisitions-asset-management/job">⭐️ REDI Brazil Real Estate Summer Analyst - Development/Acquisitions/Asset Management</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers">IMEG</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Rock-Island-IL/Structural-Engineering-Intern---Rock-Island--IL_R-17082">⭐️ Structural Engineering Intern \| Rock Island, IL</a></div></td>
@@ -305,6 +319,13 @@ Showing the 91 most recent of 6,756 roles tracked across 482 companies. ⭐️ m
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/mbtama">MBTA</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/mbtama/jobs/5391132/director-of-administration-business-processes-for-coo">Director of Administration & Business Processes for COO</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/mbtama">MBTA</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/mbtama/jobs/5461255/supervisor-of-electrical-maintenance">Supervisor of Electrical Maintenance</a></div></td>
   <td>2026-12-14</td>
 </tr>
   <tr>
@@ -491,6 +512,13 @@ Showing the 91 most recent of 6,756 roles tracked across 482 companies. ⭐️ m
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&AgID=140">NYSDOT (New York State Department of Transportation)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=230653">Environmental Specialist 1/Trainee 2/Trainee 1 (NY HELPS) Region 5 Design</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.pcl.com/search/?q=student&locationsearch=US">PCL Construction</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.pcl.com/job/Glendale-Community-Outreach-Intern-CA-91201/1458396700/">⭐️ Community Outreach Intern</a></div></td>
@@ -547,9 +575,51 @@ Showing the 91 most recent of 6,756 roles tracked across 482 companies. ⭐️ m
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs-tollbrothers.icims.com/jobs/search?ss=1&searchKeyword=intern">Toll Brothers</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs-tollbrothers.icims.com/jobs/26870/2027-internship-program%3a-software-engineering-intern/job">⭐️ 2027 Internship Program: Software Engineering Intern</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs-tollbrothers.icims.com/jobs/search?ss=1&searchKeyword=intern">Toll Brothers</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs-tollbrothers.icims.com/jobs/26869/2027-internship-program%3a-applied-ai-engineering-intern/job">⭐️ 2027 Internship Program: Applied AI Engineering Intern</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://trilongroup.pinpointhq.com">Trilon Group (Fuss & O'Neill, CME, Naik)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://trilongroup.pinpointhq.com/en/postings/1c9b3e97-4c5c-47df-b3fc-8ec19e8a5d50">⭐️ Transportation Engineering Intern</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://trilongroup.pinpointhq.com">Trilon Group (Fuss & O'Neill, CME, Naik)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://trilongroup.pinpointhq.com/en/postings/f066656d-87d6-41ec-a025-f9448c8e7d2f">⭐️ Transportation Planning Intern</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.teamues.com/jobs">UES</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.teamues.com/jobs/4695">⭐️ Marketing Internship - Summer 2027</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/scvwd">Valley Water (Santa Clara Valley Water District)</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/scvwd/jobs/5578342/senior-biologist-mitigation-coordinator-limited-term">Senior Biologist Mitigation Coordinator (Limited Term)</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ts.wd5.myworkdayjobs.com/tishmanspeyer">Tishman Speyer</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ts.wd5.myworkdayjobs.com/tishmanspeyer/job/NYC---Midtown/Client-Service-Manager_R009418">Client Service Manager</a></div></td>
   <td>2026-12-14</td>
 </tr>
   <tr>
@@ -564,6 +634,13 @@ Showing the 91 most recent of 6,756 roles tracked across 482 companies. ⭐️ m
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/ccwater">Contra Costa Water District</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/ccwater/jobs/5513257/water-systems-technician-i">Water Systems Technician I</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cpasurvey.applytojob.com/apply">Control Point Associates</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cpasurvey.applytojob.com/apply/R2OSfOiia5/Land-Survey-Project-Coordinator">Land Survey- Project Coordinator</a></div></td>
   <td>2026-12-14</td>
 </tr>
   <tr>
@@ -589,6 +666,13 @@ Showing the 91 most recent of 6,756 roles tracked across 482 companies. ⭐️ m
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://markthomas.hua.hrsmart.com/hr/ats/JobSearch/viewAll/jobSearchPaginationExternal_pageSize:100/jobSearchPaginationExternal_page:1">Mark Thomas</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://markthomas.hua.hrsmart.com/hr/ats/Posting/view/343">Learning & Development Specialist</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4cd0ed49-a098-4d7e-89ec-a1207c6fb05b&ccId=9200637700125_2&lang=en_US">Nicholson Construction</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4cd0ed49-a098-4d7e-89ec-a1207c6fb05b&amp;ccId=9200637700125_2&amp;jobId=567851&amp;lang=en_US">Project Manager - Central Division (Oak Ridge, TN)</a></div></td>
@@ -603,6 +687,13 @@ Showing the 91 most recent of 6,756 roles tracked across 482 companies. ⭐️ m
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/scrra">Metrolink (SCRRA)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/scrra/jobs/5525870/assistant-director-general-accounting">Assistant Director, General Accounting</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://api.smartrecruiters.com/v1/companies/Socotec/postings?country=us">SOCOTEC USA</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.smartrecruiters.com/Socotec/744000166988849">⭐️ Construction Materials Engineering Technician Co-Op/Internship</a></div></td>
@@ -610,9 +701,86 @@ Showing the 91 most recent of 6,756 roles tracked across 482 companies. ⭐️ m
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://stacywitbeck.pinpointhq.com">Stacy and Witbeck</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://stacywitbeck.pinpointhq.com/en/postings/53e55ee0-acb1-4a2a-840e-506ecaa47c6b">Project Engineer - Water</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://stacywitbeck.pinpointhq.com">Stacy and Witbeck</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://stacywitbeck.pinpointhq.com/en/postings/c6072b21-7b2e-48b2-acf2-9ab5ec996df7">Estimator - Water</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://stacywitbeck.pinpointhq.com">Stacy and Witbeck</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://stacywitbeck.pinpointhq.com/en/postings/12feb297-63ee-485c-83d4-3e68db2dd4ab">Project Engineer - Water</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://stacywitbeck.pinpointhq.com">Stacy and Witbeck</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://stacywitbeck.pinpointhq.com/en/postings/5e425ee7-2bdb-41df-8be7-52f4441b7542">Project Engineer - Water</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://stacywitbeck.pinpointhq.com">Stacy and Witbeck</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://stacywitbeck.pinpointhq.com/en/postings/b0ec3f26-efcc-45f0-afe7-373002f92664">Project Manager -Water</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://stacywitbeck.pinpointhq.com">Stacy and Witbeck</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://stacywitbeck.pinpointhq.com/en/postings/c2a54870-6db2-43ba-bd7c-bc0dc5cf0a20">Estimator - Water</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://stacywitbeck.pinpointhq.com">Stacy and Witbeck</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://stacywitbeck.pinpointhq.com/en/postings/b3e98b56-0cf0-4a86-8404-70ba025b1857">Project Manager - Water</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://phh.tbe.taleo.net/phh03/ats/careers/v2/searchResults?org=WAGMAN&cws=37">Wagman</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://phh.tbe.taleo.net/phh03/ats/careers/v2/viewRequisition?org=WAGMAN&amp;cws=37&amp;rid=3157">Assistant Project Manager</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://armandcorporation.applytojob.com/apply">Armand Corporation</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://armandcorporation.applytojob.com/apply/GejyOZCOjl/Principal-Estimator">Principal Estimator</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://armandcorporation.applytojob.com/apply">Armand Corporation</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://armandcorporation.applytojob.com/apply/70XM8NMjwR/Principal-Estimator-Civil-Structural-And-Architectural">Principal Estimator – Civil, Structural, and Architectural</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://armandcorporation.applytojob.com/apply">Armand Corporation</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://armandcorporation.applytojob.com/apply/VCpfWC7E9b/Principal-Estimator-Mechanical-Electrical-And-Plumbing">Principal Estimator – Mechanical, Electrical, and Plumbing</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://armandcorporation.applytojob.com/apply">Armand Corporation</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://armandcorporation.applytojob.com/apply/em6sHWfZxn/Senior-Estimator">Senior Estimator</a></div></td>
   <td>2026-12-14</td>
 </tr>
   <tr>
@@ -648,6 +816,83 @@ Showing the 91 most recent of 6,756 roles tracked across 482 companies. ⭐️ m
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://wmschlosser.bamboohr.com/careers">W.M. Schlosser</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://wmschlosser.bamboohr.com/careers/143">⭐️ Project Intern (1232)</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://granite.wd1.myworkdayjobs.com/careers">Granite Construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://granite.wd1.myworkdayjobs.com/careers/job/Ukiah-California/Office-Admin-Intern---Summer-2027_R0000008610">⭐️ Office Admin Intern - Summer 2027</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers">JLL</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers/job/North-Haven-CT/Mechatronics-and-Robotics-Apprentice_REQ555300">⭐️ Mechatronics and Robotics Apprentice</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://nycsca.wd1.myworkdayjobs.com/External_Career_Site">NYC School Construction Authority</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://nycsca.wd1.myworkdayjobs.com/External_Career_Site/job/Queens/Managing-Engineer---A-B--Electrical-_R-FY27-93">Managing Engineer - A/B (Electrical)</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://nycsca.wd1.myworkdayjobs.com/External_Career_Site">NYC School Construction Authority</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://nycsca.wd1.myworkdayjobs.com/External_Career_Site/job/Queens/Program-Coordinator_R-FY27-113-1">Program Coordinator</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://nycsca.wd1.myworkdayjobs.com/External_Career_Site">NYC School Construction Authority</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://nycsca.wd1.myworkdayjobs.com/External_Career_Site/job/Queens/Engineer---C_R-FY27-112-1">Engineer - C</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://parsons.wd5.myworkdayjobs.com/Search?q=intern">Parsons</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://parsons.wd5.myworkdayjobs.com/Search/job/US---AL-Huntsville/Computer-Engineer-Internship--Summer-2027-_R189637">⭐️ Computer Engineer Internship (Summer 2027)</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://parsons.wd5.myworkdayjobs.com/Search?q=intern">Parsons</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://parsons.wd5.myworkdayjobs.com/Search/job/SA---Riyadh/Co-op-Trainee--Civil-Engineering---Saudi-National-_R189613">⭐️ Co-op Trainee (Civil Engineering) (Saudi National)</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://parsons.wd5.myworkdayjobs.com/Search?q=intern">Parsons</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://parsons.wd5.myworkdayjobs.com/Search/job/SA---Riyadh/Co-op-Trainee--Architect-Engineering---Saudi-National-_R189615">⭐️ Co-op Trainee (Architect Engineering) (Saudi National)</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://stvinc.wd5.myworkdayjobs.com/stv">STV</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://stvinc.wd5.myworkdayjobs.com/stv/job/Douglassville-Pennsylvania/Rail-Transit-Engineering-Intern---Summer-2027_JR6625">⭐️ Rail/Transit Engineering Intern - Summer 2027</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://trimble.wd1.myworkdayjobs.com/TrimbleCareers?q=intern">Trimble</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Hardware-Software-Test-Engineer-Intern_R58763">⭐️ Hardware/Software Test Engineer Intern</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://trimble.wd1.myworkdayjobs.com/TrimbleCareers?q=intern">Trimble</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Mechanical-Engineering-Co-Op_R57910">⭐️ Mechanical Engineering Co-Op</a></div></td>
   <td>2026-12-14</td>
 </tr>
   <tr>
