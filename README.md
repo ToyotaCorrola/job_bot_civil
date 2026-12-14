@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-6.3k-475467?style=flat-square" alt="6,261 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-6.7k-475467?style=flat-square" alt="6,709 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 30 most recent of 6,261 roles tracked across 461 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 44 most recent of 6,709 roles tracked across 482 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -50,6 +50,13 @@ Showing the 30 most recent of 6,261 roles tracked across 461 companies. ⭐️ m
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.dominionenergy.com/search/?q=intern">Dominion Energy</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.dominionenergy.com/job/HERNDON-Intern-System-Protection-Technician-%28HerndonLoudoun%2C-VA%29-VA-20171/1426024900/">⭐️ Intern - System Protection Technician (Herndon/Loudoun, VA)</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/ebmud">EBMUD (East Bay Municipal Utility District)</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/ebmud/jobs/5576924/associate-electrical-engineer-commissioning-services-group">Associate Electrical Engineer (Commissioning Services Group)</a></div></td>
@@ -60,6 +67,34 @@ Showing the 30 most recent of 6,261 roles tracked across 461 companies. ⭐️ m
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/ebmud">EBMUD (East Bay Municipal Utility District)</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/ebmud/jobs/5576963/associate-engineer-electrical-or-control-systems">Associate Engineer (Electrical or Control Systems)</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://fluor.eightfold.ai/careers">Fluor</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.fluor.com/careers/job/1099557074756">⭐️ Intern- Process Technology</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://fluor.eightfold.ai/careers">Fluor</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.fluor.com/careers/job/1099556657655">⭐️ Intern for Various Functions (For Pooling)</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers">IMEG</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Rock-Island-IL/Structural-Engineering-Intern---Rock-Island--IL_R-17082">⭐️ Structural Engineering Intern \| Rock Island, IL</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers-kci.icims.com/jobs/search?ss=1">KCI Technologies</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers-kci.icims.com/jobs/8806/construction-management-intern-%28summer-2027%29/job">⭐️ Construction Management Intern (Summer 2027)</a></div></td>
   <td>2026-12-14</td>
 </tr>
   <tr>
@@ -232,6 +267,41 @@ Showing the 30 most recent of 6,261 roles tracked across 461 companies. ⭐️ m
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&AgID=49">NYS Department of Environmental Conservation</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=230614">Assistant Regional Director</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://southlandholdings.applytojob.com/apply">Southland Holdings</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://southlandholdings.applytojob.com/apply/6xLdHElpvj/Estimator">Estimator</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://southlandholdings.applytojob.com/apply">Southland Holdings</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://southlandholdings.applytojob.com/apply/6r6IFpxjIl/Estimator">Estimator</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://tt.wd503.myworkdayjobs.com/ThorntonTomasetti">Thornton Tomasetti</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://tt.wd503.myworkdayjobs.com/ThorntonTomasetti/job/Boston-MA-USA/Structrual-Engineer-Intern_R7629">⭐️ Structrual Engineer Intern</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://api.smartrecruiters.com/v1/companies/Socotec/postings?country=us">SOCOTEC USA</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.smartrecruiters.com/Socotec/744000166988849">⭐️ Construction Materials Engineering Technician Co-Op/Internship</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/berkeley">City of Berkeley</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/berkeley/jobs/5572818/associate-management-analyst">Associate Management Analyst</a></div></td>
@@ -242,6 +312,34 @@ Showing the 30 most recent of 6,261 roles tracked across 461 companies. ⭐️ m
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/stamfordct">City of Stamford CT</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/stamfordct/jobs/5578107/equipment-operator-road-maintenance">Equipment Operator - Road Maintenance</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://wmschlosser.bamboohr.com/careers">W.M. Schlosser</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://wmschlosser.bamboohr.com/careers/143">⭐️ Project Intern (1232)</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cgg.wd103.myworkdayjobs.com/geocompcareers">Geocomp</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cgg.wd103.myworkdayjobs.com/geocompcareers/job/New-York-United-States-of-America/Laboratory-Technician_JR101610">Laboratory Technician</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cgg.wd103.myworkdayjobs.com/geocompcareers">Geocomp</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cgg.wd103.myworkdayjobs.com/geocompcareers/job/Acton-United-States-of-America/Laboratory-Technician_JR101609-1">Laboratory Technician</a></div></td>
+  <td>2026-12-14</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cgg.wd103.myworkdayjobs.com/geocompcareers">Geocomp</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cgg.wd103.myworkdayjobs.com/geocompcareers/job/Atlanta-United-States-of-America/Laboratory-Technician_JR101611-1">Laboratory Technician</a></div></td>
   <td>2026-12-14</td>
 </tr>
 

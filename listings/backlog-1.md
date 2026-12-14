@@ -1,6 +1,6 @@
 # Already open when this season began (part 1)
 
-[← All listings](README.md) · 1748 roles
+[← All listings](README.md) · 1885 roles
 
 | Company | Role | Date Found |
 | --- | --- | --- |
@@ -1752,6 +1752,143 @@
 | [IMEG][c61] | [⭐️ Civil Engineering Intern](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Rock-Island-IL/Civil-Engineering-Intern_R-16700>) | N/A |
 | [IMEG][c61] | [⭐️ Civil Survey Intern \| Rock Island, IL](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Rock-Island-IL/Civil-Survey-Intern---Rock-Island--IL_R-16704>) | N/A |
 | [IMEG][c61] | [⭐️ Structural Engineering Intern \| Pensacola, FL](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Pensacola-FL/Structural-Engineering-Intern---Pensacola--FL_R-16600>) | N/A |
+| [IMEG][c61] | [⭐️ Process Controls Co-Op \| Utica, MI](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Detroit-Metro-MI/Process-Controls-Co-Op---Utica--MI_R-16673>) | N/A |
+| [IMEG][c61] | [⭐️ Civil Engineering Intern \| Manassas, VA](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Washington-DC/Intern---Civil-Engineering_R-16561>) | N/A |
+| [IMEG][c61] | [⭐️ Civil Engineering Intern \| Macomb, IL](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Macomb-IL/Intern---Civil-Engineering_R-16399>) | N/A |
+| [IMEG][c61] | [⭐️ Civil Engineering Intern \| Rock Island, IL](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Rock-Island-IL/Civil-Engineering-Intern---Rock-Island--IL_R-16401>) | N/A |
+| [IMEG][c61] | [⭐️ Transportation Engineering Intern \| Austin, TX](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Austin--Spicewood-Springs/Transportation-Engineering-Intern---Austin--TX_R-16504>) | N/A |
+| [IMEG][c61] | [⭐️ Civil Engineering Intern \| Billings, MT](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Billings-MT/Civil-Engineering-Intern---Billings--MT_R-16546>) | N/A |
+| [IMEG][c61] | [⭐️ Civil Engineering Intern \| Bozeman, MT](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Bozeman-MT/Civil-Engineering-Intern---Bozeman--MT_R-16529>) | N/A |
+| [IMEG][c61] | [⭐️ Surveying Intern \| Walker, MN](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Walker-MN/Surveying-Intern---Walker--MN_R-16550>) | N/A |
+| [IMEG][c61] | [⭐️ Planning Intern \| Fort Lauderdale, FL](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Fort-Lauderdale-FL/Planning-Intern---Fort-Lauderdale--FL_R-16509>) | N/A |
+| [IMEG][c61] | [⭐️ Transportation Engineering Intern \| Fort Lauderdale, FL](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Fort-Lauderdale-FL/Transportation-Engineering-Intern---Fort-Lauderdale--FL_R-16506>) | N/A |
+| [IMEG][c61] | [⭐️ Structural Engineering Intern \| Fort Worth, TX](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Fort-Worth-TX/Structural-Engineering-Intern---Fort-Worth--TX_R-16423>) | N/A |
+| [IMEG][c61] | [⭐️ Structural Engineering Intern \| Houston, TX](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Houston-TX/Structural-Engineering-Intern---Houston--TX_R-16422>) | N/A |
+| [IMEG][c61] | [⭐️ Structural Engineering Intern \| Houston, TX](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Houston-TX/Structural-Engineering-Intern---Houston--TX_R-15014>) | N/A |
+| [IMEG][c61] | [SUE Graduate Trainee Technician](<https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Ahmedabad/SUE-Graduate-Trainee-Technician_R-16142>) | N/A |
+| [Intertek PSI][c62] | [Trainee Radiographic Technician](<https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16403>) | N/A |
+| [Intertek PSI][c62] | [⭐️ 2027 Internship - Construction Technician](<https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16026>) | N/A |
+| [Intertek PSI][c62] | [⭐️ Geotechnical Laboratory Internship - Winter 2026 / Spring 2027](<https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16119>) | N/A |
+| [Intertek PSI][c62] | [⭐️ 2027 Internship - Construction Technician](<https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16263>) | N/A |
+| [Intertek PSI][c62] | [⭐️ 2027 Internship - Construction Technician](<https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16260>) | N/A |
+| [Intertek PSI][c62] | [⭐️ 2027 Internship - Construction Technician](<https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16261>) | N/A |
+| [Intertek PSI][c62] | [⭐️ 2027 Internship - Construction Technician](<https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16266>) | N/A |
+| [Intertek PSI][c62] | [⭐️ 2027 Internship - Construction Technician](<https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16264>) | N/A |
+| [Intertek PSI][c62] | [⭐️ 2027 Internship - Construction Technician](<https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16262>) | N/A |
+| [Intertek PSI][c62] | [⭐️ 2027 Construction Materials and Geotechnical Engineering Interns](<https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16265>) | N/A |
+| [JE Dunn Construction][c63] | [⭐️ Campus Intern- Marketing](<https://jobs.jedunn.com/job/Nashville-Campus-Intern-Marketing-TN-37210/1413754900/>) | N/A |
+| [JE Dunn Construction][c63] | [⭐️ Campus Intern - All Midwest Locations (Except MN)](<https://jobs.jedunn.com/job/Council-Bluffs-Campus-Intern-All-Midwest-Locations-%28Except-MN%29-IA/1432718300/>) | N/A |
+| [JE Dunn Construction][c63] | [⭐️ Campus Intern - Denver & Colorado Springs](<https://jobs.jedunn.com/job/Denver-Campus-Intern-Denver-&-Colorado-Springs-CO-80222/1418834200/>) | N/A |
+| [JE Dunn Construction][c63] | [⭐️ Campus Intern - Santa Clara](<https://jobs.jedunn.com/job/Santa-Clara-Campus-Intern-Santa-Clara-CA-95050/1420037600/>) | N/A |
+| [JE Dunn Construction][c63] | [⭐️ Campus Intern - Minneapolis MN](<https://jobs.jedunn.com/job/Minneapolis-Campus-Intern-Minneapolis-MN-MN-55401/1432720300/>) | N/A |
+| [JE Dunn Construction][c63] | [⭐️ Campus Intern - Phoenix](<https://jobs.jedunn.com/job/Tempe-Campus-Intern-Phoenix-AZ-85281/1418834700/>) | N/A |
+| [JE Dunn Construction][c63] | [⭐️ Campus Intern - Portland](<https://jobs.jedunn.com/job/Beaverton-Campus-Intern-Portland-OR-97008/1418835100/>) | N/A |
+| [JE Dunn Construction][c63] | [⭐️ Campus Intern](<https://jobs.jedunn.com/job/Atlanta-Campus-Intern-GA-30339/1430708400/>) | N/A |
+| [JE Dunn Construction][c63] | [⭐️ Campus Intern - Texas & Oklahoma Locations](<https://jobs.jedunn.com/job/Austin-Campus-Intern-Texas-&-Oklahoma-Locations-TX-78704/1416555600/>) | N/A |
+| [KCI Technologies][c64] | [⭐️ Site/Civil Engineer-in-Training (Summer 2027)](<https://careers-kci.icims.com/jobs/8745/site-civil-engineer-in-training-%28summer-2027%29/job>) | N/A |
+| [KCI Technologies][c64] | [⭐️ Site/Civil Engineer-in-Training (Summer 2027)](<https://careers-kci.icims.com/jobs/8744/site-civil-engineer-in-training-%28summer-2027%29/job>) | N/A |
+| [KCI Technologies][c64] | [⭐️ Site/Civil Engineer-in-Training (Summer 2027)](<https://careers-kci.icims.com/jobs/8743/site-civil-engineer-in-training-%28summer-2027%29/job>) | N/A |
+| [KCI Technologies][c64] | [⭐️ Site/Civil Engineer-in-Training (Summer 2027)](<https://careers-kci.icims.com/jobs/8410/site-civil-engineer-in-training-%28summer-2027%29/job>) | N/A |
+| [KCI Technologies][c64] | [⭐️ Structural Engineer Intern (Summer 2027)](<https://careers-kci.icims.com/jobs/8258/structural-engineer-intern-%28summer-2027%29/job>) | N/A |
+| [KCI Technologies][c64] | [⭐️ Clean Energy Engineering Intern (Summer 2027)](<https://careers-kci.icims.com/jobs/8253/clean-energy-engineering-intern-%28summer-2027%29/job>) | N/A |
+| [KCI Technologies][c64] | [⭐️ Site/Civil Engineering Intern (Summer 2027)](<https://careers-kci.icims.com/jobs/8242/site-civil-engineering-intern-%28summer-2027%29/job>) | N/A |
+| [KCI Technologies][c64] | [⭐️ Structural Engineer Intern (Summer 2027)](<https://careers-kci.icims.com/jobs/8235/structural-engineer-intern-%28summer-2027%29/job>) | N/A |
+| [KCI Technologies][c64] | [⭐️ Traffic Engineering Intern (Summer 2027)](<https://careers-kci.icims.com/jobs/8149/traffic-engineering-intern-%28summer-2027%29/job>) | N/A |
+| [KCI Technologies][c64] | [⭐️ Planning Intern (Summer 2027)](<https://careers-kci.icims.com/jobs/8144/planning-intern-%28summer-2027%29/job>) | N/A |
+| [KCI Technologies][c64] | [⭐️ Substation Engineer-in-Training (Summer 2027)](<https://careers-kci.icims.com/jobs/8100/substation-engineer-in-training-%28summer-2027%29/job>) | N/A |
+| [KCI Technologies][c64] | [⭐️ Site/Civil Engineer-in-Training (Summer 2027)](<https://careers-kci.icims.com/jobs/8099/site-civil-engineer-in-training-%28summer-2027%29/job>) | N/A |
+| [KCI Technologies][c64] | [⭐️ Transportation Engineering Intern (Summer 2027)](<https://careers-kci.icims.com/jobs/8096/transportation-engineering-intern-%28summer-2027%29/job>) | N/A |
+| [KCI Technologies][c64] | [⭐️ Cost Estimating Engineering Intern (Summer 2027)](<https://careers-kci.icims.com/jobs/8087/cost-estimating-engineering-intern-%28summer-2027%29/job>) | N/A |
+| [KCI Technologies][c64] | [⭐️ Entertainment Engineering Intern (Summer 2027)](<https://careers-kci.icims.com/jobs/8085/entertainment-engineering-intern-%28summer-2027%29/job>) | N/A |
+| [KCI Technologies][c64] | [⭐️ Construction Engineering Intern (Summer 2027)](<https://careers-kci.icims.com/jobs/8071/construction-engineering-intern-%28summer-2027%29/job>) | N/A |
+| [KCI Technologies][c64] | [⭐️ Engineer-in-Training - Bridges (Summer 2027)](<https://careers-kci.icims.com/jobs/8057/engineer-in-training---bridges-%28summer-2027%29/job>) | N/A |
+| [KCI Technologies][c64] | [⭐️ Structural Engineer Intern- Bridges (Summer 2027)](<https://careers-kci.icims.com/jobs/8056/structural-engineer-intern--bridges-%28summer-2027%29/job>) | N/A |
+| [KCI Technologies][c64] | [⭐️ Survey Intern (Summer 2027)](<https://careers-kci.icims.com/jobs/8055/survey-intern-%28summer-2027%29/job>) | N/A |
+| [KCI Technologies][c64] | [⭐️ Building Structures Engineer-in-Training (Summer 2027)](<https://careers-kci.icims.com/jobs/8009/building-structures-engineer-in-training-%28summer-2027%29/job>) | N/A |
+| [KCI Technologies][c64] | [⭐️ Engineer-in-Training - Bridges (Summer 2027)](<https://careers-kci.icims.com/jobs/7998/engineer-in-training---bridges-%28summer-2027%29/job>) | N/A |
+| [Keller North America][c65] | [⭐️ Co-Op](<https://uscareers-kellerna.icims.com/jobs/7943/co-op/job>) | N/A |
+| [Jacobs][c66] | [⭐️ Environmental Remediation Intern - FY27](<https://jacobs.jobs/fairbanks-ak/environmental-remediation-intern-fy27/2435B5F4CDFA49D3BA49107B8CD5A5C9/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Highways Intern - Summer 2027](<https://jacobs.jobs/morristown-nj/highways-intern-summer-2027/CE10A74667174B9E86A367E920F6F638/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Architecture Intern - Summer 2027](<https://jacobs.jobs/orlando-fl/architecture-intern-summer-2027/101D02C24BF349F0A790A975580C94BA/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Water Engineering Intern – Summer 2027](<https://jacobs.jobs/cincinnati-oh/water-engineering-intern-summer-2027/BC9A997C52D5474EBA1E2C6225094B37/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Structural Engineering Intern - Summer 2027](<https://jacobs.jobs/houston-tx/structural-engineering-intern-summer-2027/BF4A0C487F884C86A095A27DDCFA79D6/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Electrical Engineering Intern - Summer 2027](<https://jacobs.jobs/houston-tx/electrical-engineering-intern-summer-2027/7A6B5122CFF445E3841FF73C7DBCBC1B/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Structural Engineering Intern - Summer 2027](<https://jacobs.jobs/philadelphia-pa/structural-engineering-intern-summer-2027/FE1B6341C14644DC8642FCB279092037/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Quality Management Intern- Winter 2026/Spring 2027](<https://jacobs.jobs/portland-or/quality-management-intern-winter-2026spring-2027/53C97CEBD8E04F04834054FF023E50F8/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Restoration Design Intern - Summer 2027](<https://jacobs.jobs/portland-or/restoration-design-intern-summer-2027/CDAA054B3153449C833D0FAEDE2C53A4/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Water Resources Engineering Intern - Summer 2027](<https://jacobs.jobs/morristown-nj/water-resources-engineering-intern-summer-2027/4D60524767C94A849A96A9AD27CD6F8F/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Restoration Design Intern - Summer 2027](<https://jacobs.jobs/bellevue-wa/restoration-design-intern-summer-2027/E68E2B221B944527ACD004794C7B2ADC/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Water/Wastewater Engineering Intern – Summer 2027](<https://jacobs.jobs/birmingham-al/waterwastewater-engineering-intern-summer-2027/65475A9188D44D9381CDD493815CD84A/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Mechanical Engineering Intern - Summer 2027](<https://jacobs.jobs/houston-tx/mechanical-engineering-intern-summer-2027/7E1C31C5C6514FC0B97E68EC5B55D8BD/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Mechanical Engineering Intern - Summer 2027](<https://jacobs.jobs/dallas-tx/mechanical-engineering-intern-summer-2027/F525F9B7D02A4B9BACE08CE1779FEF77/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Traffic/ Highway Intern - Summer 2027](<https://jacobs.jobs/boston-ma/traffic-highway-intern-summer-2027/22D9BF6BE79D40F4852CC48144CD3074/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Piping Design Intern - Summer 2027](<https://jacobs.jobs/moon-township-pa/piping-design-intern-summer-2027/6775381F92BE4EBA9A90D8D3B3511DB6/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Piping Design Intern - Summer 2027](<https://jacobs.jobs/houston-tx/piping-design-intern-summer-2027/DF5648681B07402DA0839A4EE8564D03/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Piping Design Intern - Summer 2027](<https://jacobs.jobs/tempe-az/piping-design-intern-summer-2027/AFBEC87EA8B343EDA111B41B504F86EF/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Piping Design Intern - Summer 2027](<https://jacobs.jobs/portland-or/piping-design-intern-summer-2027/168EC7747ABA427387F1DCC5E3614F69/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Mechanical Engineering Intern - Summer 2027](<https://jacobs.jobs/new-york-ny/mechanical-engineering-intern-summer-2027/9170930398E94B00BAD3F6CB0D5D63C0/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Water/ Wastewater Engineering Intern - Summer 2027](<https://jacobs.jobs/orlando-fl/water-wastewater-engineering-intern-summer-2027/4829A016B1EE450285787AE4ECCE6D4D/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Construction Inspection Intern - Summer 2027](<https://jacobs.jobs/morristown-nj/construction-inspection-intern-summer-2027/E697D7147A5F46088437B9551B3913CE/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Structural Engineering Intern (Bridges) - Summer 2027](<https://jacobs.jobs/tempe-az/structural-engineering-intern-bridges-summer-2027/46BFA06C179D4F7E950E7A2A13DF647C/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Piping Engineering Intern - Summer 2027](<https://jacobs.jobs/tempe-az/piping-engineering-intern-summer-2027/5A5B3EF6958E4C6FAB680BCF2B4A1971/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Piping Engineering Intern - Summer 2027](<https://jacobs.jobs/portland-or/piping-engineering-intern-summer-2027/672A8670C65D4082BB99A305D01FE79B/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Water Engineering Intern - Summer 2027](<https://jacobs.jobs/richmond-va/water-engineering-intern-summer-2027/E75BC9F1754A4D97A4EDC9E56FBC9129/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Water/Wastewater Engineering Intern – Summer 2027](<https://jacobs.jobs/silver-spring-md/waterwastewater-engineering-intern-summer-2027/17D614DE6968417FA34C8955C0919E83/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Piping Engineering Intern - Summer 2027](<https://jacobs.jobs/moon-township-pa/piping-engineering-intern-summer-2027/1775E4993709498088C85788983671DA/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Electrical Engineering Intern- Semiconductor - Summer 2027](<https://jacobs.jobs/portland-or/electrical-engineering-intern-semiconductor-summer-2027/1676C86EB46E4974A2164865CB3CA55E/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Water Engineering Intern - Summer 2027](<https://jacobs.jobs/virginia-beach-va/water-engineering-intern-summer-2027/5CCC98FE4F2A464BBDB600657FF2869F/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Pipe Stress Engineering Intern - Semiconductor](<https://jacobs.jobs/portland-or/pipe-stress-engineering-intern-semiconductor/6D2DBBB7F0BA4F909B2E5B94F6E593C1/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Pipe Stress Engineering Intern - Semiconductor](<https://jacobs.jobs/tempe-az/pipe-stress-engineering-intern-semiconductor/41DB4455D8B844E3BD94E37D34914360/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Sustainability and Environmental Compliance Intern - Summer 27](<https://jacobs.jobs/tempe-az/sustainability-and-environmental-compliance-intern-summer-27/F3A2CFA72CD9406CA306166FAEF1ABE3/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Sustainability and Environmental Compliance Intern - Summer 27](<https://jacobs.jobs/new-orleans-la/sustainability-and-environmental-compliance-intern-summer-27/7F80E5A8BEED4F4B902A07C8D598B341/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Sustainability and Environmental Compliance Intern - Summer 27](<https://jacobs.jobs/irvine-ca/sustainability-and-environmental-compliance-intern-summer-27/4C4566183610418492FEBC85BC5EE487/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Sustainability and Environmental Compliance Intern - Summer 27](<https://jacobs.jobs/salt-lake-city-ut/sustainability-and-environmental-compliance-intern-summer-27/C5ACEC9F77F8457ABA6210B7A9E2E92E/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Water/ Wastewater Engineering Intern – Summer 2027](<https://jacobs.jobs/little-rock-ar/water-wastewater-engineering-intern-summer-2027/0DE5A5AB816640179706A7194FFE9291/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Sustainability and Environmental Compliance Intern - Summer 27](<https://jacobs.jobs/denver-co/sustainability-and-environmental-compliance-intern-summer-27/D2390AA16B454EBAB2B87510BFD3EC28/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Sustainability and Environmental Compliance Intern - Summer 27](<https://jacobs.jobs/chicago-il/sustainability-and-environmental-compliance-intern-summer-27/FC159C605BBE4C539D199F4F95F4B7B4/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Water Engineering Intern – Summer 2027](<https://jacobs.jobs/morristown-nj/water-engineering-intern-summer-2027/38DCFF351F6D4F9AB2808E644901571B/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Structural Engineering Intern (Bridges) - Summer 2027](<https://jacobs.jobs/dallas-tx/structural-engineering-intern-bridges-summer-2027/C7DF98973E7A48C497DC4B433B57E6A3/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Structural Engineering Intern (Bridges) - Summer 2027](<https://jacobs.jobs/portland-or/structural-engineering-intern-bridges-summer-2027/5105F477D6DB4310ACC1C4D5E7033531/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Structural Engineering Intern (Bridges) - Summer 2027](<https://jacobs.jobs/corvallis-or/structural-engineering-intern-bridges-summer-2027/AB1E7C6D39DE4EFF9DE70510699254A2/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Geospatial Surveying Intern - Summer 2027](<https://jacobs.jobs/fort-worth-tx/geospatial-surveying-intern-summer-2027/0F3A1C44E22D42F883A82AC5E08D78B9/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Geospatial Surveying Intern - Summer 2027](<https://jacobs.jobs/dallas-tx/geospatial-surveying-intern-summer-2027/87FD4BC49F4F480394DF7E913A28B450/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Water/Wastewater Engineering Intern – Summer 2027](<https://jacobs.jobs/montgomery-al/waterwastewater-engineering-intern-summer-2027/2888EBD429F44DC5AD7040BAA00E13AA/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Water/Wastewater Engineering Intern – Summer 2027](<https://jacobs.jobs/birmingham-al/waterwastewater-engineering-intern-summer-2027/096B2C721F4648A09CFA0F6005549477/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Electrical Engineering Intern – Summer 2027](<https://jacobs.jobs/orlando-fl/electrical-engineering-intern-summer-2027/FEDF58FB7AEB419DBBA53E5FADC8343F/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Water Engineering Intern – Summer 2027](<https://jacobs.jobs/tampa-fl/water-engineering-intern-summer-2027/F49CDAB73EDE421298DCF6DF455E18FD/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Structural Engineering Intern (Bridges) - Summer 2027](<https://jacobs.jobs/houston-tx/structural-engineering-intern-bridges-summer-2027/63E1DD31CEDC40929701C421740760EA/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Construction Management Intern (Water) – Summer 2027](<https://jacobs.jobs/new-york-ny/construction-management-intern-water-summer-2027/86CBF5DAA03244B79CA2FF5867291A3F/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Construction Management Intern (Water) – Summer 2027](<https://jacobs.jobs/new-york-ny/construction-management-intern-water-summer-2027/ED0744184E304881AC21E70FE6EC925E/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Structural Engineering Intern (Bridges) - Summer 2027](<https://jacobs.jobs/austin-tx/structural-engineering-intern-bridges-summer-2027/059134B779D7423A8DED2B34B738AD0D/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Architectural Intern - AM - Summer 2027](<https://jacobs.jobs/greenville-sc/architectural-intern-am-summer-2027/6555459F88DC4F21A5EDED0256339800/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Architectural Intern - AM - Summer 2027](<https://jacobs.jobs/appleton-wi/architectural-intern-am-summer-2027/D44AC06DEDF645F29048486D1124CD8D/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Architectural Intern - AM - Summer 2027](<https://jacobs.jobs/fort-worth-tx/architectural-intern-am-summer-2027/349483601D834CDABDEC242201146CD2/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Architectural Intern - AM - Summer 2027](<https://jacobs.jobs/pittsburgh-pa/architectural-intern-am-summer-2027/EDC067ECFA194787BF5D57C80AC13192/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Construction Management Intern – Summer 2027](<https://jacobs.jobs/new-york-ny/construction-management-intern-summer-2027/B306DFC673C9475581BD627237706366/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Lighting Design Intern - Summer 2027](<https://jacobs.jobs/st-louis-mo/lighting-design-intern-summer-2027/C56D99B713E74A74AB65474D090D3E21/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Structural/Bridge Engineering Intern - Summer 2027](<https://jacobs.jobs/west-des-moines-ia/structuralbridge-engineering-intern-summer-2027/7D2740EFFCF14D1DA2708A3E64C8A2D0/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Civil Engineering Intern - FED/IRV](<https://jacobs.jobs/irvine-ca/civil-engineering-intern-fedirv/302C2272CA4F4342B7F3E55D9898B253/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Wastewater Operator Intern - Winter 2026](<https://jacobs.jobs/wilsonville-or/wastewater-operator-intern-winter-2026/241486D4425E44D0962FDEFB45EE204B/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Wastewater Operator Intern - Winter 2026](<https://jacobs.jobs/portland-or/wastewater-operator-intern-winter-2026/B32682D15FA24CF68BBCE487456F21D8/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Ports and Maritime Intern - Summer 2027](<https://jacobs.jobs/bellevue-wa/ports-and-maritime-intern-summer-2027/CD2BEBA156C841908EF97D3A41205AE9/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Program Delivery Intern (Utilities) - Columbus, OH](<https://jacobs.jobs/columbus-oh/program-delivery-intern-utilities-columbus-oh/E606BD55AD3544E0ADDF10F74BC16D8F/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Electrical Engineering Intern - Summer 2027](<https://jacobs.jobs/bend-or/electrical-engineering-intern-summer-2027/28462EE0B295429EB9745878D1D7B31B/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Agile Software Intern](<https://jacobs.jobs/nashua-nh/agile-software-intern/575D65AEFAF64AD088F006F492E073C9/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Supply Management / Procurement Intern - Summer 2027](<https://jacobs.jobs/conshohocken-pa/supply-management-procurement-intern-summer-2027/905DA0EB8D5C4ADC9CD9CB86DDF83892/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Planning Intern - Rail & Transit - Summer 2027](<https://jacobs.jobs/boston-ma/planning-intern-rail-transit-summer-2027/0F05B712F15D4C6D80F556C663D660C9/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Supply Management / Procurement Intern - Summer 2027](<https://jacobs.jobs/houston-tx/supply-management-procurement-intern-summer-2027/172AA64A8D2C4AAFA146B23DD453CBEF/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Structural Engineering Intern - Semiconductor Facility Design- Summer 2027](<https://jacobs.jobs/portland-or/structural-engineering-intern-semiconductor-facility-design-summer-2027/866728D2651847B6AA9E43347F135D8B/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Mechanical Engineering Intern (Energy/Power) - Summer 2027](<https://jacobs.jobs/cary-nc/mechanical-engineering-intern-energypower-summer-2027/C43A1064BA3F4100B0BC54E4DF945D38/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Project Engineer Intern (Design-Build) – Spring 2027](<https://jacobs.jobs/tempe-az/project-engineer-intern-design-build-spring-2027/473A408A6CC040AFAF79D807A9D3C54B/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Project Engineer Intern (Design-Build) – Spring 2027](<https://jacobs.jobs/farmington-nm/project-engineer-intern-design-build-spring-2027/3A5218E0EA1A41D5990D7A7C4AACEA99/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Building Energy Modeling Engineering Intern - Summer 2027](<https://jacobs.jobs/houston-tx/building-energy-modeling-engineering-intern-summer-2027/BFCBA10F253C4CA4BB3CE8733FDD2C35/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Civil Engineering Intern - Airports/ Aviation Facilities - Summer 2027](<https://jacobs.jobs/bedford-nh/civil-engineering-intern-airports-aviation-facilities-summer-2027/038D5CF75D21411CB0718B402DA2788A/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Transportation Intern - Highways/ Roadways/ Bridges - Summer 2027](<https://jacobs.jobs/reston-va/transportation-intern-highways-roadways-bridges-summer-2027/53A314CDC3B94934BF7C8779D5140C99/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Transportation Intern - Highways/ Roadways/ Bridges - Summer 2027](<https://jacobs.jobs/richmond-va/transportation-intern-highways-roadways-bridges-summer-2027/290D7D35B4564339BFEA1ACC55EA7386/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Transportation Intern - Highways/ Roadways/ Bridges - Summer 2027](<https://jacobs.jobs/virginia-beach-va/transportation-intern-highways-roadways-bridges-summer-2027/306458CFC37F4664B366652C77D2AE79/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Structural Engineering Intern - Semiconductor - Summer 2027](<https://jacobs.jobs/tempe-az/structural-engineering-intern-semiconductor-summer-2027/EC8514371F294D198A438D60A0021505/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Fire Protection Engineering Intern - Summer 2027 (FED/IRV)](<https://jacobs.jobs/irvine-ca/fire-protection-engineering-intern-summer-2027-fedirv/48965D211EEA4155A572214520941F12/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Civil Engineering Intern - Summer 2027 (FED/ARL)](<https://jacobs.jobs/arlington-va/civil-engineering-intern-summer-2027-fedarl/EE1C6947A20E49DF9D1E12D005BE0770/job/>) | N/A |
 
 [c0]: https://careers.allanmyers.com/jobs
 [c1]: https://jobs.amwater.com/search/?q=intern
@@ -1815,3 +1952,8 @@
 [c59]: https://careers-hines.icims.com/jobs/search?ss=1&searchKeyword=intern
 [c60]: https://job-boards.greenhouse.io/holderconstruction
 [c61]: https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers
+[c62]: https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs
+[c63]: https://jobs.jedunn.com/search/?q=intern
+[c64]: https://careers-kci.icims.com/jobs/search?ss=1
+[c65]: https://uscareers-kellerna.icims.com/jobs/search?ss=1
+[c66]: https://jacobs.jobs/locations/usa/jobs/?q=intern
