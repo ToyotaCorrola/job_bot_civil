@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-6.8k-475467?style=flat-square" alt="6,802 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-6.8k-475467?style=flat-square" alt="6,815 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 140 most recent of 6,802 roles tracked across 482 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 154 most recent of 6,815 roles tracked across 482 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -34,6 +34,104 @@ Showing the 140 most recent of 6,802 roles tracked across 482 companies. ⭐️ 
   </thead>
   <tbody>
 
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jacobs.jobs/locations/usa/jobs/?q=intern">Jacobs</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jacobs.jobs/holladay-ut/watershed-science-intern/FD1049D07F7546C3B04567004BF042F8/job/">⭐️ Watershed Science Intern</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jacobs.jobs/locations/usa/jobs/?q=intern">Jacobs</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jacobs.jobs/bellevue-wa/water-treatment-intern-summer-2027/F53BBCA642F04F8D8F9F5D78CF2191F8/job/">⭐️ Water Treatment Intern Summer 2027</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jacobs.jobs/locations/usa/jobs/?q=intern">Jacobs</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jacobs.jobs/portland-or/water-treatment-intern-summer-2027/764B6345119941088B9EE2ECF08D5BB2/job/">⭐️ Water Treatment Intern Summer 2027</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jacobs.jobs/locations/usa/jobs/?q=intern">Jacobs</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jacobs.jobs/greenville-sc/purchasingsubcontract-admin-intern-summer-2027/F8E6219027634CE19E55CBC7FBD361FE/job/">⭐️ Purchasing/Subcontract Admin Intern - Summer 2027</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cityjobs.nyc.gov/jobs?options=2">NYC City Jobs (DEP, DDC, DOT, Parks, HPD, NYCHA, DOB)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cityjobs.nyc.gov/job/it-intern-in-manhattan-jid-47178">⭐️ IT Intern</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cityjobs.nyc.gov/jobs?options=2">NYC City Jobs (DEP, DDC, DOT, Parks, HPD, NYCHA, DOB)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cityjobs.nyc.gov/job/electrical-engineering-intern-in-outside-nyc-jid-50316">⭐️ Electrical Engineering Intern</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.smartrecruiters.com/Ramboll3">Ramboll</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.smartrecruiters.com/Ramboll3/744000167109073">⭐️ Wind Analyst Intern (Feb-Aug placement)</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.smartrecruiters.com/TurnerTownsend">Turner & Townsend</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.smartrecruiters.com/TurnerTownsend/744000167198553">⭐️ Working Student Business Operations (m/w/d)</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.smartrecruiters.com/TurnerTownsend">Turner & Townsend</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.smartrecruiters.com/TurnerTownsend/744000167115929">⭐️ Working Student Media & Marketing support (m/w/d)</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ibpbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2011/jobs">WMATA (Washington Metro)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ibpbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2011/job/396">Division Superintendent, TRST</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=BF658002A0129305455F6888202B70D5">Modjeski and Masters</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;">Bridge Design - Entry Level (57223)</div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=BF658002A0129305455F6888202B70D5">Modjeski and Masters</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;">⭐️ Bridge Design Intern (57222)</div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers">JLL</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers/job/Singapore/Research-Intern_REQ555464">⭐️ Research Intern</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://parsons.wd5.myworkdayjobs.com/Search?q=intern">Parsons</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://parsons.wd5.myworkdayjobs.com/Search/job/SA---Riyadh/Co-op-Trainee--Electrical-Engineering---Saudi-National-_R189617">⭐️ Co-op Trainee (Electrical Engineering) (Saudi National)</a></div></td>
+  <td>2026-12-15</td>
+</tr>
   <tr>
   <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://aecom.jobs/locations/usa/jobs/?q=intern">AECOM</a></div>
