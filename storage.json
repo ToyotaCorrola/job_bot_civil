@@ -626,7 +626,8 @@
         "date": "N/A",
         "id": "directemployers:765F8F6E83C84F68836AAA4D2A023E54",
         "url": "https://aecom.jobs/honolulu-hi/engineering-intern-ii/765F8F6E83C84F68836AAA4D2A023E54/job/",
-        "location": "Honolulu, HI"
+        "location": "Honolulu, HI",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Water Resources Engineering Intern",
@@ -2013,7 +2014,8 @@
         "date": "N/A",
         "id": "phenom:300845",
         "url": "https://jobs.bechtel.com/us/en/job/300845/Summer-Intern-2027-IS-T-Support-Summer-Intern-2027-Soporte-IS-T",
-        "location": "Santiago, 8320000"
+        "location": "Santiago, 8320000",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f 2027 - Summer Intern (AUS) - Engineering",
@@ -8258,7 +8260,8 @@
         "date": "N/A",
         "id": "successfactors:529967",
         "url": "https://jobs.crh.com/job/2027-SpringSummer-Construction-Intern/529967-en_US",
-        "location": "Greensboro, NC"
+        "location": "Greensboro, NC",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Construction Internship Austin (Spring 2027)",
@@ -33340,7 +33343,8 @@
         "date": "N/A",
         "id": "neogov:5554695",
         "url": "https://www.governmentjobs.com/careers/ccwater/jobs/5554695/senior-chemist-microbiologist",
-        "location": "Concord, CA"
+        "location": "Concord, CA",
+        "closed": "2026-12-14"
       },
       {
         "title": "Water Systems Technician I",
@@ -39251,6 +39255,13 @@
         "date": "2026-12-14",
         "id": "neogov:5574532",
         "url": "https://www.governmentjobs.com/careers/irwd/jobs/5574532/temporary-student-intern-microbiology",
+        "location": "Irvine, CA"
+      },
+      {
+        "title": "Director of Water Quality & Regulatory Compliance",
+        "date": "2026-12-14",
+        "id": "neogov:5580156",
+        "url": "https://www.governmentjobs.com/careers/irwd/jobs/5580156/director-of-water-quality-regulatory-compliance",
         "location": "Irvine, CA"
       }
     ],
@@ -55467,7 +55478,8 @@
         "date": "N/A",
         "id": "neogov:5533717",
         "url": "https://www.governmentjobs.com/careers/berkeley/jobs/5533717/supervising-civil-engineer",
-        "location": "Berkeley, CA"
+        "location": "Berkeley, CA",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f YouthWorks Intern",
@@ -66602,15 +66614,15 @@
     },
     "Los Angeles County (Public Works)": {
       "since": "2026-12-13",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=lacounty&sort=PositionTitle&isDescendingSort=false&page=17 (Caus"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=lacounty&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
     },
     "County of Orange CA (OC Public Works)": {
       "since": "2026-12-14",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=oc&sort=PositionTitle&isDescendingSort=false&page=1 (Caused by C"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=oc&sort=PositionTitle&isDescendingSort=false&page=9 (Caused by C"
     },
     "Sacramento County": {
       "since": "2026-12-14",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sacramento&sort=PositionTitle&isDescendingSort=false&page=7 (Cau"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sacramento&sort=PositionTitle&isDescendingSort=false&page=1 (Cau"
     },
     "Baltimore County MD": {
       "since": "2026-12-14",
@@ -66618,39 +66630,175 @@
     },
     "San Mateo County": {
       "since": "2026-12-14",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sanmateo&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sanmateo&sort=PositionTitle&isDescendingSort=false&page=2 (Cause"
     },
     "City of Philadelphia civil service (Water Department, Streets)": {
       "since": "2026-12-14",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=phila&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
     },
-    "Irvine Ranch Water District": {
-      "since": "2026-12-14",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=irwd&sort=PositionTitle&isDescendingSort=false&page=1 (Caused by"
-    },
     "Loudoun County VA": {
       "since": "2026-12-14",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=loudoun&sort=PositionTitle&isDescendingSort=false&page=1 (Caused"
     },
-    "San Diego County Water Authority": {
-      "since": "2026-12-14",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sdcwa&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
-    },
-    "City of Berkeley": {
-      "since": "2026-12-14",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=berkeley&sort=PositionTitle&isDescendingSort=false&page=2 (Cause"
-    },
-    "Stantec": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://prod-search-api.jobsyn.org/api/v1/solr/search?q=intern&location=usa&page=2"
-    },
-    "Walsh Group (Walsh Construction, Archer Western)": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://prod-search-api.jobsyn.org/api/v1/solr/search?page=1"
-    },
     "Tipping Structural Engineers": {
       "since": "2026-12-14",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='apply.tippingstructural.com', port=443): Max retries exceeded with url: /apply/openPositions.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='apply.t"
+    },
+    "City of San Diego": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sandiego&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
+    },
+    "Jacobs": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://prod-search-api.jobsyn.org/api/v1/solr/search?q=intern&location=usa&page=10"
+    },
+    "King County (Metro, Wastewater Treatment)": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=kingcounty&sort=PositionTitle&isDescendingSort=false&page=1 (Cau"
+    },
+    "Montgomery County MD": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=montgomerycountymd&sort=PositionTitle&isDescendingSort=false&pag"
+    },
+    "Metrolink (SCRRA)": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=scrra&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
+    },
+    "Nassau County NY": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=nassaucountyny&sort=PositionTitle&isDescendingSort=false&page=1 "
+    },
+    "Orange County Sanitation District": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=ocsan&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
+    },
+    "Santa Clara County": {
+      "since": "2026-12-14",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=santaclara&sort=PositionTitle&isDescendingSort=false&page=2 (Cau"
+    },
+    "AtkinsRealis": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://slihrms.wd3.myworkdayjobs.com/wday/cxs/slihrms/Careers/jobs"
+    },
+    "Avangrid (Iberdrola group: NYSEG, RG&E, United Illuminating, Central Maine Power)": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://iberdrola.wd3.myworkdayjobs.com/wday/cxs/iberdrola/Iberdrola/jobs"
+    },
+    "Bentley Systems": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bentleysystems.wd5.myworkdayjobs.com/wday/cxs/bentleysystems/bentley/jobs"
+    },
+    "Brookfield Properties": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://brookfield.wd5.myworkdayjobs.com/wday/cxs/brookfield/brookfieldproperties/jobs"
+    },
+    "Clark Construction": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://clark.wd503.myworkdayjobs.com/wday/cxs/clark/ClarkExternal/jobs"
+    },
+    "DPR Construction": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mydpr.wd5.myworkdayjobs.com/wday/cxs/mydpr/11212017/jobs"
+    },
+    "Duke Energy": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://dukeenergy.wd1.myworkdayjobs.com/wday/cxs/dukeenergy/search/jobs"
+    },
+    "ERM": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://erm.wd3.myworkdayjobs.com/wday/cxs/erm/ERM_Careers/jobs"
+    },
+    "Essential Utilities (Aqua, Peoples)": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://aquaamerica.wd5.myworkdayjobs.com/wday/cxs/aquaamerica/Essential_Careers/jobs"
+    },
+    "Freese and Nichols": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://freese.wd1.myworkdayjobs.com/wday/cxs/freese/Freese_Nichols_External/jobs"
+    },
+    "Fugro": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://fugro.wd3.myworkdayjobs.com/wday/cxs/fugro/Careers/jobs"
+    },
+    "Granite Construction": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://granite.wd1.myworkdayjobs.com/wday/cxs/granite/careers/jobs"
+    },
+    "Heidelberg Materials": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://heidelbergmaterials.wd3.myworkdayjobs.com/wday/cxs/heidelbergmaterials/Global_HM_Career_Site/jobs"
+    },
+    "HNTB": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hntb.wd5.myworkdayjobs.com/wday/cxs/hntb/HNTB_Careers/jobs"
+    },
+    "JLL": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jll.wd1.myworkdayjobs.com/wday/cxs/jll/jllcareers/jobs"
+    },
+    "Lendlease": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lendlease.wd3.myworkdayjobs.com/wday/cxs/lendlease/lendleasecareers/jobs"
+    },
+    "Metropolitan Washington Airports Authority (MWAA)": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mwaa.wd1.myworkdayjobs.com/wday/cxs/mwaa/MWAA/jobs"
+    },
+    "Martin Marietta": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://martinmarietta.wd5.myworkdayjobs.com/wday/cxs/martinmarietta/Martin_Marietta_Careers/jobs"
+    },
+    "Parsons": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs"
+    },
+    "Montrose Environmental": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://onterris.wd1.myworkdayjobs.com/wday/cxs/onterris/ONT/jobs"
+    },
+    "Prologis": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://prologis.wd5.myworkdayjobs.com/wday/cxs/prologis/Prologis_External_Careers/jobs"
+    },
+    "Simpson Strong-Tie": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://strongtie.wd1.myworkdayjobs.com/wday/cxs/strongtie/External/jobs"
+    },
+    "SLR Consulting": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://slrconsulting.wd103.myworkdayjobs.com/wday/cxs/slrconsulting/SLRCareers/jobs"
+    },
+    "STV": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stvinc.wd5.myworkdayjobs.com/wday/cxs/stvinc/stv/jobs"
+    },
+    "Swinerton": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://swinerton.wd1.myworkdayjobs.com/wday/cxs/swinerton/Swinerton_External_Career/jobs"
+    },
+    "Thornton Tomasetti": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tt.wd503.myworkdayjobs.com/wday/cxs/tt/ThorntonTomasetti/jobs"
+    },
+    "Trimble": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://trimble.wd1.myworkdayjobs.com/wday/cxs/trimble/TrimbleCareers/jobs"
+    },
+    "TYLin": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://gi.wd1.myworkdayjobs.com/wday/cxs/gi/Global_Infrastructure/jobs"
+    },
+    "Xylem": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://xylem.wd5.myworkdayjobs.com/wday/cxs/xylem/xylem-careers/jobs"
+    },
+    "Cumming Group": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cumminggroup.wd1.myworkdayjobs.com/wday/cxs/cumminggroup/CMGI/jobs"
+    },
+    "Geocomp": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cgg.wd103.myworkdayjobs.com/wday/cxs/cgg/geocompcareers/jobs"
     }
   },
   "pending_closures": {},
