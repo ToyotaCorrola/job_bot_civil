@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-6.8k-475467?style=flat-square" alt="6,835 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-6.9k-475467?style=flat-square" alt="6,863 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 174 most recent of 6,835 roles tracked across 482 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 206 most recent of 6,863 roles tracked across 482 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -36,6 +36,13 @@ Showing the 174 most recent of 6,835 roles tracked across 482 companies. ⭐️ 
 
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://aecom.jobs/locations/usa/jobs/?q=intern">AECOM</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://aecom.jobs/atlanta-ga/communications-intern/2C4EB942BE7247A5A04F4750290D8E06/job/">⭐️ Communications Intern</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/bartca">BART (Bay Area Rapid Transit)</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/bartca/jobs/5576177/manager-of-employee-patron-safety-afscme">Manager of Employee Patron Safety (AFSCME)</a></div></td>
@@ -46,6 +53,34 @@ Showing the 174 most recent of 6,835 roles tracked across 482 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.bartonmalow.com/search/?q=">Barton Malow</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.bartonmalow.com/job/Cambridge-Junior-Co-op%2C-Preconstruction-Coordinator-Onta/1458708100/">⭐️ Junior Co-op, Preconstruction Coordinator</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting2.ultipro.com/BRO1018BRACA/JobBoard/a06992cf-10e7-4e24-8932-26d607a3049e/">Brown and Caldwell</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting2.ultipro.com/BRO1018BRACA/JobBoard/a06992cf-10e7-4e24-8932-26d607a3049e/OpportunityDetail?opportunityId=f5507251-32ec-4e9e-bf91-1ea478183f31">⭐️ Engineering Intern - Summer 2027 (Northeast) \| Pittsburgh, PA</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.smartrecruiters.com/CityAndCountyOfSanFrancisco1">City and County of San Francisco (SFPUC, SFMTA, Public Works, Airport, Port)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017458485">⭐️ San Francisco International Airport (SFO) - Student Design Trainee Program (2027 Summer Internship) 5380, 5381, 5382</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.colliersengineering.com/careers-home/jobs?keywords=intern">Colliers Engineering & Design</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.colliersengineering.com/careers-home/jobs/15355">⭐️ Civil Engineering Materials Lab Intern</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.dominionenergy.com/search/?q=intern">Dominion Energy</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.dominionenergy.com/job/Glen-Allen-Intern-Supply-Chain-Electric-Transmission-Materials-VA-23060/1458776600/">⭐️ Intern - Supply Chain - Electric Transmission Materials</a></div></td>
   <td>2026-12-15</td>
 </tr>
   <tr>
@@ -99,6 +134,34 @@ Showing the 174 most recent of 6,835 roles tracked across 482 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/mbtama">MBTA</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/mbtama/jobs/5445566/industrial-engineer">Industrial Engineer</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jobvite.com/metropolitantransportationauthority/search?q=intern">MTA (NYC Transit, Construction & Development, LIRR, Metro-North)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jobvite.com/metropolitantransportationauthority/job/otDdBfwE">⭐️ Open Data Engineer, Emerging Talent Intern (Summer)</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&AgID=327">New York State Thruway Authority</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=230738">Office Assistant 2</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&AgID=327">New York State Thruway Authority</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=230778">Office Assistant 2</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cityjobs.nyc.gov/jobs?options=2">NYC City Jobs (DEP, DDC, DOT, Parks, HPD, NYCHA, DOB)</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cityjobs.nyc.gov/job/it-intern-in-manhattan-jid-47178">⭐️ IT Intern</a></div></td>
@@ -127,9 +190,65 @@ Showing the 174 most recent of 6,835 roles tracked across 482 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/olsson">Olsson</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/olsson/jobs/5511437008">⭐️ Civil Engineering Internship - Rail Traffic</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/olsson">Olsson</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/olsson/jobs/5511612008">⭐️ Student Internship - Telecommunications AutoCAD Drafting</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.smartrecruiters.com/Ramboll3">Ramboll</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.smartrecruiters.com/Ramboll3/744000167109073">⭐️ Wind Analyst Intern (Feb-Aug placement)</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.smartrecruiters.com/Ramboll3">Ramboll</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.smartrecruiters.com/Ramboll3/744000167252083">⭐️ Working Student (m/f/d): AI & Digital Workflow Transformation</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.smartrecruiters.com/Ramboll3">Ramboll</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.smartrecruiters.com/Ramboll3/744000167253959">⭐️ Working Student (m/f/d): AI & Digital Workflow Transformation</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.smartrecruiters.com/Ramboll3">Ramboll</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.smartrecruiters.com/Ramboll3/744000167253799">⭐️ Working Student (m/f/d): AI & Digital Workflow Transformation</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.smartrecruiters.com/Ramboll3">Ramboll</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.smartrecruiters.com/Ramboll3/744000167252539">⭐️ Working Student (m/f/d): AI & Digital Workflow Transformation</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.terracon.com/search-jobs?k=intern">Terracon</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.terracon.com/job/charlotte/geotechnical-intern-alternate-delivery/37184/104642574336">⭐️ Geotechnical Intern (Alternate Delivery)</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.silkroad.com/TraylorBros/TraylorCareers?SearchString=intern&page=1">Traylor Bros</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.silkroad.com/TraylorBros/TraylorCareers/jobs/1935">⭐️ Skill Trade Internship -Triad Fabricators- Evansville, IN</a></div></td>
   <td>2026-12-15</td>
 </tr>
   <tr>
@@ -148,9 +267,44 @@ Showing the 174 most recent of 6,835 roles tracked across 482 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://webcor.wd503.myworkdayjobs.com/webcor">Webcor</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://webcor.wd503.myworkdayjobs.com/webcor/job/San-Francisco-CA/Safety-Coordinator_JR1000537">Safety Coordinator</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ibpbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2011/jobs">WMATA (Washington Metro)</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ibpbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2011/job/396">Division Superintendent, TRST</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ibpbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2011/jobs">WMATA (Washington Metro)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ibpbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2011/job/401">Worker's Compensation Specialist</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ibpbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2011/jobs">WMATA (Washington Metro)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ibpbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2011/job/400">Claims Adjuster</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ibpbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2011/jobs">WMATA (Washington Metro)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ibpbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2011/job/402">Workforce Availability Specialist</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/actransit">AC Transit</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/actransit/jobs/5552287/senior-schedule-analyst">Senior Schedule Analyst</a></div></td>
   <td>2026-12-15</td>
 </tr>
   <tr>
@@ -169,6 +323,41 @@ Showing the 174 most recent of 6,835 roles tracked across 482 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting.ultipro.com/DES1005DSCEG/JobBoard/eeee8621-eba1-4a38-8a6f-cf6f23b057d7/">DeSimone Consulting Engineering</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting.ultipro.com/DES1005DSCEG/JobBoard/eeee8621-eba1-4a38-8a6f-cf6f23b057d7/OpportunityDetail?opportunityId=381d16ff-3575-45c4-83b8-7d6f58c61183">Senior Project Engineer - San Francisco, CA</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://secure7.saashr.com/ta/6212228.careers?CareersSearch">LJB (Aldea Services)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://secure7.saashr.com/ta/6212228.careers?ShowJob=654817330">⭐️ Civil Engineering Co-op / Internship 2027</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://mcleancontracting.com/careers">McLean Contracting</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;">Tug Captain – Smith Brothers</div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://mcleancontracting.com/careers">McLean Contracting</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;">Welder – Smith Brothers</div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://psomas.applicantpro.com/jobs/">Psomas</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://psomas.applicantpro.com/jobs/4307069">Office Engineer / Field Engineer (North Bay- Napa, Sonoma &amp; Marin Counties)</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting.ultipro.com/SCH1013SNBL/JobBoard/1c55a72a-1cf7-4dda-b459-b04fc12c29df/">Schnabel Engineering</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting.ultipro.com/SCH1013SNBL/JobBoard/1c55a72a-1cf7-4dda-b459-b04fc12c29df/OpportunityDetail?opportunityId=36acf325-2eeb-4a02-821d-8c5cb82e62ad">Entry-Level (Staff) Engineer</a></div></td>
@@ -179,6 +368,13 @@ Showing the 174 most recent of 6,835 roles tracked across 482 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers-shawmut.icims.com/jobs/search?ss=1">Shawmut Design and Construction</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers-shawmut.icims.com/jobs/7346/intern-coop-corp-initiatives/job">⭐️ Intern/Coop-Corp Initiatives</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=997c62c3-b91e-420a-885f-913b617c7af2&ccId=19000101_000001&lang=en_US">T&M Associates</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=997c62c3-b91e-420a-885f-913b617c7af2&amp;ccId=19000101_000001&amp;jobId=574218&amp;lang=en_US">⭐️ Science, Engineering, and Technology Internship</a></div></td>
   <td>2026-12-15</td>
 </tr>
   <tr>
@@ -200,6 +396,13 @@ Showing the 174 most recent of 6,835 roles tracked across 482 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting.ultipro.com/WRI1004WRPI/JobBoard/e91a4e74-901c-48b2-bc05-892991d3ef15/">Wright-Pierce</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting.ultipro.com/WRI1004WRPI/JobBoard/e91a4e74-901c-48b2-bc05-892991d3ef15/OpportunityDetail?opportunityId=31f360dd-51e7-49fd-8d2a-de9e53cdbcca">IT Helpdesk Technician</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting.paylocity.com/recruiting/jobs/All/80846ac9-8482-4519-8509-7071d98b1b90/Cannon-Corp">Cannon</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/3805554">Structural Senior Associate Engineer</a></div></td>
   <td>2026-12-15</td>
 </tr>
   <tr>
@@ -239,9 +442,23 @@ Showing the 174 most recent of 6,835 roles tracked across 482 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://phe.tbe.taleo.net/phe01/ats/careers/v2/searchResults?org=AYYRW5&cws=37">PACO Group</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://phe.tbe.taleo.net/phe01/ats/careers/v2/viewRequisition?org=AYYRW5&amp;cws=37&amp;rid=426">Cost Engineer-Amtrak</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=83dc9318-3388-4a8d-a7f8-86616a806a8b&ccId=19000101_000001&lang=en_US">Soltesz</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=83dc9318-3388-4a8d-a7f8-86616a806a8b&amp;ccId=19000101_000001&amp;jobId=616036&amp;lang=en_US">Dry Utility Engineer</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://mydpr.wd5.myworkdayjobs.com/11212017">DPR Construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://mydpr.wd5.myworkdayjobs.com/11212017/job/Pasadena-CA/Marketing-Intern_JR-18741">⭐️ Marketing Intern</a></div></td>
   <td>2026-12-15</td>
 </tr>
   <tr>
@@ -263,6 +480,13 @@ Showing the 174 most recent of 6,835 roles tracked across 482 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers">JLL</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers/job/London-GBR/Business-Administration-Apprentice_REQ555516">⭐️ Business Administration Apprentice</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers">JLL</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers/job/Chicago-IL/Apprentice--Trainee--UNION_REQ555200">⭐️ Apprentice, Trainee​-UNION</a></div></td>
   <td>2026-12-15</td>
 </tr>
   <tr>
