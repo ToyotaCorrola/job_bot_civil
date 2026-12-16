@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-6.9k-475467?style=flat-square" alt="6,932 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-7k-475467?style=flat-square" alt="6,955 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 283 most recent of 6,932 roles tracked across 483 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 306 most recent of 6,955 roles tracked across 483 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -36,9 +36,65 @@ Showing the 283 most recent of 6,932 roles tracked across 483 companies. ⭐️ 
 
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.bowman.com/jobs?keywords=intern">Bowman Consulting</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.bowman.com/jobs/13863">⭐️ Right of Way Land Acquisition Intern - Summer 2027</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jacobs.jobs/locations/usa/jobs/?q=intern">Jacobs</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jacobs.jobs/bellevue-wa/water-conveyance-engineering-internship-summer-2027/57CF1839095C43B78A95A71D1F71F6CF/job/">⭐️ Water Conveyance Engineering Internship Summer 2027</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs">Massport (Massachusetts Port Authority)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/321">Operations Supervisor</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs">Massport (Massachusetts Port Authority)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/324">Maritime Business Analyst</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs">Massport (Massachusetts Port Authority)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/325">Resident Engineer</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs">Massport (Massachusetts Port Authority)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/326">Port Officer Trainee</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://mwaa.wd1.myworkdayjobs.com/MWAA">Metropolitan Washington Airports Authority (MWAA)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://mwaa.wd1.myworkdayjobs.com/MWAA/job/MWAA-Headquarters/Senior-Auditor-I_R0007659">Senior Auditor I</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://mwra.applicantpro.com/jobs/">MWRA (Massachusetts Water Resources Authority)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://mwra.applicantpro.com/jobs/4308388">Senior Laboratory Technician</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://mwra.applicantpro.com/jobs/">MWRA (Massachusetts Water Resources Authority)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://mwra.applicantpro.com/jobs/4308362">Staff Engineer</a></div></td>
   <td>2026-12-16</td>
 </tr>
   <tr>
@@ -57,9 +113,51 @@ Showing the 283 most recent of 6,932 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ibpbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2011/jobs">WMATA (Washington Metro)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ibpbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2011/job/403">Laborer</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ibpbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2011/jobs">WMATA (Washington Metro)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ibpbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2011/job/404">Accessibility Compliance Advisor</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://wsscwater.peopleadmin.com/postings/search">WSSC Water</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://wsscwater.peopleadmin.com/postings/15245">Sr. Instrumentation/Electronics Technician</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://wsscwater.peopleadmin.com/postings/search">WSSC Water</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://wsscwater.peopleadmin.com/postings/15239">Process Control Systems Engineer II</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.paycomonline.net/v4/ats/web.php/portal/C4BE4B68B13A542B2BD6CEC6579FDEC9/career-page">Buchart Horn</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.paycomonline.net/v4/ats/web.php/portal/C4BE4B68B13A542B2BD6CEC6579FDEC9/jobs/122834">Site Civil Engineer - Water Resources</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/saccity">City of Sacramento</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/saccity/jobs/5571981/senior-department-systems-specialist-accela">Senior Department Systems Specialist (Accela)</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers-cecinc.icims.com/jobs/search?ss=1">Civil & Environmental Consultants</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers-cecinc.icims.com/jobs/7283/land-survey-intern---summer-2027/job">⭐️ Land Survey Intern - Summer 2027</a></div></td>
   <td>2026-12-16</td>
 </tr>
   <tr>
@@ -78,9 +176,72 @@ Showing the 283 most recent of 6,932 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://apply.workable.com/labella-associates/">LaBella Associates</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://apply.workable.com/labella-associates/j/65FA714931/">⭐️ Intern - Construction Services</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://psomas.applicantpro.com/jobs/">Psomas</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://psomas.applicantpro.com/jobs/4308218">Tech Services Project Manager</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting.ultipro.com/SCH1013SNBL/JobBoard/1c55a72a-1cf7-4dda-b459-b04fc12c29df/">Schnabel Engineering</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting.ultipro.com/SCH1013SNBL/JobBoard/1c55a72a-1cf7-4dda-b459-b04fc12c29df/OpportunityDetail?opportunityId=0c4593a3-2835-4674-a5ed-9fec6e0918da">Staff Structural Engineer</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting.ultipro.com/SCH1013SNBL/JobBoard/1c55a72a-1cf7-4dda-b459-b04fc12c29df/">Schnabel Engineering</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting.ultipro.com/SCH1013SNBL/JobBoard/1c55a72a-1cf7-4dda-b459-b04fc12c29df/OpportunityDetail?opportunityId=726dc8a0-42b8-45da-ad65-1d4bfc5c67fa">Entry-Level (Staff) Geological/Mining/Civil Engineer</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://hcea.applicantpro.com/jobs/">Hillis-Carnes Engineering Associates</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://hcea.applicantpro.com/jobs/4308323">Corporate Recruiter - Annapolis Junction, MD</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jobvite.com/nitscheng/jobs">Nitsch Engineering</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jobvite.com/nitscheng/job/oTfeBfwH">IT Support Specialist</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://lendlease.wd3.myworkdayjobs.com/lendleasecareers">Lendlease</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://lendlease.wd3.myworkdayjobs.com/lendleasecareers/job/Central-Singapore-Singapore/Senior-Operational-Assurance-Manager_REQ-7065884">Senior Operational Assurance Manager</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://lendlease.wd3.myworkdayjobs.com/lendleasecareers">Lendlease</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://lendlease.wd3.myworkdayjobs.com/lendleasecareers/job/Singapore/Property-Supervisor--PLQ_REQ-7065996-1">Property Supervisor, PLQ</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://lendlease.wd3.myworkdayjobs.com/lendleasecareers">Lendlease</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://lendlease.wd3.myworkdayjobs.com/lendleasecareers/job/Kuala-Lumpur-Malaysia/Leasing-Specialist_REQ-7065628">Senior Leasing Manager (The Exchange TRX)</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://gi.wd1.myworkdayjobs.com/Global_Infrastructure?q=intern">TYLin</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--NY--New-York---322-Eighth-Avenue/Intern-Environmental-Planner_6928">⭐️ Intern Environmental Planner</a></div></td>
   <td>2026-12-16</td>
 </tr>
   <tr>
