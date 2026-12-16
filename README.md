@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-7k-475467?style=flat-square" alt="6,988 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-7k-475467?style=flat-square" alt="7,028 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 342 most recent of 6,988 roles tracked across 483 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 382 most recent of 7,028 roles tracked across 483 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -34,6 +34,13 @@ Showing the 342 most recent of 6,988 roles tracked across 483 companies. ⭐️ 
   </thead>
   <tbody>
 
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.amwater.com/search/?q=intern">American Water</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.amwater.com/job/Intern-Ops-%28Water-Treatment%29/110664-en_US">⭐️ Intern Ops (Water Treatment)</a></div></td>
+  <td>2026-12-16</td>
+</tr>
   <tr>
   <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://aecom.jobs/locations/usa/jobs/?q=intern">AECOM</a></div>
@@ -53,6 +60,27 @@ Showing the 342 most recent of 6,988 roles tracked across 483 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.bowman.com/jobs?keywords=intern">Bowman Consulting</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.bowman.com/jobs/13863">⭐️ Right of Way Land Acquisition Intern - Summer 2027</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting2.ultipro.com/BRO1018BRACA/JobBoard/a06992cf-10e7-4e24-8932-26d607a3049e/">Brown and Caldwell</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting2.ultipro.com/BRO1018BRACA/JobBoard/a06992cf-10e7-4e24-8932-26d607a3049e/OpportunityDetail?opportunityId=88d539d9-d42d-4380-a30e-cf8f59c5dc83">⭐️ Engineering Intern - Summer 2027 (Southeast)</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.cdmsmith.com/cdmsmith/jobs?keywords=intern">CDM Smith</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.cdmsmith.com/cdmsmith/jobs/10247">⭐️ Bachelors - Transportation Engineering Intern (Summer 2027!)</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/longbeach">City of Long Beach (Port, Public Works, Utilities)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/longbeach/jobs/5581932/administrative-intern-non-career-survey">⭐️ ADMINISTRATIVE INTERN - (NON-CAREER) - SURVEY</a></div></td>
   <td>2026-12-16</td>
 </tr>
   <tr>
@@ -78,9 +106,30 @@ Showing the 342 most recent of 6,988 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://hdr.taleo.net/careersection/ex/jobsearch.ftl?lang=en">HDR</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=198832">⭐️ Software Development Intern</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jacobs.jobs/locations/usa/jobs/?q=intern">Jacobs</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jacobs.jobs/bellevue-wa/water-conveyance-engineering-internship-summer-2027/57CF1839095C43B78A95A71D1F71F6CF/job/">⭐️ Water Conveyance Engineering Internship Summer 2027</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.kimley-horn.com/jobs?keywords=intern">Kimley-Horn</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.kimley-horn.com/jobs/27615">⭐️ CAD Intern - Dakota County Technical College</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://kiewitcareers.kiewit.com/search/?q=intern">Kiewit</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://kiewitcareers.kiewit.com/job/Denver-FieldOffice-Engineer-Intern-Kiewit-Industrial-%28Summer-2027%29-CO-80002/1424877800/">⭐️ Field/Office Engineer Intern - Kiewit Industrial (Summer 2027)</a></div></td>
   <td>2026-12-16</td>
 </tr>
   <tr>
@@ -109,6 +158,13 @@ Showing the 342 most recent of 6,988 roles tracked across 483 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs">Massport (Massachusetts Port Authority)</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/326">Port Officer Trainee</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.meadhunt.com/jobs">Mead & Hunt</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.meadhunt.com/jobs/7566">⭐️ Procurement Intern</a></div></td>
   <td>2026-12-16</td>
 </tr>
   <tr>
@@ -211,6 +267,111 @@ Showing the 342 most recent of 6,988 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jobvite.com/panynj/search?q=&p=0">Port Authority of New York and New Jersey (incl. PATH)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jobvite.com/panynj/job/opjdBfwg">⭐️ Summer Intern, Airport Parking</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jobvite.com/panynj/search?q=&p=0">Port Authority of New York and New Jersey (incl. PATH)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jobvite.com/panynj/job/otjdBfwk">⭐️ Summer Intern, Asset Management</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jobvite.com/panynj/search?q=&p=0">Port Authority of New York and New Jersey (incl. PATH)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jobvite.com/panynj/job/ovjdBfwm">⭐️ Summer Intern, Capital Project Management</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jobvite.com/panynj/search?q=&p=0">Port Authority of New York and New Jersey (incl. PATH)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jobvite.com/panynj/job/oigdBfw6">⭐️ Summer Intern, Commercial Leasing</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jobvite.com/panynj/search?q=&p=0">Port Authority of New York and New Jersey (incl. PATH)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jobvite.com/panynj/job/othdBfwi">⭐️ Summer Intern, Concessions</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jobvite.com/panynj/search?q=&p=0">Port Authority of New York and New Jersey (incl. PATH)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jobvite.com/panynj/job/o8gdBfwW">⭐️ Summer Intern, Data Analytics & Business Intelligence</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jobvite.com/panynj/search?q=&p=0">Port Authority of New York and New Jersey (incl. PATH)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jobvite.com/panynj/job/oZkdBfwR">⭐️ Summer Intern, Government & Industry Affairs</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jobvite.com/panynj/search?q=&p=0">Port Authority of New York and New Jersey (incl. PATH)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jobvite.com/panynj/job/ojidBfw9">⭐️ Summer Intern, Ground Transportation</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jobvite.com/panynj/search?q=&p=0">Port Authority of New York and New Jersey (incl. PATH)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jobvite.com/panynj/job/offdBfw2">⭐️ Summer Intern, JFK Airport Operations Center</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jobvite.com/panynj/search?q=&p=0">Port Authority of New York and New Jersey (incl. PATH)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jobvite.com/panynj/job/ofidBfw5">⭐️ Summer Intern, JFK Community & Compliance Support</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jobvite.com/panynj/search?q=&p=0">Port Authority of New York and New Jersey (incl. PATH)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jobvite.com/panynj/job/oRidBfwH">⭐️ Summer Intern, JFK Engineering</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jobvite.com/panynj/search?q=&p=0">Port Authority of New York and New Jersey (incl. PATH)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jobvite.com/panynj/job/oVgdBfwJ">⭐️ Summer Intern, NJ Airports Project Management</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jobvite.com/panynj/search?q=&p=0">Port Authority of New York and New Jersey (incl. PATH)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jobvite.com/panynj/job/o1PcBfwn">⭐️ Summer Intern, Program Management</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jobvite.com/panynj/search?q=&p=0">Port Authority of New York and New Jersey (incl. PATH)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jobvite.com/panynj/job/o5gdBfwT">⭐️ Summer Intern, Strategic Analysis & Forecasting</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jobvite.com/panynj/search?q=&p=0">Port Authority of New York and New Jersey (incl. PATH)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jobvite.com/panynj/job/ofgdBfw3">⭐️ Summer Intern, Technology & Digital Services</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://myjobs.adp.com/rkkcareers/cx/job-listing">RK&K</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://myjobs.adp.com/rkkcareers/cx/job-details?reqId=5001243732900">⭐️ College Intern - Water Resources</a></div></td>
@@ -253,6 +414,13 @@ Showing the 342 most recent of 6,988 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://wsscwater.peopleadmin.com/postings/search">WSSC Water</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://wsscwater.peopleadmin.com/postings/15248">Material Handler II (Current Employees Only)</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://anchorconst.applicantpro.com/jobs/">Anchor Construction</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://anchorconst.applicantpro.com/jobs/4308750">Truck Driver</a></div></td>
@@ -277,6 +445,13 @@ Showing the 342 most recent of 6,988 roles tracked across 483 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://phe.tbe.taleo.net/phe02/ats/careers/v2/searchResults?org=CAMBRIDGEMA&cws=37">City of Cambridge MA</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=CAMBRIDGEMA&amp;cws=37&amp;rid=1964">Director of Homeownership Programs</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://phe.tbe.taleo.net/phe02/ats/careers/v2/searchResults?org=CAMBRIDGEMA&cws=37">City of Cambridge MA</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=CAMBRIDGEMA&amp;cws=37&amp;rid=1957">Employee Benefits Representative Level 1</a></div></td>
   <td>2026-12-16</td>
 </tr>
   <tr>
@@ -323,9 +498,23 @@ Showing the 342 most recent of 6,988 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting.ultipro.com/DES1005DSCEG/JobBoard/eeee8621-eba1-4a38-8a6f-cf6f23b057d7/">DeSimone Consulting Engineering</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting.ultipro.com/DES1005DSCEG/JobBoard/eeee8621-eba1-4a38-8a6f-cf6f23b057d7/OpportunityDetail?opportunityId=5535643d-6950-41c8-8e6c-a542046f73f4">Senior Project Engineer - Miami, FL (Multiple Openings)</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/eaengineering">EA Engineering, Science, and Technology</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://eaest.com/apply-now/?gh_jid=5500877008">Air Quality Compliance Specialist</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&AgID=188">Empire State Development</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=230906">Project Associate, Capital Access, SSBCI</a></div></td>
   <td>2026-12-16</td>
 </tr>
   <tr>
@@ -344,9 +533,44 @@ Showing the 342 most recent of 6,988 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting.ultipro.com/GZA1000GZAE/JobBoard/4e8d2f3c-fad9-4c18-aa44-0e2f64a9bc41/">GZA GeoEnvironmental</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting.ultipro.com/GZA1000GZAE/JobBoard/4e8d2f3c-fad9-4c18-aa44-0e2f64a9bc41/OpportunityDetail?opportunityId=3bd1f7c6-5a3a-4b57-b299-a5dfe458465e">Early Career Environmental Engineer/Scientist</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers-mbpce.icims.com/jobs/search?ss=1">MBP</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers-mbpce.icims.com/jobs/3001/senior-transportation-inspector-ii-%28full-time%29/job">Senior Transportation Inspector II (Full-Time)</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers-mbpce.icims.com/jobs/search?ss=1">MBP</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers-mbpce.icims.com/jobs/3000/construction-manager-%28full-time%29/job">Construction Manager (Full-Time)</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://apply.workable.com/labella-associates/">LaBella Associates</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://apply.workable.com/labella-associates/j/65FA714931/">⭐️ Intern - Construction Services</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://apply.workable.com/labella-associates/">LaBella Associates</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://apply.workable.com/labella-associates/j/BB218E9BC6/">⭐️ Intern - Landscape Architecture</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=67901c7b-2bfe-4471-b941-dc62437d089d&ccId=19000101_000001&lang=en_US">Pankow</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=67901c7b-2bfe-4471-b941-dc62437d089d&amp;ccId=19000101_000001&amp;jobId=963932&amp;lang=en_US">Construction Project Manager</a></div></td>
   <td>2026-12-16</td>
 </tr>
   <tr>
@@ -407,6 +631,13 @@ Showing the 342 most recent of 6,988 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.lever.co/true-environmental">True Environmental (Matrix New World Engineering)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.lever.co/true-environmental/857170f5-d203-41e0-86ed-b76ea0430334">Archaeology Field Technician - Brownsville and Rio Grande Valley</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruitingbypaycor.com/career/CareerHome.action?clientId=8a7883c682f6701e01831a1d99210722">Twining</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c682f6701e01831a1d99210722&amp;id=8a7887a1a2397e2501a280217b441f44">Special Inspector - San Jose</a></div></td>
@@ -414,9 +645,37 @@ Showing the 342 most recent of 6,988 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruitingbypaycor.com/career/CareerHome.action?clientId=8a7883c682f6701e01831a1d99210722">Twining</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c682f6701e01831a1d99210722&amp;id=8a7887a1a2397e2501a2803dec0e2b22">Project Manager - Fountain Valley</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://woodrodgers.pinpointhq.com">Wood Rodgers</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://woodrodgers.pinpointhq.com/en/postings/e0668960-78ad-409c-af16-2efb6156eb32">Senior Infrastructure Architect</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/cahillcontractors">Cahill Contractors</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/cahillcontractors/jobs/6146887003">Project Manager</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ebaengineering.applicantpro.com/jobs/">EBA Engineering</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ebaengineering.applicantpro.com/jobs/4309588">Public Works Inspector III</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://fuscoeengineering.bamboohr.com/careers">Fuscoe Engineering</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://fuscoeengineering.bamboohr.com/careers/55">⭐️ Civil Engineer Intern - Summer 2027</a></div></td>
   <td>2026-12-16</td>
 </tr>
   <tr>
@@ -463,6 +722,20 @@ Showing the 342 most recent of 6,988 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ats.rippling.com/rand-engineering-architecture-dpc/jobs">RAND Engineering & Architecture</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ats.rippling.com/rand-engineering-architecture-dpc/jobs/e54405e7-1931-4a58-b7f2-179af945f4ca">Project Architect (Architectural)</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ats.rippling.com/rand-engineering-architecture-dpc/jobs">RAND Engineering & Architecture</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ats.rippling.com/rand-engineering-architecture-dpc/jobs/c26e10ab-8e2a-4c41-9db6-6338641a2069">Project Associate (Architectural)</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=647B0903A28AB807220E8ED0110A40D0">Wallace Montgomery</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;">Project Engineer - Transportation Design</div></td>
@@ -487,6 +760,13 @@ Showing the 342 most recent of 6,988 roles tracked across 483 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://lendlease.wd3.myworkdayjobs.com/lendleasecareers">Lendlease</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://lendlease.wd3.myworkdayjobs.com/lendleasecareers/job/Kuala-Lumpur-Malaysia/Leasing-Specialist_REQ-7065628">Senior Leasing Manager (The Exchange TRX)</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://nycsca.wd1.myworkdayjobs.com/External_Career_Site">NYC School Construction Authority</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://nycsca.wd1.myworkdayjobs.com/External_Career_Site/job/Queens/Project-Officer---I_R-FY27-49-1">Project Officer - I</a></div></td>
   <td>2026-12-16</td>
 </tr>
   <tr>
