@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-6.9k-475467?style=flat-square" alt="6,920 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-6.9k-475467?style=flat-square" alt="6,925 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 271 most recent of 6,920 roles tracked across 483 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 276 most recent of 6,925 roles tracked across 483 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -53,6 +53,13 @@ Showing the 271 most recent of 6,920 roles tracked across 483 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://aecom.jobs/locations/usa/jobs/?q=intern">AECOM</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://aecom.jobs/new-york-ny/construction-intern-aecom-tishman/1F153CF3BDCA43908D45BA50253AA9EC/job/">⭐️ Construction Intern - AECOM Tishman</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.amentumcareers.com/jobs/search?query=intern">Amentum</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.amentumcareers.com/jobs/mechanical-engineering-intern-summer-2027-oak-ridge-tennessee-united-states">⭐️ Mechanical Engineering Intern - Summer 2027</a></div></td>
   <td>2026-12-15</td>
 </tr>
   <tr>
@@ -95,6 +102,27 @@ Showing the 271 most recent of 6,920 roles tracked across 483 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.smartrecruiters.com/CityAndCountyOfSanFrancisco1">City and County of San Francisco (SFPUC, SFMTA, Public Works, Airport, Port)</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017458485">⭐️ San Francisco International Airport (SFO) - Student Design Trainee Program (2027 Summer Internship) 5380, 5381, 5382</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://burnsmcd.jobs/jobs/?q=intern">Burns & McDonnell</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://burnsmcd.jobs/orlando-fl/electrical-engineering-intern-orlando/11E4E28C225446AB9AEFC24849A69DD4/job/">⭐️ Electrical Engineering Intern - (Orlando)</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/longbeach">City of Long Beach (Port, Public Works, Utilities)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/longbeach/jobs/5573863/clerk-typist-i-non-career">CLERK TYPIST I (NON-CAREER)</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/sandiego">City of San Diego</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/sandiego/jobs/5581980/deputy-director-human-resources-division-san-diego-police-department-1148">Deputy Director - Human Resources Division - San Diego Police Department - 1148 (Unclassified)</a></div></td>
   <td>2026-12-15</td>
 </tr>
   <tr>
@@ -690,6 +718,13 @@ Showing the 271 most recent of 6,920 roles tracked across 483 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting.ultipro.com/DES1005DSCEG/JobBoard/eeee8621-eba1-4a38-8a6f-cf6f23b057d7/">DeSimone Consulting Engineering</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting.ultipro.com/DES1005DSCEG/JobBoard/eeee8621-eba1-4a38-8a6f-cf6f23b057d7/OpportunityDetail?opportunityId=381d16ff-3575-45c4-83b8-7d6f58c61183">Senior Project Engineer - San Francisco, CA</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://calwatergroup.wd5.myworkdayjobs.com/CWSG">California Water Service (Cal Water)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://calwatergroup.wd5.myworkdayjobs.com/CWSG/job/San-Jose-CA/Workforce-Planning-Analyst_R3329">HR Analyst - Workforce Planning</a></div></td>
   <td>2026-12-15</td>
 </tr>
   <tr>
