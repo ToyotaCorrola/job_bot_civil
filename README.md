@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-7k-475467?style=flat-square" alt="7,039 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-7k-475467?style=flat-square" alt="7,045 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 393 most recent of 7,039 roles tracked across 483 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 400 most recent of 7,045 roles tracked across 483 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -85,6 +85,20 @@ Showing the 393 most recent of 7,039 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/longbeach">City of Long Beach (Port, Public Works, Utilities)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/longbeach/jobs/5575530/community-outreach-specialist-community-program-specialist-i">COMMUNITY OUTREACH SPECIALIST (COMMUNITY PROGRAM SPECIALIST I)</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/longbeach">City of Long Beach (Port, Public Works, Utilities)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/longbeach/jobs/5575401/preparedness-community-engagement-coordinator-community-program-specialist-iv">PREPAREDNESS & COMMUNITY ENGAGEMENT COORDINATOR (COMMUNITY PROGRAM SPECIALIST IV)</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/sanjoseca">City of San Jose</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/sanjoseca/jobs/5581004/analyst-i-ii-program-and-operations-building-division-planning-building-and">Analyst I/II (Program and Operations) - Building Division, Planning, Building and Code Enforcement</a></div></td>
@@ -95,6 +109,13 @@ Showing the 393 most recent of 7,039 roles tracked across 483 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/sanjoseca">City of San Jose</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/sanjoseca/jobs/5582504/maintenance-worker-ii-beautifysj-parks-recreation-neighborhood-services">Maintenance Worker II (BeautifySJ) - Parks, Recreation & Neighborhood Services</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/sanjoseca">City of San Jose</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/sanjoseca/jobs/5582861/development-officer-asset-management-portfolio-manager-housing-department">Development Officer (Asset Management Portfolio Manager) - Housing Department</a></div></td>
   <td>2026-12-16</td>
 </tr>
   <tr>
@@ -396,6 +417,20 @@ Showing the 393 most recent of 7,039 roles tracked across 483 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.smartrecruiters.com/TurnerTownsend">Turner & Townsend</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.smartrecruiters.com/TurnerTownsend/744000167482689">⭐️ Advisory Co-op/Intern</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://entrylevel.walshgroup.jobs/jobs/">Walsh Group (Walsh Construction, Archer Western)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://entrylevel.walshgroup.jobs/fort-worth-tx/safety-internship-program-dallas-fort-worth-region-2026-2027/52E1771B9E5F4FF79C0C29FDD4F5046C/job/">⭐️ Safety Internship Program - Dallas-Fort Worth Region 2026 – 2027</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://entrylevel.walshgroup.jobs/jobs/">Walsh Group (Walsh Construction, Archer Western)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://entrylevel.walshgroup.jobs/dallas-tx/safety-internship-program-dallas-fort-worth-region-2026-2027/A0F89A4E0A0C4AEC8873014A400C0872/job/">⭐️ Safety Internship Program - Dallas-Fort Worth Region 2026 – 2027</a></div></td>
   <td>2026-12-16</td>
 </tr>
   <tr>
@@ -704,6 +739,20 @@ Showing the 393 most recent of 7,039 roles tracked across 483 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://fuscoeengineering.bamboohr.com/careers">Fuscoe Engineering</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://fuscoeengineering.bamboohr.com/careers/55">⭐️ Civil Engineer Intern - Summer 2027</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/santaclara">Santa Clara County</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/santaclara/jobs/5543116/senior-emergency-planning-coordinator">Senior Emergency Planning Coordinator</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/santaclara">Santa Clara County</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/santaclara/jobs/5551153/social-services-appeals-officer-promotional">Social Services Appeals Officer - Promotional</a></div></td>
   <td>2026-12-16</td>
 </tr>
   <tr>
