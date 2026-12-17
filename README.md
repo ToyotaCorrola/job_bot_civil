@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-7k-475467?style=flat-square" alt="7,045 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-7.1k-475467?style=flat-square" alt="7,057 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 400 most recent of 7,045 roles tracked across 483 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 412 most recent of 7,057 roles tracked across 483 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -34,6 +34,90 @@ Showing the 400 most recent of 7,045 roles tracked across 483 companies. ⭐️ 
   </thead>
   <tbody>
 
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jacobs.jobs/locations/usa/jobs/?q=intern">Jacobs</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jacobs.jobs/baltimore-md/transportation-planning-intern-summer-2027/BBA6E7F030B9488E8A3504838E311F3E/job/">⭐️ Transportation Planning Intern - Summer 2027</a></div></td>
+  <td>2026-12-17</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jacobs.jobs/locations/usa/jobs/?q=intern">Jacobs</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jacobs.jobs/philadelphia-pa/highways-group-co-op/AB4A9B0B71DC4A59BE08B6AF6327EF56/job/">⭐️ Highways Group Co-Op</a></div></td>
+  <td>2026-12-17</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cityjobs.nyc.gov/jobs?options=2">NYC City Jobs (DEP, DDC, DOT, Parks, HPD, NYCHA, DOB)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cityjobs.nyc.gov/job/accounting-college-aide-in-manhattan-jid-50385">⭐️ Accounting College Aide</a></div></td>
+  <td>2026-12-17</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/saccity">City of Sacramento</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/saccity/jobs/5573850/senior-applications-developer-work-order-mgmt-dept-of-utilities">Senior Applications Developer (Work Order Mgmt, Dept of Utilities)</a></div></td>
+  <td>2026-12-17</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/saccity">City of Sacramento</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/saccity/jobs/5556146/senior-engineer-drainage-engineering">Senior Engineer (Drainage Engineering)</a></div></td>
+  <td>2026-12-17</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://harrisassociates.applytojob.com/apply">Harris & Associates</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://harrisassociates.applytojob.com/apply/JNiDDxndWp/Biologist">Biologist</a></div></td>
+  <td>2026-12-17</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://harrisassociates.applytojob.com/apply">Harris & Associates</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://harrisassociates.applytojob.com/apply/K7ezsWM9sm/Senior-Biologist">Senior Biologist</a></div></td>
+  <td>2026-12-17</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/loudoun">Loudoun County VA</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/loudoun/jobs/5582518/summer-lifeguard-i-ii">Summer Lifeguard I & II</a></div></td>
+  <td>2026-12-17</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/loudoun">Loudoun County VA</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/loudoun/jobs/5583130/summer-manager-outdoor-pools">Summer Manager - Outdoor Pools</a></div></td>
+  <td>2026-12-17</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://heidelbergmaterials.wd3.myworkdayjobs.com/Global_HM_Career_Site">Heidelberg Materials</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://heidelbergmaterials.wd3.myworkdayjobs.com/Global_HM_Career_Site/job/Heidelberg/Working-Student--m-w-d--Office-Management-Team_JR10020823">⭐️ Working Student (m/w/d) Office Management Team</a></div></td>
+  <td>2026-12-17</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers">JLL</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers/job/Greater-Manchester-GBR/Building-Surveying-Intern---Manchester--July-2027-Start-_REQ535035">⭐️ Building Surveying Intern - Manchester (July 2027 Start)</a></div></td>
+  <td>2026-12-17</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers">JLL</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers/job/George-Town-Malaysia/Intern--Leasing-Advisory--Logistics---Industrial----Penang-based_REQ526530">⭐️ Intern, Leasing Advisory (Logistics & Industrial) - Penang based</a></div></td>
+  <td>2026-12-17</td>
+</tr>
   <tr>
   <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.amwater.com/search/?q=intern">American Water</a></div>
