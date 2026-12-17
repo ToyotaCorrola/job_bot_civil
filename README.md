@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-7k-475467?style=flat-square" alt="7,028 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-7k-475467?style=flat-square" alt="7,039 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 382 most recent of 7,028 roles tracked across 483 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 393 most recent of 7,039 roles tracked across 483 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -109,6 +109,13 @@ Showing the 382 most recent of 7,028 roles tracked across 483 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://hdr.taleo.net/careersection/ex/jobsearch.ftl?lang=en">HDR</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=198832">⭐️ Software Development Intern</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers">IMEG</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Ann-Arbor-MI/Chemical-Engineering-Intern---Ann-Arbor--MI_R-16668">⭐️ Chemical Engineering Intern \| Ann Arbor, MI</a></div></td>
   <td>2026-12-16</td>
 </tr>
   <tr>
@@ -379,6 +386,13 @@ Showing the 382 most recent of 7,028 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs">Sundt Construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12136">⭐️ Ironworker-Basic Apprentice</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.smartrecruiters.com/TurnerTownsend">Turner & Townsend</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.smartrecruiters.com/TurnerTownsend/744000167482689">⭐️ Advisory Co-op/Intern</a></div></td>
@@ -417,6 +431,13 @@ Showing the 382 most recent of 7,028 roles tracked across 483 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://wsscwater.peopleadmin.com/postings/search">WSSC Water</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://wsscwater.peopleadmin.com/postings/15248">Material Handler II (Current Employees Only)</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting.paylocity.com/recruiting/jobs/All/fc7364d4-7f94-4ca7-a298-127730f8af4e/4LEAF-Inc">4LEAF</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4740278">Inspector of Record</a></div></td>
   <td>2026-12-16</td>
 </tr>
   <tr>
@@ -659,6 +680,13 @@ Showing the 382 most recent of 7,028 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://woodrodgers.pinpointhq.com">Wood Rodgers</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://woodrodgers.pinpointhq.com/en/postings/5e0ee976-e19b-47f9-b55a-a43c435df468">Facilities Technician</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/cahillcontractors">Cahill Contractors</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/cahillcontractors/jobs/6146887003">Project Manager</a></div></td>
@@ -743,6 +771,27 @@ Showing the 382 most recent of 7,028 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://slihrms.wd3.myworkdayjobs.com/Careers?Location_Country=bc33aa3152ec42d4995f4791a106ed09">AtkinsRealis</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://slihrms.wd3.myworkdayjobs.com/Careers/job/USFLTampa4030-West-Boy-Scout-Boulevard/Water-Resources-Engineering-Intern---Summer-2027_R-173929">⭐️ Water Resources Engineering Intern - Summer 2027</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://granite.wd1.myworkdayjobs.com/careers">Granite Construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://granite.wd1.myworkdayjobs.com/careers/job/Kennewick-Washington/XMLNAME-2027-Summer-Project-Engineer-Internship_R0000008229">⭐️ 2027 Summer Project Engineer Internship</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers">JLL</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers/job/Chicago-IL/JLL-Design-Workplace-Intern_REQ551358">⭐️ JLL Design Workplace Intern</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://lendlease.wd3.myworkdayjobs.com/lendleasecareers">Lendlease</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://lendlease.wd3.myworkdayjobs.com/lendleasecareers/job/Central-Singapore-Singapore/Senior-Operational-Assurance-Manager_REQ-7065884">Senior Operational Assurance Manager</a></div></td>
@@ -767,6 +816,34 @@ Showing the 382 most recent of 7,028 roles tracked across 483 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://nycsca.wd1.myworkdayjobs.com/External_Career_Site">NYC School Construction Authority</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://nycsca.wd1.myworkdayjobs.com/External_Career_Site/job/Queens/Project-Officer---I_R-FY27-49-1">Project Officer - I</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://parsons.wd5.myworkdayjobs.com/Search?q=intern">Parsons</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://parsons.wd5.myworkdayjobs.com/Search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304">⭐️ Data Science Intern (Summer 2027)</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://parsons.wd5.myworkdayjobs.com/Search?q=intern">Parsons</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://parsons.wd5.myworkdayjobs.com/Search/job/US---AL-Huntsville/Missile-Guidance---Control-Systems-Intern--Summer-2027-_R189305">⭐️ Missile Guidance & Control Systems Intern (Summer 2027)</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://parsons.wd5.myworkdayjobs.com/Search?q=intern">Parsons</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://parsons.wd5.myworkdayjobs.com/Search/job/US---AL-Huntsville/Guidance--Navigation--and-Control--Summer-2027-_R189306">⭐️ Guidance, Navigation, and Control (Summer 2027)</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://trimble.wd1.myworkdayjobs.com/TrimbleCareers?q=intern">Trimble</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Software-Product-Manager--Summer-2027-_R58286">⭐️ Software Product Manager (Summer 2027)</a></div></td>
   <td>2026-12-16</td>
 </tr>
   <tr>
