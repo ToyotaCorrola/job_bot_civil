@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-7.2k-475467?style=flat-square" alt="7,198 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-7.2k-475467?style=flat-square" alt="7,220 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 561 most recent of 7,198 roles tracked across 483 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 585 most recent of 7,220 roles tracked across 483 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -176,6 +176,83 @@ Showing the 561 most recent of 7,198 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/holderconstruction">Holder Construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/holderconstruction/jobs/4556703009">⭐️ HolderRISE High School Internship - Arizona</a></div></td>
+  <td>2026-12-18</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/holderconstruction">Holder Construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/holderconstruction/jobs/4556529009">⭐️ HolderRISE High School Internship - Georgia</a></div></td>
+  <td>2026-12-18</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/holderconstruction">Holder Construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/holderconstruction/jobs/4556699009">⭐️ HolderRISE High School Internship - Nebraska</a></div></td>
+  <td>2026-12-18</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/holderconstruction">Holder Construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/holderconstruction/jobs/4556717009">⭐️ HolderRISE High School Internship - Nevada</a></div></td>
+  <td>2026-12-18</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/holderconstruction">Holder Construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/holderconstruction/jobs/4556626009">⭐️ HolderRISE High School Internship - North Carolina</a></div></td>
+  <td>2026-12-18</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/holderconstruction">Holder Construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/holderconstruction/jobs/4556672009">⭐️ HolderRISE High School Internship - Ohio</a></div></td>
+  <td>2026-12-18</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/holderconstruction">Holder Construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/holderconstruction/jobs/4556637009">⭐️ HolderRISE High School Internship - South Carolina</a></div></td>
+  <td>2026-12-18</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/holderconstruction">Holder Construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/holderconstruction/jobs/4556650009">⭐️ HolderRISE High School Internship - Texas</a></div></td>
+  <td>2026-12-18</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/holderconstruction">Holder Construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/holderconstruction/jobs/4556661009">⭐️ HolderRISE High School Internship - Virginia</a></div></td>
+  <td>2026-12-18</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jedunn.com/search/?q=intern">JE Dunn Construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jedunn.com/job/Tempe-Safety-Intern-AZ-85281/1460044200/">⭐️ Safety Intern</a></div></td>
+  <td>2026-12-18</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jedunn.com/search/?q=intern">JE Dunn Construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jedunn.com/job/Tempe-Electrical-Engineer-Intern-AZ-85281/1460077200/">⭐️ Electrical Engineer Intern</a></div></td>
+  <td>2026-12-18</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://kiewitcareers.kiewit.com/search/?q=intern">Kiewit</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://kiewitcareers.kiewit.com/job/Woodcliff-Lake-FieldOffice-Engineer-Intern-Eastern-District-%28Summer-2027%29-NJ-07677/1416815300/">⭐️ Field/Office Engineer Intern - Eastern District (Summer 2027)</a></div></td>
@@ -232,9 +309,37 @@ Showing the 561 most recent of 7,198 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://mwaa.wd1.myworkdayjobs.com/MWAA">Metropolitan Washington Airports Authority (MWAA)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://mwaa.wd1.myworkdayjobs.com/MWAA/job/MWAA-Headquarters/Web-Applications-Manager_R0007737">Web Applications Manager</a></div></td>
+  <td>2026-12-18</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/jobs">Michael Baker International</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310328">⭐️ Construction Intern</a></div></td>
+  <td>2026-12-18</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/mbtama">MBTA</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/mbtama/jobs/5510582/software-engineer">Software Engineer</a></div></td>
+  <td>2026-12-18</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jobvite.com/metropolitantransportationauthority/search?q=intern">MTA (NYC Transit, Construction & Development, LIRR, Metro-North)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jobvite.com/metropolitantransportationauthority/job/oSzcBfwY">⭐️ LIRR Historical Preservation, Emerging Talent Intern (Summer)</a></div></td>
+  <td>2026-12-18</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&isInternship=Yes">New York State agencies - internships (StateJobsNY)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231085">⭐️ Energy Project Management Intern</a></div></td>
   <td>2026-12-18</td>
 </tr>
   <tr>
@@ -274,6 +379,20 @@ Showing the 561 most recent of 7,198 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&AgID=49">NYS Department of Environmental Conservation</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231017">Professional Engineer 1 (Environmental)</a></div></td>
+  <td>2026-12-18</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&AgID=49">NYS Department of Environmental Conservation</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231085">⭐️ Energy Project Management Intern</a></div></td>
+  <td>2026-12-18</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jobvite.com/panynj/search?q=&p=0">Port Authority of New York and New Jersey (incl. PATH)</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jobvite.com/panynj/job/odgdBfw1">⭐️ Summer Intern, JFK Landside Operations</a></div></td>
@@ -305,6 +424,34 @@ Showing the 561 most recent of 7,198 roles tracked across 483 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://trilongroup.pinpointhq.com">Trilon Group (Fuss & O'Neill, CME, Naik)</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://trilongroup.pinpointhq.com/en/postings/634d4d07-b2e1-4d62-b4b6-032ef5905dd4">⭐️ Community Planning Intern</a></div></td>
+  <td>2026-12-18</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://entrylevel.walshgroup.jobs/jobs/">Walsh Group (Walsh Construction, Archer Western)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://entrylevel.walshgroup.jobs/austin-tx/safety-internship-program-south-central-texas-region-2026-2027/9F9359B2C6C345BAB8AE9B9681A0AB61/job/">⭐️ Safety Internship Program - South Central Texas Region 2026 – 2027</a></div></td>
+  <td>2026-12-18</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://entrylevel.walshgroup.jobs/jobs/">Walsh Group (Walsh Construction, Archer Western)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://entrylevel.walshgroup.jobs/san-antonio-tx/safety-internship-program-south-central-texas-region-2026-2027/9A9EB1A15156429AB39B5B7BC136F34B/job/">⭐️ Safety Internship Program - South Central Texas Region 2026 – 2027</a></div></td>
+  <td>2026-12-18</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://entrylevel.walshgroup.jobs/jobs/">Walsh Group (Walsh Construction, Archer Western)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://entrylevel.walshgroup.jobs/kenosha-wi/internship-program-wisconsin-region-2026-2027/A747B425D3F44DF5B940E153177A829D/job/">⭐️ Internship Program - Wisconsin Region 2026 - 2027</a></div></td>
+  <td>2026-12-18</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://entrylevel.walshgroup.jobs/jobs/">Walsh Group (Walsh Construction, Archer Western)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://entrylevel.walshgroup.jobs/mount-pleasant-wi/internship-program-wisconsin-region-2026-2027/9ACE7D34CD944978A22176C9B85A3CC5/job/">⭐️ Internship Program - Wisconsin Region 2026 - 2027</a></div></td>
   <td>2026-12-18</td>
 </tr>
   <tr>
@@ -372,6 +519,13 @@ Showing the 561 most recent of 7,198 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.wahazel.com/careers">William A. Hazel</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;">Front Desk Receptionist</div></td>
+  <td>2026-12-18</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.lever.co/woodardcurran">Woodard & Curran</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.lever.co/woodardcurran/67001f5c-3834-40e8-9840-8583433517cc">Wastewater Technician (Trainee)</a></div></td>
@@ -421,6 +575,13 @@ Showing the 561 most recent of 7,198 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://kleinschmidtgroup.applicantpro.com/jobs/">Kleinschmidt Associates</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://kleinschmidtgroup.applicantpro.com/jobs/4312513">Section Manager - Dam Safety</a></div></td>
+  <td>2026-12-18</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://smma.bamboohr.com/careers">SMMA</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://smma.bamboohr.com/careers/95">HVAC Design Engineer (entry-level)</a></div></td>
@@ -431,6 +592,13 @@ Showing the 561 most recent of 7,198 roles tracked across 483 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://smma.bamboohr.com/careers">SMMA</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://smma.bamboohr.com/careers/98">HVAC Mechanical Engineer</a></div></td>
+  <td>2026-12-18</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fe546596-83b7-4be3-a9a8-3b9a6b02ba01&ccId=19000101_000001&lang=en_US">Van Cleef Engineering Associates</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fe546596-83b7-4be3-a9a8-3b9a6b02ba01&amp;ccId=19000101_000001&amp;jobId=575719&amp;lang=en_US">Municipal Project Manager</a></div></td>
   <td>2026-12-18</td>
 </tr>
   <tr>
