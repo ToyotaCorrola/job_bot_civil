@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-7.2k-475467?style=flat-square" alt="7,225 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-7.2k-475467?style=flat-square" alt="7,229 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 590 most recent of 7,225 roles tracked across 483 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 594 most recent of 7,229 roles tracked across 483 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -88,6 +88,13 @@ Showing the 590 most recent of 7,225 roles tracked across 483 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://burnsmcd.jobs/jobs/?q=intern">Burns & McDonnell</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://burnsmcd.jobs/kansas-city-mo/civil-engineering-intern-aviation-federal-civil-kansas-city/1157E4E08801415A9AAC8B8CB7CF5CF2/job/">⭐️ Civil Engineering Intern - Aviation & Federal, Civil (Kansas City)</a></div></td>
+  <td>2026-12-18</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://burnsmcd.jobs/jobs/?q=intern">Burns & McDonnell</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://burnsmcd.jobs/atlanta-ga/project-management-intern-construction-atlanta/71AC8D9B657045DAA97D9BE41221A09F/job/">⭐️ Project Management Intern - Construction (Atlanta)</a></div></td>
   <td>2026-12-18</td>
 </tr>
   <tr>
@@ -179,6 +186,27 @@ Showing the 590 most recent of 7,225 roles tracked across 483 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/sandiego">City of San Diego</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/sandiego/jobs/5585586/executive-assistant-director-public-utilities-department-1139-unclassified">Executive Assistant Director - Public Utilities Department - 1139 (Unclassified)</a></div></td>
+  <td>2026-12-18</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/sanjoseca">City of San Jose</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/sanjoseca/jobs/5586664/council-assistant-ft-communications-specialist-director-council-district-2-of">Council Assistant FT (Communications Specialist/Director) – Council District 2 Office</a></div></td>
+  <td>2026-12-18</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/sanjoseca">City of San Jose</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/sanjoseca/jobs/5586643/council-assistant-ft-policy-manager-director-council-district-2-office">Council Assistant FT (Policy Manager/Director) – Council District 2 Office</a></div></td>
+  <td>2026-12-18</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/sanjoseca">City of San Jose</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/sanjoseca/jobs/5586250/supervising-accountant-airport">Supervising Accountant (Airport)</a></div></td>
   <td>2026-12-18</td>
 </tr>
   <tr>
