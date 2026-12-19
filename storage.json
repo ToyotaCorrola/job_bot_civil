@@ -436,7 +436,8 @@
         "date": "N/A",
         "id": "successfactors:110428",
         "url": "https://jobs.amwater.com/job/Engineering-Planning-Intern/110428-en_US",
-        "location": "Camden, NJ"
+        "location": "Camden, NJ",
+        "closed": "2026-12-19"
       },
       {
         "title": "\u2b50\ufe0f Planning Engineer Intern",
@@ -499,8 +500,7 @@
         "date": "N/A",
         "id": "successfactors:110673",
         "url": "https://jobs.amwater.com/job/Water-Quality-Internship%2C-Birdsboro%2C-Scranton-or-Poconos%2C-PA-Locations/110673-en_US",
-        "location": "Birdsboro, PA",
-        "closed": "2026-12-19"
+        "location": "Birdsboro, PA"
       },
       {
         "title": "\u2b50\ufe0f Intern Ops (Water Treatment)",
@@ -11128,64 +11128,56 @@
         "date": "N/A",
         "id": "eightfold:1099556232674",
         "url": "https://careers.fluor.com/careers/job/1099556232674",
-        "location": "Houston, US-TX, United States",
-        "closed": "2026-12-19"
+        "location": "Houston, US-TX, United States"
       },
       {
         "title": "\u2b50\ufe0f Engineering Technician I- Control Systems Intern",
         "date": "N/A",
         "id": "eightfold:1099556157513",
         "url": "https://careers.fluor.com/careers/job/1099556157513",
-        "location": "Houston, US-TX, United States",
-        "closed": "2026-12-19"
+        "location": "Houston, US-TX, United States"
       },
       {
         "title": "\u2b50\ufe0f Engineering Technician I- Control Systems Intern",
         "date": "N/A",
         "id": "eightfold:1099556157507",
         "url": "https://careers.fluor.com/careers/job/1099556157507",
-        "location": "Houston, US-TX, United States",
-        "closed": "2026-12-19"
+        "location": "Houston, US-TX, United States"
       },
       {
         "title": "\u2b50\ufe0f Project Controls Tech II - Intern",
         "date": "N/A",
         "id": "eightfold:1099556137670",
         "url": "https://careers.fluor.com/careers/job/1099556137670",
-        "location": "Houston, US-TX, United States",
-        "closed": "2026-12-19"
+        "location": "Houston, US-TX, United States"
       },
       {
         "title": "\u2b50\ufe0f Engineering Technician I- Chemical Engineering Internship",
         "date": "N/A",
         "id": "eightfold:1099556116892",
         "url": "https://careers.fluor.com/careers/job/1099556116892",
-        "location": "Houston, US-TX, United States",
-        "closed": "2026-12-19"
+        "location": "Houston, US-TX, United States"
       },
       {
         "title": "\u2b50\ufe0f Engineering Technician I- Nuclear Engineering Internship",
         "date": "N/A",
         "id": "eightfold:1099556116838",
         "url": "https://careers.fluor.com/careers/job/1099556116838",
-        "location": "Houston, US-TX, United States",
-        "closed": "2026-12-19"
+        "location": "Houston, US-TX, United States"
       },
       {
         "title": "\u2b50\ufe0f Technician I, Contracts Management - Summer Internship",
         "date": "N/A",
         "id": "eightfold:1099556089994",
         "url": "https://careers.fluor.com/careers/job/1099556089994",
-        "location": "Houston, US-TX, United States",
-        "closed": "2026-12-19"
+        "location": "Houston, US-TX, United States"
       },
       {
         "title": "\u2b50\ufe0f Engineering Technician I- Mechanical Intern",
         "date": "N/A",
         "id": "eightfold:1099556046337",
         "url": "https://careers.fluor.com/careers/job/1099556046337",
-        "location": "Houston, US-TX, United States",
-        "closed": "2026-12-19"
+        "location": "Houston, US-TX, United States"
       },
       {
         "title": "\u2b50\ufe0f SPR - Journeyman Electrician - Apprentice License",
@@ -11208,21 +11200,24 @@
         "date": "2026-12-14",
         "id": "eightfold:1099557074756",
         "url": "https://careers.fluor.com/careers/job/1099557074756",
-        "location": "Muntinlupa, PH-00, Philippines"
+        "location": "Muntinlupa, PH-00, Philippines",
+        "closed": "2026-12-19"
       },
       {
         "title": "\u2b50\ufe0f Intern for Various Functions (For Pooling)",
         "date": "2026-12-14",
         "id": "eightfold:1099556657655",
         "url": "https://careers.fluor.com/careers/job/1099556657655",
-        "location": "Muntinlupa City, PH-00, Philippines"
+        "location": "Muntinlupa City, PH-00, Philippines",
+        "closed": "2026-12-19"
       },
       {
         "title": "\u2b50\ufe0f Intern - HSE",
         "date": "2026-12-19",
         "id": "eightfold:1099557109054",
         "url": "https://careers.fluor.com/careers/job/1099557109054",
-        "location": "Muntinlupa, PH-00, Philippines"
+        "location": "Muntinlupa, PH-00, Philippines",
+        "closed": "2026-12-19"
       }
     ],
     "Halff": [
@@ -67247,7 +67242,8 @@
         "title": "Technician - Shaw Tower",
         "date": "N/A",
         "id": "workday:REQ-7065816",
-        "url": "https://lendlease.wd3.myworkdayjobs.com/lendleasecareers/job/Central-Singapore-Singapore/Technician---Shaw-Tower_REQ-7065816"
+        "url": "https://lendlease.wd3.myworkdayjobs.com/lendleasecareers/job/Central-Singapore-Singapore/Technician---Shaw-Tower_REQ-7065816",
+        "closed": "2026-12-19"
       },
       {
         "title": "Senior Contacts Administrator",
@@ -70372,7 +70368,7 @@
   "failing": {
     "Commonwealth of Pennsylvania (PennDOT, DEP)": {
       "since": "2026-12-13",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=pabureau&sort=PositionTitle&isDescendingSort=false&page=5 (Cause"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=pabureau&sort=PositionTitle&isDescendingSort=false&page=9 (Cause"
     },
     "Los Angeles County (Public Works)": {
       "since": "2026-12-13",
@@ -70588,7 +70584,7 @@
     },
     "Baltimore County MD": {
       "since": "2026-12-17",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=baltimorecounty&sort=PositionTitle&isDescendingSort=false&page=7"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=baltimorecounty&sort=PositionTitle&isDescendingSort=false&page=1"
     },
     "Delve Underground": {
       "since": "2026-12-17",
@@ -70604,39 +70600,67 @@
     },
     "County of Orange CA (OC Public Works)": {
       "since": "2026-12-19",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=oc&sort=PositionTitle&isDescendingSort=false&page=8 (Caused by C"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=oc&sort=PositionTitle&isDescendingSort=false&page=10 (Caused by "
     },
     "King County (Metro, Wastewater Treatment)": {
       "since": "2026-12-19",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=kingcounty&sort=PositionTitle&isDescendingSort=false&page=3 (Cau"
-    },
-    "City of Boston": {
-      "since": "2026-12-19",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=boston&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=kingcounty&sort=PositionTitle&isDescendingSort=false&page=1 (Cau"
     },
     "City of Philadelphia civil service (Water Department, Streets)": {
       "since": "2026-12-19",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=phila&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
     },
-    "City of San Jose": {
-      "since": "2026-12-19",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sanjoseca&sort=PositionTitle&isDescendingSort=false&page=1 (Caus"
-    },
-    "LA Metro": {
-      "since": "2026-12-19",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=lametro&sort=PositionTitle&isDescendingSort=false&page=1 (Caused"
-    },
     "Maryland DOT (SHA, MTA, MDTA, Port)": {
       "since": "2026-12-19",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=mdotmd&sort=PositionTitle&isDescendingSort=false&page=7 (Caused "
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=mdotmd&sort=PositionTitle&isDescendingSort=false&page=5 (Caused "
     },
     "Sacramento County": {
       "since": "2026-12-19",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sacramento&sort=PositionTitle&isDescendingSort=false&page=1 (Cau"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sacramento&sort=PositionTitle&isDescendingSort=false&page=4 (Cau"
     },
     "Tata & Howard": {
       "since": "2026-12-19",
-      "error": "HTTPError: 525 Server Error: <none> for url: https://tataandhoward.com/careers/"
+      "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://tataandhoward.com/careers/"
+    },
+    "City of Santa Monica": {
+      "since": "2026-12-19",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=santamonica&sort=PositionTitle&isDescendingSort=false&page=1 (Ca"
+    },
+    "City of Sacramento": {
+      "since": "2026-12-19",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=saccity&sort=PositionTitle&isDescendingSort=false&page=6 (Caused"
+    },
+    "San Mateo County": {
+      "since": "2026-12-19",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sanmateo&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
+    },
+    "Tipping Structural Engineers": {
+      "since": "2026-12-19",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='apply.tippingstructural.com', port=443): Max retries exceeded with url: /apply/openPositions.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='apply.t"
+    },
+    "Avangrid (Iberdrola group: NYSEG, RG&E, United Illuminating, Central Maine Power)": {
+      "since": "2026-12-19",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://iberdrola.wd3.myworkdayjobs.com/wday/cxs/iberdrola/Iberdrola/jobs"
+    },
+    "AtkinsRealis": {
+      "since": "2026-12-19",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://slihrms.wd3.myworkdayjobs.com/wday/cxs/slihrms/Careers/jobs"
+    },
+    "Brookfield Properties": {
+      "since": "2026-12-19",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://brookfield.wd5.myworkdayjobs.com/wday/cxs/brookfield/brookfieldproperties/jobs"
+    },
+    "Clark Construction": {
+      "since": "2026-12-19",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://clark.wd503.myworkdayjobs.com/wday/cxs/clark/ClarkExternal/jobs"
+    },
+    "DPR Construction": {
+      "since": "2026-12-19",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mydpr.wd5.myworkdayjobs.com/wday/cxs/mydpr/11212017/jobs"
+    },
+    "Duke Energy": {
+      "since": "2026-12-19",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://dukeenergy.wd1.myworkdayjobs.com/wday/cxs/dukeenergy/search/jobs"
     }
   },
   "pending_closures": {},
