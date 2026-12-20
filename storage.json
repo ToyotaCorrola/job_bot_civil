@@ -8847,8 +8847,7 @@
         "date": "N/A",
         "id": "successfactors:529667",
         "url": "https://jobs.crh.com/job/Construction-Internship-Austin-%28Spring-2027%29/529667-en_US",
-        "location": "Cedar Park, TX",
-        "closed": "2026-12-20"
+        "location": "Cedar Park, TX"
       },
       {
         "title": "\u2b50\ufe0f Summer Internships 2027: Aggregates, Asphalt, and Quality Control",
@@ -16971,7 +16970,8 @@
         "date": "2026-12-15",
         "id": "successfactors:1426596200",
         "url": "https://kiewitcareers.kiewit.com/MEC/job/Waltham-Mass-Electric-Industrial-Finance-Analyst-Intern-MA-02451/1426596200/",
-        "location": "Waltham, MA +6"
+        "location": "Waltham, MA +6",
+        "closed": "2026-12-20"
       },
       {
         "title": "\u2b50\ufe0f Field/Office Engineer Intern - Kiewit Industrial (Summer 2027)",
@@ -70387,7 +70387,7 @@
   "failing": {
     "Commonwealth of Pennsylvania (PennDOT, DEP)": {
       "since": "2026-12-13",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=pabureau&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=pabureau&sort=PositionTitle&isDescendingSort=false&page=13 (Caus"
     },
     "Los Angeles County (Public Works)": {
       "since": "2026-12-13",
@@ -70395,87 +70395,87 @@
     },
     "NV5": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://allcareers-ticsolutions.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='allcareers-ticsolutions.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnect"
     },
     "Boston Water and Sewer Commission": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-bwsc.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-bwsc.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='c"
     },
     "Civil & Environmental Consultants": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-cecinc.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-cecinc.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host="
     },
     "Cordoba Corporation": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-cordobacorp.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-cordobacorp.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection("
     },
     "Dudek": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-dudek.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-dudek.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='"
     },
     "Dynamic Engineering Consultants": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-dynamicec.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-dynamicec.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(ho"
     },
     "LiRo Group": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-liro.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-liro.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='c"
     },
     "M&J Engineering": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-mjengineers.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-mjengineers.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection("
     },
     "Markon": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-markon.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-markon.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host="
     },
     "MBP": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-mbpce.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-mbpce.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='"
     },
     "Posillico": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-posillicoinc.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-posillicoinc.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection"
     },
     "Quiddity": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://early-careers-quiddity.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='early-careers-quiddity.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnecti"
     },
     "Shawmut Design and Construction": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-shawmut.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-shawmut.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host"
     },
     "Shimmick": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-shimmick.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-shimmick.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(hos"
     },
     "SPC (Schiavone Construction, John P. Picone)": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-spcco.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-spcco.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='"
     },
     "SWCA Environmental Consultants": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-swca.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-swca.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='c"
     },
     "Tighe & Bond": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-tighebond.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-tighebond.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(ho"
     },
     "Welsbach Electric": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-emcorgroup.icims.com/jobs/search?ss=1&searchKeyword=%23wels&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-emcorgroup.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=%23wels&in_iframe=1&pr=0 (Caused by NameResolutionEr"
     },
     "Donohoe Construction": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://jobs-donohoe.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='jobs-donohoe.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='j"
     },
     "Vanir Construction Management": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-vanir.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-vanir.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='"
     },
     "Carollo Engineers": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-carollo.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "SSLError: HTTPSConnectionPool(host='careers-carollo.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAK"
     },
     "Allan Myers": {
       "since": "2026-12-17",
@@ -70487,7 +70487,7 @@
     },
     "CHA Consulting": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://jobs-challp.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='jobs-challp.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='jo"
     },
     "Brasfield & Gorrie": {
       "since": "2026-12-17",
@@ -70499,15 +70499,15 @@
     },
     "Consor Engineers": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-consoreng.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-consoreng.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(ho"
     },
     "Dewberry": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-dewberry.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-dewberry.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(hos"
     },
     "Exponent": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-exponent.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-exponent.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(hos"
     },
     "Colliers Engineering & Design": {
       "since": "2026-12-17",
@@ -70515,11 +70515,11 @@
     },
     "Flatiron Dragados": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-fdcorp.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-fdcorp.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host="
     },
     "Gilbane Building Company": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-gilbaneco.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-gilbaneco.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(ho"
     },
     "ECS Group of Companies": {
       "since": "2026-12-17",
@@ -70531,7 +70531,7 @@
     },
     "Hines": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-hines.icims.com/jobs/search?ss=1&searchKeyword=intern&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-hines.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=intern&in_iframe=1&pr=0 (Caused by NameResolutionError(\"H"
     },
     "Geosyntec Consultants": {
       "since": "2026-12-17",
@@ -70539,19 +70539,19 @@
     },
     "KCI Technologies": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-kci.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-kci.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='ca"
     },
     "Keller North America": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://uscareers-kellerna.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='uscareers-kellerna.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(h"
     },
     "Kleinfelder": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-kleinfelder.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-kleinfelder.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection("
     },
     "Metropolitan Water District of Southern California": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-mwdh2o.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-mwdh2o.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host="
     },
     "Kimley-Horn": {
       "since": "2026-12-17",
@@ -70559,11 +70559,11 @@
     },
     "RS&H": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-rsandh.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-rsandh.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host="
     },
     "Suffolk Construction": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-suffolkconstruction.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-suffolkconstruction.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSCon"
     },
     "Mead & Hunt": {
       "since": "2026-12-17",
@@ -70571,7 +70571,7 @@
     },
     "Toll Brothers": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://jobs-tollbrothers.icims.com/jobs/search?ss=1&searchKeyword=intern&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='jobs-tollbrothers.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=intern&in_iframe=1&pr=0 (Caused by NameResolutionErro"
     },
     "Related Companies": {
       "since": "2026-12-17",
@@ -70583,11 +70583,11 @@
     },
     "VHB": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-vhb.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-vhb.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='ca"
     },
     "Walter P Moore": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-walterpmoore.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-walterpmoore.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection"
     },
     "TRC Companies": {
       "since": "2026-12-17",
@@ -70629,10 +70629,6 @@
       "since": "2026-12-19",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mydpr.wd5.myworkdayjobs.com/wday/cxs/mydpr/11212017/jobs"
     },
-    "Nassau County NY": {
-      "since": "2026-12-19",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=nassaucountyny&sort=PositionTitle&isDescendingSort=false&page=1 "
-    },
     "ERM": {
       "since": "2026-12-19",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://erm.wd3.myworkdayjobs.com/wday/cxs/erm/ERM_Careers/jobs"
@@ -70660,10 +70656,6 @@
     "JLL": {
       "since": "2026-12-19",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jll.wd1.myworkdayjobs.com/wday/cxs/jll/jllcareers/jobs"
-    },
-    "Lendlease": {
-      "since": "2026-12-19",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lendlease.wd3.myworkdayjobs.com/wday/cxs/lendlease/lendleasecareers/jobs"
     },
     "Martin Marietta": {
       "since": "2026-12-19",
@@ -70705,18 +70697,6 @@
       "since": "2026-12-19",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://braunintertec.wd5.myworkdayjobs.com/wday/cxs/braunintertec/BraunIntertecCareers/jobs"
     },
-    "Metropolitan Washington Airports Authority (MWAA)": {
-      "since": "2026-12-19",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mwaa.wd1.myworkdayjobs.com/wday/cxs/mwaa/MWAA/jobs"
-    },
-    "Simpson Strong-Tie": {
-      "since": "2026-12-19",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://strongtie.wd1.myworkdayjobs.com/wday/cxs/strongtie/External/jobs"
-    },
-    "AES": {
-      "since": "2026-12-19",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://aes.wd1.myworkdayjobs.com/wday/cxs/aes/AES_US/jobs"
-    },
     "Bentley Systems": {
       "since": "2026-12-19",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bentleysystems.wd5.myworkdayjobs.com/wday/cxs/bentleysystems/bentley/jobs"
@@ -70727,23 +70707,11 @@
     },
     "King County (Metro, Wastewater Treatment)": {
       "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=kingcounty&sort=PositionTitle&isDescendingSort=false&page=1 (Cau"
-    },
-    "City of Irvine": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=irvine&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=kingcounty&sort=PositionTitle&isDescendingSort=false&page=12 (Ca"
     },
     "Loudoun County VA": {
       "since": "2026-12-20",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=loudoun&sort=PositionTitle&isDescendingSort=false&page=1 (Caused"
-    },
-    "San Mateo County": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sanmateo&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
-    },
-    "San Diego County Water Authority": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sdcwa&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
     },
     "Brookfield Properties": {
       "since": "2026-12-20",
@@ -70753,241 +70721,13 @@
       "since": "2026-12-20",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://clark.wd503.myworkdayjobs.com/wday/cxs/clark/ClarkExternal/jobs"
     },
-    "Skidmore, Owings & Merrill": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://som.wd5.myworkdayjobs.com/wday/cxs/som/External/jobs"
-    },
-    "BART (Bay Area Rapid Transit)": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=bartca&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
-    },
-    "Black & Veatch": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.bv.com', port=443): Max retries exceeded with url: /search/?q=intern&locationsearch=United+States (Caused by ConnectTimeoutError(<HTTPSConnection(host"
-    },
-    "Cemex USA": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.cemex.com', port=443): Max retries exceeded with url: /search/?q=intern&optionsFacetsDD_country=US (Caused by ConnectTimeoutError(<HTTPSConnection(host='"
-    },
-    "City of Boston": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=boston&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
-    },
-    "City of Long Beach (Port, Public Works, Utilities)": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=longbeach&sort=PositionTitle&isDescendingSort=false&page=1 (Caus"
-    },
-    "City of Los Angeles (LADWP, LA Sanitation, Engineering, Port, LAWA)": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=lacity&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
-    },
-    "City of Philadelphia civil service (Water Department, Streets)": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=phila&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
-    },
-    "City of San Diego": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sandiego&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
-    },
-    "City of San Jose": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sanjoseca&sort=PositionTitle&isDescendingSort=false&page=1 (Caus"
-    },
-    "County of Orange CA (OC Public Works)": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=oc&sort=PositionTitle&isDescendingSort=false&page=1 (Caused by C"
-    },
-    "CRH Americas": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.crh.com', port=443): Max retries exceeded with url: /search/?q=intern&locationsearch=United+States (Caused by ConnectTimeoutError(<HTTPSConnection(host='"
-    },
-    "EBMUD (East Bay Municipal Utility District)": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=ebmud&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
-    },
-    "Fairfax County": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=fairfaxcounty&sort=PositionTitle&isDescendingSort=false&page=1 ("
-    },
-    "GPI (Greenman-Pedersen)": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://secure4.saashr.com/ta/rest/ui/recruitment/companies/%7C6162827/job-requisitions?offset=1&size=100&ein_id=68164544"
-    },
-    "Halff": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://halff.rec.pro.ukg.net/HAL1501HAIC/JobBoard/44c6b7ed-cc49-4627-8bf6-667350b560ee/JobBoardView/LoadSearchResults"
-    },
-    "LA Metro": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=lametro&sort=PositionTitle&isDescendingSort=false&page=1 (Caused"
-    },
-    "Maryland DOT (SHA, MTA, MDTA, Port)": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=mdotmd&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
-    },
-    "MBTA": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=mbtama&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
-    },
-    "Montgomery County MD": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=montgomerycountymd&sort=PositionTitle&isDescendingSort=false&pag"
-    },
-    "New Jersey Turnpike Authority": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://prd01-hcm01.prd.mykronos.com/ta/rest/ui/recruitment/companies/%7C6114092/job-requisitions?offset=1&size=100"
-    },
-    "New York State agencies - internships (StateJobsNY)": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='statejobs.ny.gov', port=443): Max retries exceeded with url: /public/vacancyTable.cfm?searchResults=Yes&isInternship=Yes (Caused by ConnectTimeoutError(<HTTPS"
-    },
-    "New York State Thruway Authority": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='statejobs.ny.gov', port=443): Max retries exceeded with url: /public/vacancyTable.cfm?searchResults=Yes&AgID=327 (Caused by ConnectTimeoutError(<HTTPSConnecti"
-    },
-    "NYS Department of Environmental Conservation": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='statejobs.ny.gov', port=443): Max retries exceeded with url: /public/vacancyTable.cfm?searchResults=Yes&AgID=49 (Caused by ConnectTimeoutError(<HTTPSConnectio"
-    },
-    "NYSDOT (New York State Department of Transportation)": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='statejobs.ny.gov', port=443): Max retries exceeded with url: /public/vacancyTable.cfm?searchResults=Yes&AgID=140 (Caused by ConnectTimeoutError(<HTTPSConnecti"
-    },
-    "San Diego County": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sdcounty&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
-    },
-    "Valley Water (Santa Clara Valley Water District)": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=scvwd&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
-    },
-    "Barton & Loguidice": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://secure7.saashr.com/ta/rest/ui/recruitment/companies/%7C6206147/job-requisitions?offset=1&size=100"
-    },
-    "AC Transit": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=actransit&sort=PositionTitle&isDescendingSort=false&page=1 (Caus"
-    },
-    "C.W. Driver Companies": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://secure6.saashr.com/ta/rest/ui/recruitment/companies/%7C6161184/job-requisitions?offset=1&size=100"
-    },
-    "City of Pasadena": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=pasadena&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
-    },
-    "Conti Federal Services": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://secure7.saashr.com/ta/rest/ui/recruitment/companies/%7C6209239/job-requisitions?offset=1&size=100"
-    },
-    "City of Sacramento": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=saccity&sort=PositionTitle&isDescendingSort=false&page=1 (Caused"
-    },
-    "City of Santa Monica": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=santamonica&sort=PositionTitle&isDescendingSort=false&page=1 (Ca"
-    },
-    "Contra Costa Water District": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=ccwater&sort=PositionTitle&isDescendingSort=false&page=1 (Caused"
-    },
-    "Grunley Construction": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://secure2.entertimeonline.com/ta/rest/ui/recruitment/companies/%7CGrunley/job-requisitions?offset=1&size=100"
-    },
-    "Empire State Development": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='statejobs.ny.gov', port=443): Max retries exceeded with url: /public/vacancyTable.cfm?searchResults=Yes&AgID=188 (Caused by ConnectTimeoutError(<HTTPSConnecti"
-    },
-    "LJB (Aldea Services)": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://secure7.saashr.com/ta/rest/ui/recruitment/companies/%7C6212228/job-requisitions?offset=1&size=100"
-    },
     "Irvine Ranch Water District": {
       "since": "2026-12-20",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=irwd&sort=PositionTitle&isDescendingSort=false&page=1 (Caused by"
     },
-    "Metrolink (SCRRA)": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=scrra&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
-    },
-    "Ninyo & Moore": {
-      "since": "2026-12-20",
-      "error": "ReadTimeout: HTTPSConnectionPool(host='ninyoandmoore.com', port=443): Read timed out. (read timeout=30)"
-    },
-    "Orange County Sanitation District": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=ocsan&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
-    },
-    "Port of Oakland": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=portoakland&sort=PositionTitle&isDescendingSort=false&page=1 (Ca"
-    },
     "Sacramento County": {
       "since": "2026-12-20",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sacramento&sort=PositionTitle&isDescendingSort=false&page=1 (Cau"
-    },
-    "SANDAG": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sandag&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
-    },
-    "Santa Clara County": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=santaclara&sort=PositionTitle&isDescendingSort=false&page=1 (Cau"
-    },
-    "Battery Park City Authority": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='statejobs.ny.gov', port=443): Max retries exceeded with url: /public/vacancyTable.cfm?searchResults=Yes&AgID=545 (Caused by ConnectTimeoutError(<HTTPSConnecti"
-    },
-    "Capitol Paving of DC": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='capitolpaving.com', port=443): Max retries exceeded with url: /careers/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='capitolpaving.com', port=443) at"
-    },
-    "City of Berkeley": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=berkeley&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
-    },
-    "City of Stamford CT": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=stamfordct&sort=PositionTitle&isDescendingSort=false&page=1 (Cau"
-    },
-    "Entech Engineering": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://secure7.saashr.com/ta/rest/ui/recruitment/companies/%7C6210112/job-requisitions?offset=1&size=100"
-    },
-    "LSA Associates": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://lsaassoc.rec.pro.ukg.net/LSA1500LSAS/JobBoard/7c453ef1-cb3e-49f6-8cc6-215fde2c8147/JobBoardView/LoadSearchResults"
-    },
-    "Miyamoto International": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://mymiyamoto.rec.pro.ukg.net/MIY1500MOTO/JobBoard/9849ea93-8614-4ac2-a14a-aad11b39ba5f/JobBoardView/LoadSearchResults"
-    },
-    "Roebbelen Contracting": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://secure6.saashr.com/ta/rest/ui/recruitment/companies/%7C6176321/job-requisitions?offset=1&size=100"
-    },
-    "MHP Structural Engineers": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mhpse.com', port=443): Max retries exceeded with url: /careers/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mhpse.com', port=443) at 0x7f68f"
-    },
-    "Snyder Langston": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='snyderlangston.com', port=443): Max retries exceeded with url: /careers/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='snyderlangston.com', port=443) "
-    },
-    "Autodesk": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs"
-    },
-    "Essential Utilities (Aqua, Peoples)": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://aquaamerica.wd5.myworkdayjobs.com/wday/cxs/aquaamerica/Essential_Careers/jobs"
-    },
-    "Freese and Nichols": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://freese.wd1.myworkdayjobs.com/wday/cxs/freese/Freese_Nichols_External/jobs"
     },
     "NYC School Construction Authority": {
       "since": "2026-12-20",
@@ -71005,183 +70745,20 @@
       "since": "2026-12-20",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://wje.wd1.myworkdayjobs.com/wday/cxs/wje/Careers/jobs"
     },
-    "BKF Engineers": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/bkfengineers/jobs"
-    },
     "California Water Service (Cal Water)": {
       "since": "2026-12-20",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://calwatergroup.wd5.myworkdayjobs.com/wday/cxs/calwatergroup/CWSG/jobs"
-    },
-    "Consigli Construction": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/consigli-construction-1/jobs"
     },
     "Cumming Group": {
       "since": "2026-12-20",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cumminggroup.wd1.myworkdayjobs.com/wday/cxs/cumminggroup/CMGI/jobs"
     },
-    "DeSilva Gates Construction": {
+    "Tishman Speyer": {
       "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/desilva-gates/jobs"
-    },
-    "Dimeo Construction": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/dimeo/jobs"
-    },
-    "Geo-Technology Associates": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/geo-technology-associates-inc/jobs"
-    },
-    "LaBella Associates": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/labella-associates/jobs"
-    },
-    "Monadnock Construction": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/monadnock-construction/jobs"
-    },
-    "CP Engineers": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/cp-engineers/jobs"
-    },
-    "Dellbrook JKS": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/dellbrookjks/jobs"
-    },
-    "Geocomp": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cgg.wd103.myworkdayjobs.com/wday/cxs/cgg/geocompcareers/jobs"
-    },
-    "InSite Engineering": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/insite-engineering/jobs"
-    },
-    "Morris & Ritchie Associates": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/morrisand-ritchie-associates-inc/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ts.wd5.myworkdayjobs.com/wday/cxs/ts/tishmanspeyer/jobs"
     }
   },
-  "pending_closures": {
-    "Harkins Builders": {
-      "since": "2026-12-20T11:00-05:00",
-      "keys": [
-        "html:https://harkinsbuilders.com/careers/current-openings/account-executive/",
-        "html:https://harkinsbuilders.com/careers/current-openings/project-development-manager/",
-        "html:https://harkinsbuilders.com/careers/current-openings/summer-2026-field-intern-2/",
-        "html:https://harkinsbuilders.com/careers/current-openings/summer-2027-field-intern-2/",
-        "html:https://harkinsbuilders.com/careers/current-openings/summer-2027-field-intern-3/",
-        "html:https://harkinsbuilders.com/careers/current-openings/summer-2027-field-intern-4/",
-        "html:https://harkinsbuilders.com/careers/current-openings/summer-2027-field-intern-5/",
-        "html:https://harkinsbuilders.com/careers/current-openings/summer-2027-field-intern/",
-        "html:https://harkinsbuilders.com/careers/current-openings/talent-acquisition-specialist/",
-        "html:https://harkinsbuilders.com/careers/current-openings/winter-2027-field-intern/"
-      ]
-    },
-    "John Moriarty & Associates": {
-      "since": "2026-12-20T11:01-05:00",
-      "keys": [
-        "html:https://www.jm-a.com/careers/job-listing/assistant-project-manager-2/",
-        "html:https://www.jm-a.com/careers/job-listing/assistant-project-manager/",
-        "html:https://www.jm-a.com/careers/job-listing/assistant-superintendent-arlington-va/",
-        "html:https://www.jm-a.com/careers/job-listing/assistant-superintendent/",
-        "html:https://www.jm-a.com/careers/job-listing/field-engineer-raleigh/",
-        "html:https://www.jm-a.com/careers/job-listing/field-engineer/",
-        "html:https://www.jm-a.com/careers/job-listing/office-engineer-raleigh/",
-        "html:https://www.jm-a.com/careers/job-listing/office-engineer-state-college-pa/",
-        "html:https://www.jm-a.com/careers/job-listing/safety-coordinator/",
-        "html:https://www.jm-a.com/careers/job-listing/safety-manager/",
-        "html:https://www.jm-a.com/careers/job-listing/superintendent/"
-      ]
-    },
-    "L.F. Jennings": {
-      "since": "2026-12-20T11:01-05:00",
-      "keys": [
-        "html:title:Concrete Positions Available \u2013 DMV",
-        "html:title:Estimator (Multifamily) \u2013 Falls Church, Virginia",
-        "html:title:Heavy Equipment Mechanic \u2013 Manassas, Virginia",
-        "html:title:Preconstruction Manager (Multifamily) \u2013 Falls Church, Virginia",
-        "html:title:Preconstruction Manager \u2013 Falls Church, Virginia",
-        "html:title:Senior Preconstruction Manager \u2013 Falls Church, Virginia",
-        "html:title:Superintendent \u2013 Richmond, VA"
-      ]
-    },
-    "Level 10 Construction": {
-      "since": "2026-12-20T11:01-05:00",
-      "keys": [
-        "html:https://level10gc.com/jobs/17490",
-        "html:https://level10gc.com/jobs/cost-engineer",
-        "html:https://level10gc.com/jobs/cost-engineer-2",
-        "html:https://level10gc.com/jobs/field-engineer",
-        "html:https://level10gc.com/jobs/project-engineer",
-        "html:https://level10gc.com/jobs/senior-field-engineer",
-        "html:https://level10gc.com/jobs/senior-superintendent",
-        "html:https://level10gc.com/jobs/sr-cost-engineer",
-        "html:https://level10gc.com/jobs/sr-cost-engineer-2",
-        "html:https://level10gc.com/jobs/sr-project-engineer-2",
-        "html:https://level10gc.com/jobs/superintendent",
-        "html:https://level10gc.com/jobs/superintendent-healthcare-t-i"
-      ]
-    },
-    "Manafort Brothers": {
-      "since": "2026-12-20T11:02-05:00",
-      "keys": [
-        "html:title:Design Build Program Manager",
-        "html:title:Estimator",
-        "html:title:Project Engineer",
-        "html:title:Project Manager",
-        "html:title:Quality Control Technician/Manager",
-        "html:title:Safety Manager",
-        "html:title:Schedule Manager",
-        "html:title:Senior Estimator \u2013 Transportation",
-        "html:title:Superintendent"
-      ]
-    },
-    "Hancock Associates": {
-      "since": "2026-12-20T11:13-05:00",
-      "keys": [
-        "html:title:Project Land Surveyor",
-        "html:title:Project Manager, Engineering",
-        "html:title:Project Manager, Surveying",
-        "html:title:Talent Recruiter"
-      ]
-    },
-    "Land Design Consultants (LDC)": {
-      "since": "2026-12-20T11:14-05:00",
-      "keys": [
-        "html:title:Landscape Architect/Planner I, II or III",
-        "html:title:Maryland Licensed Professional Land Surveyor (PLS)",
-        "html:title:Project Engineer, Land Development",
-        "html:title:Project Manager, Land Development",
-        "html:title:Project Manager, Landscape Architecture"
-      ]
-    },
-    "Murphy Burr Curry": {
-      "since": "2026-12-20T11:15-05:00",
-      "keys": [
-        "html:title:CAD/Revit Specialist (Structural Design Focus) Position",
-        "html:title:Junior Engineer Position",
-        "html:title:Project Engineer Position",
-        "html:title:Project Manager/Structural Engineer Job Description",
-        "html:title:Senior Project Engineer or Senior Structural Engineer Job Description"
-      ]
-    },
-    "Najarian Associates": {
-      "since": "2026-12-20T11:15-05:00",
-      "keys": [
-        "html:https://www.najarian.com/jobs/construction-inspector-f-t/",
-        "html:https://www.najarian.com/jobs/licensed-professional-engineer-pe/"
-      ]
-    },
-    "Rockridge Geotechnical": {
-      "since": "2026-12-20T11:15-05:00",
-      "keys": [
-        "html:title:Geotechnical Engineer Intern",
-        "html:title:Geotechnical Field Technician",
-        "html:title:Geotechnical Staff Engineer"
-      ]
-    }
-  },
+  "pending_closures": {},
   "checked": {
     "Allan Myers": "2026-12-17",
     "American Water": "2026-12-20",
@@ -71269,7 +70846,7 @@
     "Mead & Hunt": "2026-12-17",
     "Metropolitan Water District of Southern California": "2026-12-17",
     "Metropolitan Water Reclamation District of Greater Chicago": "2026-12-20",
-    "Metropolitan Washington Airports Authority (MWAA)": "2026-12-19",
+    "Metropolitan Washington Airports Authority (MWAA)": "2026-12-20",
     "Michels": "2026-12-20",
     "Michael Baker International": "2026-12-20",
     "MBTA": "2026-12-20",
@@ -71303,7 +70880,7 @@
     "San Diego County": "2026-12-20",
     "SEPTA": "2026-12-20",
     "Skanska USA": "2026-12-17",
-    "Simpson Strong-Tie": "2026-12-19",
+    "Simpson Strong-Tie": "2026-12-20",
     "Sound Transit": "2026-12-20",
     "Southland Holdings": "2026-12-20",
     "Stanley Consultants": "2026-12-20",
@@ -71358,7 +70935,7 @@
     "Callahan Construction Managers": "2026-12-20",
     "CBG Building Company": "2026-12-20",
     "City of Cambridge MA": "2026-12-20",
-    "City of Irvine": "2026-12-19",
+    "City of Irvine": "2026-12-20",
     "City of Pasadena": "2026-12-20",
     "City of Sacramento": "2026-12-20",
     "Civil & Environmental Consultants": "2026-12-17",
@@ -71458,8 +71035,8 @@
     "Rick Engineering": "2026-12-20",
     "Roux": "2026-12-20",
     "S&ME": "2026-12-20",
-    "San Diego County Water Authority": "2026-12-19",
-    "Nassau County NY": "2026-12-19",
+    "San Diego County Water Authority": "2026-12-20",
+    "Nassau County NY": "2026-12-20",
     "SANDAG": "2026-12-20",
     "Schnabel Engineering": "2026-12-20",
     "Shannon & Wilson": "2026-12-20",
@@ -71653,18 +71230,18 @@
     "Sacramento County": "2026-12-20",
     "Tipping Structural Engineers": "2026-12-20",
     "Geocomp": "2026-12-20",
-    "AES": "2026-12-19",
+    "AES": "2026-12-20",
     "Avangrid (Iberdrola group: NYSEG, RG&E, United Illuminating, Central Maine Power)": "2026-12-19",
     "Duke Energy": "2026-12-19",
     "Essential Utilities (Aqua, Peoples)": "2026-12-20",
     "Freese and Nichols": "2026-12-20",
     "HITT Contracting": "2026-12-19",
-    "Lendlease": "2026-12-19",
+    "Lendlease": "2026-12-20",
     "NYC School Construction Authority": "2026-12-20",
     "Prologis": "2026-12-20",
     "Braun Intertec": "2026-12-19",
     "Port of Oakland": "2026-12-20",
-    "San Mateo County": "2026-12-19",
+    "San Mateo County": "2026-12-20",
     "Bentley Systems": "2026-12-19",
     "AtkinsRealis": "2026-12-19",
     "Brookfield Properties": "2026-12-19",
@@ -71678,7 +71255,7 @@
     "Martin Marietta": "2026-12-19",
     "JLL": "2026-12-19",
     "Montrose Environmental": "2026-12-19",
-    "Skidmore, Owings & Merrill": "2026-12-19",
+    "Skidmore, Owings & Merrill": "2026-12-20",
     "Parsons": "2026-12-19",
     "SLR Consulting": "2026-12-19",
     "Swinerton": "2026-12-19",
