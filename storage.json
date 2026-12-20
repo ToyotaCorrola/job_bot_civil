@@ -70387,11 +70387,11 @@
   "failing": {
     "Commonwealth of Pennsylvania (PennDOT, DEP)": {
       "since": "2026-12-13",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=pabureau&sort=PositionTitle&isDescendingSort=false&page=13 (Caus"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=pabureau&sort=PositionTitle&isDescendingSort=false&page=5 (Cause"
     },
     "Los Angeles County (Public Works)": {
       "since": "2026-12-13",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=lacounty&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=lacounty&sort=PositionTitle&isDescendingSort=false&page=8 (Cause"
     },
     "NV5": {
       "since": "2026-12-17",
@@ -70475,7 +70475,7 @@
     },
     "Carollo Engineers": {
       "since": "2026-12-17",
-      "error": "SSLError: HTTPSConnectionPool(host='careers-carollo.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAK"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-carollo.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host"
     },
     "Allan Myers": {
       "since": "2026-12-17",
@@ -70601,10 +70601,6 @@
       "since": "2026-12-17",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ohla-usa.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.ohla"
     },
-    "Baltimore County MD": {
-      "since": "2026-12-17",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=baltimorecounty&sort=PositionTitle&isDescendingSort=false&page=1"
-    },
     "Delve Underground": {
       "since": "2026-12-17",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/delve-underground-careers/jobs?page=0&pageSize=100"
@@ -70644,10 +70640,6 @@
     "Heidelberg Materials": {
       "since": "2026-12-19",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://heidelbergmaterials.wd3.myworkdayjobs.com/wday/cxs/heidelbergmaterials/Global_HM_Career_Site/jobs"
-    },
-    "HITT Contracting": {
-      "since": "2026-12-19",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hitt.wd503.myworkdayjobs.com/wday/cxs/hitt/HITT/jobs"
     },
     "HNTB": {
       "since": "2026-12-19",
@@ -70701,18 +70693,6 @@
       "since": "2026-12-19",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bentleysystems.wd5.myworkdayjobs.com/wday/cxs/bentleysystems/bentley/jobs"
     },
-    "Duke Energy": {
-      "since": "2026-12-19",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://dukeenergy.wd1.myworkdayjobs.com/wday/cxs/dukeenergy/search/jobs"
-    },
-    "King County (Metro, Wastewater Treatment)": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=kingcounty&sort=PositionTitle&isDescendingSort=false&page=12 (Ca"
-    },
-    "Loudoun County VA": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=loudoun&sort=PositionTitle&isDescendingSort=false&page=1 (Caused"
-    },
     "Brookfield Properties": {
       "since": "2026-12-20",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://brookfield.wd5.myworkdayjobs.com/wday/cxs/brookfield/brookfieldproperties/jobs"
@@ -70721,41 +70701,49 @@
       "since": "2026-12-20",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://clark.wd503.myworkdayjobs.com/wday/cxs/clark/ClarkExternal/jobs"
     },
-    "Irvine Ranch Water District": {
-      "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=irwd&sort=PositionTitle&isDescendingSort=false&page=1 (Caused by"
-    },
     "Sacramento County": {
       "since": "2026-12-20",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sacramento&sort=PositionTitle&isDescendingSort=false&page=1 (Cau"
-    },
-    "NYC School Construction Authority": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nycsca.wd1.myworkdayjobs.com/wday/cxs/nycsca/External_Career_Site/jobs"
-    },
-    "Prologis": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://prologis.wd5.myworkdayjobs.com/wday/cxs/prologis/Prologis_External_Careers/jobs"
-    },
-    "Thornton Tomasetti": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tt.wd503.myworkdayjobs.com/wday/cxs/tt/ThorntonTomasetti/jobs"
-    },
-    "Wiss, Janney, Elstner Associates": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://wje.wd1.myworkdayjobs.com/wday/cxs/wje/Careers/jobs"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sacramento&sort=PositionTitle&isDescendingSort=false&page=4 (Cau"
     },
     "California Water Service (Cal Water)": {
       "since": "2026-12-20",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://calwatergroup.wd5.myworkdayjobs.com/wday/cxs/calwatergroup/CWSG/jobs"
     },
-    "Cumming Group": {
+    "City of Philadelphia civil service (Water Department, Streets)": {
       "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cumminggroup.wd1.myworkdayjobs.com/wday/cxs/cumminggroup/CMGI/jobs"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=phila&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
     },
-    "Tishman Speyer": {
+    "County of Orange CA (OC Public Works)": {
       "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ts.wd5.myworkdayjobs.com/wday/cxs/ts/tishmanspeyer/jobs"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=oc&sort=PositionTitle&isDescendingSort=false&page=2 (Caused by C"
+    },
+    "Maryland DOT (SHA, MTA, MDTA, Port)": {
+      "since": "2026-12-20",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=mdotmd&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
+    },
+    "MBTA": {
+      "since": "2026-12-20",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=mbtama&sort=PositionTitle&isDescendingSort=false&page=3 (Caused "
+    },
+    "Metrolink (SCRRA)": {
+      "since": "2026-12-20",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=scrra&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
+    },
+    "San Diego County Water Authority": {
+      "since": "2026-12-20",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sdcwa&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
+    },
+    "AES": {
+      "since": "2026-12-20",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://aes.wd1.myworkdayjobs.com/wday/cxs/aes/AES_US/jobs"
+    },
+    "Freese and Nichols": {
+      "since": "2026-12-20",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://freese.wd1.myworkdayjobs.com/wday/cxs/freese/Freese_Nichols_External/jobs"
+    },
+    "Lendlease": {
+      "since": "2026-12-20",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lendlease.wd3.myworkdayjobs.com/wday/cxs/lendlease/lendleasecareers/jobs"
     }
   },
   "pending_closures": {},
@@ -70836,7 +70824,7 @@
     "Kleinfelder": "2026-12-17",
     "KPFF": "2026-12-20",
     "Langan": "2026-12-20",
-    "King County (Metro, Wastewater Treatment)": "2026-12-19",
+    "King County (Metro, Wastewater Treatment)": "2026-12-20",
     "Layton Construction": "2026-12-20",
     "LJA Engineering": "2026-12-20",
     "LA Metro": "2026-12-20",
@@ -70921,7 +70909,7 @@
     "Anchor QEA": "2026-12-20",
     "Apex Companies": "2026-12-20",
     "Barton & Loguidice": "2026-12-20",
-    "Baltimore County MD": "2026-12-17",
+    "Baltimore County MD": "2026-12-20",
     "BL Companies": "2026-12-20",
     "Boston Water and Sewer Commission": "2026-12-17",
     "BKF Engineers": "2026-12-20",
@@ -71017,7 +71005,7 @@
     "Moffatt & Nichol": "2026-12-20",
     "Monadnock Construction": "2026-12-20",
     "Morley Builders": "2026-12-20",
-    "Loudoun County VA": "2026-12-19",
+    "Loudoun County VA": "2026-12-20",
     "Nicholson Construction": "2026-12-20",
     "Ninyo & Moore": "2026-12-20",
     "OCTA (Orange County Transportation Authority)": "2026-12-20",
@@ -71232,10 +71220,10 @@
     "Geocomp": "2026-12-20",
     "AES": "2026-12-20",
     "Avangrid (Iberdrola group: NYSEG, RG&E, United Illuminating, Central Maine Power)": "2026-12-19",
-    "Duke Energy": "2026-12-19",
+    "Duke Energy": "2026-12-20",
     "Essential Utilities (Aqua, Peoples)": "2026-12-20",
     "Freese and Nichols": "2026-12-20",
-    "HITT Contracting": "2026-12-19",
+    "HITT Contracting": "2026-12-20",
     "Lendlease": "2026-12-20",
     "NYC School Construction Authority": "2026-12-20",
     "Prologis": "2026-12-20",
