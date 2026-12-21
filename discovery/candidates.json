@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-21",
   "sources": [
     "enr",
     "seeds"
   ],
   "stats": {
     "considered": 405,
-    "tracked": 95,
+    "tracked": 94,
     "with_board": 10,
     "with_internships": 2,
     "name_only": 2,
-    "unresolved": 298,
-    "new": 310
+    "unresolved": 299,
+    "new": 1
   },
   "candidates": [
     {
@@ -34,7 +34,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "AB Consultants",
@@ -52,11 +52,11 @@
       "internships": null,
       "internship_titles": [],
       "evidence": null,
-      "reason": "no board linked from its site (7 pages) or found under its name",
+      "reason": "site unreachable: https://www.abconsultantsinc.com/ unreachable (ConnectionError)",
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "ACT Engineers",
@@ -75,10 +75,12 @@
       "internship_titles": [],
       "evidence": null,
       "reason": "site unreachable: https://www.actengineers.com/ unreachable (ConnectionError)",
-      "notes": [],
+      "notes": [
+        "guessed ashby 'act' rejected: it belongs to act.ai"
+      ],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Adams Rehmann & Heggan",
@@ -92,7 +94,7 @@
       "link": "https://job-boards.greenhouse.io/ziprecruiter",
       "row": "Adams Rehmann & Heggan,https://job-boards.greenhouse.io/ziprecruiter,@greenhouse",
       "verified": true,
-      "postings": 47,
+      "postings": 39,
       "internships": 1,
       "internship_titles": [
         "Software Engineer - Intern"
@@ -102,7 +104,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "AECOM Hunt",
@@ -129,7 +131,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "AGS",
@@ -151,7 +153,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "AJD Construction",
@@ -173,7 +175,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Alaimo Group",
@@ -195,7 +197,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Alpha Corporation",
@@ -219,7 +221,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "AmerCom",
@@ -241,7 +243,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Americon",
@@ -263,7 +265,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Ames Construction",
@@ -285,7 +287,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "AMG & Associates",
@@ -307,7 +309,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Arlington County VA",
@@ -329,7 +331,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Arora and Associates",
@@ -351,7 +353,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Arup",
@@ -380,7 +382,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "ATCS",
@@ -402,7 +404,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Atlas Technical Consultants",
@@ -427,11 +429,11 @@
       "internships": null,
       "internship_titles": [],
       "evidence": null,
-      "reason": "no board linked from its site (7 pages) or found under its name",
+      "reason": "no board linked from its site (8 pages) or found under its name",
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "AvalonBay Communities",
@@ -453,7 +455,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Baker Construction",
@@ -475,7 +477,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Balfour Beatty US",
@@ -503,7 +505,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Bayside Engineering",
@@ -525,7 +527,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "BCCI Construction",
@@ -543,11 +545,11 @@
       "internships": null,
       "internship_titles": [],
       "evidence": null,
-      "reason": "site blocked: Cloudflare bot wall on https://bcciconst.com/jobs",
+      "reason": "no board linked from its site (8 pages) or found under its name",
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Bellecci & Associates",
@@ -569,7 +571,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Benchmark Builders",
@@ -591,7 +593,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Berkel & Company",
@@ -613,7 +615,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Biggs Cardosa Associates",
@@ -635,7 +637,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Biohabitats",
@@ -649,7 +651,7 @@
       "link": "https://secure7.saashr.com/ta/6219531.careers?CareersSearch",
       "row": "Biohabitats,https://secure7.saashr.com/ta/6219531.careers?CareersSearch,@ukgready",
       "verified": true,
-      "postings": 4,
+      "postings": 5,
       "internships": 1,
       "internship_titles": [
         "Interdisciplinary Intern"
@@ -659,7 +661,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Bognet Construction",
@@ -681,7 +683,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Bowdoin Construction",
@@ -703,7 +705,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Bowne AE&T Group",
@@ -725,7 +727,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Bradshaw Construction",
@@ -747,7 +749,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Bravo Builders",
@@ -771,7 +773,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Briggs Engineering & Testing",
@@ -793,7 +795,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Bright View Engineering",
@@ -815,7 +817,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Brinkerhoff Environmental Services",
@@ -833,11 +835,11 @@
       "internships": null,
       "internship_titles": [],
       "evidence": null,
-      "reason": "no board linked from its site (7 pages) or found under its name",
+      "reason": "site unreachable: https://www.brinkenv.com/ unreachable (ConnectionError)",
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Brudis & Associates",
@@ -859,7 +861,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "BSK Associates",
@@ -881,7 +883,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Buch Construction",
@@ -905,7 +907,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Buehler Engineering",
@@ -927,7 +929,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Build Group",
@@ -951,7 +953,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Buro Happold",
@@ -979,7 +981,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "California High-Speed Rail Authority",
@@ -1001,7 +1003,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Carlson, Barbee & Gibson",
@@ -1023,7 +1025,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "CBRE",
@@ -1052,7 +1054,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "CDR Maguire",
@@ -1074,7 +1076,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Chapman Construction/Design",
@@ -1096,7 +1098,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Chappell Engineering Associates",
@@ -1118,7 +1120,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Charles P. Johnson & Associates",
@@ -1140,7 +1142,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Chemung Contracting",
@@ -1162,7 +1164,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Childs Engineering",
@@ -1184,7 +1186,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Civiltec Engineering",
@@ -1206,7 +1208,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Clayco",
@@ -1229,11 +1231,11 @@
       "internships": null,
       "internship_titles": [],
       "evidence": null,
-      "reason": "no board linked from its site (7 pages) or found under its name",
+      "reason": "no board linked from its site (8 pages) or found under its name",
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "CNY Group",
@@ -1255,7 +1257,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Coakley & Williams Construction",
@@ -1277,7 +1279,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Colas USA",
@@ -1299,7 +1301,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Commodore Builders",
@@ -1321,7 +1323,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Conco",
@@ -1343,7 +1345,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Consulting Engineer Services",
@@ -1365,7 +1367,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "COWI North America",
@@ -1387,7 +1389,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Cranshaw Construction",
@@ -1409,7 +1411,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Crisdel Group",
@@ -1431,7 +1433,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Crosby Group",
@@ -1455,7 +1457,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "CTA Construction Managers",
@@ -1477,7 +1479,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "D'Annunzio & Sons",
@@ -1499,7 +1501,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "D.F. Pray",
@@ -1521,7 +1523,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "D.W. White Construction",
@@ -1543,7 +1545,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Daft McCune Walker",
@@ -1565,7 +1567,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "DC Government (DDOT, DPW, DOEE)",
@@ -1587,7 +1589,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "DeFoe Corp",
@@ -1609,7 +1611,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Del Amo Construction",
@@ -1631,7 +1633,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "DeMatteis Organizations",
@@ -1653,7 +1655,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Denver Water",
@@ -1675,7 +1677,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "DKS Associates",
@@ -1697,7 +1699,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Dome Construction",
@@ -1719,7 +1721,36 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Dragados USA",
+      "website": "https://www.dragados-usa.com",
+      "source": "enr",
+      "enr_list": "Top 400 Contractors",
+      "rank": null,
+      "hq": "",
+      "offices": [
+        "NYC",
+        "LA",
+        "SF"
+      ],
+      "board": "ukg",
+      "link": "https://recruiting.ultipro.com/DRA1001DRAGA/JobBoard/6b3d3550-c9ae-473d-8059-993d67c4769d/",
+      "row": "Dragados USA,https://recruiting.ultipro.com/DRA1001DRAGA/JobBoard/6b3d3550-c9ae-473d-8059-993d67c4769d/,@ukg->FILTER:intern",
+      "verified": true,
+      "postings": 82,
+      "internships": 0,
+      "internship_titles": [],
+      "evidence": "linked from https://www.fdcorp.com/en/careers",
+      "reason": null,
+      "notes": [
+        "icims 'fdcorp' could not be read: HTTPSConnectionPool(host='careers-fdcorp.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='careers-fdcorp.i",
+        "icims 'fdcorpcan' could not be read: HTTPSConnectionPool(host='careers-fdcorpcan.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='careers-fdcor"
+      ],
+      "similar_to": null,
+      "first_seen": "2026-12-21",
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Dresdner Robin",
@@ -1741,7 +1772,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "E&LP",
@@ -1763,7 +1794,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Engenuity Infrastructure",
@@ -1785,7 +1816,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Engineers Design Group",
@@ -1807,7 +1838,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "EnviroTrac",
@@ -1829,7 +1860,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Epic Management",
@@ -1851,7 +1882,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Erickson-Hall Construction",
@@ -1873,7 +1904,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Erland Construction",
@@ -1895,7 +1926,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Foley Buhl Roberts & Associates",
@@ -1917,7 +1948,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Fontaine Bros",
@@ -1939,7 +1970,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Forrester Construction",
@@ -1961,7 +1992,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Fort Myer Construction",
@@ -1983,7 +2014,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "FPM Group",
@@ -2005,7 +2036,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Fullmer Construction",
@@ -2027,7 +2058,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "GACE Consulting Engineers",
@@ -2049,7 +2080,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Gale Associates",
@@ -2071,7 +2102,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Gedeon GRC Consulting",
@@ -2093,7 +2124,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Geiger Engineers",
@@ -2115,7 +2146,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "GeoPentech",
@@ -2137,7 +2168,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "George Harms Construction",
@@ -2159,7 +2190,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Ghilotti Bros",
@@ -2181,7 +2212,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Ghirardelli Associates",
@@ -2203,7 +2234,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Gramercy Group",
@@ -2225,7 +2256,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Green International Affiliates",
@@ -2247,7 +2278,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Greyhawk",
@@ -2269,7 +2300,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Griffith Company",
@@ -2291,7 +2322,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "H2M architects + engineers",
@@ -2313,7 +2344,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Haley & Aldrich",
@@ -2335,7 +2366,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Halmar International",
@@ -2357,7 +2388,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Hathaway Dinwiddie",
@@ -2379,7 +2410,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "HMH Engineers",
@@ -2401,7 +2432,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Hoar Construction",
@@ -2423,7 +2454,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Hohbach-Lewin",
@@ -2445,7 +2476,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Holbert Apple Associates",
@@ -2467,7 +2498,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Hollister Construction Services",
@@ -2489,7 +2520,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Hope Furrer Associates",
@@ -2511,7 +2542,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Horsley Witten Group",
@@ -2533,7 +2564,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Hoyle Tanner",
@@ -2555,7 +2586,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Hudson Meridian Construction Group",
@@ -2577,7 +2608,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Hunsaker & Associates",
@@ -2599,7 +2630,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Hunter Roberts Construction Group",
@@ -2621,7 +2652,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "IDS Group",
@@ -2643,7 +2674,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "IH Engineers",
@@ -2665,7 +2696,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Iteris",
@@ -2687,7 +2718,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "J-Track",
@@ -2709,7 +2740,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "J. Fletcher Creamer & Son",
@@ -2731,7 +2762,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "J.F. Shea Construction",
@@ -2753,7 +2784,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "J.T. Magen",
@@ -2775,7 +2806,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "J2 Engineers",
@@ -2797,7 +2828,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Jacobs Careers",
@@ -2821,7 +2852,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Jacobs Engineering",
@@ -2845,7 +2876,7 @@
       "notes": [],
       "similar_to": "Jacobs",
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Jeffrey Brown Contracting",
@@ -2867,7 +2898,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Jewett Construction",
@@ -2889,7 +2920,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "JMC Planning Engineering",
@@ -2911,7 +2942,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "JMT (Johnson, Mirmiran & Thompson)",
@@ -2939,7 +2970,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "John P. Picone",
@@ -2961,7 +2992,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Joseph B. Fay",
@@ -2983,7 +3014,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Joseph Jingoli & Son",
@@ -3005,7 +3036,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Joseph M. Sanzari",
@@ -3027,7 +3058,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "JRM Construction Management",
@@ -3049,7 +3080,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Kaplan Construction",
@@ -3071,7 +3102,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "KC Engineering and Land Surveying",
@@ -3093,7 +3124,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Keller Brothers",
@@ -3115,7 +3146,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Kelly Engineering Group",
@@ -3137,7 +3168,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Kennedy Jenks",
@@ -3159,7 +3190,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Kim Engineering",
@@ -3181,7 +3212,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Kinsley Construction",
@@ -3203,7 +3234,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Kitchell",
@@ -3225,7 +3256,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Kokolakis Contracting",
@@ -3247,7 +3278,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Kokosing",
@@ -3275,7 +3306,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "L&K Partners",
@@ -3297,7 +3328,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "L.A. Fuess Partners",
@@ -3319,7 +3350,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "L.K. McLean Associates",
@@ -3341,7 +3372,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "LAN Associates",
@@ -3363,7 +3394,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Lane Construction",
@@ -3390,7 +3421,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Largo Concrete",
@@ -3412,7 +3443,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Lathrop Construction Associates",
@@ -3434,7 +3465,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Lea & Braze Engineering",
@@ -3456,7 +3487,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Leeding Builders Group",
@@ -3478,7 +3509,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Lenard Engineering",
@@ -3500,7 +3531,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Lewis Contractors",
@@ -3522,7 +3553,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Lin Associates",
@@ -3544,7 +3575,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Linscott Law & Greenspan",
@@ -3566,7 +3597,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Loureiro Engineering Associates",
@@ -3588,7 +3619,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Macris Hendricks & Glascock",
@@ -3610,7 +3641,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Malick & Scherer",
@@ -3632,7 +3663,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Manhattan Construction",
@@ -3654,7 +3685,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Manson Construction",
@@ -3676,7 +3707,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "March Associates Construction",
@@ -3698,7 +3729,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "McCarthy Building Companies",
@@ -3726,7 +3757,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "McCourt Construction",
@@ -3748,7 +3779,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "McGowan Builders",
@@ -3762,7 +3793,7 @@
       "link": "https://job-boards.greenhouse.io/ndhcpa",
       "row": "McGowan Builders,https://job-boards.greenhouse.io/ndhcpa,@greenhouse",
       "verified": true,
-      "postings": 22,
+      "postings": 21,
       "internships": 0,
       "internship_titles": [],
       "evidence": "linked from https://www.prosperityllc.com/careers/",
@@ -3770,7 +3801,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "McKissack & McKissack (DC)",
@@ -3792,7 +3823,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "McMillen",
@@ -3814,7 +3845,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "McNamara Salvia",
@@ -3836,7 +3867,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "McPhail Associates",
@@ -3858,7 +3889,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "MDM Transportation Consultants",
@@ -3880,7 +3911,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Mega Contracting Group",
@@ -3904,7 +3935,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Merrill Engineers and Land Surveyors",
@@ -3926,7 +3957,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Messer Construction",
@@ -3948,7 +3979,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "MidAtlantic Engineering Partners",
@@ -3970,7 +4001,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Middlesex Corporation",
@@ -3992,7 +4023,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "MIG Corporation",
@@ -4014,7 +4045,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Miller & Long",
@@ -4036,7 +4067,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Millie and Severson",
@@ -4058,7 +4089,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Mollenhauer Group",
@@ -4080,7 +4111,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Monarc Construction",
@@ -4102,7 +4133,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Mortenson",
@@ -4130,7 +4161,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "MP Engineers",
@@ -4152,7 +4183,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Murray Engineering",
@@ -4174,7 +4205,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Nauset Construction",
@@ -4196,7 +4227,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Navillus",
@@ -4218,7 +4249,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Neglia Group",
@@ -4240,7 +4271,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Nibbi Brothers",
@@ -4262,7 +4293,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "NJ Transit",
@@ -4284,7 +4315,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "NJDOT / NJ DEP / New Jersey state civil service",
@@ -4306,7 +4337,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "NMP Engineering Consultants",
@@ -4328,7 +4359,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "North Point Builders",
@@ -4350,7 +4381,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Novo Construction",
@@ -4372,7 +4403,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Nspiregreen",
@@ -4394,7 +4425,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "O&G Industries",
@@ -4416,7 +4447,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "O&S Associates",
@@ -4438,7 +4469,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "O.C. Jones & Sons",
@@ -4460,7 +4491,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Okland Construction",
@@ -4482,7 +4513,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Oltmans Construction",
@@ -4504,7 +4535,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Omnibuild",
@@ -4526,7 +4557,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "OPAC Consulting Engineers",
@@ -4548,7 +4579,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Orsted US",
@@ -4570,7 +4601,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "P.W. Grosser Consulting",
@@ -4592,7 +4623,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Pare Corporation",
@@ -4614,7 +4645,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Pavarini McGovern",
@@ -4636,7 +4667,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "PENTA Building Group",
@@ -4658,7 +4689,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Pepper Construction",
@@ -4680,7 +4711,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Peter Scalamandre & Sons",
@@ -4690,19 +4721,21 @@
       "rank": null,
       "hq": "",
       "offices": [],
-      "board": "rippling",
-      "link": "https://ats.rippling.com/stark-carpet-corp/jobs",
-      "row": "Peter Scalamandre & Sons,https://ats.rippling.com/stark-carpet-corp/jobs,@rippling",
-      "verified": true,
-      "postings": 45,
-      "internships": 0,
+      "board": null,
+      "link": null,
+      "row": null,
+      "verified": null,
+      "postings": null,
+      "internships": null,
       "internship_titles": [],
-      "evidence": "linked from https://www.scalamandre.com/career-opportunities",
-      "reason": null,
-      "notes": [],
+      "evidence": null,
+      "reason": "rippling 'stark-carpet-corp' could not be read: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/stark-carpet-corp/jobs?page=0&pageSize=100",
+      "notes": [
+        "rippling 'stark-carpet-corp' could not be read: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/stark-carpet-corp/jobs?page=0&pageSize=100"
+      ],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Plant Construction",
@@ -4724,7 +4757,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Power Construction",
@@ -4746,7 +4779,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Prime AE Group",
@@ -4768,7 +4801,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Princeton Hydro",
@@ -4790,7 +4823,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "PS&S",
@@ -4808,13 +4841,13 @@
       "internships": null,
       "internship_titles": [],
       "evidence": null,
-      "reason": "icims 'psands' could not be read: 404 Client Error: Not Found for url: https://careers-psands.icims.com/jobs/search?ss=1&in_iframe=1&pr=0",
+      "reason": "icims 'psands' could not be read: HTTPSConnectionPool(host='careers-psands.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='careers-psands.i",
       "notes": [
-        "icims 'psands' could not be read: 404 Client Error: Not Found for url: https://careers-psands.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+        "icims 'psands' could not be read: HTTPSConnectionPool(host='careers-psands.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='careers-psands.i"
       ],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "R.D. Olson Construction",
@@ -4836,7 +4869,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Railroad Construction Company",
@@ -4858,7 +4891,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "RailWorks",
@@ -4880,7 +4913,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Redgate",
@@ -4902,7 +4935,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Reyes Construction",
@@ -4924,7 +4957,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Rincon Consultants",
@@ -4946,7 +4979,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Riparius Construction",
@@ -4968,7 +5001,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Riverside Construction",
@@ -4990,7 +5023,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "RJM Engineering",
@@ -5014,7 +5047,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "RMA Group",
@@ -5036,7 +5069,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Robert A. Bothman",
@@ -5058,7 +5091,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Rodgers Consulting",
@@ -5080,7 +5113,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Rosenwasser/Grossman Consulting Engineers",
@@ -5102,7 +5135,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "RSE Associates",
@@ -5124,7 +5157,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Ruggeri-Jensen-Azar",
@@ -5146,7 +5179,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "S.W. Rodgers",
@@ -5168,7 +5201,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Sagres Construction",
@@ -5190,7 +5223,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Sanborn Head",
@@ -5212,7 +5245,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Savin Engineers",
@@ -5234,7 +5267,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Schnabel Foundation Company",
@@ -5256,7 +5289,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Schuster Concrete",
@@ -5278,7 +5311,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Sciame Construction",
@@ -5300,7 +5333,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Scott-Long Construction",
@@ -5322,7 +5355,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "SCS Engineers",
@@ -5344,7 +5377,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Security Paving",
@@ -5366,7 +5399,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Shah & Associates",
@@ -5384,11 +5417,11 @@
       "internships": null,
       "internship_titles": [],
       "evidence": null,
-      "reason": "no board linked from its site (8 pages) or found under its name",
+      "reason": "site unreachable: https://www.shahpe.com/ unreachable (ConnectionError)",
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Sigal Construction",
@@ -5410,7 +5443,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Sika USA",
@@ -5432,7 +5465,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Silverstein Properties",
@@ -5454,7 +5487,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Skanska Koch",
@@ -5476,7 +5509,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Smith-Emery",
@@ -5498,7 +5531,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "South State",
@@ -5520,7 +5553,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Southern California Edison",
@@ -5542,7 +5575,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Souza True & Partners",
@@ -5564,7 +5597,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Specialized Engineering",
@@ -5586,7 +5619,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Stalco Construction",
@@ -5608,7 +5641,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Stephens Associates Consulting Engineers",
@@ -5630,7 +5663,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Steve P. Rados",
@@ -5652,7 +5685,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "STO Building Group",
@@ -5681,7 +5714,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Structure Tone",
@@ -5708,7 +5741,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Suburban Consulting Engineers",
@@ -5730,7 +5763,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Sukut Construction",
@@ -5752,7 +5785,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Sully-Miller Contracting",
@@ -5774,7 +5807,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "SUPERSTRUCTURES Engineers + Architects",
@@ -5796,7 +5829,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Symmetra Design",
@@ -5818,7 +5851,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Systra",
@@ -5841,13 +5874,13 @@
       "internships": null,
       "internship_titles": [],
       "evidence": null,
-      "reason": "icims 'systra' could not be read: iCIMS portal hands visitors over to https://www.systra.com/en/join-us/: read that site instead",
+      "reason": "icims 'systra' could not be read: HTTPSConnectionPool(host='careers-systra.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='careers-systra.i",
       "notes": [
-        "icims 'systra' could not be read: iCIMS portal hands visitors over to https://www.systra.com/en/join-us/: read that site instead"
+        "icims 'systra' could not be read: HTTPSConnectionPool(host='careers-systra.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='careers-systra.i"
       ],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Talisen Construction",
@@ -5869,7 +5902,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Taylor Wiseman & Taylor",
@@ -5891,7 +5924,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "TDX Construction",
@@ -5913,7 +5946,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "TEC The Engineering Corp",
@@ -5937,7 +5970,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Teichert",
@@ -5959,7 +5992,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "The Covello Group",
@@ -5981,7 +6014,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "The Engineering Groupe",
@@ -6003,7 +6036,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "The Rinaldi Group",
@@ -6025,7 +6058,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Thornton Tomasetti Greenhouse",
@@ -6051,7 +6084,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Thornton Tomasetti Lever",
@@ -6077,7 +6110,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Tilden-Coil Constructors",
@@ -6099,7 +6132,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Tishman Construction",
@@ -6121,7 +6154,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "TJKM",
@@ -6143,7 +6176,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Torcon",
@@ -6165,7 +6198,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Total Civil Construction",
@@ -6187,7 +6220,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Traffic Planning and Design",
@@ -6209,7 +6242,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Trevcon Construction",
@@ -6231,7 +6264,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Triton Construction",
@@ -6253,7 +6286,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Truebeck Construction",
@@ -6275,7 +6308,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Tully Construction",
@@ -6297,7 +6330,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Turner Construction",
@@ -6322,11 +6355,11 @@
       "internships": null,
       "internship_titles": [],
       "evidence": null,
-      "reason": "no board linked from its site (8 pages) or found under its name",
+      "reason": "uses SuccessFactors, which dustpan reads but cannot link from a page: write the row by hand from its job search page",
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Union Paving & Construction",
@@ -6344,11 +6377,11 @@
       "internships": null,
       "internship_titles": [],
       "evidence": null,
-      "reason": "no board linked from its site (8 pages) or found under its name",
+      "reason": "site unreachable: https://www.unionpaving.com/ answered 403",
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Urban Atelier Group",
@@ -6370,7 +6403,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Urban Ltd",
@@ -6392,7 +6425,7 @@
       "notes": [],
       "similar_to": "Urban Engineers",
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Vanasse & Associates",
@@ -6414,7 +6447,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Vanderweil Engineers",
@@ -6436,7 +6469,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "VCA Engineers",
@@ -6458,7 +6491,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "VN Engineers",
@@ -6480,7 +6513,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "W-Trans",
@@ -6502,7 +6535,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "W.A. Rasic Construction",
@@ -6524,7 +6557,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "W.T. Rich Company",
@@ -6546,7 +6579,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Walden Environmental Engineering",
@@ -6568,7 +6601,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Walsh Brothers",
@@ -6590,7 +6623,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Walsh Group",
@@ -6615,15 +6648,15 @@
       "internships": null,
       "internship_titles": [],
       "evidence": null,
-      "reason": "icims 'walshgroup' could not be read: 404 Client Error: Not Found for url: https://careers-walshgroup.icims.com/jobs/search?ss=1&in_iframe=1&pr=0",
+      "reason": "icims 'walshgroup' could not be read: HTTPSConnectionPool(host='careers-walshgroup.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='careers-wals",
       "notes": [
-        "icims 'walshgroup' could not be read: 404 Client Error: Not Found for url: https://careers-walshgroup.icims.com/jobs/search?ss=1&in_iframe=1&pr=0",
-        "icims 'skilledcraft-walshgroup' could not be read: 404 Client Error: Not Found for url: https://skilledcraft-walshgroup.icims.com/jobs/search?ss=1&in_iframe=1&pr=0",
-        "icims 'skilledcraftes-walshgroup' could not be read: 404 Client Error: Not Found for url: https://skilledcraftes-walshgroup.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+        "icims 'walshgroup' could not be read: HTTPSConnectionPool(host='careers-walshgroup.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='careers-wals",
+        "icims 'skilledcraft-walshgroup' could not be read: HTTPSConnectionPool(host='skilledcraft-walshgroup.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='skilled",
+        "icims 'skilledcraftes-walshgroup' could not be read: HTTPSConnectionPool(host='skilledcraftes-walshgroup.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='skill"
       ],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Walter L. Phillips",
@@ -6645,7 +6678,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Wells + Associates",
@@ -6667,7 +6700,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Whiting-Turner",
@@ -6697,7 +6730,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Wickersham Construction",
@@ -6719,7 +6752,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Wiles Mensch",
@@ -6741,7 +6774,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Wilsey Ham",
@@ -6759,11 +6792,11 @@
       "internships": null,
       "internship_titles": [],
       "evidence": null,
-      "reason": "site unreachable: https://www.wilseyham.com/ unreachable (ConnectTimeout)",
+      "reason": "site unreachable: https://www.wilseyham.com/ unreachable (ConnectionError)",
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Windover Construction",
@@ -6785,7 +6818,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Winmar Construction",
@@ -6807,7 +6840,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Wise Construction",
@@ -6831,7 +6864,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Wm. Blanchard Co",
@@ -6853,7 +6886,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "WMH Corporation",
@@ -6875,7 +6908,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "WRECO",
@@ -6897,7 +6930,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "WSP",
@@ -6926,7 +6959,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Yankee Engineering & Testing",
@@ -6948,7 +6981,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "Zachry Construction",
@@ -6974,7 +7007,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     },
     {
       "name": "ZDG",
@@ -6996,7 +7029,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-21"
     }
   ],
   "tracked": [
@@ -7159,13 +7192,6 @@
       "website": "https://www.dpr.com",
       "tracked_as": "DPR Construction",
       "why": "same name, 'DPR Construction'",
-      "in_active_list": true
-    },
-    {
-      "name": "Dragados USA",
-      "website": "https://www.dragados-usa.com",
-      "tracked_as": "Flatiron Dragados",
-      "why": "same icims board, 'fdcorp'",
       "in_active_list": true
     },
     {
