@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-7.3k-475467?style=flat-square" alt="7,313 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-7.3k-475467?style=flat-square" alt="7,343 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 682 most recent of 7,313 roles tracked across 483 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 712 most recent of 7,343 roles tracked across 483 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -155,6 +155,20 @@ Showing the 682 most recent of 7,313 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.crh.com/search/?q=intern&locationsearch=United+States">CRH Americas</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.crh.com/job/Data-Engineering-Intern/531666-en_US">⭐️ Data Engineering Intern</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.crh.com/search/?q=intern&locationsearch=United+States">CRH Americas</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.crh.com/job/Business-Intelligence-Data-Analytics-Intern/531653-en_US">⭐️ Business Intelligence Data Analytics Intern</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/ebmud">EBMUD (East Bay Municipal Utility District)</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/ebmud/jobs/5580245/associate-electrical-engineer-plant-engineering-services">Associate Electrical Engineer (Plant Engineering Services)</a></div></td>
@@ -172,6 +186,13 @@ Showing the 682 most recent of 7,313 roles tracked across 483 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://hdr.taleo.net/careersection/ex/jobsearch.ftl?lang=en">HDR</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=198730">⭐️ Structural Engineering Intern</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.henselphelps.com/search/?q=intern">Hensel Phelps</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.henselphelps.com/job/Marketing-Intern-Tampa%2C-FL/1797-en_US">⭐️ Marketing Intern - Tampa, FL</a></div></td>
   <td>2026-12-21</td>
 </tr>
   <tr>
@@ -211,6 +232,13 @@ Showing the 682 most recent of 7,313 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://kiewitcareers.kiewit.com/search/?q=intern">Kiewit</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://kiewitcareers.kiewit.com/job/Lenexa-Structural-Engineer-Intern-Kiewit-Power-Engineering-%28Summer-2027%29-KS/1423048600/">⭐️ Structural Engineer Intern - Kiewit Power Engineering (Summer 2027)</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/mbtama">MBTA</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/mbtama/jobs/5548077/supervisor-of-transmission-and-distribution-for-construction">Supervisor of Transmission and Distribution for Construction</a></div></td>
@@ -228,6 +256,13 @@ Showing the 682 most recent of 7,313 roles tracked across 483 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jobvite.com/metropolitantransportationauthority/search?q=intern">MTA (NYC Transit, Construction & Development, LIRR, Metro-North)</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jobvite.com/metropolitantransportationauthority/job/oHvfBfwM">⭐️ Information Technology, Emerging Talent Intern (Summer)</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jobvite.com/metropolitantransportationauthority/search?q=intern">MTA (NYC Transit, Construction & Development, LIRR, Metro-North)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jobvite.com/metropolitantransportationauthority/job/ojzfBfws">⭐️ PCAC Research, Emerging Talent Intern (Spring)</a></div></td>
   <td>2026-12-21</td>
 </tr>
   <tr>
@@ -260,6 +295,13 @@ Showing the 682 most recent of 7,313 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&AgID=327">New York State Thruway Authority</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231205">Trades Generalist</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/montgomerycountymd">Montgomery County MD</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/montgomerycountymd/jobs/5584263/equipment-operator-apprentice-i-grade-12-15">⭐️ Equipment Operator Apprentice / I, Grade 12/15</a></div></td>
@@ -281,6 +323,34 @@ Showing the 682 most recent of 7,313 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jobvite.com/panynj/search?q=&p=0">Port Authority of New York and New Jersey (incl. PATH)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jobvite.com/panynj/job/on9dBfw4">⭐️ Summer Intern, Business & Data Analytics</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jobvite.com/panynj/search?q=&p=0">Port Authority of New York and New Jersey (incl. PATH)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jobvite.com/panynj/job/ot9dBfwa">⭐️ Summer Intern, Hardware Technology</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jobvite.com/panynj/search?q=&p=0">Port Authority of New York and New Jersey (incl. PATH)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jobvite.com/panynj/job/oA9dBfwh">⭐️ Summer Intern, NJMT Physical Plant</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jobvite.com/panynj/search?q=&p=0">Port Authority of New York and New Jersey (incl. PATH)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jobvite.com/panynj/job/oH9dBfwo">⭐️ Summer Intern, Port Safety</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://stantec.jobs/locations/usa/jobs/?q=intern">Stantec</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://stantec.jobs/denver-co/process-engineering-intern-buildings-summer-2027/29825244452B411E98584FE93916D194/job/">⭐️ Process Engineering Intern - Buildings (Summer 2027)</a></div></td>
@@ -295,9 +365,44 @@ Showing the 682 most recent of 7,313 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://webcor.wd503.myworkdayjobs.com/webcor">Webcor</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://webcor.wd503.myworkdayjobs.com/webcor/job/Alameda-CA/Project-Coordinator_JR1000566">Project Coordinator</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ibpbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2011/jobs">WMATA (Washington Metro)</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ibpbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2011/job/406">Management Associate</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://wsscwater.peopleadmin.com/postings/search">WSSC Water</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://wsscwater.peopleadmin.com/postings/15269">Wastewater O&M Technician (Laurel)</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://wsscwater.peopleadmin.com/postings/search">WSSC Water</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://wsscwater.peopleadmin.com/postings/15268">Facility Technician - Maintenance (Laurel)</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://wsscwater.peopleadmin.com/postings/search">WSSC Water</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://wsscwater.peopleadmin.com/postings/15266">Sr. Industrial Electrical & Mechanical Technician (High Voltage)</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://wsscwater.peopleadmin.com/postings/search">WSSC Water</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://wsscwater.peopleadmin.com/postings/15264">Utility Technician I - Temple Hills</a></div></td>
   <td>2026-12-21</td>
 </tr>
   <tr>
@@ -330,9 +435,30 @@ Showing the 682 most recent of 7,313 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.davisconstruction.com/current-openings">DAVIS Construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.davisconstruction.com/current-openings/general-superintendent">General Superintendent</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.davisconstruction.com/current-openings">DAVIS Construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.davisconstruction.com/current-openings/general-superintendent-multifamily">General Superintendent - Multifamily</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/irwd">Irvine Ranch Water District</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/irwd/jobs/5581743/electrical-associate-engineer-electrical-engineer">Electrical Associate Engineer / Electrical Engineer</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://markthomas.hua.hrsmart.com/hr/ats/JobSearch/viewAll/jobSearchPaginationExternal_pageSize:100/jobSearchPaginationExternal_page:1">Mark Thomas</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://markthomas.hua.hrsmart.com/hr/ats/Posting/view/350">Office Administrator - Temporary</a></div></td>
   <td>2026-12-21</td>
 </tr>
   <tr>
@@ -354,6 +480,13 @@ Showing the 682 most recent of 7,313 roles tracked across 483 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.lever.co/westyost">West Yost</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.lever.co/westyost/61dda87c-0651-437b-af26-f8b2879015ed">Project Accountant II</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://armandcorporation.applytojob.com/apply">Armand Corporation</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://armandcorporation.applytojob.com/apply/PjlqS80WoF/Assistant-Project-Manager">Assistant Project Manager</a></div></td>
   <td>2026-12-21</td>
 </tr>
   <tr>
@@ -449,6 +582,48 @@ Showing the 682 most recent of 7,313 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=257f4767-9bbd-46c7-b723-eb1e0c727b3a&ccId=1684781626_2117&lang=en_US">WRA (Whitman, Requardt & Associates)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=257f4767-9bbd-46c7-b723-eb1e0c727b3a&amp;ccId=1684781626_2117&amp;jobId=637473&amp;lang=en_US">⭐️ Traffic Engineer-Intern</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/santaclara">Santa Clara County</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/santaclara/jobs/5583448/inpatient-case-manager">Inpatient Case Manager</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/santaclara">Santa Clara County</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/santaclara/jobs/5585822/medical-social-worker-ii">Medical Social Worker II</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/santaclara">Santa Clara County</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/santaclara/jobs/5585676/physical-therapist-iii">Physical Therapist III</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/santaclara">Santa Clara County</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/santaclara/jobs/5585630/speech-language-pathologist-i">Speech-Language Pathologist I</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/santaclara">Santa Clara County</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/santaclara/jobs/5585634/speech-language-pathologist-ii">Speech-Language Pathologist II</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/berkeley">City of Berkeley</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/berkeley/jobs/5586669/camp-medical-staff-member-non-career">Camp Medical Staff Member (Non-Career)</a></div></td>
@@ -487,6 +662,41 @@ Showing the 682 most recent of 7,313 roles tracked across 483 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/stamfordct">City of Stamford CT</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/stamfordct/jobs/5586715/master-mechanic-vehicle-maintenance">Master Mechanic - Vehicle Maintenance</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/stamfordct">City of Stamford CT</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/stamfordct/jobs/5587584/commercial-appraiser">Commercial Appraiser</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/stamfordct">City of Stamford CT</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/stamfordct/jobs/5579485/laborer-seasonal">Laborer- Seasonal</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/stamfordct">City of Stamford CT</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/stamfordct/jobs/5587749/maintenance-tradesworker-ii-carpenter">Maintenance Tradesworker II - Carpenter</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/stamfordct">City of Stamford CT</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/stamfordct/jobs/5570268/office-support-specialist">Office Support Specialist</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://apply.workable.com/morrisand-ritchie-associates-inc/">Morris & Ritchie Associates</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://apply.workable.com/morrisand-ritchie-associates-inc/j/B3D51530EB/">Office Manager</a></div></td>
   <td>2026-12-21</td>
 </tr>
   <tr>
