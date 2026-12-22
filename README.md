@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-7.4k-475467?style=flat-square" alt="7,367 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-7.4k-475467?style=flat-square" alt="7,383 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 736 most recent of 7,367 roles tracked across 483 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 753 most recent of 7,383 roles tracked across 483 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -34,6 +34,125 @@ Showing the 736 most recent of 7,367 roles tracked across 483 companies. ⭐️ 
   </thead>
   <tbody>
 
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jacobs.jobs/locations/usa/jobs/?q=intern">Jacobs</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jacobs.jobs/denver-co/restoration-design-intern-spring-and-summer-2027/4F898844D17D4746A358F0D5F8D00654/job/">⭐️ Restoration Design Intern - Spring and Summer 2027</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/montgomerycountymd">Montgomery County MD</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/montgomerycountymd/jobs/5579773/principal-administrative-aide-grade-13">Principal Administrative Aide, Grade 13</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.terracon.com/search-jobs?k=intern">Terracon</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.terracon.com/job/akron/mat-geo-intern/37184/104922487664">⭐️ MAT/GEO Intern</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://secure7.saashr.com/ta/6209239.careers?CareersSearch&lang=en-US">Conti Federal Services</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://secure7.saashr.com/ta/6209239.careers?ShowJob=654818325">Facility Security Officer</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://verdantas.wd108.myworkdayjobs.com/Verdantas">Verdantas</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Remote-CA/Spring-2027-Intern_R-101404">⭐️ Spring 2027 Intern</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://granite.wd1.myworkdayjobs.com/careers">Granite Construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://granite.wd1.myworkdayjobs.com/careers/job/La-Mirada-California/Estimating-Intern--Heavy-Civil-Construction----Summer-2027_R0000008646">⭐️ Estimating Intern (Heavy Civil Construction) - Summer 2027</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://heidelbergmaterials.wd3.myworkdayjobs.com/Global_HM_Career_Site">Heidelberg Materials</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://heidelbergmaterials.wd3.myworkdayjobs.com/Global_HM_Career_Site/job/AUS--Moonah--Gormanston-Rd--PLANT-3773-SR-Tasmanian-Management/Territory-Sales-Manager_JR10020346">⭐️ Territory Sales Cadet</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers">JLL</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers/job/Richmond-VA/Supply-Chain-Summer-2027-Internship---Richmond--VA_REQ556403">⭐️ Supply Chain Summer 2027 Internship - Richmond, VA</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers">JLL</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers/job/Richmond-VA/Facility-Manager--GWS--Summer-2027-Internship---Richmond--VA_REQ556406">⭐️ Facility Manager (GWS) Summer 2027 Internship - Richmond, VA</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers">JLL</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers/job/Richmond-VA/Sustainability-Summer-2027-Internship---Richmond--VA_REQ556402">⭐️ Sustainability Summer 2027 Internship - Richmond, VA</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://parsons.wd5.myworkdayjobs.com/Search?q=intern">Parsons</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://parsons.wd5.myworkdayjobs.com/Search/job/US---Remote-Any-Location/SOX-Intern-Summer-2027--6-months-_R189390">⭐️ SOX Intern Summer 2027 (6 months)</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://parsons.wd5.myworkdayjobs.com/Search?q=intern">Parsons</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://parsons.wd5.myworkdayjobs.com/Search/job/SA---Riyadh/Co-op-Trainee--Mechanical-Engineering---Saudi-National-_R189694">⭐️ Co-op Trainee (Mechanical Engineering) (Saudi National)</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://trimble.wd1.myworkdayjobs.com/TrimbleCareers?q=intern">Trimble</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/PX-Compliance-Intern_R58108">⭐️ PX Compliance Intern</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://xylem.wd5.myworkdayjobs.com/xylem-careers">Xylem</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://xylem.wd5.myworkdayjobs.com/xylem-careers/job/Gnzburg/Dualer-Student--m-w-d--Wirtschaftsingenieurwesen_R52233">⭐️ Dualer Student (m/w/d) Wirtschaftsingenieurwesen</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cumminggroup.wd1.myworkdayjobs.com/CMGI">Cumming Group</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cumminggroup.wd1.myworkdayjobs.com/CMGI/job/ZAF---Cape-Town/Operation-Manager_JR104479-1">Operation Manager</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cumminggroup.wd1.myworkdayjobs.com/CMGI">Cumming Group</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cumminggroup.wd1.myworkdayjobs.com/CMGI/job/ZAF---Cape-Town/Project-Controls-Analyst_JR104470-1">Project Controls Analyst</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cumminggroup.wd1.myworkdayjobs.com/CMGI">Cumming Group</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cumminggroup.wd1.myworkdayjobs.com/CMGI/job/ZAF---Cape-Town/Operation-Manager_JR104469-1">Operation Manager</a></div></td>
+  <td>2026-12-22</td>
+</tr>
   <tr>
   <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://aecom.jobs/locations/usa/jobs/?q=intern">AECOM</a></div>
