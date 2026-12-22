@@ -1,9 +1,10 @@
 # Already open when this season began (part 5)
 
-[← All listings](README.md) · 1883 roles
+[← All listings](README.md) · 1884 roles
 
 | Company | Role | Date Found |
 | --- | --- | --- |
+| [Hillis-Carnes Engineering Associates][c0] | [Corporate Recruiter - Sparks, MD](<https://hcea.applicantpro.com/jobs/4305008>) | N/A |
 | [Hillis-Carnes Engineering Associates][c0] | [CWI/Structural Steel Inspector - Annapolis Junction, MD](<https://hcea.applicantpro.com/jobs/4281342>) | N/A |
 | [Hillis-Carnes Engineering Associates][c0] | [Drilling Manager (Geotechnical) - Woodbine, MD](<https://hcea.applicantpro.com/jobs/4281365>) | N/A |
 | [Hillis-Carnes Engineering Associates][c0] | [Engineering Technician - Washington, DC $$ SIGN ON BONUS $$](<https://hcea.applicantpro.com/jobs/4273194>) | N/A |

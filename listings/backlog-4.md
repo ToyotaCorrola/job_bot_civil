@@ -4,6 +4,7 @@
 
 | Company | Role | Date Found |
 | --- | --- | --- |
+| [MBP][c0] | [NCDOT Transportation Construction Inspector (Levels 1 and 2) (Full-Time)](<https://careers-mbpce.icims.com/jobs/2704/ncdot-transportation-construction-inspector-%28levels-1-and-2%29-%28full-time%29/job>) | N/A |
 | [MBP][c0] | [Lead Consultant/Engineer (Full-Time)](<https://careers-mbpce.icims.com/jobs/2703/lead-consultant-engineer-%28full-time%29/job>) | N/A |
 | [MBP][c0] | [Senior Transportation Inspector (Full-Time)](<https://careers-mbpce.icims.com/jobs/2702/senior-transportation-inspector-%28full-time%29/job>) | N/A |
 | [MBP][c0] | [Transportation Construction Inspector II (Full-Time)](<https://careers-mbpce.icims.com/jobs/2701/transportation-construction-inspector-ii-%28full-time%29/job>) | N/A |
@@ -1888,7 +1889,6 @@
 | [Hillis-Carnes Engineering Associates][c128] | [Construction Materials Testing Project Manager - Frederick, MD](<https://hcea.applicantpro.com/jobs/4288092>) | N/A |
 | [Hillis-Carnes Engineering Associates][c128] | [Construction Materials Testing Project Manager - Northern New Jersey](<https://hcea.applicantpro.com/jobs/4273202>) | N/A |
 | [Hillis-Carnes Engineering Associates][c128] | [Construction Materials Testing Project Manager - Salisbury, MD](<https://hcea.applicantpro.com/jobs/4301636>) | N/A |
-| [Hillis-Carnes Engineering Associates][c128] | [Corporate Recruiter - Sparks, MD](<https://hcea.applicantpro.com/jobs/4305008>) | N/A |
 
 [c0]: https://careers-mbpce.icims.com/jobs/search?ss=1
 [c1]: https://mccormicktaylor.hua.hrsmart.com/hr/ats/JobSearch/viewAll/jobSearchPaginationExternal_pageSize:100/jobSearchPaginationExternal_page:1
