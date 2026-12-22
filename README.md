@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-7.3k-475467?style=flat-square" alt="7,343 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-7.4k-475467?style=flat-square" alt="7,359 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 712 most recent of 7,343 roles tracked across 483 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 728 most recent of 7,359 roles tracked across 483 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -36,9 +36,23 @@ Showing the 712 most recent of 7,343 roles tracked across 483 companies. ⭐️ 
 
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/bartca">BART (Bay Area Rapid Transit)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/bartca/jobs/5575511/employee-development-specialist-electrical-seiu-external">Employee Development Specialist, Electrical SEIU (External)</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.smartrecruiters.com/CityAndCountyOfSanFrancisco1">City and County of San Francisco (SFPUC, SFMTA, Public Works, Airport, Port)</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017561106">9910-Public Service Trainee - Youth Employment Program (Y.E.P!) 2027</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/longbeach">City of Long Beach (Port, Public Works, Utilities)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/longbeach/jobs/5585016/youth-homelessness-coordinator-program-specialist">YOUTH HOMELESSNESS COORDINATOR (PROGRAM SPECIALIST)</a></div></td>
   <td>2026-12-21</td>
 </tr>
   <tr>
@@ -190,6 +204,13 @@ Showing the 712 most recent of 7,343 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://hdr.taleo.net/careersection/ex/jobsearch.ftl?lang=en">HDR</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=198901">⭐️ Renewable Energy Intern-RR</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.henselphelps.com/search/?q=intern">Hensel Phelps</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.henselphelps.com/job/Marketing-Intern-Tampa%2C-FL/1797-en_US">⭐️ Marketing Intern - Tampa, FL</a></div></td>
@@ -316,6 +337,13 @@ Showing the 712 most recent of 7,343 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.nucor.com/search/?q=intern">Nucor</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.nucor.com/job/Decatur-NTP-Decatur-Summer-2027-Electrical-Engineer-Internship-AL-35601/1435727400/">⭐️ NTP Decatur - Summer 2027 Electrical Engineer Internship</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/nycedc">NYCEDC (NYC Economic Development Corporation)</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/nycedc/jobs/4737766006">Project Manager, Capital Program</a></div></td>
@@ -361,6 +389,13 @@ Showing the 712 most recent of 7,343 roles tracked across 483 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://stantec.jobs/locations/usa/jobs/?q=intern">Stantec</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://stantec.jobs/boise-id/process-engineering-intern-buildings-summer-2027/2BCDFE68553248C88A5E338A8E0E6B67/job/">⭐️ Process Engineering Intern - Buildings (Summer 2027)</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/scvwd">Valley Water (Santa Clara Valley Water District)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/scvwd/jobs/5586679/management-analyst-ii-federal-affairs-community-advocate">Management Analyst II - Federal Affairs & Community Advocate</a></div></td>
   <td>2026-12-21</td>
 </tr>
   <tr>
@@ -449,6 +484,13 @@ Showing the 712 most recent of 7,343 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://calwatergroup.wd5.myworkdayjobs.com/CWSG">California Water Service (Cal Water)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://calwatergroup.wd5.myworkdayjobs.com/CWSG/job/San-Jose-CA/Manager--Capital-Budget_R3315">Manager, Capital Budget</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/irwd">Irvine Ranch Water District</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/irwd/jobs/5581743/electrical-associate-engineer-electrical-engineer">Electrical Associate Engineer / Electrical Engineer</a></div></td>
@@ -463,9 +505,65 @@ Showing the 712 most recent of 7,343 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0beaa32c-bc9a-4c6b-aa22-4d86ce22333e&ccId=19000101_000001&lang=en_US">rand* construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0beaa32c-bc9a-4c6b-aa22-4d86ce22333e&amp;ccId=19000101_000001&amp;jobId=972281&amp;lang=en_US">Project Manager - Denver, CO</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0beaa32c-bc9a-4c6b-aa22-4d86ce22333e&ccId=19000101_000001&lang=en_US">rand* construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0beaa32c-bc9a-4c6b-aa22-4d86ce22333e&amp;ccId=19000101_000001&amp;jobId=972283&amp;lang=en_US">Senior Project Engineer - Austin, TX</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0beaa32c-bc9a-4c6b-aa22-4d86ce22333e&ccId=19000101_000001&lang=en_US">rand* construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0beaa32c-bc9a-4c6b-aa22-4d86ce22333e&amp;ccId=19000101_000001&amp;jobId=972282&amp;lang=en_US">Project Engineer - Austin, TX</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0beaa32c-bc9a-4c6b-aa22-4d86ce22333e&ccId=19000101_000001&lang=en_US">rand* construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0beaa32c-bc9a-4c6b-aa22-4d86ce22333e&amp;ccId=19000101_000001&amp;jobId=972235&amp;lang=en_US">Senior Project Engineer - Atlanta, GA</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0beaa32c-bc9a-4c6b-aa22-4d86ce22333e&ccId=19000101_000001&lang=en_US">rand* construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0beaa32c-bc9a-4c6b-aa22-4d86ce22333e&amp;ccId=19000101_000001&amp;jobId=972234&amp;lang=en_US">Project Engineer - Atlanta, GA</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting.ultipro.com/SCH1013SNBL/JobBoard/1c55a72a-1cf7-4dda-b459-b04fc12c29df/">Schnabel Engineering</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting.ultipro.com/SCH1013SNBL/JobBoard/1c55a72a-1cf7-4dda-b459-b04fc12c29df/OpportunityDetail?opportunityId=47448454-16dd-4e3a-af8b-efaa4124e625">Entry-Level Environmental Scientist/Engineer</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.lever.co/true-environmental">True Environmental (Matrix New World Engineering)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.lever.co/true-environmental/926cb60b-b891-4078-a761-74c295dc4380">Office Administrator</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruitingbypaycor.com/career/CareerHome.action?clientId=8a7883c682f6701e01831a1d99210722">Twining</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c682f6701e01831a1d99210722&amp;id=8a78859fa2397f4601a29aa931e4199b">Field Soils Technician</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://weoneil.pinpointhq.com">W.E. O'Neil Construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://weoneil.pinpointhq.com/en/postings/d4b8c707-c6af-4ec4-b7e8-6eed0fadf7f1">Regional Director of Safety</a></div></td>
   <td>2026-12-21</td>
 </tr>
   <tr>
@@ -480,6 +578,13 @@ Showing the 712 most recent of 7,343 roles tracked across 483 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.lever.co/westyost">West Yost</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.lever.co/westyost/61dda87c-0651-437b-af26-f8b2879015ed">Project Accountant II</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.xlconstruction.com/careers/open-positions/">XL Construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://app.jobvite.com/CompanyJobs/Careers.aspx?k=Apply&amp;j=oRCfBfw3&amp;c=qxgaVfwC">Project Controls Advisor</a></div></td>
   <td>2026-12-21</td>
 </tr>
   <tr>
@@ -711,6 +816,13 @@ Showing the 712 most recent of 7,343 roles tracked across 483 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://erm.wd3.myworkdayjobs.com/ERM_Careers">ERM</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://erm.wd3.myworkdayjobs.com/ERM_Careers/job/Milan-Italy/EHS-M-A-Intern_R00033128-2">⭐️ EHS Internship (M&A Team)</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://aquaamerica.wd5.myworkdayjobs.com/Essential_Careers">Essential Utilities (Aqua, Peoples)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://aquaamerica.wd5.myworkdayjobs.com/Essential_Careers/job/PA-Bryn-Mawr/Engineer-Co-op_R6620">⭐️ Engineer Co-op</a></div></td>
   <td>2026-12-21</td>
 </tr>
   <tr>
