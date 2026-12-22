@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-7.4k-475467?style=flat-square" alt="7,359 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-7.4k-475467?style=flat-square" alt="7,367 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 728 most recent of 7,359 roles tracked across 483 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 736 most recent of 7,367 roles tracked across 483 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -34,6 +34,13 @@ Showing the 728 most recent of 7,359 roles tracked across 483 companies. ⭐️ 
   </thead>
   <tbody>
 
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://aecom.jobs/locations/usa/jobs/?q=intern">AECOM</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://aecom.jobs/philadelphia-pa/aviation-planning-intern/1F7DF59BEAC5449584EF5376426A60F3/job/">⭐️ Aviation Planning Intern</a></div></td>
+  <td>2026-12-21</td>
+</tr>
   <tr>
   <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/bartca">BART (Bay Area Rapid Transit)</a></div>
@@ -53,6 +60,13 @@ Showing the 728 most recent of 7,359 roles tracked across 483 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/longbeach">City of Long Beach (Port, Public Works, Utilities)</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/longbeach/jobs/5585016/youth-homelessness-coordinator-program-specialist">YOUTH HOMELESSNESS COORDINATOR (PROGRAM SPECIALIST)</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/longbeach">City of Long Beach (Port, Public Works, Utilities)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/longbeach/jobs/5581678/outreach-dispatcher-community-program-specialist-ii">OUTREACH DISPATCHER (COMMUNITY PROGRAM SPECIALIST II)</a></div></td>
   <td>2026-12-21</td>
 </tr>
   <tr>
@@ -169,6 +183,13 @@ Showing the 728 most recent of 7,359 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/sanjoseca">City of San Jose</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/sanjoseca/jobs/5587405/community-activity-worker-community-outreach-associate-housing-department">Community Activity Worker (Community Outreach Associate) - Housing Department</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.crh.com/search/?q=intern&locationsearch=United+States">CRH Americas</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.crh.com/job/Data-Engineering-Intern/531666-en_US">⭐️ Data Engineering Intern</a></div></td>
@@ -256,6 +277,13 @@ Showing the 728 most recent of 7,359 roles tracked across 483 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://kiewitcareers.kiewit.com/search/?q=intern">Kiewit</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://kiewitcareers.kiewit.com/job/Lenexa-Structural-Engineer-Intern-Kiewit-Power-Engineering-%28Summer-2027%29-KS/1423048600/">⭐️ Structural Engineer Intern - Kiewit Power Engineering (Summer 2027)</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/lametro">LA Metro</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/lametro/jobs/5587818/director-human-resources-disability-compliance-reasonable-accomodation">DIRECTOR, HUMAN RESOURCES (DISABILITY COMPLIANCE/REASONABLE ACCOMODATION)</a></div></td>
   <td>2026-12-21</td>
 </tr>
   <tr>
@@ -729,6 +757,20 @@ Showing the 728 most recent of 7,359 roles tracked across 483 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/santaclara">Santa Clara County</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/santaclara/jobs/5577008/diagnostic-imaging-technologist-i-mammography">Diagnostic Imaging Technologist I - Mammography</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/santaclara">Santa Clara County</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/santaclara/jobs/5584974/quality-improvement-coordinator-mental-health-services-custody-health-service">Quality Improvement Coordinator - Mental Health Services - Custody Health Services</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/berkeley">City of Berkeley</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/berkeley/jobs/5586669/camp-medical-staff-member-non-career">Camp Medical Staff Member (Non-Career)</a></div></td>
@@ -802,6 +844,20 @@ Showing the 728 most recent of 7,359 roles tracked across 483 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://apply.workable.com/morrisand-ritchie-associates-inc/">Morris & Ritchie Associates</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://apply.workable.com/morrisand-ritchie-associates-inc/j/B3D51530EB/">Office Manager</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://iberdrola.wd3.myworkdayjobs.com/Iberdrola?locationCountry=bc33aa3152ec42d4995f4791a106ed09">Avangrid (Iberdrola group: NYSEG, RG&E, United Illuminating, Central Maine Power)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://iberdrola.wd3.myworkdayjobs.com/Iberdrola/job/United-States-Of-America-New-York-Hornell/Meter-Technician-Trainee-A-Trainee-Acceptable_R-36149">Meter Technician Trainee A Trainee Acceptable</a></div></td>
+  <td>2026-12-21</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://slihrms.wd3.myworkdayjobs.com/Careers?Location_Country=bc33aa3152ec42d4995f4791a106ed09">AtkinsRealis</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://slihrms.wd3.myworkdayjobs.com/Careers/job/USMIEscanaba3500-Ludington-Street/Water-Infrastructure-Intern---Summer-2027_R-174187">⭐️ Water Infrastructure Intern - Summer 2027</a></div></td>
   <td>2026-12-21</td>
 </tr>
   <tr>
