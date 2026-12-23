@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-7.4k-475467?style=flat-square" alt="7,428 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-7.4k-475467?style=flat-square" alt="7,435 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 797 most recent of 7,428 roles tracked across 484 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 803 most recent of 7,435 roles tracked across 485 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -34,6 +34,20 @@ Showing the 797 most recent of 7,428 roles tracked across 484 companies. ⭐️ 
   </thead>
   <tbody>
 
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.amentumcareers.com/jobs/search?query=intern">Amentum</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.amentumcareers.com/jobs/intern-software-engineer-summer-intern-huntsville-alabama-united-states">⭐️ Intern - Software Engineer Summer Intern</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.amentumcareers.com/jobs/search?query=intern">Amentum</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.amentumcareers.com/jobs/intern-systems-digital-engineering-support-graduate-spring-intern-huntsville-alabama-united-states">⭐️ Intern - Systems & Digital Engineering Support Graduate Spring Intern</a></div></td>
+  <td>2026-12-22</td>
+</tr>
   <tr>
   <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.amtrak.com/search/?q=&locationsearch=">Amtrak</a></div>
@@ -102,6 +116,20 @@ Showing the 797 most recent of 7,428 roles tracked across 484 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://kiewitcareers.kiewit.com/search/?q=intern">Kiewit</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://kiewitcareers.kiewit.com/job/Lone-Tree-Proposal-Intern-Infrastructure-Business-Development-%28Summer-2027%29-CO-80112/1460825100/">⭐️ Proposal Intern - Infrastructure Business Development (Summer 2027)</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/lametro">LA Metro</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/lametro/jobs/5588899/deputy-executive-officer-finance">DEPUTY EXECUTIVE OFFICER, FINANCE</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/lametro">LA Metro</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/lametro/jobs/5573099/senior-director-construction-management-highways">SENIOR DIRECTOR, CONSTRUCTION MANAGEMENT (HIGHWAYS)</a></div></td>
   <td>2026-12-22</td>
 </tr>
   <tr>
@@ -267,6 +295,13 @@ Showing the 797 most recent of 7,428 roles tracked across 484 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://phg.tbe.taleo.net/phg02/ats/careers/v2/searchResults?org=GRANITEROCK&cws=38">Graniterock</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://phg.tbe.taleo.net/phg02/ats/careers/v2/viewRequisition?org=GRANITEROCK&amp;cws=38&amp;rid=1441">Customer Service/Weighmaster</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting.ultipro.com/GZA1000GZAE/JobBoard/4e8d2f3c-fad9-4c18-aa44-0e2f64a9bc41/">GZA GeoEnvironmental</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting.ultipro.com/GZA1000GZAE/JobBoard/4e8d2f3c-fad9-4c18-aa44-0e2f64a9bc41/OpportunityDetail?opportunityId=780380f6-fee4-4c5f-b865-d0a5fe6f601b">Senior IT Service Manager</a></div></td>
@@ -354,6 +389,13 @@ Showing the 797 most recent of 7,428 roles tracked across 484 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/santaclara">Santa Clara County</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/santaclara/jobs/5588883/ophthalmic-technician">Ophthalmic Technician</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0a37ad3-a4b2-4382-b6ce-897bec8dd7fc&ccId=19000101_000001&lang=en_US">Geo-Logic Associates</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0a37ad3-a4b2-4382-b6ce-897bec8dd7fc&amp;ccId=19000101_000001&amp;jobId=589034&amp;lang=en_US">Design Coordinator-Architectural & Civil</a></div></td>
   <td>2026-12-22</td>
 </tr>
   <tr>
