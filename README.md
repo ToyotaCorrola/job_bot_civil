@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-7.4k-475467?style=flat-square" alt="7,440 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-7.5k-475467?style=flat-square" alt="7,450 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 808 most recent of 7,440 roles tracked across 485 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 825 most recent of 7,450 roles tracked across 485 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -43,6 +43,69 @@ Showing the 808 most recent of 7,440 roles tracked across 485 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/mbtama">MBTA</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/mbtama/jobs/5588195/project-engineer">Project Engineer</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.smartrecruiters.com/Ramboll3">Ramboll</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.smartrecruiters.com/Ramboll3/744000168748377">⭐️ Intern, Environment & Health</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.smartrecruiters.com/Ramboll3">Ramboll</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.smartrecruiters.com/Ramboll3/744000168750439">⭐️ Copy of Intern, Environment & Health</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.smartrecruiters.com/Ramboll3">Ramboll</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.smartrecruiters.com/Ramboll3/744000168748372">⭐️ Intern, Environment & Health</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.smartrecruiters.com/Ramboll3">Ramboll</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.smartrecruiters.com/Ramboll3/744000168749910">⭐️ Intern, Environment & Health</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.smartrecruiters.com/Ramboll3">Ramboll</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.smartrecruiters.com/Ramboll3/744000168749999">⭐️ Intern, Environment & Health</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.smartrecruiters.com/Ramboll3">Ramboll</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.smartrecruiters.com/Ramboll3/744000168749789">⭐️ Intern, Environment & Health</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://stantec.jobs/locations/usa/jobs/?q=intern">Stantec</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://stantec.jobs/salt-lake-city-ut/transmission-line-engineering-intern-energy-resources-spring-2027/6F86CA0AC4F248B98BC6482EC474537B/job/">⭐️ Transmission Line Engineering Intern - Energy & Resources (Spring 2027)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ibpbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2011/jobs">WMATA (Washington Metro)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ibpbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2011/job/416">Senior Data Engineer RCMP</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/saccity">City of Sacramento</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/saccity/jobs/5577690/accounting-technician">Accounting Technician</a></div></td>
@@ -50,9 +113,65 @@ Showing the 808 most recent of 7,440 roles tracked across 485 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting.paylocity.com/recruiting/jobs/All/45e31a2f-c981-4780-86c9-a6bb094a6af4/GRAY-SON-INC">Gray & Son</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753412">Billing/AR Administrator</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=60da141b-112c-429d-b2fa-5f64608317d6&ccId=19000101_000001&lang=en_US">Milrose Consultants (Howard L. Zimmerman Architects & Engineers)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=60da141b-112c-429d-b2fa-5f64608317d6&amp;ccId=19000101_000001&amp;jobId=586213&amp;lang=en_US">Fire Code Services Consultant</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/nassaucountyny">Nassau County NY</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/nassaucountyny/jobs/5555424/assistant-head-custodian">ASSISTANT HEAD CUSTODIAN</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/nassaucountyny">Nassau County NY</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/nassaucountyny/jobs/5556203/head-custodian-ii">HEAD CUSTODIAN II</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.lever.co/woodardcurran">Woodard & Curran</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.lever.co/woodardcurran/8e2b09a5-3d04-4c19-bc11-27a4366f3f62">Water Operator (Operator Trainee)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://kleinschmidtgroup.applicantpro.com/jobs/">Kleinschmidt Associates</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://kleinschmidtgroup.applicantpro.com/jobs/4316821">Fisheries Engineer</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://kleinschmidtgroup.applicantpro.com/jobs/">Kleinschmidt Associates</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://kleinschmidtgroup.applicantpro.com/jobs/4316834">Fisheries Engineer</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://kleinschmidtgroup.applicantpro.com/jobs/">Kleinschmidt Associates</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://kleinschmidtgroup.applicantpro.com/jobs/4316870">Fisheries Engineer</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://kleinschmidtgroup.applicantpro.com/jobs/">Kleinschmidt Associates</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://kleinschmidtgroup.applicantpro.com/jobs/4316873">Fisheries Engineer</a></div></td>
   <td>2026-12-23</td>
 </tr>
   <tr>
