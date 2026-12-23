@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-7.5k-475467?style=flat-square" alt="7,450 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-7.5k-475467?style=flat-square" alt="7,475 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 825 most recent of 7,450 roles tracked across 485 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 853 most recent of 7,475 roles tracked across 485 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -36,6 +36,34 @@ Showing the 825 most recent of 7,450 roles tracked across 485 companies. ⭐️ 
 
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://aecom.jobs/locations/usa/jobs/?q=intern">AECOM</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://aecom.jobs/arlington-va/fire-protection-engineering-intern/1C5394B11B224E15B449B91526165367/job/">⭐️ Fire Protection Engineering Intern</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/boston">City of Boston</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/boston/jobs/5585476/assistant-assessor-trainee-ii">Assistant Assessor Trainee II</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/longbeach">City of Long Beach (Port, Public Works, Utilities)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/longbeach/jobs/5587354/recreation-leader-specialist-iii-v-nc-summer-programs">RECREATION LEADER SPECIALIST III-V-NC (SUMMER PROGRAMS)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/longbeach">City of Long Beach (Port, Public Works, Utilities)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/longbeach/jobs/5587358/summer-program-directors-recreation-leader-specialist-vii-nc">SUMMER PROGRAM DIRECTORS (RECREATION LEADER SPECIALIST VII-NC)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jacobs.jobs/locations/usa/jobs/?q=intern">Jacobs</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jacobs.jobs/tempe-az/instrumentation-controls-engineering-intern-semiconductor-summer-2027/848C00AA39FC4D0D84B27AA1F3DA83A5/job/">⭐️ Instrumentation & Controls Engineering Intern - Semiconductor - Summer 2027</a></div></td>
@@ -43,9 +71,37 @@ Showing the 825 most recent of 7,450 roles tracked across 485 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://kiewitcareers.kiewit.com/search/?q=intern">Kiewit</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://kiewitcareers.kiewit.com/job/Omaha-Document-Control-Intern-NE-68046/1461041800/">⭐️ Document Control Intern</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/mbtama">MBTA</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/mbtama/jobs/5588195/project-engineer">Project Engineer</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&AgID=140">NYSDOT (New York State Department of Transportation)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231345">⭐️ Student Assistant, Region 7</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jobvite.com/panynj/search?q=&p=0">Port Authority of New York and New Jersey (incl. PATH)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jobvite.com/panynj/job/oaMeBfwv">⭐️ Summer Intern, Roadside Tolling and Data Analytics</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jobvite.com/panynj/search?q=&p=0">Port Authority of New York and New Jersey (incl. PATH)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jobvite.com/panynj/job/ovGeBfwK">⭐️ Summer Intern, Tunnels, Bridges, and Terminals, Transportation Planning</a></div></td>
   <td>2026-12-23</td>
 </tr>
   <tr>
@@ -92,9 +148,30 @@ Showing the 825 most recent of 7,450 roles tracked across 485 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.lever.co/stanleygroup">Stanley Consultants</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.lever.co/stanleygroup/2c993a2d-cf32-45a2-acdd-c271f488846b">⭐️ Student Intern 2027 - Construction Services</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://stantec.jobs/locations/usa/jobs/?q=intern">Stantec</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://stantec.jobs/salt-lake-city-ut/transmission-line-engineering-intern-energy-resources-spring-2027/6F86CA0AC4F248B98BC6482EC474537B/job/">⭐️ Transmission Line Engineering Intern - Energy & Resources (Spring 2027)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/scvwd">Valley Water (Santa Clara Valley Water District)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/scvwd/jobs/5588582/assistant-engineer-i-ii-control-systems">Assistant Engineer I/II – Control Systems</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ts.wd5.myworkdayjobs.com/tishmanspeyer">Tishman Speyer</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ts.wd5.myworkdayjobs.com/tishmanspeyer/job/NYC---Midtown/Administrative-Assistant_R008575">Administrative Assistant Talent Community</a></div></td>
   <td>2026-12-23</td>
 </tr>
   <tr>
@@ -120,6 +197,13 @@ Showing the 825 most recent of 7,450 roles tracked across 485 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://harrisassociates.applytojob.com/apply">Harris & Associates</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://harrisassociates.applytojob.com/apply/l8OW5Wx1EU/Specification-Writer">Specification Writer</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=60da141b-112c-429d-b2fa-5f64608317d6&ccId=19000101_000001&lang=en_US">Milrose Consultants (Howard L. Zimmerman Architects & Engineers)</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=60da141b-112c-429d-b2fa-5f64608317d6&amp;ccId=19000101_000001&amp;jobId=586213&amp;lang=en_US">Fire Code Services Consultant</a></div></td>
@@ -141,9 +225,72 @@ Showing the 825 most recent of 7,450 roles tracked across 485 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://woodrodgers.pinpointhq.com">Wood Rodgers</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://woodrodgers.pinpointhq.com/en/postings/44dc3b16-2a35-467f-a77d-8e3f6ca6c109">Project Geologist</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://woodrodgers.pinpointhq.com">Wood Rodgers</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://woodrodgers.pinpointhq.com/en/postings/018d6fd1-fa23-4d79-860c-6639678a9900">Field Technician</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.lever.co/woodardcurran">Woodard & Curran</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.lever.co/woodardcurran/8e2b09a5-3d04-4c19-bc11-27a4366f3f62">Water Operator (Operator Trainee)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.lever.co/woodardcurran">Woodard & Curran</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.lever.co/woodardcurran/b1ca50f9-98bf-46e2-bddc-80d4b2fce7d9">Wastewater Treatment Operator (Trainee)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://fuscoeengineering.bamboohr.com/careers">Fuscoe Engineering</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://fuscoeengineering.bamboohr.com/careers/64">Associate Project Manager - Civil Engineering -Land Development</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/santaclara">Santa Clara County</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/santaclara/jobs/5583240/animal-control-officer">Animal Control Officer</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/santaclara">Santa Clara County</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/santaclara/jobs/5583418/animal-services-assistant-part-time">Animal Services Assistant (Part-Time)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/santaclara">Santa Clara County</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/santaclara/jobs/5583458/deputy-agricultural-commissioner-sealer">Deputy Agricultural Commissioner/Sealer</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/santaclara">Santa Clara County</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/santaclara/jobs/5573059/senior-environmental-health-specialist">Senior Environmental Health Specialist</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://hiranigroup.hua.hrsmart.com/hr/ats/JobSearch/viewAll/jobSearchPaginationExternal_pageSize:100">Hirani Group</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://hiranigroup.hua.hrsmart.com/hr/ats/Posting/view/276">Accounts Receivable / Accounting Assistant (Remote - Philippines)</a></div></td>
   <td>2026-12-23</td>
 </tr>
   <tr>
@@ -172,6 +319,55 @@ Showing the 825 most recent of 7,450 roles tracked across 485 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://kleinschmidtgroup.applicantpro.com/jobs/">Kleinschmidt Associates</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://kleinschmidtgroup.applicantpro.com/jobs/4316873">Fisheries Engineer</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://kleinschmidtgroup.applicantpro.com/jobs/">Kleinschmidt Associates</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://kleinschmidtgroup.applicantpro.com/jobs/4317019">Fisheries Engineer (Senior Level)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://kleinschmidtgroup.applicantpro.com/jobs/">Kleinschmidt Associates</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://kleinschmidtgroup.applicantpro.com/jobs/4317024">Fisheries Engineer (Senior Level)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://kleinschmidtgroup.applicantpro.com/jobs/">Kleinschmidt Associates</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://kleinschmidtgroup.applicantpro.com/jobs/4317030">Fisheries Engineer (Senior Level)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://kleinschmidtgroup.applicantpro.com/jobs/">Kleinschmidt Associates</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://kleinschmidtgroup.applicantpro.com/jobs/4317032">Fisheries Engineer (Senior Level)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/terraphaseengineeringinc">Terraphase Engineering</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/terraphaseengineeringinc/jobs/4567387009">Office Operations Director</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/whitestoneassociatesinc">Whitestone Associates</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/whitestoneassociatesinc/jobs/4567167009">Senior Staff Accountant</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://som.wd5.myworkdayjobs.com/External">Skidmore, Owings & Merrill</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://som.wd5.myworkdayjobs.com/External/job/New-York/Product-Development-Intern_R-4257">⭐️ Product Development Intern</a></div></td>
   <td>2026-12-23</td>
 </tr>
   <tr>
