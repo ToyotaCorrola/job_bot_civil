@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-7.5k-475467?style=flat-square" alt="7,506 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-7.5k-475467?style=flat-square" alt="7,531 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 884 most recent of 7,506 roles tracked across 485 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 909 most recent of 7,531 roles tracked across 485 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -106,9 +106,184 @@ Showing the 884 most recent of 7,506 roles tracked across 485 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/longbeach">City of Long Beach (Port, Public Works, Utilities)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/longbeach/jobs/5587398/zumba-dance-class-instructor-older-adults-recreation-leader-specialist-iv-v-n">ZUMBA/DANCE CLASS INSTRUCTOR - OLDER ADULTS (RECREATION LEADER SPECIALIST IV-V-N/C)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/sandiego">City of San Diego</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/sandiego/jobs/5590204/program-manager-safety-security-and-training-public-utilities-department-1">Program Manager - Safety, Security and Training - Public Utilities Department - 1160 (Unclassified)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/sanjoseca">City of San Jose</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/sanjoseca/jobs/5590763/associate-energy-specialist-customer-programs-energy-department">Associate Energy Specialist (Customer Programs) - Energy Department</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/sanjoseca">City of San Jose</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/sanjoseca/jobs/5590823/associate-energy-specialist-power-settlements-compliance-energy-department">Associate Energy Specialist (Power Settlements & Compliance) - Energy Department</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/sanjoseca">City of San Jose</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/sanjoseca/jobs/5590838/associate-energy-specialist-quantitative-analytics-reporting">Associate Energy Specialist (Quantitative Analytics & Reporting)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/sanjoseca">City of San Jose</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/sanjoseca/jobs/5590709/energy-specialist-i-ii-climate-smart-energy-department">Energy Specialist I/II (Climate Smart) - Energy Department</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/sanjoseca">City of San Jose</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/sanjoseca/jobs/5590407/senior-quality-assurance-qa-engineer-enterprise-supervising-technology-analyst">Senior Quality Assurance (QA) Engineer (Enterprise Supervising Technology Analyst)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://fluor.eightfold.ai/careers">Fluor</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.fluor.com/careers/job/1099557842464">⭐️ Plumbing - Summer Internship (Centrus)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://fluor.eightfold.ai/careers">Fluor</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.fluor.com/careers/job/1099557789227">⭐️ Structural Engineering - Summer Internship (SRPPF)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://fluor.eightfold.ai/careers">Fluor</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.fluor.com/careers/job/1099557788968">⭐️ Procurement - Summer Internship (SRPPF)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://fluor.eightfold.ai/careers">Fluor</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.fluor.com/careers/job/1099557788354">⭐️ Electrical/Civil Engineering - Summer Internship (SRPPF)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://fluor.eightfold.ai/careers">Fluor</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.fluor.com/careers/job/1099557788241">⭐️ Mechanical Engineering - Summer Internship - Aiken (SRPPF)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://fluor.eightfold.ai/careers">Fluor</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.fluor.com/careers/job/1099557781544">⭐️ IT - Summer Internship (Centrus)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://fluor.eightfold.ai/careers">Fluor</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.fluor.com/careers/job/1099557780862">⭐️ Project Controls Tech - Summer Internship - Ohio (Centrus))</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://fluor.eightfold.ai/careers">Fluor</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.fluor.com/careers/job/1099557780241">⭐️ Finance- Summer Internship (Centrus)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://fluor.eightfold.ai/careers">Fluor</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.fluor.com/careers/job/1099557756077">⭐️ Procurement - Summer Internship (Centrus))</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://fluor.eightfold.ai/careers">Fluor</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.fluor.com/careers/job/1099557755164">⭐️ Subcontracts - Summer Internship (Centrus)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://fluor.eightfold.ai/careers">Fluor</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.fluor.com/careers/job/1099557754962">⭐️ Business Strategy - Summer Internship (Centrus)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://fluor.eightfold.ai/careers">Fluor</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.fluor.com/careers/job/1099557754834">⭐️ HVAC - Summer Internship - Houston (Centrus)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://fluor.eightfold.ai/careers">Fluor</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.fluor.com/careers/job/1099557744778">⭐️ Process Engineering - Summer Internship (Centrus)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://fluor.eightfold.ai/careers">Fluor</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.fluor.com/careers/job/1099557744517">⭐️ Mechanical Engineering - Summer Internship (Centrus)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://fluor.eightfold.ai/careers">Fluor</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.fluor.com/careers/job/1099557733548">⭐️ Quality Engineering - Summer Internship - Greenville (Centrus)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://fluor.eightfold.ai/careers">Fluor</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.fluor.com/careers/job/1099557687529">⭐️ Tech II, Contracts Management - Summer Internship (SRPPF)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://fluor.eightfold.ai/careers">Fluor</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.fluor.com/careers/job/1099557687026">⭐️ Construction Engineering Aide - Summer Internship (SRPPF)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://fluor.eightfold.ai/careers">Fluor</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.fluor.com/careers/job/1099557677661">⭐️ Project Controls Tech - Summer Internship (SRPPF)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://fluor.eightfold.ai/careers">Fluor</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.fluor.com/careers/job/1099557677427">⭐️ HSE Technician - Summer Internship (SRPPF)</a></div></td>
   <td>2026-12-23</td>
 </tr>
   <tr>

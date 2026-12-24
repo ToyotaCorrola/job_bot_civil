@@ -5739,6 +5739,13 @@
         "id": "neogov:5581971",
         "url": "https://www.governmentjobs.com/careers/longbeach/jobs/5581971/superintendent-park-maintenance",
         "location": "Long Beach, CA"
+      },
+      {
+        "title": "ZUMBA/DANCE CLASS INSTRUCTOR - OLDER ADULTS (RECREATION LEADER SPECIALIST IV-V-N/C)",
+        "date": "2026-12-23",
+        "id": "neogov:5587398",
+        "url": "https://www.governmentjobs.com/careers/longbeach/jobs/5587398/zumba-dance-class-instructor-older-adults-recreation-leader-specialist-iv-v-n",
+        "location": "Long Beach, CA"
       }
     ],
     "City of Philadelphia (Water Department, Streets, exempt and intern roles)": [
@@ -6859,6 +6866,41 @@
         "date": "2026-12-22",
         "id": "neogov:5589474",
         "url": "https://www.governmentjobs.com/careers/sanjoseca/jobs/5589474/senior-supervisor-admin-planning-building-and-code-enforcement",
+        "location": "San Jose, CA"
+      },
+      {
+        "title": "Associate Energy Specialist (Customer Programs) - Energy Department",
+        "date": "2026-12-23",
+        "id": "neogov:5590763",
+        "url": "https://www.governmentjobs.com/careers/sanjoseca/jobs/5590763/associate-energy-specialist-customer-programs-energy-department",
+        "location": "San Jose, CA"
+      },
+      {
+        "title": "Associate Energy Specialist (Power Settlements & Compliance) - Energy Department",
+        "date": "2026-12-23",
+        "id": "neogov:5590823",
+        "url": "https://www.governmentjobs.com/careers/sanjoseca/jobs/5590823/associate-energy-specialist-power-settlements-compliance-energy-department",
+        "location": "San Jose, CA"
+      },
+      {
+        "title": "Associate Energy Specialist (Quantitative Analytics & Reporting)",
+        "date": "2026-12-23",
+        "id": "neogov:5590838",
+        "url": "https://www.governmentjobs.com/careers/sanjoseca/jobs/5590838/associate-energy-specialist-quantitative-analytics-reporting",
+        "location": "San Jose, CA"
+      },
+      {
+        "title": "Energy Specialist I/II (Climate Smart) - Energy Department",
+        "date": "2026-12-23",
+        "id": "neogov:5590709",
+        "url": "https://www.governmentjobs.com/careers/sanjoseca/jobs/5590709/energy-specialist-i-ii-climate-smart-energy-department",
+        "location": "San Jose, CA"
+      },
+      {
+        "title": "Senior Quality Assurance (QA) Engineer (Enterprise Supervising Technology Analyst)",
+        "date": "2026-12-23",
+        "id": "neogov:5590407",
+        "url": "https://www.governmentjobs.com/careers/sanjoseca/jobs/5590407/senior-quality-assurance-qa-engineer-enterprise-supervising-technology-analyst",
         "location": "San Jose, CA"
       }
     ],
@@ -9176,8 +9218,7 @@
         "date": "N/A",
         "id": "successfactors:529967",
         "url": "https://jobs.crh.com/job/2027-SpringSummer-Construction-Intern/529967-en_US",
-        "location": "Greensboro, NC",
-        "closed": "2026-12-23"
+        "location": "Greensboro, NC"
       },
       {
         "title": "\u2b50\ufe0f Construction Internship Austin (Spring 2027)",
@@ -11480,7 +11521,8 @@
         "date": "N/A",
         "id": "eightfold:1099557654301",
         "url": "https://careers.fluor.com/careers/job/1099557654301",
-        "location": "Aliso Viejo, US-CA, United States"
+        "location": "Aliso Viejo, US-CA, United States",
+        "closed": "2026-12-23"
       },
       {
         "title": "\u2b50\ufe0f Part Time Civil/Structural Intern",
@@ -11516,7 +11558,8 @@
         "date": "N/A",
         "id": "eightfold:1099556232674",
         "url": "https://careers.fluor.com/careers/job/1099556232674",
-        "location": "Houston, US-TX, United States"
+        "location": "Houston, US-TX, United States",
+        "closed": "2026-12-23"
       },
       {
         "title": "\u2b50\ufe0f Engineering Technician I- Control Systems Intern",
@@ -11606,6 +11649,139 @@
         "url": "https://careers.fluor.com/careers/job/1099557109054",
         "location": "Muntinlupa, PH-00, Philippines",
         "closed": "2026-12-19"
+      },
+      {
+        "title": "\u2b50\ufe0f Plumbing - Summer Internship (Centrus)",
+        "date": "2026-12-23",
+        "id": "eightfold:1099557842464",
+        "url": "https://careers.fluor.com/careers/job/1099557842464",
+        "location": "Greenville, US-SC, United States"
+      },
+      {
+        "title": "\u2b50\ufe0f Structural Engineering - Summer Internship (SRPPF)",
+        "date": "2026-12-23",
+        "id": "eightfold:1099557789227",
+        "url": "https://careers.fluor.com/careers/job/1099557789227",
+        "location": "Greenville, US-SC, United States"
+      },
+      {
+        "title": "\u2b50\ufe0f Procurement - Summer Internship (SRPPF)",
+        "date": "2026-12-23",
+        "id": "eightfold:1099557788968",
+        "url": "https://careers.fluor.com/careers/job/1099557788968",
+        "location": "Aiken, US-SC, United States"
+      },
+      {
+        "title": "\u2b50\ufe0f Electrical/Civil Engineering - Summer Internship (SRPPF)",
+        "date": "2026-12-23",
+        "id": "eightfold:1099557788354",
+        "url": "https://careers.fluor.com/careers/job/1099557788354",
+        "location": "Aiken, US-SC, United States"
+      },
+      {
+        "title": "\u2b50\ufe0f Mechanical Engineering - Summer Internship - Aiken (SRPPF)",
+        "date": "2026-12-23",
+        "id": "eightfold:1099557788241",
+        "url": "https://careers.fluor.com/careers/job/1099557788241",
+        "location": "Aiken, US-SC, United States"
+      },
+      {
+        "title": "\u2b50\ufe0f IT - Summer Internship (Centrus)",
+        "date": "2026-12-23",
+        "id": "eightfold:1099557781544",
+        "url": "https://careers.fluor.com/careers/job/1099557781544",
+        "location": "Greenville, US-SC, United States"
+      },
+      {
+        "title": "\u2b50\ufe0f Project Controls Tech - Summer Internship - Ohio (Centrus))",
+        "date": "2026-12-23",
+        "id": "eightfold:1099557780862",
+        "url": "https://careers.fluor.com/careers/job/1099557780862",
+        "location": "Piketon, US-OH, United States"
+      },
+      {
+        "title": "\u2b50\ufe0f Finance- Summer Internship (Centrus)",
+        "date": "2026-12-23",
+        "id": "eightfold:1099557780241",
+        "url": "https://careers.fluor.com/careers/job/1099557780241",
+        "location": "Greenville, US-SC, United States"
+      },
+      {
+        "title": "\u2b50\ufe0f Procurement - Summer Internship (Centrus))",
+        "date": "2026-12-23",
+        "id": "eightfold:1099557756077",
+        "url": "https://careers.fluor.com/careers/job/1099557756077",
+        "location": "Houston, US-TX, United States"
+      },
+      {
+        "title": "\u2b50\ufe0f Subcontracts - Summer Internship (Centrus)",
+        "date": "2026-12-23",
+        "id": "eightfold:1099557755164",
+        "url": "https://careers.fluor.com/careers/job/1099557755164",
+        "location": "Greenville, US-SC, United States"
+      },
+      {
+        "title": "\u2b50\ufe0f Business Strategy - Summer Internship (Centrus)",
+        "date": "2026-12-23",
+        "id": "eightfold:1099557754962",
+        "url": "https://careers.fluor.com/careers/job/1099557754962",
+        "location": "Greenville, US-SC, United States"
+      },
+      {
+        "title": "\u2b50\ufe0f HVAC - Summer Internship - Houston (Centrus)",
+        "date": "2026-12-23",
+        "id": "eightfold:1099557754834",
+        "url": "https://careers.fluor.com/careers/job/1099557754834",
+        "location": "Houston, US-TX, United States"
+      },
+      {
+        "title": "\u2b50\ufe0f Process Engineering - Summer Internship (Centrus)",
+        "date": "2026-12-23",
+        "id": "eightfold:1099557744778",
+        "url": "https://careers.fluor.com/careers/job/1099557744778",
+        "location": "Greenville, US-SC, United States"
+      },
+      {
+        "title": "\u2b50\ufe0f Mechanical Engineering - Summer Internship (Centrus)",
+        "date": "2026-12-23",
+        "id": "eightfold:1099557744517",
+        "url": "https://careers.fluor.com/careers/job/1099557744517",
+        "location": "Greenville, US-SC, United States"
+      },
+      {
+        "title": "\u2b50\ufe0f Quality Engineering - Summer Internship - Greenville (Centrus)",
+        "date": "2026-12-23",
+        "id": "eightfold:1099557733548",
+        "url": "https://careers.fluor.com/careers/job/1099557733548",
+        "location": "Greenville, US-SC, United States"
+      },
+      {
+        "title": "\u2b50\ufe0f Tech II, Contracts Management - Summer Internship (SRPPF)",
+        "date": "2026-12-23",
+        "id": "eightfold:1099557687529",
+        "url": "https://careers.fluor.com/careers/job/1099557687529",
+        "location": "Aiken, US-SC, United States"
+      },
+      {
+        "title": "\u2b50\ufe0f Construction Engineering Aide - Summer Internship (SRPPF)",
+        "date": "2026-12-23",
+        "id": "eightfold:1099557687026",
+        "url": "https://careers.fluor.com/careers/job/1099557687026",
+        "location": "Aiken, US-SC, United States"
+      },
+      {
+        "title": "\u2b50\ufe0f Project Controls Tech - Summer Internship (SRPPF)",
+        "date": "2026-12-23",
+        "id": "eightfold:1099557677661",
+        "url": "https://careers.fluor.com/careers/job/1099557677661",
+        "location": "Aiken, US-SC, United States"
+      },
+      {
+        "title": "\u2b50\ufe0f HSE Technician - Summer Internship (SRPPF)",
+        "date": "2026-12-23",
+        "id": "eightfold:1099557677427",
+        "url": "https://careers.fluor.com/careers/job/1099557677427",
+        "location": "Aiken, US-SC, United States"
       }
     ],
     "Halff": [
@@ -18862,7 +19038,8 @@
         "date": "N/A",
         "id": "neogov:5574636",
         "url": "https://www.governmentjobs.com/careers/lametro/jobs/5574636/senior-manager-quality-assurance-audit",
-        "location": "Los Angeles, CA"
+        "location": "Los Angeles, CA",
+        "closed": "2026-12-23"
       },
       {
         "title": "SENIOR MANAGER, TRANSPORTATION OPERATIONS",
@@ -37888,7 +38065,8 @@
         "title": "\u2b50\ufe0f Internship: Water Resources",
         "date": "N/A",
         "id": "taleo:7584",
-        "url": "https://phh.tbe.taleo.net/phh03/ats/careers/v2/viewRequisition?org=DEAINC&cws=37&rid=7584"
+        "url": "https://phh.tbe.taleo.net/phh03/ats/careers/v2/viewRequisition?org=DEAINC&cws=37&rid=7584",
+        "closed": "2026-12-23"
       }
     ],
     "DAVIS Construction": [
@@ -72583,11 +72761,11 @@
   "failing": {
     "Commonwealth of Pennsylvania (PennDOT, DEP)": {
       "since": "2026-12-13",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=pabureau&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=pabureau&sort=PositionTitle&isDescendingSort=false&page=15 (Caus"
     },
     "Los Angeles County (Public Works)": {
       "since": "2026-12-13",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=lacounty&sort=PositionTitle&isDescendingSort=false&page=3 (Cause"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=lacounty&sort=PositionTitle&isDescendingSort=false&page=10 (Caus"
     },
     "NV5": {
       "since": "2026-12-17",
@@ -72905,25 +73083,17 @@
       "since": "2026-12-23",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://prologis.wd5.myworkdayjobs.com/wday/cxs/prologis/Prologis_External_Careers/jobs"
     },
-    "Geocomp": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cgg.wd103.myworkdayjobs.com/wday/cxs/cgg/geocompcareers/jobs"
-    },
-    "City of San Jose": {
-      "since": "2026-12-23",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sanjoseca&sort=PositionTitle&isDescendingSort=false&page=1 (Caus"
-    },
     "County of Orange CA (OC Public Works)": {
       "since": "2026-12-23",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=oc&sort=PositionTitle&isDescendingSort=false&page=9 (Caused by C"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=oc&sort=PositionTitle&isDescendingSort=false&page=1 (Caused by C"
     },
     "Loudoun County VA": {
       "since": "2026-12-23",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=loudoun&sort=PositionTitle&isDescendingSort=false&page=7 (Caused"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=loudoun&sort=PositionTitle&isDescendingSort=false&page=9 (Caused"
     },
     "San Mateo County": {
       "since": "2026-12-23",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sanmateo&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sanmateo&sort=PositionTitle&isDescendingSort=false&page=9 (Cause"
     },
     "Clark Construction": {
       "since": "2026-12-23",
@@ -72941,17 +73111,13 @@
       "since": "2026-12-23",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://calwatergroup.wd5.myworkdayjobs.com/wday/cxs/calwatergroup/CWSG/jobs"
     },
-    "City of Long Beach (Port, Public Works, Utilities)": {
-      "since": "2026-12-23",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=longbeach&sort=PositionTitle&isDescendingSort=false&page=1 (Caus"
-    },
     "City of San Diego": {
       "since": "2026-12-23",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sandiego&sort=PositionTitle&isDescendingSort=false&page=4 (Cause"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sandiego&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
     },
     "King County (Metro, Wastewater Treatment)": {
       "since": "2026-12-23",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=kingcounty&sort=PositionTitle&isDescendingSort=false&page=12 (Ca"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=kingcounty&sort=PositionTitle&isDescendingSort=false&page=1 (Cau"
     },
     "Montgomery County MD": {
       "since": "2026-12-23",
@@ -72961,17 +73127,9 @@
       "since": "2026-12-23",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sdcounty&sort=PositionTitle&isDescendingSort=false&page=9 (Cause"
     },
-    "Nassau County NY": {
-      "since": "2026-12-23",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=nassaucountyny&sort=PositionTitle&isDescendingSort=false&page=1 "
-    },
     "Sacramento County": {
       "since": "2026-12-23",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sacramento&sort=PositionTitle&isDescendingSort=false&page=1 (Cau"
-    },
-    "Tipping Structural Engineers": {
-      "since": "2026-12-23",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='apply.tippingstructural.com', port=443): Max retries exceeded with url: /apply/openPositions.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='apply.t"
     },
     "AES": {
       "since": "2026-12-23",
@@ -73005,10 +73163,6 @@
       "since": "2026-12-23",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://strongtie.wd1.myworkdayjobs.com/wday/cxs/strongtie/External/jobs"
     },
-    "Thornton Tomasetti": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tt.wd503.myworkdayjobs.com/wday/cxs/tt/ThorntonTomasetti/jobs"
-    },
     "Tishman Speyer": {
       "since": "2026-12-23",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ts.wd5.myworkdayjobs.com/wday/cxs/ts/tishmanspeyer/jobs"
@@ -73024,6 +73178,18 @@
     "Cumming Group": {
       "since": "2026-12-23",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cumminggroup.wd1.myworkdayjobs.com/wday/cxs/cumminggroup/CMGI/jobs"
+    },
+    "City of Boston": {
+      "since": "2026-12-23",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=boston&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
+    },
+    "City of Philadelphia civil service (Water Department, Streets)": {
+      "since": "2026-12-23",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=phila&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
+    },
+    "City of Irvine": {
+      "since": "2026-12-23",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=irvine&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
     }
   },
   "pending_closures": {},
