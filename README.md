@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-7.5k-475467?style=flat-square" alt="7,502 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-7.5k-475467?style=flat-square" alt="7,506 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 880 most recent of 7,502 roles tracked across 485 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 884 most recent of 7,506 roles tracked across 485 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -46,6 +46,13 @@ Showing the 880 most recent of 7,502 roles tracked across 485 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.amentumcareers.com/jobs/search?query=intern">Amentum</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.amentumcareers.com/jobs/quality-assurance-inspector-intern-skillbridge-el-paso-texas-united-states">⭐️ Quality Assurance Inspector Intern (Skillbridge)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.amtrak.com/search/?q=&locationsearch=">Amtrak</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.amtrak.com/job/Philadelphia-PASSENGER-CONDUCTOR-TRAINEE-90261248-Philadelphia-PA-19104/1461136000/">PASSENGER CONDUCTOR TRAINEE - 90261248 - Philadelphia</a></div></td>
   <td>2026-12-23</td>
 </tr>
   <tr>
@@ -137,6 +144,13 @@ Showing the 880 most recent of 7,502 roles tracked across 485 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://kiewitcareers.kiewit.com/search/?q=intern">Kiewit</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://kiewitcareers.kiewit.com/job/Omaha-Machine-Learning-Intern-Kiewit-Data-Services-%28Summer-2027%29-NE-68046/1461116200/">⭐️ Machine Learning Intern - Kiewit Data Services (Summer 2027)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/lametro">LA Metro</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/lametro/jobs/5590671/senior-contract-administrator">SENIOR CONTRACT ADMINISTRATOR</a></div></td>
   <td>2026-12-23</td>
 </tr>
   <tr>
@@ -442,6 +456,13 @@ Showing the 880 most recent of 7,502 roles tracked across 485 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://fuscoeengineering.bamboohr.com/careers">Fuscoe Engineering</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://fuscoeengineering.bamboohr.com/careers/65">Marketing Proposal Coordinator</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/santaclara">Santa Clara County</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/santaclara/jobs/5583240/animal-control-officer">Animal Control Officer</a></div></td>
@@ -536,6 +557,13 @@ Showing the 880 most recent of 7,502 roles tracked across 485 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://kleinschmidtgroup.applicantpro.com/jobs/">Kleinschmidt Associates</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://kleinschmidtgroup.applicantpro.com/jobs/4317424">Fisheries Engineer (Mid-Level)</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://siteresourcesinc.com/join-our-team/">Site Resources</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;">MARKETING COORDINATOR</div></td>
   <td>2026-12-23</td>
 </tr>
   <tr>
