@@ -9223,8 +9223,7 @@
         "date": "N/A",
         "id": "successfactors:529967",
         "url": "https://jobs.crh.com/job/2027-SpringSummer-Construction-Intern/529967-en_US",
-        "location": "Greensboro, NC",
-        "closed": "2026-12-24"
+        "location": "Greensboro, NC"
       },
       {
         "title": "\u2b50\ufe0f Construction Internship Austin (Spring 2027)",
@@ -18852,7 +18851,8 @@
         "date": "N/A",
         "id": "neogov:5499633",
         "url": "https://www.governmentjobs.com/careers/kingcounty/jobs/5499633/advanced-registered-nurse-practitioner-buprenorphine-pathways-clinic-mobile-t",
-        "location": "Seattle, WA"
+        "location": "Seattle, WA",
+        "closed": "2026-12-24"
       },
       {
         "title": "Civil Legal Extern Program - Recruiting for Summer 2027",
@@ -20649,6 +20649,13 @@
         "date": "2026-12-23",
         "id": "neogov:5590522",
         "url": "https://www.governmentjobs.com/careers/mbtama/jobs/5590522/senior-project-coordinator-quality-compliance-and-oversight",
+        "location": "Boston, MA"
+      },
+      {
+        "title": "Configuration Engineering Analyst",
+        "date": "2026-12-24",
+        "id": "neogov:5589702",
+        "url": "https://www.governmentjobs.com/careers/mbtama/jobs/5589702/configuration-engineering-analyst",
         "location": "Boston, MA"
       }
     ],
@@ -25250,6 +25257,27 @@
         "id": "successfactors:1458424600",
         "url": "https://jobs.pseg.com/job/Newark-Summer-2027-Technical-Intern-Gas-Planning-and-Design-Group-NH-07101/1458424600/",
         "location": "Newark, NH, US, 07101"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer 2027 IT Intern - EAPS Integration",
+        "date": "2026-12-24",
+        "id": "successfactors:1461230300",
+        "url": "https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/",
+        "location": "Newark, NJ, US, 07101"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer 2027 IT Intern - Meter to Cash Team",
+        "date": "2026-12-24",
+        "id": "successfactors:1461229500",
+        "url": "https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-Meter-to-Cash-Team-NJ-07101/1461229500/",
+        "location": "Newark, NJ, US, 07101"
+      },
+      {
+        "title": "\u2b50\ufe0f is Summer 2027 Staff Intern - Customer Solutions Outreach Team",
+        "date": "2026-12-24",
+        "id": "successfactors:1461228800",
+        "url": "https://jobs.pseg.com/job/Newark-is-Summer-2027-Staff-Intern-Customer-Solutions-Outreach-Team-NJ-07101/1461228800/",
+        "location": "Newark, NJ, US, 07101"
       }
     ],
     "Ramboll": [
@@ -33135,6 +33163,13 @@
         "id": "oraclehcm:416",
         "url": "https://ibpbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2011/job/416",
         "location": "Virginia +2"
+      },
+      {
+        "title": "Vice President, Capital Planning & Programming",
+        "date": "2026-12-24",
+        "id": "oraclehcm:418",
+        "url": "https://ibpbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2011/job/418",
+        "location": "District of Columbia +2"
       }
     ],
     "Wood": [
@@ -36041,6 +36076,20 @@
         "date": "2026-12-24",
         "id": "neogov:5590292",
         "url": "https://www.governmentjobs.com/careers/pasadena/jobs/5590292/management-analyst-ii-development-services-concierge",
+        "location": "Pasadena, CA"
+      },
+      {
+        "title": "Executive Assistant (Rent Stabilization)",
+        "date": "2026-12-24",
+        "id": "neogov:5581944",
+        "url": "https://www.governmentjobs.com/careers/pasadena/jobs/5581944/executive-assistant-rent-stabilization",
+        "location": "Pasadena, CA"
+      },
+      {
+        "title": "Work Experience Supervisor I",
+        "date": "2026-12-24",
+        "id": "neogov:5590060",
+        "url": "https://www.governmentjobs.com/careers/pasadena/jobs/5590060/work-experience-supervisor-i",
         "location": "Pasadena, CA"
       }
     ],
@@ -42659,7 +42708,8 @@
         "date": "N/A",
         "id": "jazzhr:YhbCx89ndq",
         "url": "https://harrisassociates.applytojob.com/apply/YhbCx89ndq/Design-Manager-Education",
-        "location": "Riverside, CA"
+        "location": "Riverside, CA",
+        "closed": "2026-12-24"
       },
       {
         "title": "Program Director (Education Construction)",
@@ -43333,6 +43383,13 @@
         "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4731570",
         "location": "Newark, NJ",
         "closed": "2026-12-15"
+      },
+      {
+        "title": "Special Inspector",
+        "date": "2026-12-24",
+        "id": "paylocity:4756118",
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756118",
+        "location": "New York, NY"
       }
     ],
     "KPRS Construction": [
@@ -50564,7 +50621,8 @@
         "date": "N/A",
         "id": "paycor:8a78859ea2397f1201a252a96b9264cb",
         "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a3b93ee46936c9c0146a6b65bd00ffe&id=8a78859ea2397f1201a252a96b9264cb",
-        "location": "Petaluma, CA"
+        "location": "Petaluma, CA",
+        "closed": "2026-12-24"
       },
       {
         "title": "\u2b50\ufe0f Field Safety Advisor Intern",
@@ -50614,6 +50672,13 @@
         "date": "2026-12-22",
         "id": "paycor:8a78879ea2397f4701a29f6016177808",
         "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a3b93ee46936c9c0146a6b65bd00ffe&id=8a78879ea2397f4701a29f6016177808",
+        "location": "Petaluma, CA"
+      },
+      {
+        "title": "Project Engineer",
+        "date": "2026-12-24",
+        "id": "paycor:8a78879ea2397f4701a2a9391a1b51f2",
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a3b93ee46936c9c0146a6b65bd00ffe&id=8a78879ea2397f4701a2a9391a1b51f2",
         "location": "Petaluma, CA"
       }
     ],
@@ -58127,6 +58192,20 @@
         "date": "2026-12-24",
         "id": "neogov:5581811",
         "url": "https://www.governmentjobs.com/careers/santaclara/jobs/5581811/clinical-nurse-i-unclassified-specialty-training-programs",
+        "location": "San Jose, CA"
+      },
+      {
+        "title": "Policy Aide",
+        "date": "2026-12-24",
+        "id": "neogov:5589631",
+        "url": "https://www.governmentjobs.com/careers/santaclara/jobs/5589631/policy-aide",
+        "location": "San Jose, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Policy Aide Fellowship",
+        "date": "2026-12-24",
+        "id": "neogov:5589607",
+        "url": "https://www.governmentjobs.com/careers/santaclara/jobs/5589607/policy-aide-fellowship",
         "location": "San Jose, CA"
       }
     ],
@@ -72918,7 +72997,7 @@
   "failing": {
     "Commonwealth of Pennsylvania (PennDOT, DEP)": {
       "since": "2026-12-13",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=pabureau&sort=PositionTitle&isDescendingSort=false&page=9 (Cause"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=pabureau&sort=PositionTitle&isDescendingSort=false&page=12 (Caus"
     },
     "Los Angeles County (Public Works)": {
       "since": "2026-12-13",
@@ -73228,21 +73307,9 @@
       "since": "2026-12-23",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://slrconsulting.wd103.myworkdayjobs.com/wday/cxs/slrconsulting/SLRCareers/jobs"
     },
-    "Maryland DOT (SHA, MTA, MDTA, Port)": {
-      "since": "2026-12-23",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=mdotmd&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
-    },
-    "Baltimore County MD": {
-      "since": "2026-12-23",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=baltimorecounty&sort=PositionTitle&isDescendingSort=false&page=2"
-    },
-    "Prologis": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://prologis.wd5.myworkdayjobs.com/wday/cxs/prologis/Prologis_External_Careers/jobs"
-    },
     "County of Orange CA (OC Public Works)": {
       "since": "2026-12-23",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=oc&sort=PositionTitle&isDescendingSort=false&page=8 (Caused by C"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=oc&sort=PositionTitle&isDescendingSort=false&page=2 (Caused by C"
     },
     "Clark Construction": {
       "since": "2026-12-23",
@@ -73251,10 +73318,6 @@
     "Skidmore, Owings & Merrill": {
       "since": "2026-12-23",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://som.wd5.myworkdayjobs.com/wday/cxs/som/External/jobs"
-    },
-    "King County (Metro, Wastewater Treatment)": {
-      "since": "2026-12-23",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=kingcounty&sort=PositionTitle&isDescendingSort=false&page=11 (Ca"
     },
     "AES": {
       "since": "2026-12-23",
@@ -73284,21 +73347,9 @@
       "since": "2026-12-23",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cumminggroup.wd1.myworkdayjobs.com/wday/cxs/cumminggroup/CMGI/jobs"
     },
-    "City of Long Beach (Port, Public Works, Utilities)": {
-      "since": "2026-12-24",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=longbeach&sort=PositionTitle&isDescendingSort=false&page=5 (Caus"
-    },
     "City of San Diego": {
       "since": "2026-12-24",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sandiego&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
-    },
-    "MBTA": {
-      "since": "2026-12-24",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=mbtama&sort=PositionTitle&isDescendingSort=false&page=3 (Caused "
-    },
-    "SANDAG": {
-      "since": "2026-12-24",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sandag&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
     },
     "HITT Contracting": {
       "since": "2026-12-24",
@@ -73308,21 +73359,37 @@
       "since": "2026-12-24",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nycsca.wd1.myworkdayjobs.com/wday/cxs/nycsca/External_Career_Site/jobs"
     },
-    "Thornton Tomasetti": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tt.wd503.myworkdayjobs.com/wday/cxs/tt/ThorntonTomasetti/jobs"
-    },
-    "Tishman Speyer": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ts.wd5.myworkdayjobs.com/wday/cxs/ts/tishmanspeyer/jobs"
-    },
     "Wiss, Janney, Elstner Associates": {
       "since": "2026-12-24",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://wje.wd1.myworkdayjobs.com/wday/cxs/wje/Careers/jobs"
     },
-    "California Water Service (Cal Water)": {
+    "Bohler": {
       "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://calwatergroup.wd5.myworkdayjobs.com/wday/cxs/calwatergroup/CWSG/jobs"
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://api.gem.com/job_board/v0/bohler-/job_posts/"
+    },
+    "City of Irvine": {
+      "since": "2026-12-24",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=irvine&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
+    },
+    "Irvine Ranch Water District": {
+      "since": "2026-12-24",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=irwd&sort=PositionTitle&isDescendingSort=false&page=1 (Caused by"
+    },
+    "Loudoun County VA": {
+      "since": "2026-12-24",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=loudoun&sort=PositionTitle&isDescendingSort=false&page=2 (Caused"
+    },
+    "Port of Oakland": {
+      "since": "2026-12-24",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=portoakland&sort=PositionTitle&isDescendingSort=false&page=1 (Ca"
+    },
+    "Bentley Systems": {
+      "since": "2026-12-24",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bentleysystems.wd5.myworkdayjobs.com/wday/cxs/bentleysystems/bentley/jobs"
+    },
+    "Geocomp": {
+      "since": "2026-12-24",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cgg.wd103.myworkdayjobs.com/wday/cxs/cgg/geocompcareers/jobs"
     }
   },
   "pending_closures": {},
@@ -73403,13 +73470,13 @@
     "Kleinfelder": "2026-12-17",
     "KPFF": "2026-12-24",
     "Langan": "2026-12-24",
-    "King County (Metro, Wastewater Treatment)": "2026-12-23",
+    "King County (Metro, Wastewater Treatment)": "2026-12-24",
     "Layton Construction": "2026-12-24",
     "LJA Engineering": "2026-12-24",
     "LA Metro": "2026-12-24",
     "Mace": "2026-12-24",
     "Massport (Massachusetts Port Authority)": "2026-12-24",
-    "Maryland DOT (SHA, MTA, MDTA, Port)": "2026-12-23",
+    "Maryland DOT (SHA, MTA, MDTA, Port)": "2026-12-24",
     "Mead & Hunt": "2026-12-17",
     "Metropolitan Water District of Southern California": "2026-12-17",
     "Metropolitan Water Reclamation District of Greater Chicago": "2026-12-24",
@@ -73488,7 +73555,7 @@
     "Anchor QEA": "2026-12-24",
     "Apex Companies": "2026-12-24",
     "Barton & Loguidice": "2026-12-24",
-    "Baltimore County MD": "2026-12-23",
+    "Baltimore County MD": "2026-12-24",
     "BL Companies": "2026-12-24",
     "Boston Water and Sewer Commission": "2026-12-17",
     "BKF Engineers": "2026-12-24",
@@ -73805,7 +73872,7 @@
     "HITT Contracting": "2026-12-24",
     "Lendlease": "2026-12-22",
     "NYC School Construction Authority": "2026-12-24",
-    "Prologis": "2026-12-23",
+    "Prologis": "2026-12-24",
     "Braun Intertec": "2026-12-23",
     "Port of Oakland": "2026-12-24",
     "San Mateo County": "2026-12-24",
