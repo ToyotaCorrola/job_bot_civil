@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-7.6k-475467?style=flat-square" alt="7,561 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-7.6k-475467?style=flat-square" alt="7,578 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 940 most recent of 7,561 roles tracked across 485 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 958 most recent of 7,578 roles tracked across 485 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -34,6 +34,132 @@ Showing the 940 most recent of 7,561 roles tracked across 485 companies. ⭐️ 
   </thead>
   <tbody>
 
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/sandiego">City of San Diego</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/sandiego/jobs/5585582/equipment-operator-i">Equipment Operator I</a></div></td>
+  <td>2026-12-25</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://mwaa.wd1.myworkdayjobs.com/MWAA">Metropolitan Washington Airports Authority (MWAA)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://mwaa.wd1.myworkdayjobs.com/MWAA/job/Reagan-National-Airport/Exterior-Electrician-I-II---7-500-Sign-on-Bonus-_R0007761">Exterior Electrician I/II ($7,500 Sign on Bonus)</a></div></td>
+  <td>2026-12-25</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://mwaa.wd1.myworkdayjobs.com/MWAA">Metropolitan Washington Airports Authority (MWAA)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://mwaa.wd1.myworkdayjobs.com/MWAA/job/MWAA-Headquarters/Graphic-Designer--Creative-Production-_R0007742">Graphic Designer (Creative Production)</a></div></td>
+  <td>2026-12-25</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://mwaa.wd1.myworkdayjobs.com/MWAA">Metropolitan Washington Airports Authority (MWAA)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://mwaa.wd1.myworkdayjobs.com/MWAA/job/Dulles-International-Airport/HVAC-Operator-in-Charge---7-500-Sign-on-Bonus---Rotating-Shift-_R0007561-1">HVAC Operator in Charge ($7,500 Sign on Bonus \| Rotating Shift)</a></div></td>
+  <td>2026-12-25</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://mwaa.wd1.myworkdayjobs.com/MWAA">Metropolitan Washington Airports Authority (MWAA)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://mwaa.wd1.myworkdayjobs.com/MWAA/job/Dulles-International-Airport/Heavy-Equipment-Mechanic--Rotating-Shift-_R0007755">Heavy Equipment Mechanic (Rotating Shift)</a></div></td>
+  <td>2026-12-25</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://mwaa.wd1.myworkdayjobs.com/MWAA">Metropolitan Washington Airports Authority (MWAA)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://mwaa.wd1.myworkdayjobs.com/MWAA/job/Dulles-International-Airport/Heavy-Equipment-Mechanic_R0007732">Heavy Equipment Mechanic</a></div></td>
+  <td>2026-12-25</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://mwaa.wd1.myworkdayjobs.com/MWAA">Metropolitan Washington Airports Authority (MWAA)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://mwaa.wd1.myworkdayjobs.com/MWAA/job/Dulles-International-Airport/Office-Technician---Dulles-Police-Station_R0007530">Office Technician - Dulles Police Station</a></div></td>
+  <td>2026-12-25</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://mwaa.wd1.myworkdayjobs.com/MWAA">Metropolitan Washington Airports Authority (MWAA)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://mwaa.wd1.myworkdayjobs.com/MWAA/job/Reagan-National-Airport/Senior-Project-Manager-Construction_R0007735">Senior Project Manager Construction</a></div></td>
+  <td>2026-12-25</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cityjobs.nyc.gov/jobs?options=2">NYC City Jobs (DEP, DDC, DOT, Parks, HPD, NYCHA, DOB)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cityjobs.nyc.gov/job/tax-audit-intern-in-manhattan-jid-50702">⭐️ Tax Audit Intern</a></div></td>
+  <td>2026-12-25</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cityjobs.nyc.gov/jobs?options=2">NYC City Jobs (DEP, DDC, DOT, Parks, HPD, NYCHA, DOB)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cityjobs.nyc.gov/job/fdc-graduate-intern-in-manhattan-jid-50699">⭐️ FDC Graduate Intern</a></div></td>
+  <td>2026-12-25</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cityjobs.nyc.gov/jobs?options=2">NYC City Jobs (DEP, DDC, DOT, Parks, HPD, NYCHA, DOB)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cityjobs.nyc.gov/job/tax-audit-intern-in-manhattan-jid-50674">⭐️ Tax Audit Intern</a></div></td>
+  <td>2026-12-25</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cityjobs.nyc.gov/jobs?options=2">NYC City Jobs (DEP, DDC, DOT, Parks, HPD, NYCHA, DOB)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cityjobs.nyc.gov/job/data-science-graduate-intern-in-manhattan-jid-50673">⭐️ Data Science Graduate Intern</a></div></td>
+  <td>2026-12-25</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cityjobs.nyc.gov/jobs?options=2">NYC City Jobs (DEP, DDC, DOT, Parks, HPD, NYCHA, DOB)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cityjobs.nyc.gov/job/pea-graduate-intern-in-manhattan-jid-50671">⭐️ PEA Graduate Intern</a></div></td>
+  <td>2026-12-25</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cityjobs.nyc.gov/jobs?options=2">NYC City Jobs (DEP, DDC, DOT, Parks, HPD, NYCHA, DOB)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cityjobs.nyc.gov/job/desktop-support-intern-in-manhattan-jid-50669">⭐️ Desktop Support Intern</a></div></td>
+  <td>2026-12-25</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cityjobs.nyc.gov/jobs?options=2">NYC City Jobs (DEP, DDC, DOT, Parks, HPD, NYCHA, DOB)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cityjobs.nyc.gov/job/taxpayer-advocate-graduate-intern-in-manhattan-jid-50668">⭐️ Taxpayer Advocate Graduate Intern</a></div></td>
+  <td>2026-12-25</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cityjobs.nyc.gov/jobs?options=2">NYC City Jobs (DEP, DDC, DOT, Parks, HPD, NYCHA, DOB)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cityjobs.nyc.gov/job/pts-public-facing-apps-graduate-intern-in-manhattan-jid-50667">⭐️ PTS Public Facing Apps Graduate Intern</a></div></td>
+  <td>2026-12-25</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cityjobs.nyc.gov/jobs?options=2">NYC City Jobs (DEP, DDC, DOT, Parks, HPD, NYCHA, DOB)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cityjobs.nyc.gov/job/project-management-graduate-intern-in-manhattan-jid-50666">⭐️ Project Management Graduate Intern</a></div></td>
+  <td>2026-12-25</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cityjobs.nyc.gov/jobs?options=2">NYC City Jobs (DEP, DDC, DOT, Parks, HPD, NYCHA, DOB)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cityjobs.nyc.gov/job/bureau-of-bridges-civil-engineer-intern-in-nyc-all-boros-jid-50697">⭐️ Bureau of Bridges - Civil Engineer Intern</a></div></td>
+  <td>2026-12-25</td>
+</tr>
   <tr>
   <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://fluor.eightfold.ai/careers">Fluor</a></div>
