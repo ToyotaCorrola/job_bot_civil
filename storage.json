@@ -9233,7 +9233,8 @@
         "date": "N/A",
         "id": "successfactors:529967",
         "url": "https://jobs.crh.com/job/2027-SpringSummer-Construction-Intern/529967-en_US",
-        "location": "Greensboro, NC"
+        "location": "Greensboro, NC",
+        "closed": "2026-12-25"
       },
       {
         "title": "\u2b50\ufe0f Construction Internship Austin (Spring 2027)",
@@ -66505,7 +66506,8 @@
         "date": "N/A",
         "id": "workday:R-32102",
         "url": "https://iberdrola.wd3.myworkdayjobs.com/Iberdrola/job/United-States-Of-America-New-York-Horseheads/Meter-Technician-Trainee--A--Trainee-Acceptable_R-32102",
-        "location": "United States Of America, New York, Horseheads"
+        "location": "United States Of America, New York, Horseheads",
+        "closed": "2026-12-25"
       },
       {
         "title": "Meter Technician Trainee A Trainee Acceptable",
@@ -66692,7 +66694,8 @@
         "date": "N/A",
         "id": "workday:R-162556",
         "url": "https://slihrms.wd3.myworkdayjobs.com/Careers/job/USNCRaleigh1616-East-Mill-Brook-Road/Roadway-Design-Engineering-Intern---Summer-2027_R-162556",
-        "location": "US.NC.Raleigh.1616 East Mill Brook Road"
+        "location": "US.NC.Raleigh.1616 East Mill Brook Road",
+        "closed": "2026-12-25"
       },
       {
         "title": "\u2b50\ufe0f ITS & Traffic Engineering Intern \u2013 Summer 2027",
@@ -67249,8 +67252,7 @@
         "date": "2026-12-19",
         "id": "workday:R00033220-1",
         "url": "https://erm.wd3.myworkdayjobs.com/ERM_Careers/job/Vancouver-Canada/Summer-Student-Field-Biologists--Wildlife-_R00033220-1",
-        "location": "5 Locations",
-        "closed": "2026-12-22"
+        "location": "5 Locations"
       },
       {
         "title": "\u2b50\ufe0f Internship - Environmental, Health and Safety Analyst - M&A Team",
@@ -67397,7 +67399,8 @@
         "date": "N/A",
         "id": "workday:R0032214",
         "url": "https://fugro.wd3.myworkdayjobs.com/Careers/job/Houston-Texas/Geotechnical-Laboratory-Research-Intern_R0032214",
-        "location": "Houston, Texas"
+        "location": "Houston, Texas",
+        "closed": "2026-12-25"
       },
       {
         "title": "\u2b50\ufe0f Intern\\ Estagi\u00e1rio",
@@ -67732,7 +67735,8 @@
         "date": "N/A",
         "id": "workday:JR10020773-1",
         "url": "https://heidelbergmaterials.wd3.myworkdayjobs.com/Global_HM_Career_Site/job/Chico-TX/Night-Shift-Mechanic-Trainee_JR10020773-1",
-        "location": "Chico, TX"
+        "location": "Chico, TX",
+        "closed": "2026-12-25"
       },
       {
         "title": "\u2b50\ufe0f Working Student (f/m/d) Training Digitalisation",
@@ -67795,7 +67799,8 @@
         "date": "N/A",
         "id": "workday:JR10019716",
         "url": "https://heidelbergmaterials.wd3.myworkdayjobs.com/Global_HM_Career_Site/job/Gordon-TX/Night-Shift-Mechanic-Trainee_JR10019716",
-        "location": "Gordon, TX"
+        "location": "Gordon, TX",
+        "closed": "2026-12-25"
       },
       {
         "title": "\u2b50\ufe0f IT Intern",
@@ -67831,7 +67836,8 @@
         "date": "N/A",
         "id": "workday:JR10019167",
         "url": "https://heidelbergmaterials.wd3.myworkdayjobs.com/Global_HM_Career_Site/job/3867---92-Avenue-NW-Edmonton-AB-CAN/Mechanic-Apprentice_JR10019167",
-        "location": "3867 - 92 Avenue NW Edmonton, AB (CAN)"
+        "location": "3867 - 92 Avenue NW Edmonton, AB (CAN)",
+        "closed": "2026-12-25"
       },
       {
         "title": "Aggregates Management Trainee",
@@ -68112,6 +68118,13 @@
         "id": "workday:JR10020346",
         "url": "https://heidelbergmaterials.wd3.myworkdayjobs.com/Global_HM_Career_Site/job/AUS--Moonah--Gormanston-Rd--PLANT-3773-SR-Tasmanian-Management/Territory-Sales-Manager_JR10020346",
         "location": "AUS > Moonah > Gormanston Rd > PLANT 3773 SR-Tasmanian Management"
+      },
+      {
+        "title": "\u2b50\ufe0f Strategy & Development Intern",
+        "date": "2026-12-25",
+        "id": "workday:JR10020959-1",
+        "url": "https://heidelbergmaterials.wd3.myworkdayjobs.com/Global_HM_Career_Site/job/Irving-TX/Strategy---Development-Intern_JR10020959-1",
+        "location": "Irving, TX"
       }
     ],
     "HNTB": [
@@ -69276,7 +69289,8 @@
         "date": "N/A",
         "id": "workday:R-30820",
         "url": "https://hntb.wd5.myworkdayjobs.com/HNTB_Careers/job/New-York-NY/Assistant-Team-Leader-Trainee---Bridge-Inspection_R-30820",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2026-12-25"
       },
       {
         "title": "New Grad Engineer I: Rail & Transit \u2013 Summer 2027",
@@ -69615,28 +69629,32 @@
         "date": "2026-12-14",
         "id": "workday:REQ542763",
         "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Miami-FL/Hotels-and-Hospitality-Summer-2027-Internship---Miami--FL_REQ542763",
-        "location": "Miami, FL"
+        "location": "Miami, FL",
+        "closed": "2026-12-25"
       },
       {
         "title": "\u2b50\ufe0f Research Intern",
         "date": "2026-12-15",
         "id": "workday:REQ555464",
         "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Singapore/Research-Intern_REQ555464",
-        "location": "Singapore"
+        "location": "Singapore",
+        "closed": "2026-12-25"
       },
       {
         "title": "\u2b50\ufe0f Business Administration Apprentice",
         "date": "2026-12-15",
         "id": "workday:REQ555516",
         "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/London-GBR/Business-Administration-Apprentice_REQ555516",
-        "location": "London, GBR"
+        "location": "London, GBR",
+        "closed": "2026-12-25"
       },
       {
         "title": "\u2b50\ufe0f Apprentice, Trainee\u200b-UNION",
         "date": "2026-12-15",
         "id": "workday:REQ555200",
         "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Chicago-IL/Apprentice--Trainee--UNION_REQ555200",
-        "location": "Chicago, IL"
+        "location": "Chicago, IL",
+        "closed": "2026-12-25"
       },
       {
         "title": "\u2b50\ufe0f JLL Design Workplace Intern",
@@ -69686,6 +69704,146 @@
         "id": "workday:REQ556402",
         "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Richmond-VA/Sustainability-Summer-2027-Internship---Richmond--VA_REQ556402",
         "location": "2 Locations"
+      },
+      {
+        "title": "\u2b50\ufe0f Intern - Tech & AI Automation",
+        "date": "2026-12-25",
+        "id": "workday:REQ557251",
+        "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Gurugram-HR/Intern---Tech---AI-Automation_REQ557251",
+        "location": "Gurugram, HR"
+      },
+      {
+        "title": "\u2b50\ufe0f Engineering Summer 2027 Internship - Brooklyn, NY",
+        "date": "2026-12-25",
+        "id": "workday:REQ555040",
+        "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Brooklyn-NY/Engineering-Summer-2027-Internship---Brooklyn--NY_REQ555040",
+        "location": "Brooklyn, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f Data Center Engineering & Project Management Summer 2027 Internship - Bear, DE",
+        "date": "2026-12-25",
+        "id": "workday:REQ556266-1",
+        "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Bear-DE/Data-Center-Engineering---Project-Management-Summer-2027-Internship---Bear--DE_REQ556266-1",
+        "location": "Bear, DE"
+      },
+      {
+        "title": "\u2b50\ufe0f PDS/FM Summer 2027 Internship - Charlotte, NC",
+        "date": "2026-12-25",
+        "id": "workday:REQ556635",
+        "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Charlotte-NC/PDS-FM-Summer-2027-Internship---Charlotte--NC_REQ556635",
+        "location": "Charlotte, NC"
+      },
+      {
+        "title": "\u2b50\ufe0f Intern Project Manager Belgium, PDS Projects",
+        "date": "2026-12-25",
+        "id": "workday:REQ534619",
+        "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Brussels-BEL/Intern-Project-Manager-Belgium--PDS-Projects_REQ534619",
+        "location": "Brussels, BEL"
+      },
+      {
+        "title": "\u2b50\ufe0f Building Surveying Intern - Leeds (July 2027 Start)",
+        "date": "2026-12-25",
+        "id": "workday:REQ535033",
+        "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Leeds-GBR/Building-Surveying-Intern---Leeds--July-2027-Start-_REQ535033",
+        "location": "Leeds, GBR"
+      },
+      {
+        "title": "\u2b50\ufe0f Building Surveying Intern - Birmingham (July 2027 Start)",
+        "date": "2026-12-25",
+        "id": "workday:REQ535027",
+        "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Birmingham-GBR/Building-Surveying-Intern---Birmingham--July-2027-Start-_REQ535027",
+        "location": "Birmingham, GBR"
+      },
+      {
+        "title": "\u2b50\ufe0f Building Surveying Intern - Glasgow (July 2027 Start)",
+        "date": "2026-12-25",
+        "id": "workday:REQ535036",
+        "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Glasgow-GBR/Building-Surveying-Intern---Glasgow--July-2027-Start-_REQ535036",
+        "location": "Glasgow, GBR"
+      },
+      {
+        "title": "\u2b50\ufe0f Quantity Surveying Intern - London (July 2027 Start)",
+        "date": "2026-12-25",
+        "id": "workday:REQ535029",
+        "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/London-GBR/Quantity-Surveying-Intern---London--July-2027-Start-_REQ535029",
+        "location": "London, GBR"
+      },
+      {
+        "title": "\u2b50\ufe0f T\u00e9tris Intern Project Manager Brussels",
+        "date": "2026-12-25",
+        "id": "workday:REQ460223",
+        "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Brussels-BEL/Ttris-Intern-Project-Manager-Brussels_REQ460223",
+        "location": "Brussels, BEL"
+      },
+      {
+        "title": "\u2b50\ufe0f Building Surveying Intern - Bristol (July 2027 Start)",
+        "date": "2026-12-25",
+        "id": "workday:REQ535009",
+        "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Bristol-GBR/Building-Surveying-Intern---Bristol--July-2027-Start-_REQ535009",
+        "location": "Bristol, GBR"
+      },
+      {
+        "title": "\u2b50\ufe0f Project Management Summer 2027 Internship - Cincinnati, OH",
+        "date": "2026-12-25",
+        "id": "workday:REQ556398",
+        "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Cincinnati-OH/Project-Management-Summer-2027-Internship---Cincinnati--OH_REQ556398",
+        "location": "Cincinnati, OH"
+      },
+      {
+        "title": "\u2b50\ufe0f Project Management Summer 2027 Internship - Chicago, IL",
+        "date": "2026-12-25",
+        "id": "workday:REQ555844",
+        "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Chicago-IL/Project-Management-Summer-2027-Internship---Chicago--IL_REQ555844",
+        "location": "Chicago, IL"
+      },
+      {
+        "title": "\u2b50\ufe0f Project & Development Services (PDS) Intern Summer 2027 Internship - Richmond, VA",
+        "date": "2026-12-25",
+        "id": "workday:REQ556400",
+        "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Richmond-VA/Project---Development-Services--PDS--Intern--Summer-2027-Internship----Richmond--VA_REQ556400",
+        "location": "Richmond, VA"
+      },
+      {
+        "title": "\u2b50\ufe0f HSSE Summer 2027 Internship - Charlotte, NC",
+        "date": "2026-12-25",
+        "id": "workday:REQ556648",
+        "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Charlotte-NC/HSSE-Summer-2027-Internship---Charlotte--NC_REQ556648",
+        "location": "Charlotte, NC"
+      },
+      {
+        "title": "\u2b50\ufe0f Retail FM Summer 2027 Internship - Richmond, VA",
+        "date": "2026-12-25",
+        "id": "workday:REQ556405",
+        "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Richmond-VA/Retail-FM-Summer-2027-Internship---Richmond--VA_REQ556405",
+        "location": "2 Locations"
+      },
+      {
+        "title": "\u2b50\ufe0f Communications Summer 2027 Internship - New York, NY",
+        "date": "2026-12-25",
+        "id": "workday:REQ555042",
+        "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/New-York-NY/Communications-Summer-2027-Internship---New-York--NY_REQ555042",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f Intern Soft Services",
+        "date": "2026-12-25",
+        "id": "workday:REQ555749",
+        "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Mumbai-MH/Intern-Soft-Services_REQ555749",
+        "location": "Mumbai, MH"
+      },
+      {
+        "title": "\u2b50\ufe0f Intern Technical",
+        "date": "2026-12-25",
+        "id": "workday:REQ554923",
+        "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Mumbai-MH/Intern-Technical_REQ554923",
+        "location": "Mumbai, MH"
+      },
+      {
+        "title": "\u2b50\ufe0f Intern Technical",
+        "date": "2026-12-25",
+        "id": "workday:REQ555745",
+        "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Mumbai-MH/Intern-Technical_REQ555745",
+        "location": "Mumbai, MH"
       }
     ],
     "Lendlease": [
@@ -70863,7 +71021,8 @@
         "title": "\u2b50\ufe0f Engineering System & Management Intern (UAE National)",
         "date": "2026-12-21",
         "id": "workday:R189655",
-        "url": "https://parsons.wd5.myworkdayjobs.com/Search/job/AE---Dubai/Engineering-System---Management-Intern--UAE-National-_R189655"
+        "url": "https://parsons.wd5.myworkdayjobs.com/Search/job/AE---Dubai/Engineering-System---Management-Intern--UAE-National-_R189655",
+        "closed": "2026-12-25"
       },
       {
         "title": "\u2b50\ufe0f SOX Intern Summer 2027 (6 months)",
@@ -71335,6 +71494,13 @@
         "url": "https://slrconsulting.wd103.myworkdayjobs.com/SLRCareers/job/Dublin-Ireland/Intern-Position---EIA-and-Water_JR102586",
         "location": "Dublin, Ireland",
         "closed": "2026-12-17"
+      },
+      {
+        "title": "\u2b50\ufe0f Apprentice Transport Planner",
+        "date": "2026-12-25",
+        "id": "workday:JR102949",
+        "url": "https://slrconsulting.wd103.myworkdayjobs.com/SLRCareers/job/London-UK/Apprentice-Transport-Planner_JR102949",
+        "location": "5 Locations"
       }
     ],
     "STV": [
@@ -72552,7 +72718,8 @@
         "date": "2026-12-22",
         "id": "workday:R52233",
         "url": "https://xylem.wd5.myworkdayjobs.com/xylem-careers/job/Gnzburg/Dualer-Student--m-w-d--Wirtschaftsingenieurwesen_R52233",
-        "location": "G\u00fcnzburg"
+        "location": "G\u00fcnzburg",
+        "closed": "2026-12-25"
       }
     ],
     "Braun Intertec": [
@@ -73170,11 +73337,11 @@
   "failing": {
     "Commonwealth of Pennsylvania (PennDOT, DEP)": {
       "since": "2026-12-13",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=pabureau&sort=PositionTitle&isDescendingSort=false&page=14 (Caus"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=pabureau&sort=PositionTitle&isDescendingSort=false&page=2 (Cause"
     },
     "Los Angeles County (Public Works)": {
       "since": "2026-12-13",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=lacounty&sort=PositionTitle&isDescendingSort=false&page=14 (Caus"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=lacounty&sort=PositionTitle&isDescendingSort=false&page=5 (Cause"
     },
     "NV5": {
       "since": "2026-12-17",
@@ -73396,153 +73563,45 @@
       "since": "2026-12-20",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://www.geoengineers.com/career-opportunities/page/5/"
     },
-    "DPR Construction": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mydpr.wd5.myworkdayjobs.com/wday/cxs/mydpr/11212017/jobs"
-    },
-    "ERM": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://erm.wd3.myworkdayjobs.com/wday/cxs/erm/ERM_Careers/jobs"
-    },
-    "Fugro": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://fugro.wd3.myworkdayjobs.com/wday/cxs/fugro/Careers/jobs"
-    },
-    "Heidelberg Materials": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://heidelbergmaterials.wd3.myworkdayjobs.com/wday/cxs/heidelbergmaterials/Global_HM_Career_Site/jobs"
-    },
-    "HNTB": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hntb.wd5.myworkdayjobs.com/wday/cxs/hntb/HNTB_Careers/jobs"
-    },
-    "JLL": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jll.wd1.myworkdayjobs.com/wday/cxs/jll/jllcareers/jobs"
-    },
-    "Parsons": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs"
-    },
-    "Trimble": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://trimble.wd1.myworkdayjobs.com/wday/cxs/trimble/TrimbleCareers/jobs"
-    },
-    "Xylem": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://xylem.wd5.myworkdayjobs.com/wday/cxs/xylem/xylem-careers/jobs"
-    },
-    "AtkinsRealis": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://slihrms.wd3.myworkdayjobs.com/wday/cxs/slihrms/Careers/jobs"
-    },
-    "Avangrid (Iberdrola group: NYSEG, RG&E, United Illuminating, Central Maine Power)": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://iberdrola.wd3.myworkdayjobs.com/wday/cxs/iberdrola/Iberdrola/jobs"
-    },
-    "SLR Consulting": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://slrconsulting.wd103.myworkdayjobs.com/wday/cxs/slrconsulting/SLRCareers/jobs"
-    },
     "Bohler": {
       "since": "2026-12-24",
       "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://api.gem.com/job_board/v0/bohler-/job_posts/"
     },
-    "Baltimore County MD": {
-      "since": "2026-12-24",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=baltimorecounty&sort=PositionTitle&isDescendingSort=false&page=1"
-    },
-    "Clark Construction": {
+    "City of Long Beach (Port, Public Works, Utilities)": {
       "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://clark.wd503.myworkdayjobs.com/wday/cxs/clark/ClarkExternal/jobs"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=longbeach&sort=PositionTitle&isDescendingSort=false&page=1 (Caus"
     },
-    "Port of Oakland": {
+    "City of San Diego": {
       "since": "2026-12-25",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=portoakland&sort=PositionTitle&isDescendingSort=false&page=1 (Ca"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sandiego&sort=PositionTitle&isDescendingSort=false&page=4 (Cause"
     },
-    "AES": {
+    "County of Orange CA (OC Public Works)": {
       "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://aes.wd1.myworkdayjobs.com/wday/cxs/aes/AES_US/jobs"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=oc&sort=PositionTitle&isDescendingSort=false&page=1 (Caused by C"
     },
-    "Bentley Systems": {
+    "King County (Metro, Wastewater Treatment)": {
       "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bentleysystems.wd5.myworkdayjobs.com/wday/cxs/bentleysystems/bentley/jobs"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=kingcounty&sort=PositionTitle&isDescendingSort=false&page=1 (Cau"
     },
-    "Freese and Nichols": {
+    "Maryland DOT (SHA, MTA, MDTA, Port)": {
       "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://freese.wd1.myworkdayjobs.com/wday/cxs/freese/Freese_Nichols_External/jobs"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=mdotmd&sort=PositionTitle&isDescendingSort=false&page=2 (Caused "
     },
-    "Granite Construction": {
+    "Loudoun County VA": {
       "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://granite.wd1.myworkdayjobs.com/wday/cxs/granite/careers/jobs"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=loudoun&sort=PositionTitle&isDescendingSort=false&page=1 (Caused"
     },
-    "HITT Contracting": {
+    "San Mateo County": {
       "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hitt.wd503.myworkdayjobs.com/wday/cxs/hitt/HITT/jobs"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sanmateo&sort=PositionTitle&isDescendingSort=false&page=2 (Cause"
     },
-    "Lendlease": {
+    "Sacramento County": {
       "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lendlease.wd3.myworkdayjobs.com/wday/cxs/lendlease/lendleasecareers/jobs"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sacramento&sort=PositionTitle&isDescendingSort=false&page=4 (Cau"
     },
-    "Martin Marietta": {
+    "Santa Clara County": {
       "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://martinmarietta.wd5.myworkdayjobs.com/wday/cxs/martinmarietta/Martin_Marietta_Careers/jobs"
-    },
-    "Montrose Environmental": {
-      "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://onterris.wd1.myworkdayjobs.com/wday/cxs/onterris/ONT/jobs"
-    },
-    "Metropolitan Washington Airports Authority (MWAA)": {
-      "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mwaa.wd1.myworkdayjobs.com/wday/cxs/mwaa/MWAA/jobs"
-    },
-    "NYC School Construction Authority": {
-      "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nycsca.wd1.myworkdayjobs.com/wday/cxs/nycsca/External_Career_Site/jobs"
-    },
-    "Prologis": {
-      "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://prologis.wd5.myworkdayjobs.com/wday/cxs/prologis/Prologis_External_Careers/jobs"
-    },
-    "Simpson Strong-Tie": {
-      "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://strongtie.wd1.myworkdayjobs.com/wday/cxs/strongtie/External/jobs"
-    },
-    "Skidmore, Owings & Merrill": {
-      "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://som.wd5.myworkdayjobs.com/wday/cxs/som/External/jobs"
-    },
-    "STV": {
-      "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stvinc.wd5.myworkdayjobs.com/wday/cxs/stvinc/stv/jobs"
-    },
-    "Swinerton": {
-      "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://swinerton.wd1.myworkdayjobs.com/wday/cxs/swinerton/Swinerton_External_Career/jobs"
-    },
-    "Thornton Tomasetti": {
-      "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tt.wd503.myworkdayjobs.com/wday/cxs/tt/ThorntonTomasetti/jobs"
-    },
-    "Tishman Speyer": {
-      "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ts.wd5.myworkdayjobs.com/wday/cxs/ts/tishmanspeyer/jobs"
-    },
-    "TYLin": {
-      "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://gi.wd1.myworkdayjobs.com/wday/cxs/gi/Global_Infrastructure/jobs"
-    },
-    "California Water Service (Cal Water)": {
-      "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://calwatergroup.wd5.myworkdayjobs.com/wday/cxs/calwatergroup/CWSG/jobs"
-    },
-    "Braun Intertec": {
-      "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://braunintertec.wd5.myworkdayjobs.com/wday/cxs/braunintertec/BraunIntertecCareers/jobs"
-    },
-    "Geocomp": {
-      "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cgg.wd103.myworkdayjobs.com/wday/cxs/cgg/geocompcareers/jobs"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=santaclara&sort=PositionTitle&isDescendingSort=false&page=1 (Cau"
     }
   },
   "pending_closures": {},
@@ -73708,7 +73767,7 @@
     "Anchor QEA": "2026-12-25",
     "Apex Companies": "2026-12-25",
     "Barton & Loguidice": "2026-12-25",
-    "Baltimore County MD": "2026-12-24",
+    "Baltimore County MD": "2026-12-25",
     "BL Companies": "2026-12-25",
     "Boston Water and Sewer Commission": "2026-12-17",
     "BKF Engineers": "2026-12-25",
@@ -74018,7 +74077,7 @@
     "Tipping Structural Engineers": "2026-12-25",
     "Geocomp": "2026-12-25",
     "AES": "2026-12-25",
-    "Avangrid (Iberdrola group: NYSEG, RG&E, United Illuminating, Central Maine Power)": "2026-12-22",
+    "Avangrid (Iberdrola group: NYSEG, RG&E, United Illuminating, Central Maine Power)": "2026-12-25",
     "Duke Energy": "2026-12-25",
     "Essential Utilities (Aqua, Peoples)": "2026-12-25",
     "Freese and Nichols": "2026-12-25",
@@ -74030,26 +74089,26 @@
     "Port of Oakland": "2026-12-25",
     "San Mateo County": "2026-12-25",
     "Bentley Systems": "2026-12-25",
-    "AtkinsRealis": "2026-12-22",
+    "AtkinsRealis": "2026-12-25",
     "Brookfield Properties": "2026-12-25",
     "Clark Construction": "2026-12-25",
-    "DPR Construction": "2026-12-22",
-    "ERM": "2026-12-22",
-    "Fugro": "2026-12-22",
+    "DPR Construction": "2026-12-25",
+    "ERM": "2026-12-25",
+    "Fugro": "2026-12-25",
     "Granite Construction": "2026-12-25",
-    "Heidelberg Materials": "2026-12-22",
-    "HNTB": "2026-12-22",
+    "Heidelberg Materials": "2026-12-25",
+    "HNTB": "2026-12-25",
     "Martin Marietta": "2026-12-25",
-    "JLL": "2026-12-22",
+    "JLL": "2026-12-25",
     "Montrose Environmental": "2026-12-25",
     "Skidmore, Owings & Merrill": "2026-12-25",
-    "Parsons": "2026-12-22",
-    "SLR Consulting": "2026-12-22",
+    "Parsons": "2026-12-25",
+    "SLR Consulting": "2026-12-25",
     "Swinerton": "2026-12-25",
     "STV": "2026-12-25",
-    "Trimble": "2026-12-22",
+    "Trimble": "2026-12-25",
     "TYLin": "2026-12-25",
-    "Xylem": "2026-12-22",
+    "Xylem": "2026-12-25",
     "Cumming Group": "2026-12-25"
   },
   "email_threads": {
