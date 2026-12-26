@@ -1,9 +1,12 @@
 # Already open when this season began (part 4)
 
-[← All listings](README.md) · 1885 roles
+[← All listings](README.md) · 1888 roles
 
 | Company | Role | Date Found |
 | --- | --- | --- |
+| [MBP][c0] | [Director/Managing Director/Senior Managing Director – Forensic Accounting & Damages](<https://careers-mbpce.icims.com/jobs/2708/director-managing-director-senior-managing-director-%e2%80%93-forensic-accounting-%26-damages/job>) | N/A |
+| [MBP][c0] | [NCDOT Transportation Construction Inspector (Levels 3 & 4) (Full-Time)](<https://careers-mbpce.icims.com/jobs/2707/ncdot-transportation-construction-inspector-%28levels-3-%26-4%29-%28full-time%29/job>) | N/A |
+| [MBP][c0] | [NCDOT Transportation Construction Inspector (Levels 1 & 2) (Full-Time)](<https://careers-mbpce.icims.com/jobs/2706/ncdot-transportation-construction-inspector-%28levels-1-%26-2%29-%28full-time%29/job>) | N/A |
 | [MBP][c0] | [NCDOT Transportation Construction Inspector (Levels 3 and 4) (Full-Time)](<https://careers-mbpce.icims.com/jobs/2705/ncdot-transportation-construction-inspector-%28levels-3-and-4%29-%28full-time%29/job>) | N/A |
 | [MBP][c0] | [NCDOT Transportation Construction Inspector (Levels 1 and 2) (Full-Time)](<https://careers-mbpce.icims.com/jobs/2704/ncdot-transportation-construction-inspector-%28levels-1-and-2%29-%28full-time%29/job>) | N/A |
 | [MBP][c0] | [Lead Consultant/Engineer (Full-Time)](<https://careers-mbpce.icims.com/jobs/2703/lead-consultant-engineer-%28full-time%29/job>) | N/A |

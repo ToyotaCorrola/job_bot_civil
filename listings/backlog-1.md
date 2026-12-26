@@ -1,6 +1,6 @@
 # Already open when this season began (part 1)
 
-[← All listings](README.md) · 1885 roles
+[← All listings](README.md) · 1888 roles
 
 | Company | Role | Date Found |
 | --- | --- | --- |
@@ -1889,6 +1889,9 @@
 | [Jacobs][c66] | [⭐️ Structural Engineering Intern - Semiconductor - Summer 2027](<https://jacobs.jobs/tempe-az/structural-engineering-intern-semiconductor-summer-2027/EC8514371F294D198A438D60A0021505/job/>) | N/A |
 | [Jacobs][c66] | [⭐️ Fire Protection Engineering Intern - Summer 2027 (FED/IRV)](<https://jacobs.jobs/irvine-ca/fire-protection-engineering-intern-summer-2027-fedirv/48965D211EEA4155A572214520941F12/job/>) | N/A |
 | [Jacobs][c66] | [⭐️ Civil Engineering Intern - Summer 2027 (FED/ARL)](<https://jacobs.jobs/arlington-va/civil-engineering-intern-summer-2027-fedarl/EE1C6947A20E49DF9D1E12D005BE0770/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Structural Engineering Intern (Civil Works) - Summer 2027](<https://jacobs.jobs/st-louis-mo/structural-engineering-intern-civil-works-summer-2027/DAA97C65DDE94E0CA80A5F4528AFA9F3/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Civil Engineering Intern - Highways/ Roadways - Summer 2027](<https://jacobs.jobs/nashville-tn/civil-engineering-intern-highways-roadways-summer-2027/64F4A1A8F0D44AFC876CA50AEB0B4C69/job/>) | N/A |
+| [Jacobs][c66] | [⭐️ Civil or Environmental (Water/Wastewater) Engineering Intern – Summer 2027](<https://jacobs.jobs/cincinnati-oh/civil-or-environmental-waterwastewater-engineering-intern-summer-2027/24C6237E2863493583647AB00E9DCF81/job/>) | N/A |
 
 [c0]: https://careers.allanmyers.com/jobs
 [c1]: https://jobs.amwater.com/search/?q=intern
