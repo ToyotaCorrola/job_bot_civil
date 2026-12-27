@@ -9255,8 +9255,7 @@
         "date": "N/A",
         "id": "successfactors:529967",
         "url": "https://jobs.crh.com/job/2027-SpringSummer-Construction-Intern/529967-en_US",
-        "location": "Greensboro, NC",
-        "closed": "2026-12-26"
+        "location": "Greensboro, NC"
       },
       {
         "title": "\u2b50\ufe0f Construction Internship Austin (Spring 2027)",
@@ -73691,7 +73690,7 @@
     },
     "City of San Jose": {
       "since": "2026-12-26",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sanjoseca&sort=PositionTitle&isDescendingSort=false&page=2 (Caus"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sanjoseca&sort=PositionTitle&isDescendingSort=false&page=1 (Caus"
     },
     "County of Orange CA (OC Public Works)": {
       "since": "2026-12-26",
@@ -73731,7 +73730,7 @@
     },
     "Santa Clara County": {
       "since": "2026-12-26",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=santaclara&sort=PositionTitle&isDescendingSort=false&page=2 (Cau"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=santaclara&sort=PositionTitle&isDescendingSort=false&page=1 (Cau"
     },
     "Sacramento County": {
       "since": "2026-12-26",
@@ -73749,21 +73748,9 @@
       "since": "2026-12-26",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=mdotmd&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
     },
-    "Port of Oakland": {
-      "since": "2026-12-26",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=portoakland&sort=PositionTitle&isDescendingSort=false&page=1 (Ca"
-    },
     "San Mateo County": {
       "since": "2026-12-26",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sanmateo&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
-    },
-    "SANDAG": {
-      "since": "2026-12-26",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sandag&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
-    },
-    "Autodesk": {
-      "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs"
     },
     "AtkinsRealis": {
       "since": "2026-12-26",
@@ -73772,10 +73759,6 @@
     "Avangrid (Iberdrola group: NYSEG, RG&E, United Illuminating, Central Maine Power)": {
       "since": "2026-12-26",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://iberdrola.wd3.myworkdayjobs.com/wday/cxs/iberdrola/Iberdrola/jobs"
-    },
-    "Clark Construction": {
-      "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://clark.wd503.myworkdayjobs.com/wday/cxs/clark/ClarkExternal/jobs"
     },
     "ERM": {
       "since": "2026-12-26",
@@ -73845,14 +73828,6 @@
       "since": "2026-12-26",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://swinerton.wd1.myworkdayjobs.com/wday/cxs/swinerton/Swinerton_External_Career/jobs"
     },
-    "Tishman Speyer": {
-      "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ts.wd5.myworkdayjobs.com/wday/cxs/ts/tishmanspeyer/jobs"
-    },
-    "Thornton Tomasetti": {
-      "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tt.wd503.myworkdayjobs.com/wday/cxs/tt/ThorntonTomasetti/jobs"
-    },
     "TYLin": {
       "since": "2026-12-26",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://gi.wd1.myworkdayjobs.com/wday/cxs/gi/Global_Infrastructure/jobs"
@@ -73865,29 +73840,13 @@
       "since": "2026-12-26",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://xylem.wd5.myworkdayjobs.com/wday/cxs/xylem/xylem-careers/jobs"
     },
-    "Amrize (formerly Holcim US / Lafarge)": {
-      "since": "2026-12-26",
-      "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-    },
-    "American Water": {
-      "since": "2026-12-26",
-      "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-    },
     "City of Long Beach (Port, Public Works, Utilities)": {
       "since": "2026-12-26",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=longbeach&sort=PositionTitle&isDescendingSort=false&page=1 (Caus"
     },
-    "City of San Diego": {
-      "since": "2026-12-26",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sandiego&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
-    },
     "GPI (Greenman-Pedersen)": {
       "since": "2026-12-26",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://secure4.saashr.com/ta/rest/ui/recruitment/companies/%7C6162827/job-requisitions?offset=1&size=100&ein_id=68164544"
-    },
-    "LA Metro": {
-      "since": "2026-12-26",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=lametro&sort=PositionTitle&isDescendingSort=false&page=1 (Caused"
     },
     "MBTA": {
       "since": "2026-12-26",
@@ -73904,14 +73863,6 @@
     "City of Santa Monica": {
       "since": "2026-12-26",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=santamonica&sort=PositionTitle&isDescendingSort=false&page=1 (Ca"
-    },
-    "Contra Costa Water District": {
-      "since": "2026-12-26",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=ccwater&sort=PositionTitle&isDescendingSort=false&page=1 (Caused"
-    },
-    "San Diego County Water Authority": {
-      "since": "2026-12-26",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sdcwa&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
     },
     "Tipping Structural Engineers": {
       "since": "2026-12-26",
@@ -73953,10 +73904,6 @@
       "since": "2026-12-26",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://som.wd5.myworkdayjobs.com/wday/cxs/som/External/jobs"
     },
-    "Wiss, Janney, Elstner Associates": {
-      "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://wje.wd1.myworkdayjobs.com/wday/cxs/wje/Careers/jobs"
-    },
     "Braun Intertec": {
       "since": "2026-12-26",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://braunintertec.wd5.myworkdayjobs.com/wday/cxs/braunintertec/BraunIntertecCareers/jobs"
@@ -73969,9 +73916,25 @@
       "since": "2026-12-26",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cumminggroup.wd1.myworkdayjobs.com/wday/cxs/cumminggroup/CMGI/jobs"
     },
-    "Shirley Contracting": {
+    "City of Los Angeles (LADWP, LA Sanitation, Engineering, Port, LAWA)": {
       "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://clark.wd503.myworkdayjobs.com/wday/cxs/clark/ShirleyExternal/jobs"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=lacity&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
+    },
+    "EBMUD (East Bay Municipal Utility District)": {
+      "since": "2026-12-26",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=ebmud&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
+    },
+    "City of Irvine": {
+      "since": "2026-12-26",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=irvine&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
+    },
+    "Loudoun County VA": {
+      "since": "2026-12-26",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=loudoun&sort=PositionTitle&isDescendingSort=false&page=1 (Caused"
+    },
+    "Nassau County NY": {
+      "since": "2026-12-26",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=nassaucountyny&sort=PositionTitle&isDescendingSort=false&page=1 "
     }
   },
   "pending_closures": {},
