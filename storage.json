@@ -73699,11 +73699,11 @@
     },
     "Baltimore County MD": {
       "since": "2026-12-25",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=baltimorecounty&sort=PositionTitle&isDescendingSort=false&page=1"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=baltimorecounty&sort=PositionTitle&isDescendingSort=false&page=8"
     },
     "Los Angeles County (Public Works)": {
       "since": "2026-12-26",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=lacounty&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=lacounty&sort=PositionTitle&isDescendingSort=false&page=9 (Cause"
     },
     "New Jersey Turnpike Authority": {
       "since": "2026-12-26",
@@ -73825,29 +73825,13 @@
       "since": "2026-12-27",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=longbeach&sort=PositionTitle&isDescendingSort=false&page=1 (Caus"
     },
-    "City of San Diego": {
-      "since": "2026-12-27",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sandiego&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
-    },
-    "City of San Jose": {
-      "since": "2026-12-27",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sanjoseca&sort=PositionTitle&isDescendingSort=false&page=1 (Caus"
-    },
     "County of Orange CA (OC Public Works)": {
       "since": "2026-12-27",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=oc&sort=PositionTitle&isDescendingSort=false&page=1 (Caused by C"
-    },
-    "King County (Metro, Wastewater Treatment)": {
-      "since": "2026-12-27",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=kingcounty&sort=PositionTitle&isDescendingSort=false&page=1 (Cau"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=oc&sort=PositionTitle&isDescendingSort=false&page=9 (Caused by C"
     },
     "Maryland DOT (SHA, MTA, MDTA, Port)": {
       "since": "2026-12-27",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=mdotmd&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
-    },
-    "MBTA": {
-      "since": "2026-12-27",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=mbtama&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=mdotmd&sort=PositionTitle&isDescendingSort=false&page=9 (Caused "
     },
     "MWRA (Massachusetts Water Resources Authority)": {
       "since": "2026-12-27",
@@ -73857,29 +73841,13 @@
       "since": "2026-12-27",
       "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://anchorconst.applicantpro.com/jobs/"
     },
-    "City of Santa Monica": {
-      "since": "2026-12-27",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=santamonica&sort=PositionTitle&isDescendingSort=false&page=2 (Ca"
-    },
-    "Loudoun County VA": {
-      "since": "2026-12-27",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=loudoun&sort=PositionTitle&isDescendingSort=false&page=1 (Caused"
-    },
     "Psomas": {
       "since": "2026-12-27",
       "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://psomas.applicantpro.com/jobs/"
     },
-    "Orange County Sanitation District": {
-      "since": "2026-12-27",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=ocsan&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
-    },
     "S&ME": {
       "since": "2026-12-27",
       "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://smeinc.applicantpro.com/jobs/"
-    },
-    "Sacramento County": {
-      "since": "2026-12-27",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sacramento&sort=PositionTitle&isDescendingSort=false&page=1 (Cau"
     },
     "Triad Engineering": {
       "since": "2026-12-27",
@@ -73972,6 +73940,30 @@
     "Braun Intertec": {
       "since": "2026-12-27",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://braunintertec.wd5.myworkdayjobs.com/wday/cxs/braunintertec/BraunIntertecCareers/jobs"
+    },
+    "City of Los Angeles (LADWP, LA Sanitation, Engineering, Port, LAWA)": {
+      "since": "2026-12-27",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=lacity&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
+    },
+    "Tipping Structural Engineers": {
+      "since": "2026-12-27",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='apply.tippingstructural.com', port=443): Max retries exceeded with url: /apply/openPositions.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='apply.t"
+    },
+    "Prologis": {
+      "since": "2026-12-27",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://prologis.wd5.myworkdayjobs.com/wday/cxs/prologis/Prologis_External_Careers/jobs"
+    },
+    "Thornton Tomasetti": {
+      "since": "2026-12-27",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tt.wd503.myworkdayjobs.com/wday/cxs/tt/ThorntonTomasetti/jobs"
+    },
+    "Wiss, Janney, Elstner Associates": {
+      "since": "2026-12-27",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://wje.wd1.myworkdayjobs.com/wday/cxs/wje/Careers/jobs"
+    },
+    "Geocomp": {
+      "since": "2026-12-27",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cgg.wd103.myworkdayjobs.com/wday/cxs/cgg/geocompcareers/jobs"
     }
   },
   "pending_closures": {},
@@ -74006,8 +73998,8 @@
     "City of Long Beach (Port, Public Works, Utilities)": "2026-12-26",
     "City of Philadelphia (Water Department, Streets, exempt and intern roles)": "2026-12-27",
     "City of Philadelphia civil service (Water Department, Streets)": "2026-12-27",
-    "City of San Diego": "2026-12-26",
-    "City of San Jose": "2026-12-26",
+    "City of San Diego": "2026-12-27",
+    "City of San Jose": "2026-12-27",
     "Colliers Engineering & Design": "2026-12-17",
     "Commonwealth of Massachusetts (MassDOT, MassDEP, DCR)": "2026-12-27",
     "Con Edison": "2026-12-27",
@@ -74052,7 +74044,7 @@
     "Kleinfelder": "2026-12-17",
     "KPFF": "2026-12-27",
     "Langan": "2026-12-27",
-    "King County (Metro, Wastewater Treatment)": "2026-12-26",
+    "King County (Metro, Wastewater Treatment)": "2026-12-27",
     "Layton Construction": "2026-12-27",
     "LJA Engineering": "2026-12-27",
     "LA Metro": "2026-12-27",
@@ -74065,7 +74057,7 @@
     "Metropolitan Washington Airports Authority (MWAA)": "2026-12-26",
     "Michels": "2026-12-27",
     "Michael Baker International": "2026-12-27",
-    "MBTA": "2026-12-26",
+    "MBTA": "2026-12-27",
     "MTA (NYC Transit, Construction & Development, LIRR, Metro-North)": "2026-12-27",
     "MWRA (Massachusetts Water Resources Authority)": "2026-12-26",
     "National Grid US": "2026-12-27",
@@ -74159,7 +74151,7 @@
     "Clune Construction": "2026-12-27",
     "Coffman Engineers": "2026-12-27",
     "Collins Engineers": "2026-12-27",
-    "City of Santa Monica": "2026-12-26",
+    "City of Santa Monica": "2026-12-27",
     "Conti Federal Services": "2026-12-25",
     "Contra Costa Water District": "2026-12-27",
     "Control Point Associates": "2026-12-27",
@@ -74233,12 +74225,12 @@
     "Moffatt & Nichol": "2026-12-27",
     "Monadnock Construction": "2026-12-27",
     "Morley Builders": "2026-12-27",
-    "Loudoun County VA": "2026-12-26",
+    "Loudoun County VA": "2026-12-27",
     "Nicholson Construction": "2026-12-27",
     "Ninyo & Moore": "2026-12-27",
     "OCTA (Orange County Transportation Authority)": "2026-12-27",
     "OHLA USA (Judlau Contracting)": "2026-12-17",
-    "Orange County Sanitation District": "2026-12-26",
+    "Orange County Sanitation District": "2026-12-27",
     "Pankow": "2026-12-27",
     "Partner Engineering and Science": "2026-12-27",
     "Pennoni": "2026-12-27",
@@ -74443,7 +74435,7 @@
     "Autodesk": "2026-12-26",
     "City of Los Angeles (LADWP, LA Sanitation, Engineering, Port, LAWA)": "2026-12-27",
     "Wiss, Janney, Elstner Associates": "2026-12-27",
-    "Sacramento County": "2026-12-26",
+    "Sacramento County": "2026-12-27",
     "Tipping Structural Engineers": "2026-12-27",
     "Geocomp": "2026-12-27",
     "AES": "2026-12-26",
