@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-7.6k-475467?style=flat-square" alt="7,622 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-7.6k-475467?style=flat-square" alt="7,638 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 973 most recent of 7,622 roles tracked across 486 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 972 most recent of 7,638 roles tracked across 486 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -36,9 +36,44 @@ Showing the 973 most recent of 7,622 roles tracked across 486 companies. ⭐️ 
 
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.amtrak.com/search/?q=&locationsearch=">Amtrak</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.amtrak.com/job/Washington-PASSENGER-CONDUCTOR-TRAINEE-90261636-Washington-DC-20002/1461366000/">PASSENGER CONDUCTOR TRAINEE - 90261636 - Washington</a></div></td>
+  <td>2026-12-28</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/phila">City of Philadelphia civil service (Water Department, Streets)</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/phila/jobs/5579009/police-officer-recruit-general-bilingual">Police Officer Recruit (General) (Bilingual)</a></div></td>
+  <td>2026-12-28</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://massanf.taleo.net/careersection/ex/jobsearch.ftl?lang=en">Commonwealth of Massachusetts (MassDOT, MassDEP, DCR)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260008SK">⭐️ Legal Intern - Board of Appeal</a></div></td>
+  <td>2026-12-28</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs">DC Water</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2270">Technician II, Instrumentation - (26-DDCS-815009-002)</a></div></td>
+  <td>2026-12-28</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://hdr.taleo.net/careersection/ex/jobsearch.ftl?lang=en">HDR</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=198895">⭐️ Architecture Intern (Raleigh)</a></div></td>
+  <td>2026-12-28</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://hdr.taleo.net/careersection/ex/jobsearch.ftl?lang=en">HDR</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=198894">⭐️ Architecture Intern (Charlotte)</a></div></td>
   <td>2026-12-28</td>
 </tr>
   <tr>
@@ -57,6 +92,34 @@ Showing the 973 most recent of 7,622 roles tracked across 486 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&AgID=140">NYSDOT (New York State Department of Transportation)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231420">Drill Rig Operator / Trainee 1 / Trainee 2</a></div></td>
+  <td>2026-12-28</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://stantec.jobs/locations/usa/jobs/?q=intern">Stantec</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://stantec.jobs/denver-co/plumbing-intern-buildings-summer-2027/0646383FD5AC480B83C04CD79DC6CFF1/job/">⭐️ Plumbing Intern - Buildings (Summer 2027)</a></div></td>
+  <td>2026-12-28</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://stantec.jobs/locations/usa/jobs/?q=intern">Stantec</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://stantec.jobs/denver-co/sustainability-intern-buildings-summer-2027/C3A247ECCDAA47E5AA36CB48F5689421/job/">⭐️ Sustainability Intern - Buildings (Summer 2027)</a></div></td>
+  <td>2026-12-28</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ts.wd5.myworkdayjobs.com/tishmanspeyer">Tishman Speyer</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ts.wd5.myworkdayjobs.com/tishmanspeyer/job/NYC---Midtown/Director-of-Sales--Integrated-Hospitality_R009425-1">Director of Sales, Integrated Hospitality</a></div></td>
+  <td>2026-12-28</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ibpbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2011/jobs">WMATA (Washington Metro)</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ibpbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2011/job/417">Executive Administrative Specialist- Chief of Staff</a></div></td>
@@ -71,6 +134,41 @@ Showing the 973 most recent of 7,622 roles tracked across 486 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting.ultipro.com/SCH1013SNBL/JobBoard/1c55a72a-1cf7-4dda-b459-b04fc12c29df/">Schnabel Engineering</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting.ultipro.com/SCH1013SNBL/JobBoard/1c55a72a-1cf7-4dda-b459-b04fc12c29df/OpportunityDetail?opportunityId=d58df721-7fb8-451e-8225-9d54d56a477f">Assistant Resident Engineer</a></div></td>
+  <td>2026-12-28</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://phh.tbe.taleo.net/phh03/ats/careers/v2/searchResults?org=WAGMAN&cws=37">Wagman</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://phh.tbe.taleo.net/phh03/ats/careers/v2/viewRequisition?org=WAGMAN&amp;cws=37&amp;rid=3160">CDL Driver/Operator</a></div></td>
+  <td>2026-12-28</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://phh.tbe.taleo.net/phh03/ats/careers/v2/searchResults?org=WAGMAN&cws=37">Wagman</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://phh.tbe.taleo.net/phh03/ats/careers/v2/viewRequisition?org=WAGMAN&amp;cws=37&amp;rid=3159">Heavy Equipment Shop Mechanic</a></div></td>
+  <td>2026-12-28</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://apply.workable.com/cp-engineers/">CP Engineers</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://apply.workable.com/cp-engineers/j/0C92C9CE1F/">Talent Acquisition Specialist</a></div></td>
+  <td>2026-12-28</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://apply.workable.com/cp-engineers/">CP Engineers</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://apply.workable.com/cp-engineers/j/60722E8330/">Talent Acquisition Specialist</a></div></td>
+  <td>2026-12-28</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/berkeley">City of Berkeley</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/berkeley/jobs/5589655/associate-transportation-engineer">Associate Transportation Engineer</a></div></td>
@@ -78,9 +176,30 @@ Showing the 973 most recent of 7,622 roles tracked across 486 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/stamfordct">City of Stamford CT</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/stamfordct/jobs/5591406/grants-officer">Grants Officer</a></div></td>
+  <td>2026-12-28</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers">JLL</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers/job/Mumbai-MH/Intern-India_REQ556937">⭐️ Intern India</a></div></td>
+  <td>2026-12-28</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers">JLL</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers/job/New-York-NY/IFM-Project-Management-Summer-2027-Internship---New-York--NY_REQ555041">⭐️ IFM Project Management Summer 2027 Internship - New York, NY</a></div></td>
+  <td>2026-12-28</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers">JLL</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers/job/New-York-NY/Facilities-Management-Summer-2027-Internship---Brooklyn--NY_REQ555035">⭐️ Facilities Management Summer 2027 Internship - Brooklyn, NY</a></div></td>
   <td>2026-12-28</td>
 </tr>
   <tr>
@@ -6717,132 +6836,6 @@ Showing the 973 most recent of 7,622 roles tracked across 486 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://wd1.myworkdaysite.com/recruiting/octa/OCTA_Careers">OCTA (Orange County Transportation Authority)</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://wd1.myworkdaysite.com/recruiting/octa/OCTA_Careers/job/Orange-CA/Executive-Director--People--Safety-and-Risk-Management_JR333">Executive Director, People, Safety and Risk Management</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/scrra">Metrolink (SCRRA)</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/scrra/jobs/5525870/assistant-director-general-accounting">Assistant Director, General Accounting</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://api.smartrecruiters.com/v1/companies/Socotec/postings?country=us">SOCOTEC USA</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.smartrecruiters.com/Socotec/744000166988849">⭐️ Construction Materials Engineering Technician Co-Op/Internship</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://stacywitbeck.pinpointhq.com">Stacy and Witbeck</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://stacywitbeck.pinpointhq.com/en/postings/53e55ee0-acb1-4a2a-840e-506ecaa47c6b">Project Engineer - Water</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://stacywitbeck.pinpointhq.com">Stacy and Witbeck</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://stacywitbeck.pinpointhq.com/en/postings/c6072b21-7b2e-48b2-acf2-9ab5ec996df7">Estimator - Water</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://stacywitbeck.pinpointhq.com">Stacy and Witbeck</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://stacywitbeck.pinpointhq.com/en/postings/12feb297-63ee-485c-83d4-3e68db2dd4ab">Project Engineer - Water</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://stacywitbeck.pinpointhq.com">Stacy and Witbeck</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://stacywitbeck.pinpointhq.com/en/postings/5e425ee7-2bdb-41df-8be7-52f4441b7542">Project Engineer - Water</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://stacywitbeck.pinpointhq.com">Stacy and Witbeck</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://stacywitbeck.pinpointhq.com/en/postings/b0ec3f26-efcc-45f0-afe7-373002f92664">Project Manager -Water</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://stacywitbeck.pinpointhq.com">Stacy and Witbeck</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://stacywitbeck.pinpointhq.com/en/postings/c2a54870-6db2-43ba-bd7c-bc0dc5cf0a20">Estimator - Water</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://stacywitbeck.pinpointhq.com">Stacy and Witbeck</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://stacywitbeck.pinpointhq.com/en/postings/b3e98b56-0cf0-4a86-8404-70ba025b1857">Project Manager - Water</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://phh.tbe.taleo.net/phh03/ats/careers/v2/searchResults?org=WAGMAN&cws=37">Wagman</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://phh.tbe.taleo.net/phh03/ats/careers/v2/viewRequisition?org=WAGMAN&amp;cws=37&amp;rid=3157">Assistant Project Manager</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://armandcorporation.applytojob.com/apply">Armand Corporation</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://armandcorporation.applytojob.com/apply/GejyOZCOjl/Principal-Estimator">Principal Estimator</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://armandcorporation.applytojob.com/apply">Armand Corporation</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://armandcorporation.applytojob.com/apply/70XM8NMjwR/Principal-Estimator-Civil-Structural-And-Architectural">Principal Estimator – Civil, Structural, and Architectural</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://armandcorporation.applytojob.com/apply">Armand Corporation</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://armandcorporation.applytojob.com/apply/VCpfWC7E9b/Principal-Estimator-Mechanical-Electrical-And-Plumbing">Principal Estimator – Mechanical, Electrical, and Plumbing</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://armandcorporation.applytojob.com/apply">Armand Corporation</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://armandcorporation.applytojob.com/apply/em6sHWfZxn/Senior-Estimator">Senior Estimator</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2ac04128-bcdc-4f9a-a089-79c4da84e4e5&ccId=19000101_000001&lang=en_US">EKI Environment & Water</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2ac04128-bcdc-4f9a-a089-79c4da84e4e5&amp;ccId=19000101_000001&amp;jobId=564760&amp;lang=en_US">Texas Environmental Growth Area Lead</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/berkeley">City of Berkeley</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/berkeley/jobs/5572818/associate-management-analyst">Associate Management Analyst</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/stamfordct">City of Stamford CT</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/stamfordct/jobs/5578107/equipment-operator-road-maintenance">Equipment Operator - Road Maintenance</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=BF658002A0129305455F6888202B70D5">Modjeski and Masters</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;">Mechanical Engineer - Movable Bridge Design (57208)</div></td>
   <td>2026-12-14</td>
 </tr>
 
