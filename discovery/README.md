@@ -4,9 +4,9 @@ The civil engineering and construction companies in the seed files that dustpan-
 and the job board each one uses. Written by `python -m dustpan.discovery` (weekly,
 `.github/workflows/discovery.yml`); the full data is in [`candidates.json`](candidates.json).
 
-**Last run 2026-12-21:** 405 candidates from enr, seeds · 94 already in `companies.csv` (skipped) · 10 with a job board dustpan can read · 2 with internships open now · 2 boards matched by name only · 299 unresolved.
+**Last run 2026-12-28:** 405 candidates from enr, seeds · 94 already in `companies.csv` (skipped) · 10 with a job board dustpan can read · 2 with internships open now · 2 boards matched by name only · 299 unresolved.
 
-**new** marks companies first seen in this run (1).
+**new** marks companies first seen in this run (0).
 
 ## Adding a company
 
@@ -26,7 +26,7 @@ Boards with more than 50 postings get `->FILTER:intern` so storage keeps only in
 
 | | Company | Listed in | HQ | Board | Postings | Internships | Examples |
 |---|---|---|---|---|---|---|---|
-|  | [Adams Rehmann & Heggan](https://www.ziprecruiter.com/co/ARH-Associates/Jobs/--in-New-Jersey) | seeds.txt |  | [greenhouse](https://job-boards.greenhouse.io/ziprecruiter) | 39 | 1 | Software Engineer - Intern |
+|  | [Adams Rehmann & Heggan](https://www.ziprecruiter.com/co/ARH-Associates/Jobs/--in-New-Jersey) | seeds.txt |  | [greenhouse](https://job-boards.greenhouse.io/ziprecruiter) | 47 | 1 | Software Engineer - Intern |
 |  | [Biohabitats](https://www.biohabitats.com) | seeds.txt |  | [ukgready](https://secure7.saashr.com/ta/6219531.careers?CareersSearch) | 5 | 1 | Interdisciplinary Intern |
 
 ```csv
@@ -38,9 +38,9 @@ Biohabitats,https://secure7.saashr.com/ta/6219531.careers?CareersSearch,@ukgread
 
 | | Company | Listed in | HQ | Board | Postings |
 |---|---|---|---|---|---|
-| **new** | [Dragados USA](https://www.dragados-usa.com) | Top 400 Contractors |  | [ukg](https://recruiting.ultipro.com/DRA1001DRAGA/JobBoard/6b3d3550-c9ae-473d-8059-993d67c4769d/) | 82 |
-|  | [Vanderweil Engineers](https://www.vanderweil.com) | seeds.txt |  | [adp](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fd0b6f73-0d25-4ecd-ab06-fd97ab9c1696&ccId=19000101_000001&lang=en_US) | 43 |
-|  | [McGowan Builders](https://www.mcgowan.com) | seeds.txt |  | [greenhouse](https://job-boards.greenhouse.io/ndhcpa) | 21 |
+|  | [Dragados USA](https://www.dragados-usa.com) | Top 400 Contractors |  | [ukg](https://recruiting.ultipro.com/DRA1001DRAGA/JobBoard/6b3d3550-c9ae-473d-8059-993d67c4769d/) | 89 |
+|  | [Vanderweil Engineers](https://www.vanderweil.com) | seeds.txt |  | [adp](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fd0b6f73-0d25-4ecd-ab06-fd97ab9c1696&ccId=19000101_000001&lang=en_US) | 45 |
+|  | [McGowan Builders](https://www.mcgowan.com) | seeds.txt |  | [greenhouse](https://job-boards.greenhouse.io/ndhcpa) | 22 |
 |  | [DC Government (DDOT, DPW, DOEE)](https://careers.dc.gov/psp/erecruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?FOCUS=Applicant) | seeds.txt |  | [jazzhr](https://mota.applytojob.com/apply) | 2 |
 |  | [Arlington County VA](https://www.governmentjobs.com/careers/arlington) | seeds.txt |  | [neogov](https://www.governmentjobs.com/careers/arlington) | 0 |
 |  | [Hoyle Tanner](https://recruiting.paylocity.com/recruiting/jobs/All/56e0a387-3756-4b1f-9d6d-465f96501263/Hoyle-Tanner-and-Associates-Inc) | seeds.txt |  | [paylocity](https://recruiting.paylocity.com/recruiting/jobs/All/56e0a387-3756-4b1f-9d6d-465f96501263/Hoyle-Tanner-and-Associates-Inc) | 0 |
@@ -106,14 +106,14 @@ scripted visits.
 |  | [WSP](https://www.wsp.com) | Top 500 Design Firms |  | site blocked: Cloudflare bot wall on https://www.wsp.com/ |
 |  | [Zachry Construction](https://www.zachryconstructioncorp.com) | Top 400 Contractors |  | no board linked from its site (7 pages) or found under its name |
 |  | [1200 Architectural Engineers](https://www.1200ae.com) | seeds.txt |  | no board linked from its site (7 pages) or found under its name |
-|  | [AB Consultants](https://www.abconsultantsinc.com) | seeds.txt |  | site unreachable: https://www.abconsultantsinc.com/ unreachable (ConnectionError) |
+|  | [AB Consultants](https://www.abconsultantsinc.com) | seeds.txt |  | no board linked from its site (7 pages) or found under its name |
 |  | [ACT Engineers](https://www.actengineers.com) | seeds.txt |  | site unreachable: https://www.actengineers.com/ unreachable (ConnectionError) |
 |  | [AGS](https://www.agsinc.com) | seeds.txt |  | no board linked from its site (7 pages) or found under its name |
 |  | [AJD Construction](https://www.ajdconstruction.com) | seeds.txt |  | site blocked: Cloudflare bot wall on https://www.ajdconstruction.com/ |
 |  | [Alaimo Group](https://www.alaimogroup.com) | seeds.txt |  | no board linked from its site (7 pages) or found under its name |
 |  | [Alpha Corporation](https://apply.clearcompany.com/alphacorporation) | seeds.txt |  | no board linked from its site (7 pages) or found under its name |
 |  | [AmerCom](https://www.amercom.org) | seeds.txt |  | site unreachable: https://www.amercom.org/ unreachable (ConnectionError) |
-|  | [Americon](https://www.americonconstruction.com) | seeds.txt |  | site unreachable: https://www.americonconstruction.com/ unreachable (SSLError) |
+|  | [Americon](https://www.americonconstruction.com) | seeds.txt |  | no board linked from its site (7 pages) or found under its name |
 |  | [Ames Construction](https://www.amesconstruction.com) | seeds.txt |  | site blocked: Cloudflare bot wall on https://www.amesconstruction.com/ |
 |  | [AMG & Associates](https://www.amgassociatesinc.com) | seeds.txt |  | no board linked from its site (8 pages) or found under its name |
 |  | [Arora and Associates](https://www.arorapc.com) | seeds.txt |  | no board linked from its site (8 pages) or found under its name |
@@ -176,7 +176,7 @@ scripted visits.
 |  | [Epic Management](https://www.epicmanagement.com) | seeds.txt |  | no board linked from its site (7 pages) or found under its name |
 |  | [Erickson-Hall Construction](https://www.ericksonhall.com) | seeds.txt |  | site blocked: Cloudflare bot wall on https://www.ericksonhall.com/ |
 |  | [Erland Construction](https://www.erland.com) | seeds.txt |  | site blocked: Cloudflare bot wall on https://www.erland.com/jobs |
-|  | [Foley Buhl Roberts & Associates](https://www.fbra.com) | seeds.txt |  | no board linked from its site (8 pages) or found under its name |
+|  | [Foley Buhl Roberts & Associates](https://www.fbra.com) | seeds.txt |  | site unreachable: https://www.fbra.com/ unreachable (SSLError) |
 |  | [Fontaine Bros](https://www.fontainebros.com) | seeds.txt |  | no board linked from its site (8 pages) or found under its name |
 |  | [Forrester Construction](https://www.forresterconstruction.com) | seeds.txt |  | site unreachable: https://www.forresterconstruction.com/ unreachable (ConnectionError) |
 |  | [Fort Myer Construction](https://www.fortmyer.com) | seeds.txt |  | no board linked from its site (8 pages) or found under its name |
@@ -268,7 +268,7 @@ scripted visits.
 |  | [Mollenhauer Group](https://www.mollenhauergroup.com) | seeds.txt |  | site unreachable: https://www.mollenhauergroup.com/ unreachable (SSLError) |
 |  | [Monarc Construction](https://www.monarcconstruction.com) | seeds.txt |  | no board linked from its site (7 pages) or found under its name |
 |  | [MP Engineers](https://www.mpengs.com) | seeds.txt |  | no board linked from its site (7 pages) or found under its name |
-|  | [Murray Engineering](https://www.murrayengineering.com) | seeds.txt |  | site unreachable: https://www.murrayengineering.com/ unreachable (SSLError) |
+|  | [Murray Engineering](https://www.murrayengineering.com) | seeds.txt |  | no board linked from its site (7 pages) or found under its name |
 |  | [Nauset Construction](https://www.nausetconstruction.com) | seeds.txt |  | no board linked from its site (8 pages) or found under its name |
 |  | [Navillus](https://www.navillusinc.com) | seeds.txt |  | no board linked from its site (8 pages) or found under its name |
 |  | [Neglia Group](https://www.negliagroup.com) | seeds.txt |  | no board linked from its site (8 pages) or found under its name |
@@ -321,11 +321,11 @@ scripted visits.
 |  | [Scott-Long Construction](https://www.scottlong.com) | seeds.txt |  | no board linked from its site (7 pages) or found under its name |
 |  | [SCS Engineers](https://www.scsengineers.com) | seeds.txt |  | no board linked from its site (8 pages) or found under its name |
 |  | [Security Paving](https://www.securitypaving.com) | seeds.txt |  | no board linked from its site (7 pages) or found under its name |
-|  | [Shah & Associates](https://www.shahpe.com) | seeds.txt |  | site unreachable: https://www.shahpe.com/ unreachable (ConnectionError) |
+|  | [Shah & Associates](https://www.shahpe.com) | seeds.txt |  | no board linked from its site (8 pages) or found under its name |
 |  | [Sigal Construction](https://www.sigal.com) | seeds.txt |  | site blocked: Cloudflare bot wall on https://www.sigal.com/ |
 |  | [Sika USA](https://usa.sika.com) | seeds.txt |  | no board linked from its site (8 pages) or found under its name |
 |  | [Silverstein Properties](https://www.silversteinproperties.com) | seeds.txt |  | no board linked from its site (7 pages) or found under its name |
-|  | [Skanska Koch](https://www.skanskakoch.com) | seeds.txt |  | site unreachable: https://www.skanskakoch.com/ unreachable (SSLError) |
+|  | [Skanska Koch](https://www.skanskakoch.com) | seeds.txt |  | no board linked from its site (7 pages) or found under its name |
 |  | [Smith-Emery](https://www.smithemery.com) | seeds.txt |  | no board linked from its site (7 pages) or found under its name |
 |  | [South State](https://www.southstateinc.com) | seeds.txt |  | no board linked from its site (8 pages) or found under its name |
 |  | [Southern California Edison](https://www.sce.com) | seeds.txt |  | uses SuccessFactors, which dustpan reads but cannot link from a page: write the row by hand from its job search page |
@@ -357,7 +357,7 @@ scripted visits.
 |  | [Truebeck Construction](https://truebeck.com) | seeds.txt |  | no board linked from its site (8 pages) or found under its name |
 |  | [Tully Construction](http://www.tullyconstruction.com) | seeds.txt |  | site unreachable: http://www.tullyconstruction.com/ unreachable (SSLError) |
 |  | [Union Paving & Construction](https://www.unionpaving.com) | seeds.txt |  | site unreachable: https://www.unionpaving.com/ answered 403 |
-|  | [Urban Atelier Group](https://www.urbanateliergroup.com) | seeds.txt |  | site unreachable: https://www.urbanateliergroup.com/ unreachable (SSLError) |
+|  | [Urban Atelier Group](https://www.urbanateliergroup.com) | seeds.txt |  | no board linked from its site (7 pages) or found under its name |
 |  | [Urban Ltd](https://www.urban-ltd.com) (tracked *Urban Engineers* is a similar name) | seeds.txt |  | no board linked from its site (7 pages) or found under its name |
 |  | [Vanasse & Associates](https://www.rdva.com) | seeds.txt |  | no board linked from its site (7 pages) or found under its name |
 |  | [VCA Engineers](https://www.vcaeng.com) | seeds.txt |  | no board linked from its site (7 pages) or found under its name |
@@ -371,7 +371,7 @@ scripted visits.
 |  | [Wells + Associates](https://www.wellsandassociates.com) | seeds.txt |  | no board linked from its site (8 pages) or found under its name |
 |  | [Wickersham Construction](https://www.wickersham.com) | seeds.txt |  | site unreachable: https://www.wickersham.com/ unreachable (ConnectionError) |
 |  | [Wiles Mensch](https://www.wilesmensch.com) | seeds.txt |  | site unreachable: https://www.wilesmensch.com/ unreachable (SSLError) |
-|  | [Wilsey Ham](https://www.wilseyham.com) | seeds.txt |  | site unreachable: https://www.wilseyham.com/ unreachable (ConnectionError) |
+|  | [Wilsey Ham](https://www.wilseyham.com) | seeds.txt |  | site unreachable: https://www.wilseyham.com/ unreachable (ConnectTimeout) |
 |  | [Windover Construction](https://www.windover.com) | seeds.txt |  | no board linked from its site (8 pages) or found under its name |
 |  | [Winmar Construction](https://www.winmarconstruction.com) | seeds.txt |  | no board linked from its site (8 pages) or found under its name |
 |  | [Wise Construction](https://www.wiseconstruction.com) | seeds.txt |  | no board linked from its site (8 pages) or found under its name |
