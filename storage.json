@@ -19971,8 +19971,7 @@
         "date": "N/A",
         "id": "workday:R0007709",
         "url": "https://mwaa.wd1.myworkdayjobs.com/MWAA/job/Reagan-National-Airport/Design-Architect-Supervisory--DCA-_R0007709",
-        "location": "Reagan National Airport",
-        "closed": "2026-12-26"
+        "location": "Reagan National Airport"
       },
       {
         "title": "Heating and Cooling Plant Operator ($7,500 Sign on Bonus)",
@@ -20175,6 +20174,27 @@
         "id": "workday:R0007735",
         "url": "https://mwaa.wd1.myworkdayjobs.com/MWAA/job/Reagan-National-Airport/Senior-Project-Manager-Construction_R0007735",
         "location": "Reagan National Airport"
+      },
+      {
+        "title": "Ramp Control Tower Training Manager",
+        "date": "2026-12-27",
+        "id": "workday:R0007757",
+        "url": "https://mwaa.wd1.myworkdayjobs.com/MWAA/job/Dulles-International-Airport/Ramp-Control-Tower-Training-Manager_R0007757",
+        "location": "Dulles International Airport"
+      },
+      {
+        "title": "Safety Management Specialist",
+        "date": "2026-12-27",
+        "id": "workday:R0007758",
+        "url": "https://mwaa.wd1.myworkdayjobs.com/MWAA/job/Dulles-International-Airport/Safety-Management-Specialist_R0007758",
+        "location": "Dulles International Airport"
+      },
+      {
+        "title": "Fire Inspector (Dulles)",
+        "date": "2026-12-27",
+        "id": "workday:R0007760",
+        "url": "https://mwaa.wd1.myworkdayjobs.com/MWAA/job/Dulles-International-Airport/Fire-Inspector--Dulles-_R0007760",
+        "location": "Dulles International Airport"
       }
     ],
     "Michels": [
@@ -24911,14 +24931,16 @@
         "date": "N/A",
         "id": "html:https://jobs.jobvite.com/panynj/job/ohz2Afwc",
         "url": "https://jobs.jobvite.com/panynj/job/ohz2Afwc",
-        "location": "Jersey City, NJ"
+        "location": "Jersey City, NJ",
+        "closed": "2026-12-27"
       },
       {
         "title": "\u2b50\ufe0f Intern, Technology Audit",
         "date": "N/A",
         "id": "html:https://jobs.jobvite.com/panynj/job/o8z2Afw3",
         "url": "https://jobs.jobvite.com/panynj/job/o8z2Afw3",
-        "location": "Jersey City, NJ"
+        "location": "Jersey City, NJ",
+        "closed": "2026-12-27"
       },
       {
         "title": "\u2b50\ufe0f Summer Intern, Accounts Payable",
@@ -26883,7 +26905,8 @@
         "location": "Minneapolis, MN",
         "standing": "underclass",
         "standing_line": "Enrolled in BSCE Degree Program at an ABET accredited University Must be a Sophomore, Junior or Senior working towards a BS in Civil Engineering GPA 3.0 or higher Must have excellent verbal and written communication sk\u2026",
-        "fields": "civil|water|construction"
+        "fields": "civil|water|construction",
+        "closed": "2026-12-27"
       },
       {
         "title": "\u2b50\ufe0f Student Intern 2027 - Electrical",
@@ -73472,7 +73495,7 @@
   "failing": {
     "Commonwealth of Pennsylvania (PennDOT, DEP)": {
       "since": "2026-12-13",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=pabureau&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=pabureau&sort=PositionTitle&isDescendingSort=false&page=2 (Cause"
     },
     "NV5": {
       "since": "2026-12-17",
@@ -73698,10 +73721,6 @@
       "since": "2026-12-24",
       "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://api.gem.com/job_board/v0/bohler-/job_posts/"
     },
-    "Baltimore County MD": {
-      "since": "2026-12-25",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=baltimorecounty&sort=PositionTitle&isDescendingSort=false&page=1"
-    },
     "Los Angeles County (Public Works)": {
       "since": "2026-12-26",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=lacounty&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
@@ -73721,10 +73740,6 @@
     "DPR Construction": {
       "since": "2026-12-26",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mydpr.wd5.myworkdayjobs.com/wday/cxs/mydpr/11212017/jobs"
-    },
-    "Freese and Nichols": {
-      "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://freese.wd1.myworkdayjobs.com/wday/cxs/freese/Freese_Nichols_External/jobs"
     },
     "Fugro": {
       "since": "2026-12-26",
@@ -73750,10 +73765,6 @@
       "since": "2026-12-26",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lendlease.wd3.myworkdayjobs.com/wday/cxs/lendlease/lendleasecareers/jobs"
     },
-    "Martin Marietta": {
-      "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://martinmarietta.wd5.myworkdayjobs.com/wday/cxs/martinmarietta/Martin_Marietta_Careers/jobs"
-    },
     "Parsons": {
       "since": "2026-12-26",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://parsons.wd5.myworkdayjobs.com/wday/cxs/parsons/Search/jobs"
@@ -73762,69 +73773,13 @@
       "since": "2026-12-26",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://slrconsulting.wd103.myworkdayjobs.com/wday/cxs/slrconsulting/SLRCareers/jobs"
     },
-    "STV": {
-      "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stvinc.wd5.myworkdayjobs.com/wday/cxs/stvinc/stv/jobs"
-    },
     "TYLin": {
       "since": "2026-12-26",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://gi.wd1.myworkdayjobs.com/wday/cxs/gi/Global_Infrastructure/jobs"
     },
-    "Clark Construction": {
-      "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://clark.wd503.myworkdayjobs.com/wday/cxs/clark/ClarkExternal/jobs"
-    },
-    "City of Long Beach (Port, Public Works, Utilities)": {
-      "since": "2026-12-27",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=longbeach&sort=PositionTitle&isDescendingSort=false&page=1 (Caus"
-    },
     "County of Orange CA (OC Public Works)": {
       "since": "2026-12-27",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=oc&sort=PositionTitle&isDescendingSort=false&page=2 (Caused by C"
-    },
-    "Maryland DOT (SHA, MTA, MDTA, Port)": {
-      "since": "2026-12-27",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=mdotmd&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
-    },
-    "Psomas": {
-      "since": "2026-12-27",
-      "error": "ReadTimeout: HTTPSConnectionPool(host='psomas.applicantpro.com', port=443): Read timed out. (read timeout=30)"
-    },
-    "S&ME": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://smeinc.applicantpro.com/jobs/"
-    },
-    "San Mateo County": {
-      "since": "2026-12-27",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sanmateo&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
-    },
-    "EBA Engineering": {
-      "since": "2026-12-27",
-      "error": "ReadTimeout: HTTPSConnectionPool(host='ebaengineering.applicantpro.com', port=443): Read timed out. (read timeout=30)"
-    },
-    "Hillis-Carnes Engineering Associates": {
-      "since": "2026-12-27",
-      "error": "ReadTimeout: HTTPSConnectionPool(host='hcea.applicantpro.com', port=443): Read timed out. (read timeout=30)"
-    },
-    "Lawrence-Lynch": {
-      "since": "2026-12-27",
-      "error": "ReadTimeout: HTTPSConnectionPool(host='lawrencelynch.applicantpro.com', port=443): Read timed out. (read timeout=30)"
-    },
-    "Metropolitan Washington Airports Authority (MWAA)": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mwaa.wd1.myworkdayjobs.com/wday/cxs/mwaa/MWAA/jobs"
-    },
-    "Montrose Environmental": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://onterris.wd1.myworkdayjobs.com/wday/cxs/onterris/ONT/jobs"
-    },
-    "Simpson Strong-Tie": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://strongtie.wd1.myworkdayjobs.com/wday/cxs/strongtie/External/jobs"
-    },
-    "Skidmore, Owings & Merrill": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://som.wd5.myworkdayjobs.com/wday/cxs/som/External/jobs"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=oc&sort=PositionTitle&isDescendingSort=false&page=3 (Caused by C"
     },
     "Swinerton": {
       "since": "2026-12-27",
@@ -73842,61 +73797,21 @@
       "since": "2026-12-27",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://braunintertec.wd5.myworkdayjobs.com/wday/cxs/braunintertec/BraunIntertecCareers/jobs"
     },
-    "City of Los Angeles (LADWP, LA Sanitation, Engineering, Port, LAWA)": {
-      "since": "2026-12-27",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=lacity&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
-    },
     "Prologis": {
       "since": "2026-12-27",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://prologis.wd5.myworkdayjobs.com/wday/cxs/prologis/Prologis_External_Careers/jobs"
     },
-    "Thornton Tomasetti": {
+    "Nassau County NY": {
       "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tt.wd503.myworkdayjobs.com/wday/cxs/tt/ThorntonTomasetti/jobs"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=nassaucountyny&sort=PositionTitle&isDescendingSort=false&page=1 "
     },
-    "City of Philadelphia civil service (Water Department, Streets)": {
+    "Bentley Systems": {
       "since": "2026-12-27",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=phila&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bentleysystems.wd5.myworkdayjobs.com/wday/cxs/bentleysystems/bentley/jobs"
     },
-    "City of San Jose": {
+    "AES": {
       "since": "2026-12-27",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sanjoseca&sort=PositionTitle&isDescendingSort=false&page=1 (Caus"
-    },
-    "King County (Metro, Wastewater Treatment)": {
-      "since": "2026-12-27",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=kingcounty&sort=PositionTitle&isDescendingSort=false&page=1 (Cau"
-    },
-    "MBTA": {
-      "since": "2026-12-27",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=mbtama&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
-    },
-    "City of Santa Monica": {
-      "since": "2026-12-27",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=santamonica&sort=PositionTitle&isDescendingSort=false&page=2 (Ca"
-    },
-    "Loudoun County VA": {
-      "since": "2026-12-27",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=loudoun&sort=PositionTitle&isDescendingSort=false&page=1 (Caused"
-    },
-    "Sacramento County": {
-      "since": "2026-12-27",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sacramento&sort=PositionTitle&isDescendingSort=false&page=1 (Cau"
-    },
-    "San Diego County Water Authority": {
-      "since": "2026-12-27",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sdcwa&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
-    },
-    "Santa Clara County": {
-      "since": "2026-12-27",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=santaclara&sort=PositionTitle&isDescendingSort=false&page=1 (Cau"
-    },
-    "Tipping Structural Engineers": {
-      "since": "2026-12-27",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='apply.tippingstructural.com', port=443): Max retries exceeded with url: /apply/openPositions.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='apply.t"
-    },
-    "HITT Contracting": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hitt.wd503.myworkdayjobs.com/wday/cxs/hitt/HITT/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://aes.wd1.myworkdayjobs.com/wday/cxs/aes/AES_US/jobs"
     }
   },
   "pending_closures": {},
@@ -73928,7 +73843,7 @@
     "City and County of San Francisco (SFPUC, SFMTA, Public Works, Airport, Port)": "2026-12-27",
     "Burns & McDonnell": "2026-12-27",
     "City of Boston": "2026-12-27",
-    "City of Long Beach (Port, Public Works, Utilities)": "2026-12-26",
+    "City of Long Beach (Port, Public Works, Utilities)": "2026-12-27",
     "City of Philadelphia (Water Department, Streets, exempt and intern roles)": "2026-12-27",
     "City of Philadelphia civil service (Water Department, Streets)": "2026-12-27",
     "City of San Diego": "2026-12-27",
@@ -73983,11 +73898,11 @@
     "LA Metro": "2026-12-27",
     "Mace": "2026-12-27",
     "Massport (Massachusetts Port Authority)": "2026-12-27",
-    "Maryland DOT (SHA, MTA, MDTA, Port)": "2026-12-26",
+    "Maryland DOT (SHA, MTA, MDTA, Port)": "2026-12-27",
     "Mead & Hunt": "2026-12-17",
     "Metropolitan Water District of Southern California": "2026-12-17",
     "Metropolitan Water Reclamation District of Greater Chicago": "2026-12-27",
-    "Metropolitan Washington Airports Authority (MWAA)": "2026-12-26",
+    "Metropolitan Washington Airports Authority (MWAA)": "2026-12-27",
     "Michels": "2026-12-27",
     "Michael Baker International": "2026-12-27",
     "MBTA": "2026-12-27",
@@ -74021,7 +73936,7 @@
     "San Diego County": "2026-12-27",
     "SEPTA": "2026-12-27",
     "Skanska USA": "2026-12-17",
-    "Simpson Strong-Tie": "2026-12-26",
+    "Simpson Strong-Tie": "2026-12-27",
     "Sound Transit": "2026-12-27",
     "Southland Holdings": "2026-12-27",
     "Stanley Consultants": "2026-12-27",
@@ -74062,7 +73977,7 @@
     "Anchor QEA": "2026-12-27",
     "Apex Companies": "2026-12-27",
     "Barton & Loguidice": "2026-12-27",
-    "Baltimore County MD": "2026-12-25",
+    "Baltimore County MD": "2026-12-27",
     "BL Companies": "2026-12-27",
     "Boston Water and Sewer Commission": "2026-12-17",
     "BKF Engineers": "2026-12-27",
@@ -74170,12 +74085,12 @@
     "PMA Consultants": "2026-12-27",
     "Metrolink (SCRRA)": "2026-12-27",
     "Posillico": "2026-12-17",
-    "Psomas": "2026-12-26",
+    "Psomas": "2026-12-27",
     "Quiddity": "2026-12-17",
     "rand* construction": "2026-12-27",
     "Rick Engineering": "2026-12-27",
     "Roux": "2026-12-27",
-    "S&ME": "2026-12-26",
+    "S&ME": "2026-12-27",
     "San Diego County Water Authority": "2026-12-27",
     "Nassau County NY": "2026-12-27",
     "SANDAG": "2026-12-27",
@@ -74254,7 +74169,7 @@
     "Donohoe Construction": "2026-12-17",
     "Dr. Sauer & Partners": "2026-12-27",
     "Earth Mechanics": "2026-12-27",
-    "EBA Engineering": "2026-12-26",
+    "EBA Engineering": "2026-12-27",
     "ECCO III Enterprises": "2026-12-27",
     "Eckersley O'Callaghan": "2026-12-27",
     "Ehlert Bryan": "2026-12-27",
@@ -74277,7 +74192,7 @@
     "Gorove Slade": "2026-12-27",
     "Hamel Builders": "2026-12-27",
     "Hancock Associates": "2026-12-27",
-    "Hillis-Carnes Engineering Associates": "2026-12-26",
+    "Hillis-Carnes Engineering Associates": "2026-12-27",
     "Hirani Group": "2026-12-27",
     "Howard Stein Hudson": "2026-12-27",
     "HVEA Engineers": "2026-12-27",
@@ -74295,7 +74210,7 @@
     "Land Design Consultants (LDC)": "2026-12-27",
     "LandDesign": "2026-12-27",
     "Larry Walker Associates": "2026-12-27",
-    "Lawrence-Lynch": "2026-12-26",
+    "Lawrence-Lynch": "2026-12-27",
     "Lee Kennedy": "2026-12-27",
     "Lettire Construction": "2026-12-27",
     "LSA Associates": "2026-12-27",
@@ -74375,32 +74290,32 @@
     "Avangrid (Iberdrola group: NYSEG, RG&E, United Illuminating, Central Maine Power)": "2026-12-26",
     "Duke Energy": "2026-12-27",
     "Essential Utilities (Aqua, Peoples)": "2026-12-27",
-    "Freese and Nichols": "2026-12-26",
+    "Freese and Nichols": "2026-12-27",
     "HITT Contracting": "2026-12-27",
     "Lendlease": "2026-12-26",
     "NYC School Construction Authority": "2026-12-27",
     "Prologis": "2026-12-27",
     "Braun Intertec": "2026-12-26",
     "Port of Oakland": "2026-12-27",
-    "San Mateo County": "2026-12-26",
+    "San Mateo County": "2026-12-27",
     "Bentley Systems": "2026-12-27",
     "AtkinsRealis": "2026-12-26",
     "Brookfield Properties": "2026-12-27",
-    "Clark Construction": "2026-12-26",
+    "Clark Construction": "2026-12-27",
     "DPR Construction": "2026-12-26",
     "ERM": "2026-12-26",
     "Fugro": "2026-12-26",
     "Granite Construction": "2026-12-26",
     "Heidelberg Materials": "2026-12-26",
     "HNTB": "2026-12-26",
-    "Martin Marietta": "2026-12-26",
+    "Martin Marietta": "2026-12-27",
     "JLL": "2026-12-26",
-    "Montrose Environmental": "2026-12-26",
-    "Skidmore, Owings & Merrill": "2026-12-26",
+    "Montrose Environmental": "2026-12-27",
+    "Skidmore, Owings & Merrill": "2026-12-27",
     "Parsons": "2026-12-26",
     "SLR Consulting": "2026-12-26",
     "Swinerton": "2026-12-26",
-    "STV": "2026-12-26",
+    "STV": "2026-12-27",
     "Trimble": "2026-12-26",
     "TYLin": "2026-12-26",
     "Xylem": "2026-12-26",
