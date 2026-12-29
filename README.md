@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-7.7k-475467?style=flat-square" alt="7,685 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-7.7k-475467?style=flat-square" alt="7,697 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 970 most recent of 7,685 roles tracked across 486 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 970 most recent of 7,697 roles tracked across 486 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -34,6 +34,90 @@ Showing the 970 most recent of 7,685 roles tracked across 486 companies. ⭐️ 
   </thead>
   <tbody>
 
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.amtrak.com/search/?q=&locationsearch=">Amtrak</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.amtrak.com/job/Springfield-PASSENGER-CONDUCTOR-TRAINEE-90251488-Springfield-MA-01103/1461599800/">PASSENGER CONDUCTOR TRAINEE - 90251488 - Springfield</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&isInternship=Yes">New York State agencies - internships (StateJobsNY)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231483">⭐️ GIS Intern (SUNY Climate Corps/Park & Recreation Aide 4-6)</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&isInternship=Yes">New York State agencies - internships (StateJobsNY)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231491">⭐️ Environmental Educator Intern (SUNY Climate Corps/Park & Recreation Aide 4-6)</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&isInternship=Yes">New York State agencies - internships (StateJobsNY)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231482">⭐️ Reforestation Intern (SUNY Climate Corps/Park & Recreation Aide 4-6)</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.nucor.com/search/?q=intern">Nucor</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.nucor.com/job/Auburn-Mechanical-Intern-NY-13021/1461608700/">⭐️ Mechanical Intern</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=782c2409-b287-42ca-9268-2ff13f038551&ccId=19000101_000001&lang=en_US">Great Lakes Dredge & Dock</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=782c2409-b287-42ca-9268-2ff13f038551&amp;ccId=19000101_000001&amp;jobId=601325&amp;lang=en_US">Runner</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=782c2409-b287-42ca-9268-2ff13f038551&ccId=19000101_000001&lang=en_US">Great Lakes Dredge & Dock</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=782c2409-b287-42ca-9268-2ff13f038551&amp;ccId=19000101_000001&amp;jobId=601324&amp;lang=en_US">Beach Security</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/irwd">Irvine Ranch Water District</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/irwd/jobs/5592039/material-control-clerk-ii">Material Control Clerk II</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://myjobs.adp.com/pennoniexternalcareers/cx/job-listing">Pennoni</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://myjobs.adp.com/pennoniexternalcareers/cx/job-details?reqId=5001245568406">⭐️ Civil Engineering Intern</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://weoneil.pinpointhq.com">W.E. O'Neil Construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://weoneil.pinpointhq.com/en/postings/5fa60f37-2f94-4f5d-a463-0c00f5033120">Assistant Superintendent</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://wmschlosser.bamboohr.com/careers">W.M. Schlosser</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://wmschlosser.bamboohr.com/careers/146">Carpenter</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/whitestoneassociatesinc">Whitestone Associates</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/whitestoneassociatesinc/jobs/4571146009">Controller</a></div></td>
+  <td>2026-12-29</td>
+</tr>
   <tr>
   <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.amtrak.com/search/?q=&locationsearch=">Amtrak</a></div>
@@ -6738,90 +6822,6 @@ Showing the 970 most recent of 7,685 roles tracked across 486 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://massanf.taleo.net/careersection/ex/jobsearch.ftl?lang=en">Commonwealth of Massachusetts (MassDOT, MassDEP, DCR)</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007TG">⭐️ GIS Technical Writer Co-op Spring 2027</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://massanf.taleo.net/careersection/ex/jobsearch.ftl?lang=en">Commonwealth of Massachusetts (MassDOT, MassDEP, DCR)</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260008LK">⭐️ Law Student Internship – Summer 2027</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.dominionenergy.com/search/?q=intern">Dominion Energy</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.dominionenergy.com/job/HERNDON-Intern-System-Protection-Technician-%28HerndonLoudoun%2C-VA%29-VA-20171/1426024900/">⭐️ Intern - System Protection Technician (Herndon/Loudoun, VA)</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/ebmud">EBMUD (East Bay Municipal Utility District)</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/ebmud/jobs/5576924/associate-electrical-engineer-commissioning-services-group">Associate Electrical Engineer (Commissioning Services Group)</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/ebmud">EBMUD (East Bay Municipal Utility District)</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/ebmud/jobs/5576963/associate-engineer-electrical-or-control-systems">Associate Engineer (Electrical or Control Systems)</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.eversource.com/search-jobs">Eversource</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.eversource.com/job/berlin/2027-summer-p-and-c-engineering-intern-ct/7774/104612543152">⭐️ 2027 Summer P&C Engineering Intern (CT)</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://fluor.eightfold.ai/careers">Fluor</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.fluor.com/careers/job/1099557074756">⭐️ Intern- Process Technology</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://fluor.eightfold.ai/careers">Fluor</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.fluor.com/careers/job/1099556657655">⭐️ Intern for Various Functions (For Pooling)</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers-hines.icims.com/jobs/search?ss=1&searchKeyword=intern">Hines</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers-hines.icims.com/jobs/16602/redi-brazil-real-estate-summer-analyst---development-acquisitions-asset-management/job">⭐️ REDI Brazil Real Estate Summer Analyst - Development/Acquisitions/Asset Management</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers">IMEG</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Rock-Island-IL/Structural-Engineering-Intern---Rock-Island--IL_R-17082">⭐️ Structural Engineering Intern \| Rock Island, IL</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jedunn.com/search/?q=intern">JE Dunn Construction</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jedunn.com/job/Kansas-City-Corporate-Office-Intern-MO-64106/1458587500/">⭐️ Corporate Office Intern</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers-kci.icims.com/jobs/search?ss=1">KCI Technologies</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers-kci.icims.com/jobs/8806/construction-management-intern-%28summer-2027%29/job">⭐️ Construction Management Intern (Summer 2027)</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers-kleinfelder.icims.com/jobs/search?ss=1">Kleinfelder</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers-kleinfelder.icims.com/jobs/12419/water-%26-wastewater-intern/job">⭐️ Water & Wastewater Intern</a></div></td>
   <td>2026-12-14</td>
 </tr>
 

@@ -1943,7 +1943,8 @@
         "date": "N/A",
         "id": "successfactors:1454852100",
         "url": "https://careers.amtrak.com/job/Oakland-PASSENGER-CONDUCTOR-TRAINEE-90212210-Oakland-CA-94607/1454852100/",
-        "location": "Oakland, CA, US, 94607"
+        "location": "Oakland, CA, US, 94607",
+        "closed": "2026-12-29"
       },
       {
         "title": "PASSENGER CONDUCTOR TRAINEE - 90365039 - Los Angeles",
@@ -1973,14 +1974,16 @@
         "date": "N/A",
         "id": "successfactors:1412998500",
         "url": "https://careers.amtrak.com/job/Fellow-Digital-Technology-Architect-Operations-Remote/1412998500/",
-        "location": "US"
+        "location": "US",
+        "closed": "2026-12-29"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 - System Engineer Intern - 90413059 - Wilmington",
         "date": "2026-12-16",
         "id": "successfactors:1444775700",
         "url": "https://careers.amtrak.com/job/Wilmington-Summer-2027-System-Engineer-Intern-90413059-Wilmington-DE-19801/1444775700/",
-        "location": "Wilmington, DE, US, 19801"
+        "location": "Wilmington, DE, US, 19801",
+        "closed": "2026-12-29"
       },
       {
         "title": "\u2b50\ufe0f Sheet Metal Worker Apprentice - 90419621 - Wilmington",
@@ -2074,6 +2077,13 @@
         "id": "successfactors:1461476100",
         "url": "https://careers.amtrak.com/job/Portland-PASSENGER-ENGINEER-TRAINEE-90397100-Portland-OR-97209/1461476100/",
         "location": "Portland, OR, US, 97209"
+      },
+      {
+        "title": "PASSENGER CONDUCTOR TRAINEE - 90251488 - Springfield",
+        "date": "2026-12-29",
+        "id": "successfactors:1461599800",
+        "url": "https://careers.amtrak.com/job/Springfield-PASSENGER-CONDUCTOR-TRAINEE-90251488-Springfield-MA-01103/1461599800/",
+        "location": "Springfield, MA, US, 01103"
       }
     ],
     "Atwell": [],
@@ -5652,7 +5662,8 @@
         "date": "N/A",
         "id": "neogov:5571207",
         "url": "https://www.governmentjobs.com/careers/longbeach/jobs/5571207/port-finance-officer",
-        "location": "Long Beach, CA"
+        "location": "Long Beach, CA",
+        "closed": "2026-12-29"
       },
       {
         "title": "PUBLIC SAFETY DISPATCHER I - IV - LATERAL",
@@ -6202,7 +6213,8 @@
         "date": "N/A",
         "id": "neogov:5563478",
         "url": "https://www.governmentjobs.com/careers/sandiego/jobs/5563478/code-compliance-supervisor",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2026-12-29"
       },
       {
         "title": "Deputy Director- People Operations - 1137 (Unclassified)",
@@ -6467,14 +6479,16 @@
         "date": "2026-12-18",
         "id": "neogov:5572115",
         "url": "https://www.governmentjobs.com/careers/sandiego/jobs/5572115/development-project-manager-iii",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2026-12-29"
       },
       {
         "title": "District Manager",
         "date": "2026-12-18",
         "id": "neogov:5558154",
         "url": "https://www.governmentjobs.com/careers/sandiego/jobs/5558154/district-manager",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2026-12-29"
       },
       {
         "title": "Geographic Information Systems Technician",
@@ -6503,7 +6517,8 @@
         "date": "2026-12-18",
         "id": "neogov:5564738",
         "url": "https://www.governmentjobs.com/careers/sandiego/jobs/5564738/information-systems-administrator",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2026-12-29"
       },
       {
         "title": "Public Works Supervisor",
@@ -6517,7 +6532,8 @@
         "date": "2026-12-18",
         "id": "neogov:5569021",
         "url": "https://www.governmentjobs.com/careers/sandiego/jobs/5569021/records-management-analyst",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2026-12-29"
       },
       {
         "title": "Senior Department Human Resources Analyst",
@@ -22272,6 +22288,24 @@
         "date": "2026-12-28",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231471",
         "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231471"
+      },
+      {
+        "title": "\u2b50\ufe0f GIS Intern (SUNY Climate Corps/Park & Recreation Aide 4-6)",
+        "date": "2026-12-29",
+        "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231483",
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231483"
+      },
+      {
+        "title": "\u2b50\ufe0f Environmental Educator Intern (SUNY Climate Corps/Park & Recreation Aide 4-6)",
+        "date": "2026-12-29",
+        "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231491",
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231491"
+      },
+      {
+        "title": "\u2b50\ufe0f Reforestation Intern (SUNY Climate Corps/Park & Recreation Aide 4-6)",
+        "date": "2026-12-29",
+        "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231482",
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231482"
       }
     ],
     "New York State Thruway Authority": [
@@ -22544,28 +22578,32 @@
         "date": "N/A",
         "id": "successfactors:1454609500",
         "url": "https://jobs.nucor.com/job/Memphis-NSMEM-2027-Mechanical-Engineer-Summer-Intern-TN-38109/1454609500/",
-        "location": "Memphis, TN, US, 38109"
+        "location": "Memphis, TN, US, 38109",
+        "closed": "2026-12-29"
       },
       {
         "title": "\u2b50\ufe0f NTP-Marseilles Tech Academy Intern/Co-op",
         "date": "N/A",
         "id": "successfactors:1442989200",
         "url": "https://jobs.nucor.com/job/Marseilles-NTP-Marseilles-Tech-Academy-InternCo-op-IL-61341/1442989200/",
-        "location": "Marseilles, IL, US, 61341"
+        "location": "Marseilles, IL, US, 61341",
+        "closed": "2026-12-29"
       },
       {
         "title": "\u2b50\ufe0f NTP-Gallatin Tech Academy Intern/Co-op 1",
         "date": "N/A",
         "id": "successfactors:1443125100",
         "url": "https://jobs.nucor.com/job/Ghent-NTP-Gallatin-Tech-Academy-InternCo-op-1-KY-41045/1443125100/",
-        "location": "Ghent, KY, US, 41045"
+        "location": "Ghent, KY, US, 41045",
+        "closed": "2026-12-29"
       },
       {
         "title": "\u2b50\ufe0f Operations Management Internship (Summer 2027)",
         "date": "N/A",
         "id": "successfactors:1423595700",
         "url": "https://jobs.nucor.com/job/St_-Louis-Operations-Management-Internship-%28Summer-2027%29-MO-63102/1423595700/",
-        "location": "St. Louis, MO, US, 63102"
+        "location": "St. Louis, MO, US, 63102",
+        "closed": "2026-12-29"
       },
       {
         "title": "\u2b50\ufe0f NSMEM Level 2 Automation & Controls Engineering Post Grad Apprenticeship",
@@ -22588,6 +22626,13 @@
         "id": "successfactors:1435727400",
         "url": "https://jobs.nucor.com/job/Decatur-NTP-Decatur-Summer-2027-Electrical-Engineer-Internship-AL-35601/1435727400/",
         "location": "Decatur, AL, US, 35601"
+      },
+      {
+        "title": "\u2b50\ufe0f Mechanical Intern",
+        "date": "2026-12-29",
+        "id": "successfactors:1461608700",
+        "url": "https://jobs.nucor.com/job/Auburn-Mechanical-Intern-NY-13021/1461608700/",
+        "location": "Auburn, NY, US, 13021"
       }
     ],
     "NV5": [
@@ -33932,8 +33977,7 @@
         "title": "Lead Electrical & Mechanical Technician (Potomac)",
         "date": "N/A",
         "id": "html:https://wsscwater.peopleadmin.com/postings/15226",
-        "url": "https://wsscwater.peopleadmin.com/postings/15226",
-        "closed": "2026-12-29"
+        "url": "https://wsscwater.peopleadmin.com/postings/15226"
       },
       {
         "title": "Utility Technician I - Gaithersburg",
@@ -35607,7 +35651,8 @@
         "date": "N/A",
         "id": "adp:598915",
         "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=218a86cf-5807-4036-90f8-03874d1c8fb1&ccId=19000101_000001&jobId=598915&lang=en_US",
-        "location": "Syracuse, NY"
+        "location": "Syracuse, NY",
+        "closed": "2026-12-29"
       },
       {
         "title": "Aviation Project Manager",
@@ -36241,7 +36286,8 @@
       {
         "title": "Health, Safety, Environmental (HSE) Manager",
         "date": "2026-12-23",
-        "id": "html:title:Health, Safety, Environmental (HSE) Manager"
+        "id": "html:title:Health, Safety, Environmental (HSE) Manager",
+        "closed": "2026-12-29"
       }
     ],
     "City of Cambridge MA": [
@@ -41908,7 +41954,8 @@
         "title": "CAD Designer",
         "date": "N/A",
         "id": "html:https://www.geoengineers.com/career-opportunities/4684215/",
-        "url": "https://www.geoengineers.com/career-opportunities/4684215/"
+        "url": "https://www.geoengineers.com/career-opportunities/4684215/",
+        "closed": "2026-12-29"
       },
       {
         "title": "\u2b50\ufe0f Environmental Engineering Intern (Summer 2027)",
@@ -41957,13 +42004,15 @@
         "title": "Staff Geotechnical Engineers",
         "date": "N/A",
         "id": "html:https://www.geoengineers.com/career-opportunities/4711456/",
-        "url": "https://www.geoengineers.com/career-opportunities/4711456/"
+        "url": "https://www.geoengineers.com/career-opportunities/4711456/",
+        "closed": "2026-12-29"
       },
       {
         "title": "Staff Geotechnical Engineers",
         "date": "N/A",
         "id": "html:https://www.geoengineers.com/career-opportunities/4711441/",
-        "url": "https://www.geoengineers.com/career-opportunities/4711441/"
+        "url": "https://www.geoengineers.com/career-opportunities/4711441/",
+        "closed": "2026-12-29"
       },
       {
         "title": "Staff Environmental Engineer or Scientist",
@@ -42223,6 +42272,20 @@
         "id": "adp:458909",
         "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=782c2409-b287-42ca-9268-2ff13f038551&ccId=19000101_000001&jobId=458909&lang=en_US",
         "location": "Port Isabel, TX"
+      },
+      {
+        "title": "Runner",
+        "date": "2026-12-29",
+        "id": "adp:601325",
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=782c2409-b287-42ca-9268-2ff13f038551&ccId=19000101_000001&jobId=601325&lang=en_US",
+        "location": "Norfolk, VA"
+      },
+      {
+        "title": "Beach Security",
+        "date": "2026-12-29",
+        "id": "adp:601324",
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=782c2409-b287-42ca-9268-2ff13f038551&ccId=19000101_000001&jobId=601324&lang=en_US",
+        "location": "Englewood, FL"
       }
     ],
     "Fehr & Peers": [
@@ -42600,14 +42663,16 @@
         "date": "N/A",
         "id": "ukgready:889378371",
         "url": "https://secure2.entertimeonline.com/ta/Grunley.careers?ShowJob=889378371",
-        "location": "Eagle Pass, TX"
+        "location": "Eagle Pass, TX",
+        "closed": "2026-12-29"
       },
       {
         "title": "Safety Manager/SSHO (Brackettville, TX)",
         "date": "N/A",
         "id": "ukgready:889378370",
         "url": "https://secure2.entertimeonline.com/ta/Grunley.careers?ShowJob=889378370",
-        "location": "Brackettville, TX"
+        "location": "Brackettville, TX",
+        "closed": "2026-12-29"
       },
       {
         "title": "Quality Control Manager",
@@ -42764,28 +42829,32 @@
         "date": "N/A",
         "id": "ukgready:855817418",
         "url": "https://secure2.entertimeonline.com/ta/Grunley.careers?ShowJob=855817418",
-        "location": "Brackettville, TX"
+        "location": "Brackettville, TX",
+        "closed": "2026-12-29"
       },
       {
         "title": "Project Manager (Eagle Pass, TX)",
         "date": "N/A",
         "id": "ukgready:855817417",
         "url": "https://secure2.entertimeonline.com/ta/Grunley.careers?ShowJob=855817417",
-        "location": "Eagle Pass, TX"
+        "location": "Eagle Pass, TX",
+        "closed": "2026-12-29"
       },
       {
         "title": "Quality Control Manager (Brackettville, TX)",
         "date": "N/A",
         "id": "ukgready:855817414",
         "url": "https://secure2.entertimeonline.com/ta/Grunley.careers?ShowJob=855817414",
-        "location": "Brackettville, TX"
+        "location": "Brackettville, TX",
+        "closed": "2026-12-29"
       },
       {
         "title": "Quality Control Manager (Eagle Pass, TX)",
         "date": "N/A",
         "id": "ukgready:855817413",
         "url": "https://secure2.entertimeonline.com/ta/Grunley.careers?ShowJob=855817413",
-        "location": "Eagle Pass, TX"
+        "location": "Eagle Pass, TX",
+        "closed": "2026-12-29"
       },
       {
         "title": "Senior Project Manager",
@@ -44414,6 +44483,13 @@
         "date": "2026-12-21",
         "id": "neogov:5581743",
         "url": "https://www.governmentjobs.com/careers/irwd/jobs/5581743/electrical-associate-engineer-electrical-engineer",
+        "location": "Irvine, CA"
+      },
+      {
+        "title": "Material Control Clerk II",
+        "date": "2026-12-29",
+        "id": "neogov:5592039",
+        "url": "https://www.governmentjobs.com/careers/irwd/jobs/5592039/material-control-clerk-ii",
         "location": "Irvine, CA"
       }
     ],
@@ -47311,6 +47387,13 @@
         "url": "https://myjobs.adp.com/pennoniexternalcareers/cx/job-details?reqId=5001234754200",
         "location": "Leesburg, VA",
         "closed": "2026-12-18"
+      },
+      {
+        "title": "\u2b50\ufe0f Civil Engineering Intern",
+        "date": "2026-12-29",
+        "id": "adp:5001245568406",
+        "url": "https://myjobs.adp.com/pennoniexternalcareers/cx/job-details?reqId=5001245568406",
+        "location": "Warrington, PA"
       }
     ],
     "PMA Consultants": [
@@ -51413,7 +51496,8 @@
         "date": "2026-12-22",
         "id": "adp:578350",
         "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=997c62c3-b91e-420a-885f-913b617c7af2&ccId=19000101_000001&jobId=578350&lang=en_US",
-        "location": "Middletown, NJ +3"
+        "location": "Middletown, NJ +3",
+        "closed": "2026-12-29"
       }
     ],
     "Tectonic Engineering": [
@@ -53637,6 +53721,13 @@
         "id": "pinpoint:644463",
         "url": "https://weoneil.pinpointhq.com/en/postings/d4b8c707-c6af-4ec4-b7e8-6eed0fadf7f1",
         "location": "Chicago, IL"
+      },
+      {
+        "title": "Assistant Superintendent",
+        "date": "2026-12-29",
+        "id": "pinpoint:646463",
+        "url": "https://weoneil.pinpointhq.com/en/postings/5fa60f37-2f94-4f5d-a463-0c00f5033120",
+        "location": "Solana Beach, CA"
       }
     ],
     "Wagman": [
@@ -54369,7 +54460,8 @@
       {
         "title": "Environmental Compliance Manager (Virginia Beach, VA)",
         "date": "N/A",
-        "id": "html:title:Environmental Compliance Manager (Virginia Beach, VA)"
+        "id": "html:title:Environmental Compliance Manager (Virginia Beach, VA)",
+        "closed": "2026-12-29"
       },
       {
         "title": "Environmental Compliance Technician (Virginia Beach, VA)",
@@ -59741,14 +59833,16 @@
         "date": "N/A",
         "id": "applicantpro:4281344",
         "url": "https://hcea.applicantpro.com/jobs/4281344",
-        "location": "Annapolis Junction, MD"
+        "location": "Annapolis Junction, MD",
+        "closed": "2026-12-29"
       },
       {
         "title": "\u2b50\ufe0f All Entry Level/Internship Positions - College Students",
         "date": "N/A",
         "id": "applicantpro:4182972",
         "url": "https://hcea.applicantpro.com/jobs/4182972",
-        "location": "Sparks, MD"
+        "location": "Sparks, MD",
+        "closed": "2026-12-29"
       },
       {
         "title": "Building Envelope Division Manager - Annapolis Junction, MD",
@@ -66616,6 +66710,13 @@
         "id": "bamboohr:143",
         "url": "https://wmschlosser.bamboohr.com/careers/143",
         "location": "DMV region, DC"
+      },
+      {
+        "title": "Carpenter",
+        "date": "2026-12-29",
+        "id": "bamboohr:146",
+        "url": "https://wmschlosser.bamboohr.com/careers/146",
+        "location": "Richmond, VA"
       }
     ],
     "Tata & Howard": [
@@ -66805,6 +66906,13 @@
         "date": "2026-12-23",
         "id": "greenhouse:4567167009",
         "url": "https://job-boards.greenhouse.io/whitestoneassociatesinc/jobs/4567167009",
+        "location": "Warren Township, New Jersey, United States"
+      },
+      {
+        "title": "Controller",
+        "date": "2026-12-29",
+        "id": "greenhouse:4571146009",
+        "url": "https://job-boards.greenhouse.io/whitestoneassociatesinc/jobs/4571146009",
         "location": "Warren Township, New Jersey, United States"
       }
     ],
@@ -70803,29 +70911,25 @@
         "title": "Senior Leasing Manager (Parkway Parade)",
         "date": "N/A",
         "id": "workday:REQ-7065564",
-        "url": "https://lendlease.wd3.myworkdayjobs.com/lendleasecareers/job/Central-Singapore-Singapore/Senior-Leasing-Manager_REQ-7065564",
-        "closed": "2026-12-25"
+        "url": "https://lendlease.wd3.myworkdayjobs.com/lendleasecareers/job/Central-Singapore-Singapore/Senior-Leasing-Manager_REQ-7065564"
       },
       {
         "title": "Property Executive (Parkway Parade)",
         "date": "N/A",
         "id": "workday:REQ-7065257",
-        "url": "https://lendlease.wd3.myworkdayjobs.com/lendleasecareers/job/Singapore/Property-Executive--Parkway-Parade-_REQ-7065257",
-        "closed": "2026-12-25"
+        "url": "https://lendlease.wd3.myworkdayjobs.com/lendleasecareers/job/Singapore/Property-Executive--Parkway-Parade-_REQ-7065257"
       },
       {
         "title": "Senior Technician / Technician (Parkway Parade)",
         "date": "N/A",
         "id": "workday:REQ-7064554-1",
-        "url": "https://lendlease.wd3.myworkdayjobs.com/lendleasecareers/job/Central-Singapore-Singapore/Senior-Technician---Technician--Parkway-Parade-_REQ-7064554-1",
-        "closed": "2026-12-25"
+        "url": "https://lendlease.wd3.myworkdayjobs.com/lendleasecareers/job/Central-Singapore-Singapore/Senior-Technician---Technician--Parkway-Parade-_REQ-7064554-1"
       },
       {
         "title": "Technician / Senior Technician (Parkway Parade)",
         "date": "N/A",
         "id": "workday:REQ-7063767",
-        "url": "https://lendlease.wd3.myworkdayjobs.com/lendleasecareers/job/Central-Singapore-Singapore/Technician---Senior-Technician--Parkway-Parade-_REQ-7063767",
-        "closed": "2026-12-25"
+        "url": "https://lendlease.wd3.myworkdayjobs.com/lendleasecareers/job/Central-Singapore-Singapore/Technician---Senior-Technician--Parkway-Parade-_REQ-7063767"
       },
       {
         "title": "Assistant Finance Manager",
@@ -74413,10 +74517,6 @@
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://xylem.wd5.myworkdayjobs.com/wday/cxs/xylem/xylem-careers/jobs"
     },
-    "Manafort Brothers": {
-      "since": "2026-12-28",
-      "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://www.manafort.com/?feed=job_feed"
-    },
     "Baltimore County MD": {
       "since": "2026-12-28",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=baltimorecounty&sort=PositionTitle&isDescendingSort=false&page=1"
@@ -74425,17 +74525,9 @@
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://calwatergroup.wd5.myworkdayjobs.com/wday/cxs/calwatergroup/CWSG/jobs"
     },
-    "City of Long Beach (Port, Public Works, Utilities)": {
-      "since": "2026-12-28",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=longbeach&sort=PositionTitle&isDescendingSort=false&page=1 (Caus"
-    },
-    "GeoEngineers": {
-      "since": "2026-12-29",
-      "error": "HTTPError: 404 Client Error: Not Found for url: https://www.geoengineers.com/career-opportunities/page/5/"
-    },
     "Santa Clara County": {
       "since": "2026-12-29",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=santaclara&sort=PositionTitle&isDescendingSort=false&page=1 (Cau"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=santaclara&sort=PositionTitle&isDescendingSort=false&page=3 (Cau"
     },
     "Clark Construction": {
       "since": "2026-12-29",
@@ -74461,17 +74553,9 @@
       "since": "2026-12-29",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stvinc.wd5.myworkdayjobs.com/wday/cxs/stvinc/stv/jobs"
     },
-    "City of San Diego": {
-      "since": "2026-12-29",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sandiego&sort=PositionTitle&isDescendingSort=false&page=2 (Cause"
-    },
     "County of Orange CA (OC Public Works)": {
       "since": "2026-12-29",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=oc&sort=PositionTitle&isDescendingSort=false&page=1 (Caused by C"
-    },
-    "EBMUD (East Bay Municipal Utility District)": {
-      "since": "2026-12-29",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=ebmud&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
     },
     "King County (Metro, Wastewater Treatment)": {
       "since": "2026-12-29",
@@ -74493,10 +74577,6 @@
       "since": "2026-12-29",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=saccity&sort=PositionTitle&isDescendingSort=false&page=1 (Caused"
     },
-    "City of Santa Monica": {
-      "since": "2026-12-29",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=santamonica&sort=PositionTitle&isDescendingSort=false&page=1 (Ca"
-    },
     "Loudoun County VA": {
       "since": "2026-12-29",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=loudoun&sort=PositionTitle&isDescendingSort=false&page=1 (Caused"
@@ -74508,10 +74588,6 @@
     "San Mateo County": {
       "since": "2026-12-29",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sanmateo&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
-    },
-    "Autodesk": {
-      "since": "2026-12-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs"
     },
     "Bentley Systems": {
       "since": "2026-12-29",
@@ -74533,10 +74609,6 @@
       "since": "2026-12-29",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://freese.wd1.myworkdayjobs.com/wday/cxs/freese/Freese_Nichols_External/jobs"
     },
-    "Lendlease": {
-      "since": "2026-12-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lendlease.wd3.myworkdayjobs.com/wday/cxs/lendlease/lendleasecareers/jobs"
-    },
     "Prologis": {
       "since": "2026-12-29",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://prologis.wd5.myworkdayjobs.com/wday/cxs/prologis/Prologis_External_Careers/jobs"
@@ -74553,31 +74625,80 @@
       "since": "2026-12-29",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://braunintertec.wd5.myworkdayjobs.com/wday/cxs/braunintertec/BraunIntertecCareers/jobs"
     },
-    "Cumming Group": {
-      "since": "2026-12-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cumminggroup.wd1.myworkdayjobs.com/wday/cxs/cumminggroup/CMGI/jobs"
-    },
     "Geocomp": {
       "since": "2026-12-29",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cgg.wd103.myworkdayjobs.com/wday/cxs/cgg/geocompcareers/jobs"
+    },
+    "Black & Veatch": {
+      "since": "2026-12-29",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.bv.com', port=443): Max retries exceeded with url: /search/?q=intern&locationsearch=United+States (Caused by ConnectTimeoutError(<HTTPSConnection(host"
+    },
+    "Cemex USA": {
+      "since": "2026-12-29",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.cemex.com', port=443): Max retries exceeded with url: /search/?q=intern&optionsFacetsDD_country=US (Caused by ConnectTimeoutError(<HTTPSConnection(host='"
+    },
+    "City of Boston": {
+      "since": "2026-12-29",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=boston&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
+    },
+    "City of Los Angeles (LADWP, LA Sanitation, Engineering, Port, LAWA)": {
+      "since": "2026-12-29",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=lacity&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
+    },
+    "City of San Jose": {
+      "since": "2026-12-29",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sanjoseca&sort=PositionTitle&isDescendingSort=false&page=2 (Caus"
+    },
+    "CRH Americas": {
+      "since": "2026-12-29",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.crh.com', port=443): Max retries exceeded with url: /search/?q=intern&locationsearch=United+States (Caused by ConnectTimeoutError(<HTTPSConnection(host='"
+    },
+    "Maryland DOT (SHA, MTA, MDTA, Port)": {
+      "since": "2026-12-29",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=mdotmd&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
+    },
+    "City of Irvine": {
+      "since": "2026-12-29",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=irvine&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
+    },
+    "Contra Costa Water District": {
+      "since": "2026-12-29",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=ccwater&sort=PositionTitle&isDescendingSort=false&page=1 (Caused"
+    },
+    "Nassau County NY": {
+      "since": "2026-12-29",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=nassaucountyny&sort=PositionTitle&isDescendingSort=false&page=1 "
+    },
+    "Port of Oakland": {
+      "since": "2026-12-29",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=portoakland&sort=PositionTitle&isDescendingSort=false&page=1 (Ca"
+    },
+    "San Diego County Water Authority": {
+      "since": "2026-12-29",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sdcwa&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
+    },
+    "Tipping Structural Engineers": {
+      "since": "2026-12-29",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='apply.tippingstructural.com', port=443): Max retries exceeded with url: /apply/openPositions.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='apply.t"
+    },
+    "AES": {
+      "since": "2026-12-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://aes.wd1.myworkdayjobs.com/wday/cxs/aes/AES_US/jobs"
+    },
+    "Montrose Environmental": {
+      "since": "2026-12-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://onterris.wd1.myworkdayjobs.com/wday/cxs/onterris/ONT/jobs"
+    },
+    "Simpson Strong-Tie": {
+      "since": "2026-12-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://strongtie.wd1.myworkdayjobs.com/wday/cxs/strongtie/External/jobs"
+    },
+    "Tishman Speyer": {
+      "since": "2026-12-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ts.wd5.myworkdayjobs.com/wday/cxs/ts/tishmanspeyer/jobs"
     }
   },
-  "pending_closures": {
-    "Manafort Brothers": {
-      "since": "2026-12-28T14:46-05:00",
-      "keys": [
-        "html:title:Design Build Program Manager",
-        "html:title:Estimator",
-        "html:title:Project Engineer",
-        "html:title:Project Manager",
-        "html:title:Quality Control Technician/Manager",
-        "html:title:Safety Manager",
-        "html:title:Schedule Manager",
-        "html:title:Senior Estimator \u2013 Transportation",
-        "html:title:Superintendent"
-      ]
-    }
-  },
+  "pending_closures": {},
   "checked": {
     "Allan Myers": "2026-12-17",
     "American Water": "2026-12-29",
@@ -74606,10 +74727,10 @@
     "City and County of San Francisco (SFPUC, SFMTA, Public Works, Airport, Port)": "2026-12-29",
     "Burns & McDonnell": "2026-12-29",
     "City of Boston": "2026-12-29",
-    "City of Long Beach (Port, Public Works, Utilities)": "2026-12-28",
+    "City of Long Beach (Port, Public Works, Utilities)": "2026-12-29",
     "City of Philadelphia (Water Department, Streets, exempt and intern roles)": "2026-12-29",
     "City of Philadelphia civil service (Water Department, Streets)": "2026-12-29",
-    "City of San Diego": "2026-12-28",
+    "City of San Diego": "2026-12-29",
     "City of San Jose": "2026-12-29",
     "Colliers Engineering & Design": "2026-12-17",
     "Commonwealth of Massachusetts (MassDOT, MassDEP, DCR)": "2026-12-29",
@@ -74620,7 +74741,7 @@
     "Dewberry": "2026-12-17",
     "Dominion Energy": "2026-12-29",
     "CRH Americas": "2026-12-29",
-    "EBMUD (East Bay Municipal Utility District)": "2026-12-28",
+    "EBMUD (East Bay Municipal Utility District)": "2026-12-29",
     "ECS Group of Companies": "2026-12-17",
     "Esri": "2026-12-29",
     "Exelon (ComEd, PECO, BGE, Pepco, Delmarva, ACE)": "2026-12-17",
@@ -74794,7 +74915,7 @@
     "Gardiner & Theobald": "2026-12-29",
     "Garney Construction": "2026-12-29",
     "GEI Consultants": "2026-12-29",
-    "GeoEngineers": "2026-12-28",
+    "GeoEngineers": "2026-12-29",
     "Graniterock": "2026-12-29",
     "Gray & Son": "2026-12-29",
     "Great Lakes Dredge & Dock": "2026-12-29",
@@ -74823,7 +74944,7 @@
     "M&J Engineering": "2026-12-17",
     "Magnusson Klemencic Associates": "2026-12-29",
     "Malcolm Drilling": "2026-12-29",
-    "Manafort Brothers": "2026-12-28",
+    "Manafort Brothers": "2026-12-29",
     "Mark Thomas": "2026-12-29",
     "Markon": "2026-12-17",
     "MATT Construction": "2026-12-29",
@@ -75043,7 +75164,7 @@
     "Whitestone Associates": "2026-12-29",
     "Yu & Associates": "2026-12-29",
     "Wallace Montgomery": "2026-12-29",
-    "Autodesk": "2026-12-28",
+    "Autodesk": "2026-12-29",
     "City of Los Angeles (LADWP, LA Sanitation, Engineering, Port, LAWA)": "2026-12-29",
     "Wiss, Janney, Elstner Associates": "2026-12-29",
     "Sacramento County": "2026-12-27",
@@ -75055,7 +75176,7 @@
     "Essential Utilities (Aqua, Peoples)": "2026-12-28",
     "Freese and Nichols": "2026-12-28",
     "HITT Contracting": "2026-12-28",
-    "Lendlease": "2026-12-28",
+    "Lendlease": "2026-12-29",
     "NYC School Construction Authority": "2026-12-29",
     "Prologis": "2026-12-28",
     "Braun Intertec": "2026-12-29",
@@ -75087,8 +75208,8 @@
   },
   "email_threads": {
     "internship": {
-      "date": "2026-12-28",
-      "message_id": "<179847605264.2248.11348297992189579374@dustpan-civil>"
+      "date": "2026-12-29",
+      "message_id": "<179856243296.2924.16392640246010134486@dustpan-civil>"
     }
   }
 }
