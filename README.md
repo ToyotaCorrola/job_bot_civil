@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-7.7k-475467?style=flat-square" alt="7,718 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-7.7k-475467?style=flat-square" alt="7,742 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 969 most recent of 7,718 roles tracked across 486 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 971 most recent of 7,742 roles tracked across 486 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -39,6 +39,90 @@ Showing the 969 most recent of 7,718 roles tracked across 486 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.amtrak.com/search/?q=&locationsearch=">Amtrak</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.amtrak.com/job/Springfield-PASSENGER-CONDUCTOR-TRAINEE-90251488-Springfield-MA-01103/1461599800/">PASSENGER CONDUCTOR TRAINEE - 90251488 - Springfield</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.cemex.com/search/?q=intern&optionsFacetsDD_country=US">Cemex USA</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.cemex.com/job/%28CEN%29-CORPORATE-INTERNAL-CONTROL-INTERN/63299-en_US">⭐️ (CEN) CORPORATE INTERNAL CONTROL INTERN</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.cemex.com/search/?q=intern&optionsFacetsDD_country=US">Cemex USA</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.cemex.com/job/%28CEN%29-ENERGY-PLANNING-INTERN/63343-en_US">⭐️ (CEN) ENERGY PLANNING INTERN</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.cemex.com/search/?q=intern&optionsFacetsDD_country=US">Cemex USA</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.cemex.com/job/%28CEN%29-CORPORATE-TREASURY-INTERN/63342-en_US">⭐️ (CEN) CORPORATE TREASURY INTERN</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.cemex.com/search/?q=intern&optionsFacetsDD_country=US">Cemex USA</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.cemex.com/job/%28CEN%29-PLANNING-&amp;amp;-DEVELOPMENT-INTERN/63376-en_US">⭐️ (CEN) PLANNING & DEVELOPMENT INTERN</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.cemex.com/search/?q=intern&optionsFacetsDD_country=US">Cemex USA</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.cemex.com/job/%28CEN%29-DATA-CULTURE-&amp;amp;-ADOPTION-INTERN/63268-en_US">⭐️ (CEN) DATA CULTURE & ADOPTION INTERN</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.cemex.com/search/?q=intern&optionsFacetsDD_country=US">Cemex USA</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.cemex.com/job/%28CEN%29-TAX-INTERN/63426-en_US">⭐️ (CEN) TAX INTERN</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.cemex.com/search/?q=intern&optionsFacetsDD_country=US">Cemex USA</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.cemex.com/job/%28CEN%29-CORPORATE-NUTRITION-INTERN/63230-en_US">⭐️ (CEN) CORPORATE NUTRITION INTERN</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.cemex.com/search/?q=intern&optionsFacetsDD_country=US">Cemex USA</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.cemex.com/job/%28CEN%29-GLOBAL-R&amp;amp;D-INTERN/63295-en_US">⭐️ (CEN) GLOBAL R&D INTERN</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.cemex.com/search/?q=intern&optionsFacetsDD_country=US">Cemex USA</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.cemex.com/job/%28CEN%29-SUPPLY-CHAIN-PROCESSES-&amp;amp;-DIGITAL-SERVICES-INTERN/63196-en_US">⭐️ (CEN) SUPPLY CHAIN PROCESSES & DIGITAL SERVICES INTERN</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.cemex.com/search/?q=intern&optionsFacetsDD_country=US">Cemex USA</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.cemex.com/job/%28CEN%29-AGGREGATES-DIGITALIZATION-PROGRAM-INTERNAL-COMMUNICATION-INTERN/62225-en_US">⭐️ (CEN) AGGREGATES DIGITALIZATION PROGRAM - INTERNAL COMMUNICATION INTERN</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/longbeach">City of Long Beach (Port, Public Works, Utilities)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/longbeach/jobs/5592015/personnel-administrator">PERSONNEL ADMINISTRATOR</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/ebmud">EBMUD (East Bay Municipal Utility District)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/ebmud/jobs/5592743/director-operations-maintenance">Director, Operations & Maintenance</a></div></td>
   <td>2026-12-29</td>
 </tr>
   <tr>
@@ -74,6 +158,27 @@ Showing the 969 most recent of 7,718 roles tracked across 486 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs">Massport (Massachusetts Port Authority)</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/346">⭐️ GIS Intern</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs">Massport (Massachusetts Port Authority)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/348">⭐️ Small Projects & Term Construction Co-Op</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs">Massport (Massachusetts Port Authority)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/347">⭐️ Capital Programs Safety Intern</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs">Massport (Massachusetts Port Authority)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/350">⭐️ Security & Emergency Preparedness Intern</a></div></td>
   <td>2026-12-29</td>
 </tr>
   <tr>
@@ -162,9 +267,44 @@ Showing the 969 most recent of 7,718 roles tracked across 486 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ibpbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2011/jobs">WMATA (Washington Metro)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ibpbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2011/job/422">Senior Internal Auditor</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://wsscwater.peopleadmin.com/postings/search">WSSC Water</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://wsscwater.peopleadmin.com/postings/15285">Facility Technician – Operations (Gaithersburg)</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/burgessniple">Burgess & Niple</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/burgessniple/jobs/4569979009">⭐️ Architectural Co-Op</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/ccwater">Contra Costa Water District</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/ccwater/jobs/5579762/public-information-specialist">Public Information Specialist</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&AgID=188">Empire State Development</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231557">Program Manager, ConnectALL</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&AgID=188">Empire State Development</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231555">Program Manager, ConnectALL</a></div></td>
   <td>2026-12-29</td>
 </tr>
   <tr>
@@ -190,6 +330,13 @@ Showing the 969 most recent of 7,718 roles tracked across 486 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting.ultipro.com/GZA1000GZAE/JobBoard/4e8d2f3c-fad9-4c18-aa44-0e2f64a9bc41/">GZA GeoEnvironmental</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting.ultipro.com/GZA1000GZAE/JobBoard/4e8d2f3c-fad9-4c18-aa44-0e2f64a9bc41/OpportunityDetail?opportunityId=893a3c32-6151-4dc3-9798-fe8bb2f0ae13">Entry Level Acoustic Engineer</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/irwd">Irvine Ranch Water District</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/irwd/jobs/5592039/material-control-clerk-ii">Material Control Clerk II</a></div></td>
@@ -204,9 +351,51 @@ Showing the 969 most recent of 7,718 roles tracked across 486 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruitingbypaycor.com/career/CareerHome.action?clientId=8a7883c682f6701e01831a1d99210722">Twining</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c682f6701e01831a1d99210722&amp;id=8a78839ea2397fdc01a2c3beb91c2fa5">Lead Inspector</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://weoneil.pinpointhq.com">W.E. O'Neil Construction</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://weoneil.pinpointhq.com/en/postings/5fa60f37-2f94-4f5d-a463-0c00f5033120">Assistant Superintendent</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.lever.co/walkerconsultants">Walker Consultants</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.lever.co/walkerconsultants/fd4b3922-8985-499e-9e37-2bb28ce42ae8">Mechanical Engineer (Building Systems)</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://apply.workable.com/cp-engineers/">CP Engineers</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://apply.workable.com/cp-engineers/j/2CC6B99174/">Project Manager- Water/Wastewater</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://apply.workable.com/cp-engineers/">CP Engineers</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://apply.workable.com/cp-engineers/j/3482F7FA65/">Project Manager- Water/Wastewater</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://apply.workable.com/cp-engineers/">CP Engineers</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://apply.workable.com/cp-engineers/j/B4E7E664ED/">Senior Design Engineer- Water/Wastewater</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://apply.workable.com/cp-engineers/">CP Engineers</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://apply.workable.com/cp-engineers/j/1D12B4482A/">Senior Design Engineer- Water/Wastewater</a></div></td>
   <td>2026-12-29</td>
 </tr>
   <tr>
@@ -6641,181 +6830,6 @@ Showing the 969 most recent of 7,718 roles tracked across 486 companies. ⭐️ 
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0a37ad3-a4b2-4382-b6ce-897bec8dd7fc&amp;ccId=19000101_000001&amp;jobId=588709&amp;lang=en_US">Environmental Scientist</a></div></td>
   <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0a37ad3-a4b2-4382-b6ce-897bec8dd7fc&ccId=19000101_000001&lang=en_US">Geo-Logic Associates</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0a37ad3-a4b2-4382-b6ce-897bec8dd7fc&amp;ccId=19000101_000001&amp;jobId=588706&amp;lang=en_US">Environmental Technician</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://hcea.applicantpro.com/jobs/">Hillis-Carnes Engineering Associates</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://hcea.applicantpro.com/jobs/4307952">Environmental Construction Foreman - Woodbine, MD</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=BF658002A0129305455F6888202B70D5">Modjeski and Masters</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;">Bridge Design - Entry Level (57223)</div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=BF658002A0129305455F6888202B70D5">Modjeski and Masters</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;">⭐️ Bridge Design Intern (57222)</div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=BF658002A0129305455F6888202B70D5">Modjeski and Masters</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;">Engineer in Training - Railroad Bridge Design (57225)</div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=BF658002A0129305455F6888202B70D5">Modjeski and Masters</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;">Engineer in Training - Railroad Bridge Design (57224)</div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://phe.tbe.taleo.net/phe01/ats/careers/v2/searchResults?org=AYYRW5&cws=37">PACO Group</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://phe.tbe.taleo.net/phe01/ats/careers/v2/viewRequisition?org=AYYRW5&amp;cws=37&amp;rid=426">Cost Engineer-Amtrak</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=83dc9318-3388-4a8d-a7f8-86616a806a8b&ccId=19000101_000001&lang=en_US">Soltesz</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=83dc9318-3388-4a8d-a7f8-86616a806a8b&amp;ccId=19000101_000001&amp;jobId=616036&amp;lang=en_US">Dry Utility Engineer</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://mydpr.wd5.myworkdayjobs.com/11212017">DPR Construction</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://mydpr.wd5.myworkdayjobs.com/11212017/job/Pasadena-CA/Marketing-Intern_JR-18741">⭐️ Marketing Intern</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://granite.wd1.myworkdayjobs.com/careers">Granite Construction</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://granite.wd1.myworkdayjobs.com/careers/job/Watsonville-California/Integration-Intern_R0000008611">⭐️ Integration Intern</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers">JLL</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers/job/Singapore/Research-Intern_REQ555464">⭐️ Research Intern</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers">JLL</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers/job/London-GBR/Business-Administration-Apprentice_REQ555516">⭐️ Business Administration Apprentice</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers">JLL</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers/job/Chicago-IL/Apprentice--Trainee--UNION_REQ555200">⭐️ Apprentice, Trainee​-UNION</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://parsons.wd5.myworkdayjobs.com/Search?q=intern">Parsons</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://parsons.wd5.myworkdayjobs.com/Search/job/SA---Riyadh/Co-op-Trainee--Electrical-Engineering---Saudi-National-_R189617">⭐️ Co-op Trainee (Electrical Engineering) (Saudi National)</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://stvinc.wd5.myworkdayjobs.com/stv">STV</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://stvinc.wd5.myworkdayjobs.com/stv/job/Boston-Massachusetts/Plumbing-and-Fire-Protection-Engineering-Intern---Summer-2027_JR6659">⭐️ Plumbing and Fire Protection Engineering Intern - Summer 2027</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://aecom.jobs/locations/usa/jobs/?q=intern">AECOM</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://aecom.jobs/chicago-il/electrical-engineering-intern/F8037421EF8E411FB53D2A22610D19DF/job/">⭐️ Electrical Engineering Intern</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://aecom.jobs/locations/usa/jobs/?q=intern">AECOM</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://aecom.jobs/austin-tx/program-project-management-intern/532A0C73AFB043AEB41BA31D77966CB0/job/">⭐️ Program & Project Management Intern</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://aecom.jobs/locations/usa/jobs/?q=intern">AECOM</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://aecom.jobs/los-angeles-ca/design-intern-calpoly-la-metro/9BC1AA0F875D4F54BED3E57BD29A6A27/job/">⭐️ Design Intern – CalPoly LA-Metro</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://aecom.jobs/locations/usa/jobs/?q=intern">AECOM</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://aecom.jobs/providence-ri/structural-engineering-intern/96BBAF607BF241E3929C9C7E97B45369/job/">⭐️ Structural Engineering Intern</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.amentumcareers.com/jobs/search?query=intern">Amentum</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.amentumcareers.com/jobs/medical-services-manager-intern-skillbridge-el-paso-texas-united-states">⭐️ Medical Services Manager Intern (Skillbridge)</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/bartca">BART (Bay Area Rapid Transit)</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/bartca/jobs/5572021/section-manager-systems-maintenance-afscme">Section Manager, Systems Maintenance (AFSCME)</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/bartca">BART (Bay Area Rapid Transit)</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/bartca/jobs/5569019/track-equipment-operator-external">Track Equipment Operator (External)</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/bartca">BART (Bay Area Rapid Transit)</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/bartca/jobs/5574433/electronic-electro-mechanical-assembler-ii-seiu-pool-posting">Electronic/Electro-Mechanical Assembler II SEIU (Pool Posting)</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/bartca">BART (Bay Area Rapid Transit)</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/bartca/jobs/5577016/elevator-escalator-worker-seiu-external">Elevator/Escalator Worker (SEIU) (External)</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/bartca">BART (Bay Area Rapid Transit)</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/bartca/jobs/5573215/special-projects-manager-maintenance-and-construction-afscme">Special Projects Manager, Maintenance and Construction (AFSCME)</a></div></td>
-  <td>2026-12-14</td>
 </tr>
 
   </tbody>
