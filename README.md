@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-7.7k-475467?style=flat-square" alt="7,680 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-7.7k-475467?style=flat-square" alt="7,685 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 971 most recent of 7,680 roles tracked across 486 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 970 most recent of 7,685 roles tracked across 486 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -95,6 +95,20 @@ Showing the 971 most recent of 7,680 roles tracked across 486 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.bv.com/search/?q=intern&locationsearch=United+States">Black & Veatch</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.bv.com/job/Field-Assignment-1239-Quality-Intern-KS/1469498533/">⭐️ 1239 - Quality Intern</a></div></td>
+  <td>2026-12-28</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.cianbro.com/careers-list">Cianbro</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;">⭐️ Lineworker Apprentice - Transmission</div></td>
+  <td>2026-12-28</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/longbeach">City of Long Beach (Port, Public Works, Utilities)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/longbeach/jobs/5591921/fire-chief">FIRE CHIEF</a></div></td>
   <td>2026-12-28</td>
 </tr>
   <tr>
@@ -358,6 +372,41 @@ Showing the 971 most recent of 7,680 roles tracked across 486 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://entrylevel.walshgroup.jobs/jobs/">Walsh Group (Walsh Construction, Archer Western)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://entrylevel.walshgroup.jobs/frisco-co/internship-program-colorado-region-2026-2027/6D19676313FC4BE3BFC29D45F9566FB4/job/">⭐️ Internship Program - Colorado Region 2026 - 2027</a></div></td>
+  <td>2026-12-28</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://entrylevel.walshgroup.jobs/jobs/">Walsh Group (Walsh Construction, Archer Western)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://entrylevel.walshgroup.jobs/boulder-co/internship-program-colorado-region-2026-2027/DB529924BDDD46C7A716F07EBBBF1CF3/job/">⭐️ Internship Program - Colorado Region 2026 - 2027</a></div></td>
+  <td>2026-12-28</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://entrylevel.walshgroup.jobs/jobs/">Walsh Group (Walsh Construction, Archer Western)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://entrylevel.walshgroup.jobs/brighton-co/internship-program-colorado-region-2026-2027/8819D7A2B79D4B8D941A9F22CB9F21EB/job/">⭐️ Internship Program - Colorado Region 2026 - 2027</a></div></td>
+  <td>2026-12-28</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://entrylevel.walshgroup.jobs/jobs/">Walsh Group (Walsh Construction, Archer Western)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://entrylevel.walshgroup.jobs/aurora-co/internship-program-colorado-region-2026-2027/891A63DFA67B469FAB5F2EDEEAD73D8E/job/">⭐️ Internship Program - Colorado Region 2026 - 2027</a></div></td>
+  <td>2026-12-28</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://entrylevel.walshgroup.jobs/jobs/">Walsh Group (Walsh Construction, Archer Western)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://entrylevel.walshgroup.jobs/colorado-springs-co/internship-program-colorado-region-2026-2027/2F034AA1E0CC4DAC9A24ADE617E22BCC/job/">⭐️ Internship Program - Colorado Region 2026 - 2027</a></div></td>
+  <td>2026-12-28</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ts.wd5.myworkdayjobs.com/tishmanspeyer">Tishman Speyer</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ts.wd5.myworkdayjobs.com/tishmanspeyer/job/NYC---Midtown/Director-of-Sales--Integrated-Hospitality_R009425-1">Director of Sales, Integrated Hospitality</a></div></td>
@@ -424,6 +473,13 @@ Showing the 971 most recent of 7,680 roles tracked across 486 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/santamonica">City of Santa Monica</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/santamonica/jobs/5581972/code-enforcement-supervisor">Code Enforcement Supervisor</a></div></td>
+  <td>2026-12-28</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.geoengineers.com/career-opportunities/">GeoEngineers</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.geoengineers.com/career-opportunities/4749910/">Staff Environmental Engineer or Scientist</a></div></td>
   <td>2026-12-28</td>
 </tr>
   <tr>
@@ -536,6 +592,13 @@ Showing the 971 most recent of 7,680 roles tracked across 486 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers">JLL</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers/job/New-York-NY/Facilities-Management-Summer-2027-Internship---Brooklyn--NY_REQ555035">⭐️ Facilities Management Summer 2027 Internship - Brooklyn, NY</a></div></td>
+  <td>2026-12-28</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://parsons.wd5.myworkdayjobs.com/Search?q=intern">Parsons</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://parsons.wd5.myworkdayjobs.com/Search/job/US---AL-Huntsville/Process-Improvement-Intern---Summer-2027_R189985">⭐️ Process Improvement Intern - Summer 2027</a></div></td>
   <td>2026-12-28</td>
 </tr>
   <tr>
@@ -6759,76 +6822,6 @@ Showing the 971 most recent of 7,680 roles tracked across 486 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers-kleinfelder.icims.com/jobs/search?ss=1">Kleinfelder</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers-kleinfelder.icims.com/jobs/12419/water-%26-wastewater-intern/job">⭐️ Water & Wastewater Intern</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/mbtama">MBTA</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/mbtama/jobs/5528831/assistant-machinist-foreperson">Assistant Machinist Foreperson</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/mbtama">MBTA</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/mbtama/jobs/5391132/director-of-administration-business-processes-for-coo">Director of Administration & Business Processes for COO</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/mbtama">MBTA</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/mbtama/jobs/5461255/supervisor-of-electrical-maintenance">Supervisor of Electrical Maintenance</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/mbtama">MBTA</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/mbtama/jobs/5578741/director-of-content-strategy-mbta-com">Director of Content Strategy (MBTA.com)</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.nucor.com/search/?q=intern">Nucor</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.nucor.com/job/Memphis-NSMEM-Level-2-Automation-&amp;-Controls-Engineering-Post-Grad-Apprenticeship-TN-38109/1458431300/">⭐️ NSMEM Level 2 Automation & Controls Engineering Post Grad Apprenticeship</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cityjobs.nyc.gov/jobs?options=2">NYC City Jobs (DEP, DDC, DOT, Parks, HPD, NYCHA, DOB)</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cityjobs.nyc.gov/job/college-aide-graduate-in-queens-jid-46123">⭐️ College Aide (Graduate)</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cityjobs.nyc.gov/jobs?options=2">NYC City Jobs (DEP, DDC, DOT, Parks, HPD, NYCHA, DOB)</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cityjobs.nyc.gov/job/college-aide-graduate-in-queens-jid-46135">⭐️ College Aide (Graduate)</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cityjobs.nyc.gov/jobs?options=2">NYC City Jobs (DEP, DDC, DOT, Parks, HPD, NYCHA, DOB)</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cityjobs.nyc.gov/job/college-aide-pm-in-queens-jid-48744">⭐️ College Aide (PM)</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cityjobs.nyc.gov/jobs?options=2">NYC City Jobs (DEP, DDC, DOT, Parks, HPD, NYCHA, DOB)</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cityjobs.nyc.gov/job/environmental-engineering-intern-in-nyc-all-boros-jid-44299">⭐️ Environmental Engineering Intern</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cityjobs.nyc.gov/jobs?options=2">NYC City Jobs (DEP, DDC, DOT, Parks, HPD, NYCHA, DOB)</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cityjobs.nyc.gov/job/air-permitting-engineering-intern-in-queens-jid-48375">⭐️ Air Permitting Engineering Intern</a></div></td>
   <td>2026-12-14</td>
 </tr>
 
