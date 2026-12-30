@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-7.8k-475467?style=flat-square" alt="7,750 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-7.8k-475467?style=flat-square" alt="7,751 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 971 most recent of 7,750 roles tracked across 486 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 971 most recent of 7,751 roles tracked across 486 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -445,6 +445,13 @@ Showing the 971 most recent of 7,750 roles tracked across 486 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://apply.workable.com/cp-engineers/">CP Engineers</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://apply.workable.com/cp-engineers/j/1D12B4482A/">Senior Design Engineer- Water/Wastewater</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/santaclara">Santa Clara County</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/santaclara/jobs/5591267/social-worker-iii-department-of-aging-and-adult-services">Social Worker III - Department of Aging and Adult Services</a></div></td>
   <td>2026-12-29</td>
 </tr>
   <tr>
@@ -6822,13 +6829,6 @@ Showing the 971 most recent of 7,750 roles tracked across 486 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=88F7766172430555A06D80ADC5873950">Urban Engineers</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;">Construction Manager (53705)</div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://weoneil.pinpointhq.com">W.E. O'Neil Construction</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://weoneil.pinpointhq.com/en/postings/dfdfc3d4-b743-4f80-bea5-525376882d27">Construction Project Manager II</a></div></td>
   <td>2026-12-15</td>
 </tr>
 

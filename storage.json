@@ -974,7 +974,8 @@
         "date": "2026-12-14",
         "id": "directemployers:96BBAF607BF241E3929C9C7E97B45369",
         "url": "https://aecom.jobs/providence-ri/structural-engineering-intern/96BBAF607BF241E3929C9C7E97B45369/job/",
-        "location": "Providence, RI"
+        "location": "Providence, RI",
+        "closed": "2026-12-29"
       },
       {
         "title": "\u2b50\ufe0f Communications Intern",
@@ -9458,7 +9459,8 @@
         "date": "N/A",
         "id": "successfactors:529967",
         "url": "https://jobs.crh.com/job/2027-SpringSummer-Construction-Intern/529967-en_US",
-        "location": "Greensboro, NC"
+        "location": "Greensboro, NC",
+        "closed": "2026-12-29"
       },
       {
         "title": "\u2b50\ufe0f Construction Internship Austin (Spring 2027)",
@@ -19380,8 +19382,7 @@
         "date": "N/A",
         "id": "neogov:5576450",
         "url": "https://www.governmentjobs.com/careers/lametro/jobs/5576450/project-manager-computer-aided-dispatch",
-        "location": "Los Angeles, CA",
-        "closed": "2026-12-29"
+        "location": "Los Angeles, CA"
       },
       {
         "title": "REVENUE EQUIPMENT SUPERVISOR",
@@ -41236,7 +41237,8 @@
         "date": "N/A",
         "id": "workday:R3221",
         "url": "https://calwatergroup.wd5.myworkdayjobs.com/CWSG/job/Puyallup/Associate-Customer-Service-Representative_R3221",
-        "location": "Puyallup"
+        "location": "Puyallup",
+        "closed": "2026-12-29"
       },
       {
         "title": "Laboratory Assistant",
@@ -59165,7 +59167,8 @@
         "date": "N/A",
         "id": "neogov:5575923",
         "url": "https://www.governmentjobs.com/careers/santaclara/jobs/5575923/genetic-counselor-ii-extra-help",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-29"
       },
       {
         "title": "Marriage and Family Therapist I - Custody Health Services",
@@ -59300,7 +59303,8 @@
         "date": "N/A",
         "id": "neogov:5542430",
         "url": "https://www.governmentjobs.com/careers/santaclara/jobs/5542430/social-worker-iii-social-services-agency-daas",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-29"
       },
       {
         "title": "Sterile Processing Technician I",
@@ -59540,6 +59544,13 @@
         "date": "2026-12-28",
         "id": "neogov:5586577",
         "url": "https://www.governmentjobs.com/careers/santaclara/jobs/5586577/airport-operations-worker",
+        "location": "San Jose, CA"
+      },
+      {
+        "title": "Social Worker III - Department of Aging and Adult Services",
+        "date": "2026-12-29",
+        "id": "neogov:5591267",
+        "url": "https://www.governmentjobs.com/careers/santaclara/jobs/5591267/social-worker-iii-department-of-aging-and-adult-services",
         "location": "San Jose, CA"
       }
     ],
@@ -74650,7 +74661,7 @@
   "failing": {
     "Commonwealth of Pennsylvania (PennDOT, DEP)": {
       "since": "2026-12-13",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=pabureau&sort=PositionTitle&isDescendingSort=false&page=8 (Cause"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=pabureau&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
     },
     "NV5": {
       "since": "2026-12-17",
@@ -74876,17 +74887,13 @@
       "since": "2026-12-28",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=baltimorecounty&sort=PositionTitle&isDescendingSort=false&page=1"
     },
-    "Santa Clara County": {
-      "since": "2026-12-29",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=santaclara&sort=PositionTitle&isDescendingSort=false&page=1 (Cau"
-    },
     "MBTA": {
       "since": "2026-12-29",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=mbtama&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
     },
     "City of Sacramento": {
       "since": "2026-12-29",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=saccity&sort=PositionTitle&isDescendingSort=false&page=2 (Caused"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=saccity&sort=PositionTitle&isDescendingSort=false&page=1 (Caused"
     },
     "City of San Jose": {
       "since": "2026-12-29",
@@ -74895,10 +74902,6 @@
     "Maryland DOT (SHA, MTA, MDTA, Port)": {
       "since": "2026-12-29",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=mdotmd&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
-    },
-    "San Diego County Water Authority": {
-      "since": "2026-12-29",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sdcwa&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
     },
     "GeoEngineers": {
       "since": "2026-12-29",
@@ -75000,18 +75003,6 @@
       "since": "2026-12-29",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://braunintertec.wd5.myworkdayjobs.com/wday/cxs/braunintertec/BraunIntertecCareers/jobs"
     },
-    "AECOM": {
-      "since": "2026-12-29",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://prod-search-api.jobsyn.org/api/v1/solr/search?q=intern&location=usa&page=1"
-    },
-    "City of Boston": {
-      "since": "2026-12-29",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=boston&sort=PositionTitle&isDescendingSort=false&page=8 (Caused "
-    },
-    "City of San Diego": {
-      "since": "2026-12-29",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sandiego&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
-    },
     "County of Orange CA (OC Public Works)": {
       "since": "2026-12-29",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=oc&sort=PositionTitle&isDescendingSort=false&page=1 (Caused by C"
@@ -75022,27 +75013,15 @@
     },
     "San Diego County": {
       "since": "2026-12-29",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sdcounty&sort=PositionTitle&isDescendingSort=false&page=8 (Cause"
-    },
-    "Metrolink (SCRRA)": {
-      "since": "2026-12-29",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=scrra&sort=PositionTitle&isDescendingSort=false&page=2 (Caused b"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sdcounty&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
     },
     "Sacramento County": {
       "since": "2026-12-29",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sacramento&sort=PositionTitle&isDescendingSort=false&page=3 (Cau"
-    },
-    "Tipping Structural Engineers": {
-      "since": "2026-12-29",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='apply.tippingstructural.com', port=443): Max retries exceeded with url: /apply/openPositions.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='apply.t"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sacramento&sort=PositionTitle&isDescendingSort=false&page=2 (Cau"
     },
     "AES": {
       "since": "2026-12-29",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://aes.wd1.myworkdayjobs.com/wday/cxs/aes/AES_US/jobs"
-    },
-    "Autodesk": {
-      "since": "2026-12-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs"
     },
     "Bentley Systems": {
       "since": "2026-12-29",
@@ -75072,29 +75051,97 @@
       "since": "2026-12-29",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://onterris.wd1.myworkdayjobs.com/wday/cxs/onterris/ONT/jobs"
     },
-    "NYC School Construction Authority": {
-      "since": "2026-12-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nycsca.wd1.myworkdayjobs.com/wday/cxs/nycsca/External_Career_Site/jobs"
-    },
     "Prologis": {
       "since": "2026-12-29",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://prologis.wd5.myworkdayjobs.com/wday/cxs/prologis/Prologis_External_Careers/jobs"
     },
-    "Tishman Speyer": {
+    "City of Long Beach (Port, Public Works, Utilities)": {
       "since": "2026-12-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ts.wd5.myworkdayjobs.com/wday/cxs/ts/tishmanspeyer/jobs"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=longbeach&sort=PositionTitle&isDescendingSort=false&page=1 (Caus"
     },
-    "Wiss, Janney, Elstner Associates": {
+    "City of Philadelphia civil service (Water Department, Streets)": {
       "since": "2026-12-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://wje.wd1.myworkdayjobs.com/wday/cxs/wje/Careers/jobs"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=phila&sort=PositionTitle&isDescendingSort=false&page=2 (Caused b"
     },
-    "California Water Service (Cal Water)": {
+    "EBMUD (East Bay Municipal Utility District)": {
       "since": "2026-12-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://calwatergroup.wd5.myworkdayjobs.com/wday/cxs/calwatergroup/CWSG/jobs"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=ebmud&sort=PositionTitle&isDescendingSort=false&page=2 (Caused b"
     },
-    "Cumming Group": {
+    "Montgomery County MD": {
       "since": "2026-12-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cumminggroup.wd1.myworkdayjobs.com/wday/cxs/cumminggroup/CMGI/jobs"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=montgomerycountymd&sort=PositionTitle&isDescendingSort=false&pag"
+    },
+    "MWRA (Massachusetts Water Resources Authority)": {
+      "since": "2026-12-29",
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://mwra.applicantpro.com/jobs/"
+    },
+    "Anchor Construction": {
+      "since": "2026-12-29",
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://anchorconst.applicantpro.com/jobs/"
+    },
+    "City of Irvine": {
+      "since": "2026-12-29",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=irvine&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
+    },
+    "Loudoun County VA": {
+      "since": "2026-12-29",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=loudoun&sort=PositionTitle&isDescendingSort=false&page=1 (Caused"
+    },
+    "Orange County Sanitation District": {
+      "since": "2026-12-29",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=ocsan&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
+    },
+    "Port of Oakland": {
+      "since": "2026-12-29",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=portoakland&sort=PositionTitle&isDescendingSort=false&page=1 (Ca"
+    },
+    "Psomas": {
+      "since": "2026-12-29",
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://psomas.applicantpro.com/jobs/"
+    },
+    "S&ME": {
+      "since": "2026-12-29",
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://smeinc.applicantpro.com/jobs/"
+    },
+    "San Mateo County": {
+      "since": "2026-12-29",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sanmateo&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
+    },
+    "Triad Engineering": {
+      "since": "2026-12-29",
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://triadeng.applicantpool.com/jobs/"
+    },
+    "Albert A. Webb Associates": {
+      "since": "2026-12-29",
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://webbassociates.applicantpro.com/jobs/"
+    },
+    "EBA Engineering": {
+      "since": "2026-12-29",
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://ebaengineering.applicantpro.com/jobs/"
+    },
+    "Hillis-Carnes Engineering Associates": {
+      "since": "2026-12-29",
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://hcea.applicantpro.com/jobs/"
+    },
+    "IEW Construction Group": {
+      "since": "2026-12-29",
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://iewconstructiongroup.applicantpro.com/jobs/"
+    },
+    "Keville Enterprises": {
+      "since": "2026-12-29",
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://keville.applicantpro.com/jobs/"
+    },
+    "Kleinschmidt Associates": {
+      "since": "2026-12-29",
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://kleinschmidtgroup.applicantpro.com/jobs/"
+    },
+    "Lawrence-Lynch": {
+      "since": "2026-12-29",
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://lawrencelynch.applicantpro.com/jobs/"
+    },
+    "Shirley Contracting": {
+      "since": "2026-12-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://clark.wd503.myworkdayjobs.com/wday/cxs/clark/ShirleyExternal/jobs"
     }
   },
   "pending_closures": {},
@@ -75465,7 +75512,7 @@
     "Foursquare ITP": "2026-12-29",
     "Freyer & Laureta": "2026-12-29",
     "Fuscoe Engineering": "2026-12-29",
-    "Santa Clara County": "2026-12-28",
+    "Santa Clara County": "2026-12-29",
     "Geo-Logic Associates": "2026-12-29",
     "Gall Zeidler Consultants": "2026-12-29",
     "Gilsanz Murray Steficek": "2026-12-29",
