@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-7.7k-475467?style=flat-square" alt="7,742 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-7.8k-475467?style=flat-square" alt="7,750 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 971 most recent of 7,742 roles tracked across 486 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 971 most recent of 7,750 roles tracked across 486 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -183,6 +183,34 @@ Showing the 971 most recent of 7,742 roles tracked across 486 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs">Massport (Massachusetts Port Authority)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/357">⭐️ Maritime Business Development & Operations Intern</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs">Massport (Massachusetts Port Authority)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/358">⭐️ Conley Maintenance Intern</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs">Massport (Massachusetts Port Authority)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/360">⭐️ Parks and Facilities Maintenance Intern</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs">Massport (Massachusetts Port Authority)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/377">⭐️ Massport Police Intern</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&isInternship=Yes">New York State agencies - internships (StateJobsNY)</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231483">⭐️ GIS Intern (SUNY Climate Corps/Park & Recreation Aide 4-6)</a></div></td>
@@ -228,6 +256,13 @@ Showing the 971 most recent of 7,742 roles tracked across 486 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.nucor.com/search/?q=intern">Nucor</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.nucor.com/job/Auburn-Mechanical-Intern-NY-13021/1461608700/">⭐️ Mechanical Intern</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://stantec.jobs/locations/usa/jobs/?q=intern">Stantec</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://stantec.jobs/okemos-mi/civil-engineering-internship-infrastructure-summer-2027/3C6D164236ED48A7A49022D96C31FAE6/job/">⭐️ Civil Engineering Internship - Infrastructure (Summer 2027)</a></div></td>
   <td>2026-12-29</td>
 </tr>
   <tr>
@@ -344,9 +379,23 @@ Showing the 971 most recent of 7,742 roles tracked across 486 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://wd1.myworkdaysite.com/recruiting/octa/OCTA_Careers">OCTA (Orange County Transportation Authority)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://wd1.myworkdaysite.com/recruiting/octa/OCTA_Careers/job/Orange-CA/Intern--Contracts-Admin---Materials-Management_JR337">⭐️ Intern, Contracts Admin & Materials Management</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://myjobs.adp.com/pennoniexternalcareers/cx/job-listing">Pennoni</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://myjobs.adp.com/pennoniexternalcareers/cx/job-details?reqId=5001245568406">⭐️ Civil Engineering Intern</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://api.smartrecruiters.com/v1/companies/Socotec/postings?country=us">SOCOTEC USA</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.smartrecruiters.com/Socotec/744000169294509">⭐️ Geotechnical Engineering Summer 2027 Intern</a></div></td>
   <td>2026-12-29</td>
 </tr>
   <tr>
@@ -396,6 +445,13 @@ Showing the 971 most recent of 7,742 roles tracked across 486 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://apply.workable.com/cp-engineers/">CP Engineers</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://apply.workable.com/cp-engineers/j/1D12B4482A/">Senior Design Engineer- Water/Wastewater</a></div></td>
+  <td>2026-12-29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://pghwong.bamboohr.com/careers">PGH Wong Engineering</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://pghwong.bamboohr.com/careers/535">Civil Engineer III</a></div></td>
   <td>2026-12-29</td>
 </tr>
   <tr>
@@ -6773,62 +6829,6 @@ Showing the 971 most recent of 7,742 roles tracked across 486 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://weoneil.pinpointhq.com">W.E. O'Neil Construction</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://weoneil.pinpointhq.com/en/postings/dfdfc3d4-b743-4f80-bea5-525376882d27">Construction Project Manager II</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting.ultipro.com/WRI1004WRPI/JobBoard/e91a4e74-901c-48b2-bc05-892991d3ef15/">Wright-Pierce</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting.ultipro.com/WRI1004WRPI/JobBoard/e91a4e74-901c-48b2-bc05-892991d3ef15/OpportunityDetail?opportunityId=9280578d-bf3c-473c-938e-84a4097bb8fc">Electrical Designer</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting.ultipro.com/WRI1004WRPI/JobBoard/e91a4e74-901c-48b2-bc05-892991d3ef15/">Wright-Pierce</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting.ultipro.com/WRI1004WRPI/JobBoard/e91a4e74-901c-48b2-bc05-892991d3ef15/OpportunityDetail?opportunityId=31f360dd-51e7-49fd-8d2a-de9e53cdbcca">IT Helpdesk Technician</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting.paylocity.com/recruiting/jobs/All/80846ac9-8482-4519-8509-7071d98b1b90/Cannon-Corp">Cannon</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/3805554">Structural Senior Associate Engineer</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://epsilonassociates.bamboohr.com/careers">Epsilon Associates</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://epsilonassociates.bamboohr.com/careers/71">Transportation Environmental Sr. Project Manager</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://fuscoeengineering.bamboohr.com/careers">Fuscoe Engineering</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://fuscoeengineering.bamboohr.com/careers/57">Application</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/santaclara">Santa Clara County</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/santaclara/jobs/5569147/ekg-technician">EKG Technician</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/santaclara">Santa Clara County</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/santaclara/jobs/5558922/health-center-manager-primary-care">Health Center Manager - Primary Care</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0a37ad3-a4b2-4382-b6ce-897bec8dd7fc&ccId=19000101_000001&lang=en_US">Geo-Logic Associates</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0a37ad3-a4b2-4382-b6ce-897bec8dd7fc&amp;ccId=19000101_000001&amp;jobId=588709&amp;lang=en_US">Environmental Scientist</a></div></td>
   <td>2026-12-15</td>
 </tr>
 
