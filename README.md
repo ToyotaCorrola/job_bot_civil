@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-7.8k-475467?style=flat-square" alt="7,798 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-7.8k-475467?style=flat-square" alt="7,813 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 968 most recent of 7,798 roles tracked across 486 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 965 most recent of 7,813 roles tracked across 486 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -323,6 +323,13 @@ Showing the 968 most recent of 7,798 roles tracked across 486 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs">DC Water</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2335">Utility Systems Operator 11 - (27-DDCS-815006-091)</a></div></td>
+  <td>2026-12-30</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jacobs.jobs/locations/usa/jobs/?q=intern">Jacobs</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jacobs.jobs/moon-township-pa/mechanical-engineering-intern-semiconductor-summer-2027/636BB90016A743C68DBE1DEB91883A27/job/">⭐️ Mechanical Engineering Intern - Semiconductor - Summer 2027</a></div></td>
@@ -351,9 +358,79 @@ Showing the 968 most recent of 7,798 roles tracked across 486 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs">Massport (Massachusetts Port Authority)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/359">⭐️ Real Estate, Placemaking & Economic Development Intern</a></div></td>
+  <td>2026-12-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs">Massport (Massachusetts Port Authority)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/364">⭐️ Junior Designer Intern</a></div></td>
+  <td>2026-12-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/mbtama">MBTA</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/mbtama/jobs/5592960/application-analyst-digital-workplace">Application Analyst (Digital Workplace)</a></div></td>
+  <td>2026-12-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/mbtama">MBTA</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/mbtama/jobs/5562907/automotive-maintenance-foreperson">Automotive Maintenance Foreperson</a></div></td>
+  <td>2026-12-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/mbtama">MBTA</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/mbtama/jobs/5578772/safety-lead-construction">Safety Lead, Construction</a></div></td>
+  <td>2026-12-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://prd01-hcm01.prd.mykronos.com/ta/6114092.careers?CareersSearch">New Jersey Turnpike Authority</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://prd01-hcm01.prd.mykronos.com/ta/6114092.careers?ShowJob=2185077761">Deputy Director Community & Government Relations</a></div></td>
+  <td>2026-12-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&isInternship=Yes">New York State agencies - internships (StateJobsNY)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231573">⭐️ Environmental Intern (SUNY Climate Corp/Park & Recreation Aide 4/6)</a></div></td>
+  <td>2026-12-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&isInternship=Yes">New York State agencies - internships (StateJobsNY)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231577">⭐️ Engineering Intern (SUNY Climate Corps/Park & Recreation Aide 4-6)</a></div></td>
+  <td>2026-12-30</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cityjobs.nyc.gov/jobs?options=2">NYC City Jobs (DEP, DDC, DOT, Parks, HPD, NYCHA, DOB)</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cityjobs.nyc.gov/job/college-aide-learning-and-development-in-manhattan-jid-50759">⭐️ COLLEGE AIDE - Learning & Development</a></div></td>
+  <td>2026-12-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&AgID=49">NYS Department of Environmental Conservation</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231571">Environmental Education Assistant</a></div></td>
+  <td>2026-12-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&AgID=49">NYS Department of Environmental Conservation</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231574">Environmental Education Assistant</a></div></td>
   <td>2026-12-30</td>
 </tr>
   <tr>
@@ -375,6 +452,41 @@ Showing the 968 most recent of 7,798 roles tracked across 486 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/scrra">Metrolink (SCRRA)</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/scrra/jobs/5592812/environmental-compliance-and-station-administrator">Environmental Compliance and Station Administrator</a></div></td>
+  <td>2026-12-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting.ultipro.com/SCH1013SNBL/JobBoard/1c55a72a-1cf7-4dda-b459-b04fc12c29df/">Schnabel Engineering</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting.ultipro.com/SCH1013SNBL/JobBoard/1c55a72a-1cf7-4dda-b459-b04fc12c29df/OpportunityDetail?opportunityId=ba9c2f65-0119-42e4-96c9-ee54ccda3925">Senior (Principal Civil/Structural) Engineer</a></div></td>
+  <td>2026-12-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting.ultipro.com/SCH1013SNBL/JobBoard/1c55a72a-1cf7-4dda-b459-b04fc12c29df/">Schnabel Engineering</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting.ultipro.com/SCH1013SNBL/JobBoard/1c55a72a-1cf7-4dda-b459-b04fc12c29df/OpportunityDetail?opportunityId=ff6586c3-f45f-4606-8aa5-44c791e53b2c">⭐️ Civil RDI Intern - Research, Development, and Innovation</a></div></td>
+  <td>2026-12-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting.ultipro.com/SCH1013SNBL/JobBoard/1c55a72a-1cf7-4dda-b459-b04fc12c29df/">Schnabel Engineering</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting.ultipro.com/SCH1013SNBL/JobBoard/1c55a72a-1cf7-4dda-b459-b04fc12c29df/OpportunityDetail?opportunityId=bfe64ed9-8908-42f5-b95b-dae728f32f9f">Entry Level Geotechnical Engineer</a></div></td>
+  <td>2026-12-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ullimanschutte.bamboohr.com/careers">Ulliman Schutte Construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ullimanschutte.bamboohr.com/careers/258">Virtual Design and Construction (VDC) Specialist</a></div></td>
+  <td>2026-12-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ullimanschutte.bamboohr.com/careers">Ulliman Schutte Construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ullimanschutte.bamboohr.com/careers/259">Virtual Design and Construction (VDC) Manager</a></div></td>
   <td>2026-12-30</td>
 </tr>
   <tr>
@@ -6675,139 +6787,6 @@ Showing the 968 most recent of 7,798 roles tracked across 486 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jobvite.com/metropolitantransportationauthority/search?q=intern">MTA (NYC Transit, Construction & Development, LIRR, Metro-North)</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jobvite.com/metropolitantransportationauthority/job/otDdBfwE">⭐️ Open Data Engineer, Emerging Talent Intern (Summer)</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jobvite.com/metropolitantransportationauthority/search?q=intern">MTA (NYC Transit, Construction & Development, LIRR, Metro-North)</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jobvite.com/metropolitantransportationauthority/job/oN1eBfwn">Maintenance of Equipment Electrician Trainee</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.jobvite.com/metropolitantransportationauthority/search?q=intern">MTA (NYC Transit, Construction & Development, LIRR, Metro-North)</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.jobvite.com/metropolitantransportationauthority/job/objdBfw2">⭐️ Database Administrator MS Access (User Support & Developer), Emerging Talent Intern (Summer)</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&isInternship=Yes">New York State agencies - internships (StateJobsNY)</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=230802">⭐️ Student Assistant Intern (Cybersecurity) - 00654 - Albany</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&isInternship=Yes">New York State agencies - internships (StateJobsNY)</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=230821">⭐️ Planning, Analysis & Research Intern (Unpaid, Spring 2027)</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&AgID=327">New York State Thruway Authority</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=230738">Office Assistant 2</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&AgID=327">New York State Thruway Authority</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=230778">Office Assistant 2</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&AgID=327">New York State Thruway Authority</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=230820">Office Assistant 1 (Keyboarding)</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&AgID=327">New York State Thruway Authority</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=230819">Agency Safety and Health Representative 2</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.nucor.com/search/?q=intern">Nucor</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.nucor.com/job/Memphis-NSMEM-2027-Sales-Summer-Intern-TN-38109/1458873500/">⭐️ NSMEM 2027 Sales Summer Intern</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cityjobs.nyc.gov/jobs?options=2">NYC City Jobs (DEP, DDC, DOT, Parks, HPD, NYCHA, DOB)</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cityjobs.nyc.gov/job/it-intern-in-manhattan-jid-47178">⭐️ IT Intern</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cityjobs.nyc.gov/jobs?options=2">NYC City Jobs (DEP, DDC, DOT, Parks, HPD, NYCHA, DOB)</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cityjobs.nyc.gov/job/electrical-engineering-intern-in-outside-nyc-jid-50316">⭐️ Electrical Engineering Intern</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&AgID=49">NYS Department of Environmental Conservation</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=230682">Public Information Specialist 1 / Trainee 1 / 2 - NY HELPS</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&AgID=49">NYS Department of Environmental Conservation</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=230677">Fish Culturist 2 - NY HELPS</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&AgID=49">NYS Department of Environmental Conservation</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=230821">⭐️ Planning, Analysis & Research Intern (Unpaid, Spring 2027)</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/olsson">Olsson</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/olsson/jobs/5511437008">⭐️ Civil Engineering Internship - Rail Traffic</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/olsson">Olsson</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/olsson/jobs/5511612008">⭐️ Student Internship - Telecommunications AutoCAD Drafting</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/olsson">Olsson</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/olsson/jobs/5504228008">⭐️ Student Internship - Geotechnical</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.smartrecruiters.com/Ramboll3">Ramboll</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.smartrecruiters.com/Ramboll3/744000167109073">⭐️ Wind Analyst Intern (Feb-Aug placement)</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.smartrecruiters.com/Ramboll3">Ramboll</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.smartrecruiters.com/Ramboll3/744000167252083">⭐️ Working Student (m/f/d): AI & Digital Workflow Transformation</a></div></td>
   <td>2026-12-15</td>
 </tr>
 
