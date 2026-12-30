@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-7.8k-475467?style=flat-square" alt="7,821 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-7.8k-475467?style=flat-square" alt="7,832 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 965 most recent of 7,821 roles tracked across 486 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 963 most recent of 7,832 roles tracked across 486 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -39,6 +39,20 @@ Showing the 965 most recent of 7,821 roles tracked across 486 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://aecom.jobs/locations/usa/jobs/?q=intern">AECOM</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://aecom.jobs/honolulu-hi/engineering-intern-iii/8B222361347642CEA7022CD0FCF4FB5B/job/">⭐️ Engineering Intern III</a></div></td>
+  <td>2026-12-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://aecom.jobs/locations/usa/jobs/?q=intern">AECOM</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://aecom.jobs/tampa-fl/roadway-engineering-intern-hiring-event-with-aecom-coral-gables-fl/0818E845DC8C4A568434C454E898FE3F/job/">⭐️ Roadway Engineering Intern - Hiring Event with AECOM - Coral Gables, FL</a></div></td>
+  <td>2026-12-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://massanf.taleo.net/careersection/ex/jobsearch.ftl?lang=en">Commonwealth of Massachusetts (MassDOT, MassDEP, DCR)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260008LF">⭐️ Ecological Restoration Intern</a></div></td>
   <td>2026-12-30</td>
 </tr>
   <tr>
@@ -372,6 +386,13 @@ Showing the 965 most recent of 7,821 roles tracked across 486 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.smartrecruiters.com/KPFFConsultingEngineers">KPFF</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017670496">⭐️ Structural Engineering Intern \| Summer 2027</a></div></td>
+  <td>2026-12-30</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs">Massport (Massachusetts Port Authority)</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://iapiqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/359">⭐️ Real Estate, Placemaking & Economic Development Intern</a></div></td>
@@ -463,9 +484,30 @@ Showing the 965 most recent of 7,821 roles tracked across 486 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&AgID=140">NYSDOT (New York State Department of Transportation)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231618">Administrative Assistant 1/Trainee 2/Trainee 1 (NY HELPS) Region 6 Design Group</a></div></td>
+  <td>2026-12-30</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ibpbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2011/jobs">WMATA (Washington Metro)</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ibpbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2011/job/423">Structural Repairer D, (TRST) Track & Structures</a></div></td>
+  <td>2026-12-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ibpbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2011/jobs">WMATA (Washington Metro)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ibpbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2011/job/424">Special Projects Coordinator</a></div></td>
+  <td>2026-12-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://phe.tbe.taleo.net/phe02/ats/careers/v2/searchResults?org=CAMBRIDGEMA&cws=37">City of Cambridge MA</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=CAMBRIDGEMA&amp;cws=37&amp;rid=1973">Assessment Analyst (Real Property)</a></div></td>
   <td>2026-12-30</td>
 </tr>
   <tr>
@@ -487,6 +529,20 @@ Showing the 965 most recent of 7,821 roles tracked across 486 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.db-eng.com/?feed=job_feed">D&B Engineers and Architects</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;">Civil Engineer Project Manager</div></td>
+  <td>2026-12-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://markthomas.hua.hrsmart.com/hr/ats/JobSearch/viewAll/jobSearchPaginationExternal_pageSize:100/jobSearchPaginationExternal_page:1">Mark Thomas</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://markthomas.hua.hrsmart.com/hr/ats/Posting/view/351">Bridge Design Engineer I</a></div></td>
+  <td>2026-12-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/loudoun">Loudoun County VA</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/loudoun/jobs/5593988/summer-camp-supervisor-recreation-community-centers">Summer Camp Supervisor - Recreation & Community Centers</a></div></td>
   <td>2026-12-30</td>
 </tr>
   <tr>
@@ -536,6 +592,55 @@ Showing the 965 most recent of 7,821 roles tracked across 486 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ullimanschutte.bamboohr.com/careers">Ulliman Schutte Construction</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ullimanschutte.bamboohr.com/careers/259">Virtual Design and Construction (VDC) Manager</a></div></td>
+  <td>2026-12-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting.paylocity.com/recruiting/jobs/All/75981c30-5979-4bfc-b653-adf458735785/BETA-GROUP-INC">BETA Group</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4764288">Proposal Manager</a></div></td>
+  <td>2026-12-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting.paylocity.com/recruiting/jobs/All/75981c30-5979-4bfc-b653-adf458735785/BETA-GROUP-INC">BETA Group</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4764283">Proposal Manager</a></div></td>
+  <td>2026-12-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting.paylocity.com/recruiting/jobs/All/75981c30-5979-4bfc-b653-adf458735785/BETA-GROUP-INC">BETA Group</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4764274">Proposal Manager</a></div></td>
+  <td>2026-12-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting.paylocity.com/recruiting/jobs/All/75981c30-5979-4bfc-b653-adf458735785/BETA-GROUP-INC">BETA Group</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4764217">Marketing Coordinator</a></div></td>
+  <td>2026-12-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting.paylocity.com/recruiting/jobs/All/75981c30-5979-4bfc-b653-adf458735785/BETA-GROUP-INC">BETA Group</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4764214">Marketing Coordinator</a></div></td>
+  <td>2026-12-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting.paylocity.com/recruiting/jobs/All/75981c30-5979-4bfc-b653-adf458735785/BETA-GROUP-INC">BETA Group</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4764208">Marketing Coordinator</a></div></td>
+  <td>2026-12-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting.paylocity.com/recruiting/jobs/All/80846ac9-8482-4519-8509-7071d98b1b90/Cannon-Corp">Cannon</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4764366">Talent Acquisition Coordinator</a></div></td>
   <td>2026-12-30</td>
 </tr>
   <tr>
@@ -6668,125 +6773,6 @@ Showing the 965 most recent of 7,821 roles tracked across 486 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.colliersengineering.com/careers-home/jobs?keywords=intern">Colliers Engineering & Design</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.colliersengineering.com/careers-home/jobs/15355">⭐️ Civil Engineering Materials Lab Intern</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs">DC Water</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2325">Utility Svcs Wkr I - (27-SS-814003-146)</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs">DC Water</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2359">Systems Analyst, ERP System & Controls - (27-FAB-300018-018)</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs">DC Water</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2365">Chief of Staff - (27-OCEO-101000-099)</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.dominionenergy.com/search/?q=intern">Dominion Energy</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.dominionenergy.com/job/Glen-Allen-Intern-Supply-Chain-Electric-Transmission-Materials-VA-23060/1458776600/">⭐️ Intern - Supply Chain - Electric Transmission Materials</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.dominionenergy.com/search/?q=intern">Dominion Energy</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.dominionenergy.com/job/GLEN-ALLEN-Intern-Transmission-Owner-Policy-Analyst-VA-23060/1459004200/">⭐️ Intern - Transmission Owner Policy Analyst</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://elcn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs">EXP</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://elcn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/113707">⭐️ Structural Intern</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.gftinc.com/us/en/search-results?keywords=intern">GFT (Gannett Fleming)</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.gftinc.com/us/en/job/2026-16079/Intern-Control-Systems-Engineering">⭐️ Intern - Control Systems Engineering</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jacobs.jobs/locations/usa/jobs/?q=intern">Jacobs</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jacobs.jobs/holladay-ut/watershed-science-intern/FD1049D07F7546C3B04567004BF042F8/job/">⭐️ Watershed Science Intern</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jacobs.jobs/locations/usa/jobs/?q=intern">Jacobs</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jacobs.jobs/bellevue-wa/water-treatment-intern-summer-2027/F53BBCA642F04F8D8F9F5D78CF2191F8/job/">⭐️ Water Treatment Intern Summer 2027</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jacobs.jobs/locations/usa/jobs/?q=intern">Jacobs</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jacobs.jobs/portland-or/water-treatment-intern-summer-2027/764B6345119941088B9EE2ECF08D5BB2/job/">⭐️ Water Treatment Intern Summer 2027</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jacobs.jobs/locations/usa/jobs/?q=intern">Jacobs</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jacobs.jobs/greenville-sc/purchasingsubcontract-admin-intern-summer-2027/F8E6219027634CE19E55CBC7FBD361FE/job/">⭐️ Purchasing/Subcontract Admin Intern - Summer 2027</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.kimley-horn.com/jobs?keywords=intern">Kimley-Horn</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.kimley-horn.com/jobs/33104">⭐️ Part-Time Transportation Planning Intern</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.kimley-horn.com/jobs?keywords=intern">Kimley-Horn</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.kimley-horn.com/jobs/33167">⭐️ Accounting Systems Analyst Intern</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://kiewitcareers.kiewit.com/search/?q=intern">Kiewit</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://kiewitcareers.kiewit.com/job/Lone-Tree-Estimating-Intern-Kiewit-Infrastructure-Engineers-%28Summer-2027%29-CO-80112/1426451300/">⭐️ Estimating Intern - Kiewit Infrastructure Engineers (Summer 2027)</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://kiewitcareers.kiewit.com/search/?q=intern">Kiewit</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://kiewitcareers.kiewit.com/job/Abilene-Field-HR-Intern-Kiewit-Industrial-District-%28Summer-2027%29-TX-79601/1459001800/">⭐️ Field HR Intern - Kiewit Industrial District (Summer 2027)</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://kiewitcareers.kiewit.com/search/?q=intern">Kiewit</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://kiewitcareers.kiewit.com/MEC/job/Waltham-Mass-Electric-Industrial-Finance-Analyst-Intern-MA-02451/1426596200/">⭐️ Mass Electric Industrial - Finance Analyst Intern</a></div></td>
-  <td>2026-12-15</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/jobs">Michael Baker International</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310299">⭐️ Civil Engineering Intern, Water/Wastewater</a></div></td>
   <td>2026-12-15</td>
 </tr>
 
