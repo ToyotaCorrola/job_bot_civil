@@ -41910,6 +41910,13 @@
         "id": "workday:R3315",
         "url": "https://calwatergroup.wd5.myworkdayjobs.com/CWSG/job/San-Jose-CA/Manager--Capital-Budget_R3315",
         "location": "4 Locations"
+      },
+      {
+        "title": "Electrician Helper",
+        "date": "2026-12-30",
+        "id": "workday:R3361",
+        "url": "https://calwatergroup.wd5.myworkdayjobs.com/CWSG/job/Gig-Harbor-WA/Electrician-Helper_R3361",
+        "location": "Gig Harbor, WA"
       }
     ],
     "Ferreira Construction": [
@@ -61978,25 +61985,29 @@
         "title": "Structural Designer Job Description",
         "date": "N/A",
         "id": "html:https://keast-hood.itigniter.com/media/imported/2026-10-Structural-Designer-Job-Description.pdf",
-        "url": "https://keast-hood.itigniter.com/media/imported/2026-10-Structural-Designer-Job-Description.pdf"
+        "url": "https://keast-hood.itigniter.com/media/imported/2026-10-Structural-Designer-Job-Description.pdf",
+        "closed": "2026-12-30"
       },
       {
         "title": "Structural Engineer 1 Job Description",
         "date": "N/A",
         "id": "html:https://keast-hood.itigniter.com/media/imported/2026-10-Structural-Engineer-1-Job-Description.pdf",
-        "url": "https://keast-hood.itigniter.com/media/imported/2026-10-Structural-Engineer-1-Job-Description.pdf"
+        "url": "https://keast-hood.itigniter.com/media/imported/2026-10-Structural-Engineer-1-Job-Description.pdf",
+        "closed": "2026-12-30"
       },
       {
         "title": "Structural Engineer 2 Job Description",
         "date": "N/A",
         "id": "html:https://keast-hood.itigniter.com/media/imported/2026-10-Structural-Engineer-2-Job-Description.pdf",
-        "url": "https://keast-hood.itigniter.com/media/imported/2026-10-Structural-Engineer-2-Job-Description.pdf"
+        "url": "https://keast-hood.itigniter.com/media/imported/2026-10-Structural-Engineer-2-Job-Description.pdf",
+        "closed": "2026-12-30"
       },
       {
         "title": "Project Manager Job Description",
         "date": "N/A",
         "id": "html:https://keast-hood.itigniter.com/media/imported/2026-10-Project-Manager-Job-Description.pdf",
-        "url": "https://keast-hood.itigniter.com/media/imported/2026-10-Project-Manager-Job-Description.pdf"
+        "url": "https://keast-hood.itigniter.com/media/imported/2026-10-Project-Manager-Job-Description.pdf",
+        "closed": "2026-12-30"
       }
     ],
     "Keville Enterprises": [
@@ -75650,13 +75661,9 @@
       "since": "2026-12-29",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://xylem.wd5.myworkdayjobs.com/wday/cxs/xylem/xylem-careers/jobs"
     },
-    "Braun Intertec": {
-      "since": "2026-12-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://braunintertec.wd5.myworkdayjobs.com/wday/cxs/braunintertec/BraunIntertecCareers/jobs"
-    },
     "San Mateo County": {
       "since": "2026-12-29",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sanmateo&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sanmateo&sort=PositionTitle&isDescendingSort=false&page=10 (Caus"
     },
     "Baltimore County MD": {
       "since": "2026-12-30",
@@ -75666,14 +75673,6 @@
       "since": "2026-12-30",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hitt.wd503.myworkdayjobs.com/wday/cxs/hitt/HITT/jobs"
     },
-    "NYC School Construction Authority": {
-      "since": "2026-12-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nycsca.wd1.myworkdayjobs.com/wday/cxs/nycsca/External_Career_Site/jobs"
-    },
-    "Thornton Tomasetti": {
-      "since": "2026-12-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tt.wd503.myworkdayjobs.com/wday/cxs/tt/ThorntonTomasetti/jobs"
-    },
     "Clark Construction": {
       "since": "2026-12-30",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://clark.wd503.myworkdayjobs.com/wday/cxs/clark/ClarkExternal/jobs"
@@ -75682,65 +75681,9 @@
       "since": "2026-12-30",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lendlease.wd3.myworkdayjobs.com/wday/cxs/lendlease/lendleasecareers/jobs"
     },
-    "City of San Jose": {
-      "since": "2026-12-30",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sanjoseca&sort=PositionTitle&isDescendingSort=false&page=2 (Caus"
-    },
-    "EBMUD (East Bay Municipal Utility District)": {
-      "since": "2026-12-30",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=ebmud&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
-    },
-    "City of Irvine": {
-      "since": "2026-12-30",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=irvine&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
-    },
-    "Irvine Ranch Water District": {
-      "since": "2026-12-30",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=irwd&sort=PositionTitle&isDescendingSort=false&page=1 (Caused by"
-    },
-    "Port of Oakland": {
-      "since": "2026-12-30",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=portoakland&sort=PositionTitle&isDescendingSort=false&page=1 (Ca"
-    },
-    "San Diego County Water Authority": {
-      "since": "2026-12-30",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sdcwa&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
-    },
-    "Santa Clara County": {
-      "since": "2026-12-30",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=santaclara&sort=PositionTitle&isDescendingSort=false&page=1 (Cau"
-    },
     "City of Los Angeles (LADWP, LA Sanitation, Engineering, Port, LAWA)": {
       "since": "2026-12-30",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=lacity&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
-    },
-    "Maryland DOT (SHA, MTA, MDTA, Port)": {
-      "since": "2026-12-30",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=mdotmd&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
-    },
-    "SANDAG": {
-      "since": "2026-12-30",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sandag&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
-    },
-    "AES": {
-      "since": "2026-12-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://aes.wd1.myworkdayjobs.com/wday/cxs/aes/AES_US/jobs"
-    },
-    "Brookfield Properties": {
-      "since": "2026-12-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://brookfield.wd5.myworkdayjobs.com/wday/cxs/brookfield/brookfieldproperties/jobs"
-    },
-    "Duke Energy": {
-      "since": "2026-12-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://dukeenergy.wd1.myworkdayjobs.com/wday/cxs/dukeenergy/search/jobs"
-    },
-    "Essential Utilities (Aqua, Peoples)": {
-      "since": "2026-12-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://aquaamerica.wd5.myworkdayjobs.com/wday/cxs/aquaamerica/Essential_Careers/jobs"
-    },
-    "Metropolitan Washington Airports Authority (MWAA)": {
-      "since": "2026-12-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mwaa.wd1.myworkdayjobs.com/wday/cxs/mwaa/MWAA/jobs"
     },
     "Montrose Environmental": {
       "since": "2026-12-30",
@@ -75750,34 +75693,92 @@
       "since": "2026-12-30",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://prologis.wd5.myworkdayjobs.com/wday/cxs/prologis/Prologis_External_Careers/jobs"
     },
-    "Simpson Strong-Tie": {
+    "King County (Metro, Wastewater Treatment)": {
       "since": "2026-12-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://strongtie.wd1.myworkdayjobs.com/wday/cxs/strongtie/External/jobs"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=kingcounty&sort=PositionTitle&isDescendingSort=false&page=5 (Cau"
     },
-    "Tishman Speyer": {
+    "MWRA (Massachusetts Water Resources Authority)": {
       "since": "2026-12-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ts.wd5.myworkdayjobs.com/wday/cxs/ts/tishmanspeyer/jobs"
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://mwra.applicantpro.com/jobs/"
     },
-    "California Water Service (Cal Water)": {
+    "Anchor Construction": {
       "since": "2026-12-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://calwatergroup.wd5.myworkdayjobs.com/wday/cxs/calwatergroup/CWSG/jobs"
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://anchorconst.applicantpro.com/jobs/"
     },
-    "Cumming Group": {
+    "Psomas": {
       "since": "2026-12-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cumminggroup.wd1.myworkdayjobs.com/wday/cxs/cumminggroup/CMGI/jobs"
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://psomas.applicantpro.com/jobs/"
+    },
+    "S&ME": {
+      "since": "2026-12-30",
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://smeinc.applicantpro.com/jobs/"
+    },
+    "Sacramento County": {
+      "since": "2026-12-30",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sacramento&sort=PositionTitle&isDescendingSort=false&page=1 (Cau"
+    },
+    "Triad Engineering": {
+      "since": "2026-12-30",
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://triadeng.applicantpool.com/jobs/"
+    },
+    "Albert A. Webb Associates": {
+      "since": "2026-12-30",
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://webbassociates.applicantpro.com/jobs/"
+    },
+    "EBA Engineering": {
+      "since": "2026-12-30",
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://ebaengineering.applicantpro.com/jobs/"
+    },
+    "Hillis-Carnes Engineering Associates": {
+      "since": "2026-12-30",
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://hcea.applicantpro.com/jobs/"
+    },
+    "IEW Construction Group": {
+      "since": "2026-12-30",
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://iewconstructiongroup.applicantpro.com/jobs/"
+    },
+    "Kleinschmidt Associates": {
+      "since": "2026-12-30",
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://kleinschmidtgroup.applicantpro.com/jobs/"
+    },
+    "Keville Enterprises": {
+      "since": "2026-12-30",
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://keville.applicantpro.com/jobs/"
+    },
+    "Lawrence-Lynch": {
+      "since": "2026-12-30",
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://lawrencelynch.applicantpro.com/jobs/"
+    },
+    "LaBella Associates": {
+      "since": "2026-12-30",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/labella-associates/jobs"
+    },
+    "Monadnock Construction": {
+      "since": "2026-12-30",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/monadnock-construction/jobs"
+    },
+    "CP Engineers": {
+      "since": "2026-12-30",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/cp-engineers/jobs"
+    },
+    "Dellbrook JKS": {
+      "since": "2026-12-30",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/dellbrookjks/jobs"
+    },
+    "Geocomp": {
+      "since": "2026-12-30",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cgg.wd103.myworkdayjobs.com/wday/cxs/cgg/geocompcareers/jobs"
+    },
+    "InSite Engineering": {
+      "since": "2026-12-30",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/insite-engineering/jobs"
+    },
+    "Morris & Ritchie Associates": {
+      "since": "2026-12-30",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/morrisand-ritchie-associates-inc/jobs"
     }
   },
-  "pending_closures": {
-    "Keast & Hood": {
-      "since": "2026-12-30T20:03-05:00",
-      "keys": [
-        "html:https://keast-hood.itigniter.com/media/imported/2026-10-Project-Manager-Job-Description.pdf",
-        "html:https://keast-hood.itigniter.com/media/imported/2026-10-Structural-Designer-Job-Description.pdf",
-        "html:https://keast-hood.itigniter.com/media/imported/2026-10-Structural-Engineer-1-Job-Description.pdf",
-        "html:https://keast-hood.itigniter.com/media/imported/2026-10-Structural-Engineer-2-Job-Description.pdf"
-      ]
-    }
-  },
+  "pending_closures": {},
   "checked": {
     "Allan Myers": "2026-12-17",
     "American Water": "2026-12-30",
@@ -76258,7 +76259,7 @@
     "Lendlease": "2026-12-30",
     "NYC School Construction Authority": "2026-12-30",
     "Prologis": "2026-12-30",
-    "Braun Intertec": "2026-12-29",
+    "Braun Intertec": "2026-12-30",
     "Port of Oakland": "2026-12-30",
     "San Mateo County": "2026-12-29",
     "Bentley Systems": "2026-12-30",
