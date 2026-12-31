@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-7.8k-475467?style=flat-square" alt="7,844 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-7.9k-475467?style=flat-square" alt="7,856 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 963 most recent of 7,844 roles tracked across 486 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 963 most recent of 7,856 roles tracked across 486 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -53,6 +53,27 @@ Showing the 963 most recent of 7,844 roles tracked across 486 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&isInternship=Yes">New York State agencies - internships (StateJobsNY)</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231652">⭐️ Information Security Office Intern (Data Privacy)</a></div></td>
+  <td>2026-12-31</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&isInternship=Yes">New York State agencies - internships (StateJobsNY)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231661">⭐️ Finance Intern</a></div></td>
+  <td>2026-12-31</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&isInternship=Yes">New York State agencies - internships (StateJobsNY)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231663">⭐️ Investment Accounting Finance Intern</a></div></td>
+  <td>2026-12-31</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://statejobs.ny.gov/public/vacancyTable.cfm?searchResults=Yes&isInternship=Yes">New York State agencies - internships (StateJobsNY)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231666">⭐️ Claims Department Intern</a></div></td>
   <td>2026-12-31</td>
 </tr>
   <tr>
@@ -92,9 +113,86 @@ Showing the 963 most recent of 7,844 roles tracked across 486 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=477D6DF35AB365A431F1073F508FC582">Boswell Engineering</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;">A/R & Collection Specialist (35946)</div></td>
+  <td>2026-12-31</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6bab2611-6eca-4dda-bd57-f4dea7b477ff&ccId=19000101_000001&lang=en_US">French & Parrello Associates</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6bab2611-6eca-4dda-bd57-f4dea7b477ff&amp;ccId=19000101_000001&amp;jobId=927089&amp;lang=en_US">Permitting Engineer – Civil/Site</a></div></td>
+  <td>2026-12-31</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6bab2611-6eca-4dda-bd57-f4dea7b477ff&ccId=19000101_000001&lang=en_US">French & Parrello Associates</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6bab2611-6eca-4dda-bd57-f4dea7b477ff&amp;ccId=19000101_000001&amp;jobId=927091&amp;lang=en_US">Environmental Permitting & Regulatory Compliance Manager</a></div></td>
+  <td>2026-12-31</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6bab2611-6eca-4dda-bd57-f4dea7b477ff&ccId=19000101_000001&lang=en_US">French & Parrello Associates</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6bab2611-6eca-4dda-bd57-f4dea7b477ff&amp;ccId=19000101_000001&amp;jobId=927090&amp;lang=en_US">Permitting Manager – Civil/Site</a></div></td>
+  <td>2026-12-31</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://gardiner.pinpointhq.com">Gardiner & Theobald</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://gardiner.pinpointhq.com/en/postings/9f9d0bb3-1572-4dab-bac6-1984d0c5b7c1">⭐️ Apprentice PMO Analyst (Programme Management) - Infrastructure & Major Projects Team</a></div></td>
+  <td>2026-12-31</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://gardiner.pinpointhq.com">Gardiner & Theobald</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://gardiner.pinpointhq.com/en/postings/3c6a4e25-1e2e-437e-8a55-dcb5780085c5">⭐️ Apprentice Project & Programme Controls Analyst</a></div></td>
+  <td>2026-12-31</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://gardiner.pinpointhq.com">Gardiner & Theobald</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://gardiner.pinpointhq.com/en/postings/d18a1e9d-5187-47c7-b52a-6641dc0f86b5">⭐️ Apprentice Project Manager</a></div></td>
+  <td>2026-12-31</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://gardiner.pinpointhq.com">Gardiner & Theobald</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://gardiner.pinpointhq.com/en/postings/3c7234b6-e845-471c-8037-971f3a48a232">⭐️ Apprentice Project Manager</a></div></td>
+  <td>2026-12-31</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://gardiner.pinpointhq.com">Gardiner & Theobald</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://gardiner.pinpointhq.com/en/postings/525c522d-4cbb-4cbb-bfdb-e35a67d6a5f6">⭐️ Apprentice Procurement & Supply Chain Analyst</a></div></td>
+  <td>2026-12-31</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://gardiner.pinpointhq.com">Gardiner & Theobald</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://gardiner.pinpointhq.com/en/postings/5bc1f185-0ba9-4af3-9dc9-dfa26b6f44ab">⭐️ Apprentice Surveyor</a></div></td>
+  <td>2026-12-31</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://gardiner.pinpointhq.com">Gardiner & Theobald</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://gardiner.pinpointhq.com/en/postings/d2ab707d-76f8-47a0-aef8-8d912f55a124">⭐️ Apprentice Surveyor</a></div></td>
+  <td>2026-12-31</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/santaclara">Santa Clara County</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/santaclara/jobs/5565690/code-enforcement-officer-ii">Code Enforcement Officer II</a></div></td>
   <td>2026-12-31</td>
 </tr>
   <tr>
@@ -6676,104 +6774,6 @@ Showing the 963 most recent of 7,844 roles tracked across 486 companies. ⭐️ 
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ats.rippling.com/rand-engineering-architecture-dpc/jobs/c26e10ab-8e2a-4c41-9db6-6338641a2069">Project Associate (Architectural)</a></div></td>
   <td>2026-12-16</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=647B0903A28AB807220E8ED0110A40D0">Wallace Montgomery</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;">Project Engineer - Transportation Design</div></td>
-  <td>2026-12-16</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://slihrms.wd3.myworkdayjobs.com/Careers?Location_Country=bc33aa3152ec42d4995f4791a106ed09">AtkinsRealis</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://slihrms.wd3.myworkdayjobs.com/Careers/job/USFLTampa4030-West-Boy-Scout-Boulevard/Water-Resources-Engineering-Intern---Summer-2027_R-173929">⭐️ Water Resources Engineering Intern - Summer 2027</a></div></td>
-  <td>2026-12-16</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://granite.wd1.myworkdayjobs.com/careers">Granite Construction</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://granite.wd1.myworkdayjobs.com/careers/job/Kennewick-Washington/XMLNAME-2027-Summer-Project-Engineer-Internship_R0000008229">⭐️ 2027 Summer Project Engineer Internship</a></div></td>
-  <td>2026-12-16</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers">JLL</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jll.wd1.myworkdayjobs.com/jllcareers/job/Chicago-IL/JLL-Design-Workplace-Intern_REQ551358">⭐️ JLL Design Workplace Intern</a></div></td>
-  <td>2026-12-16</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://lendlease.wd3.myworkdayjobs.com/lendleasecareers">Lendlease</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://lendlease.wd3.myworkdayjobs.com/lendleasecareers/job/Central-Singapore-Singapore/Senior-Operational-Assurance-Manager_REQ-7065884">Senior Operational Assurance Manager</a></div></td>
-  <td>2026-12-16</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://lendlease.wd3.myworkdayjobs.com/lendleasecareers">Lendlease</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://lendlease.wd3.myworkdayjobs.com/lendleasecareers/job/Singapore/Property-Supervisor--PLQ_REQ-7065996-1">Property Supervisor, PLQ</a></div></td>
-  <td>2026-12-16</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://lendlease.wd3.myworkdayjobs.com/lendleasecareers">Lendlease</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://lendlease.wd3.myworkdayjobs.com/lendleasecareers/job/Kuala-Lumpur-Malaysia/Leasing-Specialist_REQ-7065628">Senior Leasing Manager (The Exchange TRX)</a></div></td>
-  <td>2026-12-16</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://nycsca.wd1.myworkdayjobs.com/External_Career_Site">NYC School Construction Authority</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://nycsca.wd1.myworkdayjobs.com/External_Career_Site/job/Queens/Project-Officer---I_R-FY27-49-1">Project Officer - I</a></div></td>
-  <td>2026-12-16</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://parsons.wd5.myworkdayjobs.com/Search?q=intern">Parsons</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://parsons.wd5.myworkdayjobs.com/Search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304">⭐️ Data Science Intern (Summer 2027)</a></div></td>
-  <td>2026-12-16</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://parsons.wd5.myworkdayjobs.com/Search?q=intern">Parsons</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://parsons.wd5.myworkdayjobs.com/Search/job/US---AL-Huntsville/Missile-Guidance---Control-Systems-Intern--Summer-2027-_R189305">⭐️ Missile Guidance & Control Systems Intern (Summer 2027)</a></div></td>
-  <td>2026-12-16</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://parsons.wd5.myworkdayjobs.com/Search?q=intern">Parsons</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://parsons.wd5.myworkdayjobs.com/Search/job/US---AL-Huntsville/Guidance--Navigation--and-Control--Summer-2027-_R189306">⭐️ Guidance, Navigation, and Control (Summer 2027)</a></div></td>
-  <td>2026-12-16</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://trimble.wd1.myworkdayjobs.com/TrimbleCareers?q=intern">Trimble</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Software-Product-Manager--Summer-2027-_R58286">⭐️ Software Product Manager (Summer 2027)</a></div></td>
-  <td>2026-12-16</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://gi.wd1.myworkdayjobs.com/Global_Infrastructure?q=intern">TYLin</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--NY--New-York---322-Eighth-Avenue/Intern-Environmental-Planner_6928">⭐️ Intern Environmental Planner</a></div></td>
-  <td>2026-12-16</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://aecom.jobs/locations/usa/jobs/?q=intern">AECOM</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://aecom.jobs/atlanta-ga/communications-intern/2C4EB942BE7247A5A04F4750290D8E06/job/">⭐️ Communications Intern</a></div></td>
-  <td>2026-12-15</td>
 </tr>
 
   </tbody>
