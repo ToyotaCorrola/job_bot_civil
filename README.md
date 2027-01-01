@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-7.9k-475467?style=flat-square" alt="7,863 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-7.9k-475467?style=flat-square" alt="7,868 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 963 most recent of 7,863 roles tracked across 486 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 963 most recent of 7,868 roles tracked across 486 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -116,6 +116,20 @@ Showing the 963 most recent of 7,863 roles tracked across 486 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.pseg.com/search/?q=intern">PSEG</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.pseg.com/job/Newark-Summer-2027-Staff-Intern-Clean-Energy-Solutions-NJ-07101/1462022400/">⭐️ Summer 2027 Staff Intern - Clean Energy Solutions</a></div></td>
+  <td>2026-12-31</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://tetratech.referrals.selectminds.com/landingpages/internships-opportunities-at-tetra-tech-88">Tetra Tech</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://tetratech.referrals.selectminds.com/jobs/structural-engineer-intern-58822">⭐️ Structural Engineer Intern</a></div></td>
+  <td>2026-12-31</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://tetratech.referrals.selectminds.com/landingpages/internships-opportunities-at-tetra-tech-88">Tetra Tech</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://tetratech.referrals.selectminds.com/jobs/civil-engineer-intern-58823">⭐️ Civil Engineer Intern</a></div></td>
   <td>2026-12-31</td>
 </tr>
   <tr>
@@ -218,6 +232,20 @@ Showing the 963 most recent of 7,863 roles tracked across 486 companies. ⭐️ 
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.xlconstruction.com/careers/open-positions/">XL Construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://app.jobvite.com/CompanyJobs/Careers.aspx?k=Apply&amp;j=oW2hBfwA&amp;c=qxgaVfwC">Assistant Superintendent</a></div></td>
+  <td>2026-12-31</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.xlconstruction.com/careers/open-positions/">XL Construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://app.jobvite.com/CompanyJobs/Careers.aspx?k=Apply&amp;j=o8dhBfwX&amp;c=qxgaVfwC">Superintendent</a></div></td>
+  <td>2026-12-31</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/santaclara">Santa Clara County</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/santaclara/jobs/5565690/code-enforcement-officer-ii">Code Enforcement Officer II</a></div></td>
@@ -249,6 +277,13 @@ Showing the 963 most recent of 7,863 roles tracked across 486 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=647B0903A28AB807220E8ED0110A40D0">Wallace Montgomery</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;">Senior Project Manager</div></td>
+  <td>2026-12-31</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://granite.wd1.myworkdayjobs.com/careers">Granite Construction</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://granite.wd1.myworkdayjobs.com/careers/job/Watsonville-California/Marketing---Communications--Marcom--Media-Intern_R0000008655">⭐️ Marketing & Communications (Marcom) Media Intern</a></div></td>
   <td>2026-12-31</td>
 </tr>
   <tr>
@@ -6738,41 +6773,6 @@ Showing the 963 most recent of 7,863 roles tracked across 486 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/cahillcontractors">Cahill Contractors</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/cahillcontractors/jobs/6146887003">Project Manager</a></div></td>
-  <td>2026-12-16</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ebaengineering.applicantpro.com/jobs/">EBA Engineering</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ebaengineering.applicantpro.com/jobs/4309588">Public Works Inspector III</a></div></td>
-  <td>2026-12-16</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://fuscoeengineering.bamboohr.com/careers">Fuscoe Engineering</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://fuscoeengineering.bamboohr.com/careers/55">⭐️ Civil Engineer Intern - Summer 2027</a></div></td>
-  <td>2026-12-16</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/santaclara">Santa Clara County</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/santaclara/jobs/5543116/senior-emergency-planning-coordinator">Senior Emergency Planning Coordinator</a></div></td>
-  <td>2026-12-16</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/santaclara">Santa Clara County</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/santaclara/jobs/5551153/social-services-appeals-officer-promotional">Social Services Appeals Officer - Promotional</a></div></td>
-  <td>2026-12-16</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://hcea.applicantpro.com/jobs/">Hillis-Carnes Engineering Associates</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://hcea.applicantpro.com/jobs/4308323">Corporate Recruiter - Annapolis Junction, MD</a></div></td>
   <td>2026-12-16</td>
 </tr>
 
