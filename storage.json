@@ -8257,28 +8257,32 @@
         "date": "N/A",
         "id": "oraclehcm:10782",
         "url": "https://ejcu.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1033/job/10782",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Engineering Aide Temp Coops - College Students (Engineering Majors)",
         "date": "N/A",
         "id": "oraclehcm:10789",
         "url": "https://ejcu.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1033/job/10789",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Computer Aide Temp Coops - College Students (IT Majors)",
         "date": "N/A",
         "id": "oraclehcm:11149",
         "url": "https://ejcu.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1033/job/11149",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f O&R Analyst Aide Temp - Summer Interns (Business Majors)",
         "date": "N/A",
         "id": "oraclehcm:1000326",
         "url": "https://ejcu.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1033/job/1000326",
-        "location": "Spring Valley, NY"
+        "location": "Spring Valley, NY",
+        "closed": "2027-01-01"
       }
     ],
     "Consor Engineers": [
@@ -21013,6 +21017,13 @@
         "id": "workday:R0007570",
         "url": "https://mwaa.wd1.myworkdayjobs.com/MWAA/job/Dulles-International-Airport/Emergency-Medical-Services--EMS--Support-Specialist_R0007570",
         "location": "Dulles International Airport"
+      },
+      {
+        "title": "Police Records Technician",
+        "date": "2027-01-01",
+        "id": "workday:R0007762",
+        "url": "https://mwaa.wd1.myworkdayjobs.com/MWAA/job/Dulles-International-Airport/Police-Records-Technician_R0007762",
+        "location": "Dulles International Airport"
       }
     ],
     "Michels": [
@@ -22515,238 +22526,272 @@
         "date": "N/A",
         "id": "successfactors:1448791200",
         "url": "https://careers.nypa.gov/job/White-Plains-EHS-Project-Construction-Review-Intern-NY-10601/1448791200/",
-        "location": "White Plains"
+        "location": "White Plains",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Civil/Structural Engineering Intern",
         "date": "N/A",
         "id": "successfactors:1448790500",
         "url": "https://careers.nypa.gov/job/White-Plains-CivilStructural-Engineering-Intern-NY-10601/1448790500/",
-        "location": "White Plains"
+        "location": "White Plains",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Electrical Engineering Intern",
         "date": "N/A",
         "id": "successfactors:1448792000",
         "url": "https://careers.nypa.gov/job/Lewiston-Electrical-Engineering-Intern-NY-14092/1448792000/",
-        "location": "Lewiston, NY, US, 14092"
+        "location": "Lewiston, NY, US, 14092",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Instrumentation & Controls Engineering Intern",
         "date": "N/A",
         "id": "successfactors:1448792200",
         "url": "https://careers.nypa.gov/job/Lewiston-Instrumentation-&-Controls-Engineering-Intern-NY-14092/1448792200/",
-        "location": "Lewiston, NY, US, 14092"
+        "location": "Lewiston, NY, US, 14092",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f AGILe Intern",
         "date": "N/A",
         "id": "successfactors:1448788600",
         "url": "https://careers.nypa.gov/job/Albany-AGILe-Intern-MN/1448788600/",
-        "location": "Albany"
+        "location": "Albany",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Accounting & Controllership Intern",
         "date": "N/A",
         "id": "successfactors:1448788900",
         "url": "https://careers.nypa.gov/job/White-Plains-Accounting-&-Controllership-Intern-NY-10601/1448788900/",
-        "location": "White Plains"
+        "location": "White Plains",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Electrical Engineering Intern",
         "date": "N/A",
         "id": "successfactors:1448793900",
         "url": "https://careers.nypa.gov/job/Astoria-Electrical-Engineering-Intern-IL/1448793900/",
-        "location": "Astoria"
+        "location": "Astoria",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Design & Drafting Intern",
         "date": "N/A",
         "id": "successfactors:1448793800",
         "url": "https://careers.nypa.gov/job/Marcy-Design-&-Drafting-Intern-IA/1448793800/",
-        "location": "Marcy"
+        "location": "Marcy",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Renewables Asset Intern",
         "date": "N/A",
         "id": "successfactors:1448792800",
         "url": "https://careers.nypa.gov/job/Gilboa-Renewables-Asset-Intern-IN/1448792800/",
-        "location": "Gilboa"
+        "location": "Gilboa",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Canals Public Engagement Intern",
         "date": "N/A",
         "id": "successfactors:1448791500",
         "url": "https://careers.nypa.gov/job/Albany-Canals-Public-Engagement-Intern-MN/1448791500/",
-        "location": "Albany"
+        "location": "Albany",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Civil/Structural Intern",
         "date": "N/A",
         "id": "successfactors:1448792400",
         "url": "https://careers.nypa.gov/job/Massena-CivilStructural-Intern-IA/1448792400/",
-        "location": "Massena"
+        "location": "Massena",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Cybersecurity Intern",
         "date": "N/A",
         "id": "successfactors:1448789700",
         "url": "https://careers.nypa.gov/job/White-Plains-Cybersecurity-Intern-NY-10601/1448789700/",
-        "location": "White Plains"
+        "location": "White Plains",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f External Affairs Intern",
         "date": "N/A",
         "id": "successfactors:1448789500",
         "url": "https://careers.nypa.gov/job/White-Plains-External-Affairs-Intern-NY-10601/1448789500/",
-        "location": "White Plains"
+        "location": "White Plains",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Transmission Engineering Intern",
         "date": "N/A",
         "id": "successfactors:1448792900",
         "url": "https://careers.nypa.gov/job/Gilboa-Transmission-Engineering-Intern-IN/1448792900/",
-        "location": "Gilboa"
+        "location": "Gilboa",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Forestry Intern",
         "date": "N/A",
         "id": "successfactors:1448793600",
         "url": "https://careers.nypa.gov/job/Marcy-Forestry-Intern-IA/1448793600/",
-        "location": "Marcy"
+        "location": "Marcy",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Electrical Engineering Intern",
         "date": "N/A",
         "id": "successfactors:1448790600",
         "url": "https://careers.nypa.gov/job/White-Plains-Electrical-Engineering-Intern-NY-10601/1448790600/",
-        "location": "White Plains"
+        "location": "White Plains",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Science Communication Intern",
         "date": "N/A",
         "id": "successfactors:1448791400",
         "url": "https://careers.nypa.gov/job/Albany-Science-Communication-Intern-MN/1448791400/",
-        "location": "Albany"
+        "location": "Albany",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Legal Intern",
         "date": "N/A",
         "id": "successfactors:1448789600",
         "url": "https://careers.nypa.gov/job/Albany-Legal-Intern-MN/1448789600/",
-        "location": "Albany +1"
+        "location": "Albany +1",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Product Development Intern",
         "date": "N/A",
         "id": "successfactors:1448790900",
         "url": "https://careers.nypa.gov/job/White-Plains-Product-Development-Intern-NY-10601/1448790900/",
-        "location": "White Plains"
+        "location": "White Plains",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Electrical Engineering Intern",
         "date": "N/A",
         "id": "successfactors:1448792500",
         "url": "https://careers.nypa.gov/job/Massena-Electrical-Engineering-Intern-IA/1448792500/",
-        "location": "Massena"
+        "location": "Massena",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Renewables Development Intern",
         "date": "N/A",
         "id": "successfactors:1448790000",
         "url": "https://careers.nypa.gov/job/White-Plains-Renewables-Development-Intern-NY-10601/1448790000/",
-        "location": "White Plains"
+        "location": "White Plains",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Mechanical Engineering Intern",
         "date": "N/A",
         "id": "successfactors:1448792100",
         "url": "https://careers.nypa.gov/job/Lewiston-Mechanical-Engineering-Intern-NY-14092/1448792100/",
-        "location": "Lewiston, NY, US, 14092"
+        "location": "Lewiston, NY, US, 14092",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Sustainability Intern",
         "date": "N/A",
         "id": "successfactors:1448790200",
         "url": "https://careers.nypa.gov/job/White-Plains-Sustainability-Intern-NY-10601/1448790200/",
-        "location": "White Plains"
+        "location": "White Plains",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Reliability, Standards and Compliance Intern",
         "date": "N/A",
         "id": "successfactors:1448791000",
         "url": "https://careers.nypa.gov/job/White-Plains-Reliability%2C-Standards-and-Compliance-Intern-NY-10601/1448791000/",
-        "location": "White Plains"
+        "location": "White Plains",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Operations Planning Intern",
         "date": "N/A",
         "id": "successfactors:1448793300",
         "url": "https://careers.nypa.gov/job/Marcy-Operations-Planning-Intern-IA/1448793300/",
-        "location": "Marcy"
+        "location": "Marcy",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Digital Transformation Office Intern",
         "date": "N/A",
         "id": "successfactors:1448788700",
         "url": "https://careers.nypa.gov/job/White-Plains-Digital-Transformation-Office-Intern-NY-10601/1448788700/",
-        "location": "White Plains"
+        "location": "White Plains",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Stakeholder Engagement and Strategic Partnerships Intern",
         "date": "N/A",
         "id": "successfactors:1448789000",
         "url": "https://careers.nypa.gov/job/White-Plains-Stakeholder-Engagement-and-Strategic-Partnerships-Intern-NY-10601/1448789000/",
-        "location": "White Plains"
+        "location": "White Plains",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f AI Engineer Intern",
         "date": "N/A",
         "id": "successfactors:1448789900",
         "url": "https://careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900/",
-        "location": "White Plains"
+        "location": "White Plains",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Strategic Supply Management Intern",
         "date": "N/A",
         "id": "successfactors:1448790100",
         "url": "https://careers.nypa.gov/job/White-Plains-Strategic-Supply-Management-Intern-NY-10601/1448790100/",
-        "location": "White Plains"
+        "location": "White Plains",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Engineering Project Management Intern",
         "date": "N/A",
         "id": "successfactors:1448790300",
         "url": "https://careers.nypa.gov/job/White-Plains-Engineering-Project-Management-Intern-NY-10601/1448790300/",
-        "location": "White Plains"
+        "location": "White Plains",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Data Management Intern",
         "date": "N/A",
         "id": "successfactors:1448789800",
         "url": "https://careers.nypa.gov/job/White-Plains-Data-Management-Intern-NY-10601/1448789800/",
-        "location": "White Plains"
+        "location": "White Plains",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Power Contracts, Allocations, and Compliance Intern",
         "date": "N/A",
         "id": "successfactors:1448790800",
         "url": "https://careers.nypa.gov/job/White-Plains-Power-Contracts%2C-Allocations%2C-and-Compliance-Intern-NY-10601/1448790800/",
-        "location": "White Plains"
+        "location": "White Plains",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Operations Engineering Intern",
         "date": "N/A",
         "id": "successfactors:1448793200",
         "url": "https://careers.nypa.gov/job/Marcy-Operations-Engineering-Intern-IA/1448793200/",
-        "location": "Marcy"
+        "location": "Marcy",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Technical Services Intern",
         "date": "N/A",
         "id": "successfactors:1448792600",
         "url": "https://careers.nypa.gov/job/Gilboa-Technical-Services-Intern-IN/1448792600/",
-        "location": "Gilboa"
+        "location": "Gilboa",
+        "closed": "2027-01-01"
       }
     ],
     "New York State agencies - internships (StateJobsNY)": [
@@ -24534,7 +24579,8 @@
         "title": "\u2b50\ufe0f Student Assistant - Sustainability",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=229783",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=229783"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=229783",
+        "closed": "2027-01-01"
       },
       {
         "title": "Engineer Trainee/Assistant Engineer (Civil/Transportation) NY HELPS Reg 5 Design Const Planning Traffic",
@@ -24552,7 +24598,8 @@
         "title": "Engineer Trainee/Assistant Engineer (Civil/Transportation) NY HELPS Region 6 Steuben",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=228919",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=228919"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=228919",
+        "closed": "2027-01-01"
       },
       {
         "title": "Engineer Trainee/Assistant Engineer (Civil) NY HELPS",
@@ -24570,43 +24617,50 @@
         "title": "Engineer Trainee/Assistant Engineer (Civil/Transportation), NY HELPS, Region 3",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=228779",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=228779"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=228779",
+        "closed": "2027-01-01"
       },
       {
         "title": "Engineer Trainee/Assistant Engineer (Civil), NY HELPS, Region 3",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=228782",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=228782"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=228782",
+        "closed": "2027-01-01"
       },
       {
         "title": "Engineering Technician Trainee/Senior Engineering Technician (NY HELPS) Region 3",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=228787",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=228787"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=228787",
+        "closed": "2027-01-01"
       },
       {
         "title": "Engineering Technician Trainee/Senior Engineering Technician (NY HELPS) Region 3",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=228788",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=228788"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=228788",
+        "closed": "2027-01-01"
       },
       {
         "title": "Traffic Systems Technician 1/Trainee 2/Trainee 1 (NY HELPS) - Region 3",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=228525",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=228525"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=228525",
+        "closed": "2027-01-01"
       },
       {
         "title": "Engineer Trainee/Assistant Engineer (Civil/Transportation) NY HELPS - Region 7",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=227652",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=227652"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=227652",
+        "closed": "2027-01-01"
       },
       {
         "title": "Engineering Technician Trainee / Senior Engineering Technician (NY HELPS) - Region 7",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=227673",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=227673"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=227673",
+        "closed": "2027-01-01"
       },
       {
         "title": "Engineer Trainee/Assistant Engineer (Civil/Transportation) R9 NYHELPS",
@@ -24631,703 +24685,820 @@
         "title": "Traffic Systems Technician 1/Trainee 2/Trainee 1 (NY HELPS) - Region 10",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=224619",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=224619"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=224619",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Student Assistant (Region 3 Fleet Administration)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=222638",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=222638"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=222638",
+        "closed": "2027-01-01"
       },
       {
         "title": "Bridge Repair Assistant/Trainee 1/Trainee 2 (Region 5 Cattaraugus & Chautauqua Counties)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=222549",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=222549"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=222549",
+        "closed": "2027-01-01"
       },
       {
         "title": "Bridge Repair Assistant/Trainee 1/Trainee 2 (Region 5 Erie & Niagara Counties)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=222496",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=222496"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=222496",
+        "closed": "2027-01-01"
       },
       {
         "title": "Bridge Repair Assistant Trainee 1/Trainee 2/Bridge Repair Assistant 1 (Region7)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=221293",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=221293"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=221293",
+        "closed": "2027-01-01"
       },
       {
         "title": "Bridge Repair Assistant / Trainee 1 / Trainee 2 (Region 2 - Oneida)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=212446",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=212446"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=212446",
+        "closed": "2027-01-01"
       },
       {
         "title": "Bridge Repair Assistant / Trainee 1 / Trainee 2 (Region 2 - Utica)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=212442",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=212442"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=212442",
+        "closed": "2027-01-01"
       },
       {
         "title": "Bridge Repair Assistant / Trainee 1 / Trainee 2 (Region 2 - Canajoharie)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=212445",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=212445"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=212445",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (R5 Chautauqua Co) PERMANENT",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=208363",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=208363"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=208363",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (R5 Chautauqua Co) TEMPORARY",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=208399",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=208399"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=208399",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (R5 North Erie Co) TEMPORARY",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=208286",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=208286"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=208286",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (R5 North Erie Co) PERMANENT",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=208231",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=208231"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=208231",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (R5 South Erie Co) TEMPORARY",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=208139",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=208139"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=208139",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (R5 South Erie Co) PERMANENT",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=208093",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=208093"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=208093",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (R5 Niagara Co) TEMPORARY",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207865",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207865"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207865",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (R5 Niagara Co) PERMANENT",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207619",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207619"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207619",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Region 8 - Columbia County)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207615",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207615"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207615",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Region 8 - Columbia County) - TEMP",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207634",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207634"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207634",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Region 8 - Dutchess County)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207617",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207617"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207617",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Region 8 - Dutchess County) - TEMP",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207635",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207635"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207635",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Region 8 - Ulster County)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207629",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207629"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207629",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Region 8 - Ulster County) - TEMP",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207640",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207640"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207640",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Region 8 - Northern Westchester County)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207630",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207630"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207630",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Region 8 - Southern Westchester County)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207632",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207632"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207632",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Region 8 - Northern Westchester County) - TEMP",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207641",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207641"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207641",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Region 8 - Southern Westchester County) - TEMP",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207642",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207642"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207642",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Region 8 - Rockland County)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207628",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207628"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207628",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Region 8 - Rockland County) - TEMP",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207639",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207639"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207639",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Region 8 - Eastern Orange County)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207625",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207625"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207625",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Region 8 - Western Orange County)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207626",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207626"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207626",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Region 8 - Eastern Orange County) - TEMP",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207637",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207637"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207637",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Region 8 - Western Orange County) - TEMP",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207638",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207638"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207638",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Region 8 - Putnam County)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207622",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207622"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207622",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Region 8 - Putnam County) - TEMP",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207636",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207636"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207636",
+        "closed": "2027-01-01"
       },
       {
         "title": "Bridge Repair Assistant Trainee 1/Trainee 2/Bridge Repair Assistant 1 (Region7)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207312",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207312"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207312",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Student Assistant Region 4",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207210",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207210"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207210",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Student Assistant (Region 6 Fleet Administration)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206850",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206850"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206850",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Student Assistant (Region 9 Fleet Administration)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206872",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206872"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206872",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Region 6 Yates Co.) Temporary",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206715",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206715"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206715",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Region 6 Yates Co.) Permanent",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206717",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206717"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206717",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker 1/ Trainee 1/ Trainee 2 (Region 9 - Tioga) Temp",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206765",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206765"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206765",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker 1/ Trainee 1/ Trainee 2 (Region 9 - Tioga)Permanent",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206774",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206774"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206774",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker 1/ Trainee 1/ Trainee 2 (Region 9 - Sullivan) Temp",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206762",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206762"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206762",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker 1/ Trainee 1/ Trainee 2 (Region 9 - Sullivan) Perm",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206763",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206763"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206763",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker 1/Highway Maintenance Worker Trainee 1/Highway Maintenance Worker Trainee 2 (Region 4- Wyoming County- Permanent)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206836",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206836"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206836",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Highway Maintenance Worker 1/Highway Maintenance Worker Trainee 1/Highway Maintenance Worker Trainee 2 (Region 4- Wyoming County- Temporary)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206838",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206838"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206838",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker 1/Highway Maintenance Worker Trainee 1/Highway Maintenance Worker Trainee 2 (Region 4- Wayne County- Permanent)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206816",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206816"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206816",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Highway Maintenance Worker 1/Highway Maintenance Worker Trainee 1/Highway Maintenance Worker Trainee 2 (Region 4- Wayne County- Temporary",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206823",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206823"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206823",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Region 6 Schuyler Co.) Temporary",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206705",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206705"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206705",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Region 6 Schuyler Co.) Permanent",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206710",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206710"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206710",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker 1/ Trainee 1/ Trainee 2 (Region 9 - Schoharie/Delaware No) Temp",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206756",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206756"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206756",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker 1/ Trainee 1/ Trainee 2 (Region 9 - Schoharie/Delaware No) Perm",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206757",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206757"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206757",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker 1/ Trainee 1/ Trainee 2 (Region 9 - Otsego)Perm",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206766",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206766"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206766",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker 1/ Trainee 1/ Trainee 2 (Region 9 - Otsego) Temp",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206768",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206768"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206768",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker 1/Highway Maintenance Worker Trainee 1/Highway Maintenance Worker Trainee 2 (Region 4- Orleans County- Permanent)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206834",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206834"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206834",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Highway Maintenance Worker 1/Highway Maintenance Worker Trainee 1/Highway Maintenance Worker Trainee 2 (Region 4- Orleans County- Temporary)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206835",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206835"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206835",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker 1/Highway Maintenance Worker Trainee 1/Highway Maintenance Worker Trainee 2 (Region 4- Ontario County- Permanent)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206826",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206826"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206826",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Highway Maintenance Worker 1/Highway Maintenance Worker Trainee 1/Highway Maintenance Worker Trainee 2 (Region 4- Ontario County- Temporary)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206827",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206827"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206827",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Highway Maintenance Worker 1/ Trainee 1/ Trainee 2 (Region 9 - Chenango) Temporary",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206743",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206743"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206743",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker 1/ Trainee 1/ Trainee 2 (Region 9 - Chenango) Perm",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206746",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206746"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206746",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Region 6 Chemung Co.) Temporary",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206672",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206672"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206672",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Region 6 Chemung Co.) Permanent",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206680",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206680"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206680",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker 1/ Trainee 1/ Trainee 2 (Region 9 - Delaware South) Temp",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206752",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206752"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206752",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker 1/ Trainee 1/ Trainee 2 (Region 9 - Delaware South) Perm",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206754",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206754"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206754",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker 1/ Trainee 1/ Trainee 2 (Region 9 - Broome) Permanent",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206727",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206727"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206727",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Highway Maintenance Worker 1/ Trainee 1/ Trainee 2 (Region 9 - Broome) Temporary",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206732",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206732"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206732",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker 1/Trainee1/Trainee2 (Oneida County - Permanent)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206647",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206647"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206647",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker 1/Trainee1/Trainee2 (Oneida County - Temporary)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206682",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206682"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206682",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Student Assistant (Fleet) - Region 2",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206749",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206749"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206749",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker 1/Trainee1/Trainee2 (Montgomery County - Permanent)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206659",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206659"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206659",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker 1/Trainee1/Trainee2 (Montgomery County - Temporary)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206689",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206689"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206689",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker 1/Highway Maintenance Worker Trainee 1/Highway Maintenance Worker Trainee 2 (Region 4- Livingston County- Permanent)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206807",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206807"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206807",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Highway Maintenance Worker 1/Highway Maintenance Worker Trainee 1/Highway Maintenance Worker Trainee 2 (Region 4- Livingston County- Temporary)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206810",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206810"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206810",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker 1/Trainee1/Trainee2 (Madison County - Permanent)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206661",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206661"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206661",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker 1/Trainee1/Trainee2 (Madison County - Temporary)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206690",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206690"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206690",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker 1/Highway Maintenance Worker Trainee 1/Highway Maintenance Worker Trainee 2 (Region 4- Monroe County- Permanent)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206800",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206800"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206800",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Highway Maintenance Worker 1/Highway Maintenance Worker Trainee 1/Highway Maintenance Worker Trainee 2 (Region 4- Monroe County- Temporary)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206804",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206804"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206804",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker 1/Highway Maintenance Worker Trainee 1/Highway Maintenance Worker Trainee 2 (Region 4- Genesee County- Permanent)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206831",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206831"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206831",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Highway Maintenance Worker 1/Highway Maintenance Worker Trainee 1/Highway Maintenance Worker Trainee 2 (Region 4- Genesee County- Temporary)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206832",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206832"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206832",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker 1/Trainee1/Trainee2 (Fulton County - Permanent)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206658",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206658"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206658",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker 1/Trainee1/Trainee2 (Fulton County - Temporary)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206688",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206688"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206688",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker 1/Trainee1/Trainee2 (Herkimer County - Permanent)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206651",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206651"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206651",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker 1/Trainee1/Trainee2 (Herkimer County - Temporary)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206684",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206684"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206684",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker 1/Trainee1/Trainee2 (Hamilton County - Permanent)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206655",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206655"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206655",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker 1/Trainee1/Trainee2 (Hamilton County - Temporary)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206686",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206686"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206686",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Essex County)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206563",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206563"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206563",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Essex County Temporary)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206592",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206592"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206592",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1(R7-Franklin County)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206558",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206558"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206558",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1(R7-Franklin County)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206560",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206560"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206560",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1(R7-Lewis County)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206564",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206564"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206564",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1(R7-Lewis County)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206567",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206567"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206567",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1(R7-Jefferson County)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206561",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206561"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206561",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1(R7-Jefferson County)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206562",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206562"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206562",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Region 6 Allegany Co.) Temporary",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206530",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206530"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206530",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Region 6 Allegany Co.) Permanent",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206578",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206578"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206578",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1(R7-Clinton County)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206555",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206555"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206555",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1(R7-Clinton County)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206557",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206557"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206557",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Region 6 Steuben Co.) Temporary",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206525",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206525"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206525",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Region 6 Steuben Co.) Permanent",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206583",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206583"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206583",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1(R7-St. Lawrence County)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206568",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206568"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206568",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1(R7-St. Lawrence County)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206569",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206569"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206569",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Region 1)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206571",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206571"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206571",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1 (Region 1 Temporary)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206585",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206585"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206585",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1, Region 3 (Seneca County)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206300",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206300"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206300",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1, Region 3 (Seneca County), Temporary",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206301",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206301"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206301",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1, Region 3 (Tompkins County)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206302",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206302"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206302",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1, Region 3 (Tompkins County), Temporary",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206304",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206304"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206304",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1, Region 3 (Oswego County)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206295",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206295"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206295",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1, Region 3 (Oswego County), Temporary",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206296",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206296"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206296",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1, Region 3 (Cortland County)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206292",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206292"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206292",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1, Region 3 (Cortland County), Temporary",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206293",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206293"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206293",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1, Region 3 (Cayuga County)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206290",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206290"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206290",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1, Region 3 (Cayuga County), Temporary",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206291",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206291"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206291",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1, Region 3 (East Onondaga County)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206305",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206305"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206305",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1, Region 3 (East Onondaga County), Temporary",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206306",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206306"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206306",
+        "closed": "2027-01-01"
       },
       {
         "title": "Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1, Region 3 (West Onondaga County)",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206308",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206308"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206308",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Highway Maintenance Worker Trainee 1/Trainee 2/Highway Maintenance Worker 1, Region 3 (West Onondaga County), Temporary",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206309",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206309"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206309",
+        "closed": "2027-01-01"
       },
       {
         "title": "Environmental Specialist 1/Trainee 2/Trainee 1 (NY HELPS) Region 5 Design",
@@ -27401,14 +27572,16 @@
         "date": "N/A",
         "id": "neogov:5386092",
         "url": "https://www.governmentjobs.com/careers/sdcounty/jobs/5386092/deputy-sheriff-cadet-26574707",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Deputy Sheriff Cadet-Detentions/Court Services-26579707",
         "date": "N/A",
         "id": "neogov:5386895",
         "url": "https://www.governmentjobs.com/careers/sdcounty/jobs/5386895/deputy-sheriff-cadet-detentions-court-services-26579707",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Digital Media Intern (Student Worker)-26090509UDM",
@@ -27445,6 +27618,20 @@
         "date": "N/A",
         "id": "neogov:5157780",
         "url": "https://www.governmentjobs.com/careers/sdcounty/jobs/5157780/student-worker-25090512-undergraduate-graduate-tech-and-high-school",
+        "location": "San Diego, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Deputy Sheriff Cadet-Detentions/Court Services-27579701",
+        "date": "2027-01-01",
+        "id": "neogov:5578494",
+        "url": "https://www.governmentjobs.com/careers/sdcounty/jobs/5578494/deputy-sheriff-cadet-detentions-court-services-27579701",
+        "location": "San Diego, CA"
+      },
+      {
+        "title": "Sheriff's Emergency Services Trainee-27282001",
+        "date": "2027-01-01",
+        "id": "neogov:5578507",
+        "url": "https://www.governmentjobs.com/careers/sdcounty/jobs/5578507/sheriffs-emergency-services-trainee-27282001",
         "location": "San Diego, CA"
       }
     ],
@@ -37925,14 +38112,16 @@
         "date": "N/A",
         "id": "neogov:5336010",
         "url": "https://www.governmentjobs.com/careers/saccity/jobs/5336010/assistant-pool-manager",
-        "location": "Sacramento, CA"
+        "location": "Sacramento, CA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Associate Civil Engineer (Funding and Project Development)",
         "date": "N/A",
         "id": "neogov:5530156",
         "url": "https://www.governmentjobs.com/careers/saccity/jobs/5530156/associate-civil-engineer-funding-and-project-development",
-        "location": "Sacramento, CA"
+        "location": "Sacramento, CA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Building Inspector I (Building)",
@@ -37947,21 +38136,24 @@
         "date": "N/A",
         "id": "neogov:5369625",
         "url": "https://www.governmentjobs.com/careers/saccity/jobs/5369625/building-monitor",
-        "location": "Sacramento, CA"
+        "location": "Sacramento, CA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Cashier - Aquatics",
         "date": "N/A",
         "id": "neogov:5336047",
         "url": "https://www.governmentjobs.com/careers/saccity/jobs/5336047/cashier-aquatics",
-        "location": "Sacramento, CA"
+        "location": "Sacramento, CA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Chief Park Ranger",
         "date": "N/A",
         "id": "neogov:5464283",
         "url": "https://www.governmentjobs.com/careers/saccity/jobs/5464283/chief-park-ranger",
-        "location": "Sacramento, CA"
+        "location": "Sacramento, CA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Crew Leader (Landscape & Learning, Spring)",
@@ -38013,7 +38205,8 @@
         "date": "N/A",
         "id": "neogov:5463169",
         "url": "https://www.governmentjobs.com/careers/saccity/jobs/5463169/fire-assistant-chief",
-        "location": "Sacramento, CA"
+        "location": "Sacramento, CA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Information Technology Trainee (Public Safety)",
@@ -38035,7 +38228,8 @@
         "date": "N/A",
         "id": "neogov:5336123",
         "url": "https://www.governmentjobs.com/careers/saccity/jobs/5336123/lifeguard",
-        "location": "Sacramento, CA"
+        "location": "Sacramento, CA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Marina Aide",
@@ -38078,7 +38272,8 @@
         "date": "N/A",
         "id": "neogov:5441566",
         "url": "https://www.governmentjobs.com/careers/saccity/jobs/5441566/plant-operator-water-production",
-        "location": "Sacramento, CA"
+        "location": "Sacramento, CA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Plumber",
@@ -38114,7 +38309,8 @@
         "date": "N/A",
         "id": "neogov:5336068",
         "url": "https://www.governmentjobs.com/careers/saccity/jobs/5336068/pool-manager",
-        "location": "Sacramento, CA"
+        "location": "Sacramento, CA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Program Specialist",
@@ -38129,22 +38325,23 @@
         "date": "N/A",
         "id": "neogov:5535687",
         "url": "https://www.governmentjobs.com/careers/saccity/jobs/5535687/program-specialist-shelter-operations-manager",
-        "location": "Sacramento, CA",
-        "closed": "2026-12-31"
+        "location": "Sacramento, CA"
       },
       {
         "title": "Recreation Aide",
         "date": "N/A",
         "id": "neogov:5311307",
         "url": "https://www.governmentjobs.com/careers/saccity/jobs/5311307/recreation-aide",
-        "location": "Sacramento, CA"
+        "location": "Sacramento, CA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Recreation Aide (Older Adults)",
         "date": "N/A",
         "id": "neogov:5345864",
         "url": "https://www.governmentjobs.com/careers/saccity/jobs/5345864/recreation-aide-older-adults",
-        "location": "Sacramento, CA"
+        "location": "Sacramento, CA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Senior Budget Analyst",
@@ -38159,14 +38356,16 @@
         "date": "N/A",
         "id": "neogov:5443261",
         "url": "https://www.governmentjobs.com/careers/saccity/jobs/5443261/senior-deputy-city-attorney",
-        "location": "Sacramento, CA"
+        "location": "Sacramento, CA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Senior Lifeguard",
         "date": "N/A",
         "id": "neogov:5336092",
         "url": "https://www.governmentjobs.com/careers/saccity/jobs/5336092/senior-lifeguard",
-        "location": "Sacramento, CA"
+        "location": "Sacramento, CA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Senior Personnel Analyst",
@@ -38197,15 +38396,15 @@
         "date": "N/A",
         "id": "neogov:5186430",
         "url": "https://www.governmentjobs.com/careers/saccity/jobs/5186430/supervising-surveyor",
-        "location": "Sacramento, CA",
-        "closed": "2026-12-18"
+        "location": "Sacramento, CA"
       },
       {
         "title": "Tree Pruner II (Eligible for up to $1,000 in bonuses)",
         "date": "N/A",
         "id": "neogov:5182004",
         "url": "https://www.governmentjobs.com/careers/saccity/jobs/5182004/tree-pruner-ii-eligible-for-up-to-1-000-in-bonuses",
-        "location": "Sacramento, CA"
+        "location": "Sacramento, CA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Utilities Operations and Maintenance Leadworker (Drainage Ops CIP Support)",
@@ -38228,7 +38427,8 @@
         "date": "N/A",
         "id": "neogov:5441638",
         "url": "https://www.governmentjobs.com/careers/saccity/jobs/5441638/utility-worker",
-        "location": "Sacramento, CA"
+        "location": "Sacramento, CA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Water Conservation Representative",
@@ -38315,6 +38515,20 @@
         "date": "2026-12-30",
         "id": "neogov:5590258",
         "url": "https://www.governmentjobs.com/careers/saccity/jobs/5590258/building-maintenance-worker",
+        "location": "Sacramento, CA"
+      },
+      {
+        "title": "Administrative Analyst",
+        "date": "2027-01-01",
+        "id": "neogov:5590751",
+        "url": "https://www.governmentjobs.com/careers/saccity/jobs/5590751/administrative-analyst",
+        "location": "Sacramento, CA"
+      },
+      {
+        "title": "Senior Deputy City Attorney (Litigation)",
+        "date": "2027-01-01",
+        "id": "neogov:5592903",
+        "url": "https://www.governmentjobs.com/careers/saccity/jobs/5592903/senior-deputy-city-attorney-litigation",
         "location": "Sacramento, CA"
       }
     ],
@@ -47781,8 +47995,7 @@
         "date": "2026-12-15",
         "id": "neogov:5581540",
         "url": "https://www.governmentjobs.com/careers/loudoun/jobs/5581540/summer-camp-leader-daze-and-fest",
-        "location": "Leesburg, VA",
-        "closed": "2026-12-30"
+        "location": "Leesburg, VA"
       },
       {
         "title": "Summer Lifeguard I & II",
@@ -47803,14 +48016,16 @@
         "date": "2026-12-17",
         "id": "neogov:5584917",
         "url": "https://www.governmentjobs.com/careers/loudoun/jobs/5584917/summer-assistant-manager-outdoor-pools",
-        "location": "Leesburg, VA"
+        "location": "Leesburg, VA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Summer Recreation Aide - Outdoor Pools",
         "date": "2026-12-17",
         "id": "neogov:5584861",
         "url": "https://www.governmentjobs.com/careers/loudoun/jobs/5584861/summer-recreation-aide-outdoor-pools",
-        "location": "Leesburg, VA"
+        "location": "Leesburg, VA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Summer Camp Leader - Recreation & Community Centers",
@@ -51067,133 +51282,152 @@
         "date": "N/A",
         "id": "workday:R5025887",
         "url": "https://clark.wd503.myworkdayjobs.com/ShirleyExternal/job/New-Kent-VA/Carpenter--Structural-_R5025887",
-        "location": "New Kent, VA; Chesterfield, VA; Richmond, VA"
+        "location": "New Kent, VA; Chesterfield, VA; Richmond, VA",
+        "closed": "2027-01-01"
       },
       {
         "title": "CDL Water Truck Driver",
         "date": "N/A",
         "id": "workday:R5025886",
         "url": "https://clark.wd503.myworkdayjobs.com/ShirleyExternal/job/Bristow-VA/CDL-Water-Truck-Driver_R5025886",
-        "location": "Manassas, VA; Bristow, VA; Centreville, VA; Fairfax, VA"
+        "location": "Manassas, VA; Bristow, VA; Centreville, VA; Fairfax, VA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Grade / General Foreman",
         "date": "N/A",
         "id": "workday:R5025885",
         "url": "https://clark.wd503.myworkdayjobs.com/ShirleyExternal/job/Northern-Virginia/Grade---General-Foreman_R5025885",
-        "location": "Strasburg, VA; Fairfax, VA; Spotsylvania County, VA; Northern Virginia"
+        "location": "Strasburg, VA; Fairfax, VA; Spotsylvania County, VA; Northern Virginia",
+        "closed": "2027-01-01"
       },
       {
         "title": "Technician (Heavy Equipment)",
         "date": "N/A",
         "id": "workday:R5025884",
         "url": "https://clark.wd503.myworkdayjobs.com/ShirleyExternal/job/Spotsylvania-County-VA/Technician--Heavy-Equipment-_R5025884",
-        "location": "Spotsylvania County, VA"
+        "location": "Spotsylvania County, VA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Carpenter (Structural)",
         "date": "N/A",
         "id": "workday:R5025883",
         "url": "https://clark.wd503.myworkdayjobs.com/ShirleyExternal/job/Lorton-VA/Carpenter--Structural-_R5025883",
-        "location": "Strasburg, VA; Fairfax, VA; Lorton, VA; Northern Virginia"
+        "location": "Strasburg, VA; Fairfax, VA; Lorton, VA; Northern Virginia",
+        "closed": "2027-01-01"
       },
       {
         "title": "Utility Foreman",
         "date": "N/A",
         "id": "workday:R5025882",
         "url": "https://clark.wd503.myworkdayjobs.com/ShirleyExternal/job/Richmond-VA/Utility-Foreman_R5025882",
-        "location": "Richmond, VA; Louisa, VA; New Kent, VA; Chesterfield, VA"
+        "location": "Richmond, VA; Louisa, VA; New Kent, VA; Chesterfield, VA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Pipelayer",
         "date": "N/A",
         "id": "workday:R5025881",
         "url": "https://clark.wd503.myworkdayjobs.com/ShirleyExternal/job/Richmond-VA/Pipelayer_R5025881",
-        "location": "New Kent, VA; Chesterfield, VA; Richmond, VA"
+        "location": "New Kent, VA; Chesterfield, VA; Richmond, VA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Grade / General Foreman",
         "date": "N/A",
         "id": "workday:R5025880",
         "url": "https://clark.wd503.myworkdayjobs.com/ShirleyExternal/job/New-Kent-VA/Grade---General-Foreman_R5025880",
-        "location": "New Kent, VA; Richmond Office; Richmond, VA"
+        "location": "New Kent, VA; Richmond Office; Richmond, VA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Vacuum Truck Driver",
         "date": "N/A",
         "id": "workday:R5025879",
         "url": "https://clark.wd503.myworkdayjobs.com/ShirleyExternal/job/Richmond-VA/Vacuum-Truck-Driver_R5025879",
-        "location": "Richmond, VA; Hampton, VA; New Kent, VA; Chesterfield, VA"
+        "location": "Richmond, VA; Hampton, VA; New Kent, VA; Chesterfield, VA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Fuel Truck Driver",
         "date": "N/A",
         "id": "workday:R5025878",
         "url": "https://clark.wd503.myworkdayjobs.com/ShirleyExternal/job/Louisa-VA/Fuel-Truck-Driver_R5025878",
-        "location": "Louisa, VA; New Kent, VA; Sandstone, VA"
+        "location": "Louisa, VA; New Kent, VA; Sandstone, VA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Structural / Concrete Foreman",
         "date": "N/A",
         "id": "workday:R5025877",
         "url": "https://clark.wd503.myworkdayjobs.com/ShirleyExternal/job/New-Kent-VA/Structural---Concrete-Foreman_R5025877",
-        "location": "Louisa, VA; New Kent, VA; Chesterfield, VA; Sandstone, VA"
+        "location": "Louisa, VA; New Kent, VA; Chesterfield, VA; Sandstone, VA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Utility Foreman",
         "date": "N/A",
         "id": "workday:R5025876",
         "url": "https://clark.wd503.myworkdayjobs.com/ShirleyExternal/job/Northern-Virginia/Utility-Foreman_R5025876",
-        "location": "Strasburg, VA; Fairfax, VA; Spotsylvania County, VA; Northern Virginia"
+        "location": "Strasburg, VA; Fairfax, VA; Spotsylvania County, VA; Northern Virginia",
+        "closed": "2027-01-01"
       },
       {
         "title": "Pipelayer",
         "date": "N/A",
         "id": "workday:R5025875",
         "url": "https://clark.wd503.myworkdayjobs.com/ShirleyExternal/job/Northern-Virginia/Pipelayer_R5025875",
-        "location": "Strasburg, VA; Bristow, VA; Spotsylvania County, VA; Manassas, VA; Leesburg, VA; Fairfax, VA; Northern Virginia"
+        "location": "Strasburg, VA; Bristow, VA; Spotsylvania County, VA; Manassas, VA; Leesburg, VA; Fairfax, VA; Northern Virginia",
+        "closed": "2027-01-01"
       },
       {
         "title": "Carpenter (Structural)",
         "date": "N/A",
         "id": "workday:R5025874",
         "url": "https://clark.wd503.myworkdayjobs.com/ShirleyExternal/job/Lorton-VA/Carpenter--Structural-_R5025874",
-        "location": "Strasburg, VA; Fairfax, VA; Lorton, VA; Northern Virginia"
+        "location": "Strasburg, VA; Fairfax, VA; Lorton, VA; Northern Virginia",
+        "closed": "2027-01-01"
       },
       {
         "title": "Technician (Heavy Equipment)",
         "date": "N/A",
         "id": "workday:R5025873",
         "url": "https://clark.wd503.myworkdayjobs.com/ShirleyExternal/job/Richmond-VA/Technician--Heavy-Equipment-_R5025873",
-        "location": "New Kent, VA; Richmond, VA"
+        "location": "New Kent, VA; Richmond, VA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Loader Operator (RT & TK)",
         "date": "N/A",
         "id": "workday:R5025872",
         "url": "https://clark.wd503.myworkdayjobs.com/ShirleyExternal/job/Fredericksburg-VA/Loader-Operator--RT---TK-_R5025872",
-        "location": "Strasburg, VA; Fredericksburg, VA; Fairfax, VA; Spotsylvania County, VA"
+        "location": "Strasburg, VA; Fredericksburg, VA; Fairfax, VA; Spotsylvania County, VA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Loader Operator (RT & TK)",
         "date": "N/A",
         "id": "workday:R5025871",
         "url": "https://clark.wd503.myworkdayjobs.com/ShirleyExternal/job/Richmond-VA/Loader-Operator--RT---TK-_R5025871",
-        "location": "Richmond, VA; Louisa, VA; New Kent, VA; Chesterfield, VA"
+        "location": "Richmond, VA; Louisa, VA; New Kent, VA; Chesterfield, VA",
+        "closed": "2027-01-01"
       },
       {
         "title": "CDL Water Truck Driver",
         "date": "N/A",
         "id": "workday:R5025865",
         "url": "https://clark.wd503.myworkdayjobs.com/ShirleyExternal/job/Richmond-VA/CDL-Water-Truck-Driver_R5025865",
-        "location": "Richmond, VA; Louisa, VA; New Kent, VA; Sandstone, VA"
+        "location": "Richmond, VA; Louisa, VA; New Kent, VA; Sandstone, VA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Excavator Operator",
         "date": "N/A",
         "id": "workday:R5025864",
         "url": "https://clark.wd503.myworkdayjobs.com/ShirleyExternal/job/26011S1---Construction-of-the-Route-7-and-Route-690-Interchange/Excavator-Operator_R5025864",
-        "location": "26011S1 - Construction of the Route 7 and Route 690 Interchange; Strasburg, VA; Bristow, VA; Fairfax, VA; Spotsylvania County, VA"
+        "location": "26011S1 - Construction of the Route 7 and Route 690 Interchange; Strasburg, VA; Bristow, VA; Fairfax, VA; Spotsylvania County, VA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Crane Operator",
@@ -51208,7 +51442,8 @@
         "date": "N/A",
         "id": "workday:R5025852",
         "url": "https://clark.wd503.myworkdayjobs.com/ShirleyExternal/job/Richmond-VA/Excavator-Operator_R5025852",
-        "location": "Richmond, VA; Hampton, VA; New Kent, VA; Chesterfield, VA"
+        "location": "Richmond, VA; Hampton, VA; New Kent, VA; Chesterfield, VA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Dump Truck Driver",
@@ -56788,7 +57023,8 @@
         "title": "Human Resources Operations and Analytics Specialist",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=227511",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=227511"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=227511",
+        "closed": "2027-01-01"
       }
     ],
     "Bertin Engineering": [
@@ -60388,7 +60624,8 @@
         "date": "N/A",
         "id": "neogov:5181830",
         "url": "https://www.governmentjobs.com/careers/santaclara/jobs/5181830/student-intern-level-ii",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Student Intern, Level III",
@@ -60403,8 +60640,7 @@
         "date": "N/A",
         "id": "neogov:5185778",
         "url": "https://www.governmentjobs.com/careers/santaclara/jobs/5185778/student-intern-level-iv",
-        "location": "San Jose, CA",
-        "closed": "2026-12-31"
+        "location": "San Jose, CA"
       },
       {
         "title": "Supervising Diagnostic Imaging Technologist",
@@ -60441,7 +60677,8 @@
         "date": "2026-12-16",
         "id": "neogov:5551153",
         "url": "https://www.governmentjobs.com/careers/santaclara/jobs/5551153/social-services-appeals-officer-promotional",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Licensed Clinical Supervisor",
@@ -75827,7 +76064,7 @@
   "failing": {
     "Commonwealth of Pennsylvania (PennDOT, DEP)": {
       "since": "2026-12-13",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=pabureau&sort=PositionTitle&isDescendingSort=false&page=18 (Caus"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=pabureau&sort=PositionTitle&isDescendingSort=false&page=11 (Caus"
     },
     "NV5": {
       "since": "2026-12-17",
@@ -76047,7 +76284,7 @@
     },
     "Los Angeles County (Public Works)": {
       "since": "2026-12-26",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=lacounty&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=lacounty&sort=PositionTitle&isDescendingSort=false&page=21 (Caus"
     },
     "GeoEngineers": {
       "since": "2026-12-29",
@@ -76113,33 +76350,17 @@
       "since": "2026-12-30",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lendlease.wd3.myworkdayjobs.com/wday/cxs/lendlease/lendleasecareers/jobs"
     },
-    "Sacramento County": {
-      "since": "2026-12-30",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sacramento&sort=PositionTitle&isDescendingSort=false&page=1 (Cau"
-    },
-    "Loudoun County VA": {
-      "since": "2026-12-31",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=loudoun&sort=PositionTitle&isDescendingSort=false&page=2 (Caused"
-    },
-    "Braun Intertec": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://braunintertec.wd5.myworkdayjobs.com/wday/cxs/braunintertec/BraunIntertecCareers/jobs"
-    },
     "Clark Construction": {
       "since": "2026-12-31",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://clark.wd503.myworkdayjobs.com/wday/cxs/clark/ClarkExternal/jobs"
     },
     "King County (Metro, Wastewater Treatment)": {
       "since": "2026-12-31",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=kingcounty&sort=PositionTitle&isDescendingSort=false&page=9 (Cau"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=kingcounty&sort=PositionTitle&isDescendingSort=false&page=2 (Cau"
     },
     "Wallace Montgomery": {
       "since": "2026-12-31",
       "error": "ValueError: No configsFromHost in Paycom portal page"
-    },
-    "City of Los Angeles (LADWP, LA Sanitation, Engineering, Port, LAWA)": {
-      "since": "2026-12-31",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=lacity&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
     },
     "County of Orange CA (OC Public Works)": {
       "since": "2026-12-31",
@@ -76149,17 +76370,9 @@
       "since": "2026-12-31",
       "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://mwra.applicantpro.com/jobs/"
     },
-    "San Diego County": {
-      "since": "2026-12-31",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sdcounty&sort=PositionTitle&isDescendingSort=false&page=10 (Caus"
-    },
     "Anchor Construction": {
       "since": "2026-12-31",
       "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://anchorconst.applicantpro.com/jobs/"
-    },
-    "City of Sacramento": {
-      "since": "2026-12-31",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=saccity&sort=PositionTitle&isDescendingSort=false&page=2 (Caused"
     },
     "Psomas": {
       "since": "2026-12-31",
@@ -76171,7 +76384,7 @@
     },
     "San Mateo County": {
       "since": "2026-12-31",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sanmateo&sort=PositionTitle&isDescendingSort=false&page=9 (Cause"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sanmateo&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
     },
     "Triad Engineering": {
       "since": "2026-12-31",
@@ -76180,10 +76393,6 @@
     "Albert A. Webb Associates": {
       "since": "2026-12-31",
       "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://webbassociates.applicantpro.com/jobs/"
-    },
-    "Santa Clara County": {
-      "since": "2026-12-31",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=santaclara&sort=PositionTitle&isDescendingSort=false&page=1 (Cau"
     },
     "EBA Engineering": {
       "since": "2026-12-31",
@@ -76209,22 +76418,6 @@
       "since": "2026-12-31",
       "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://lawrencelynch.applicantpro.com/jobs/"
     },
-    "Brookfield Properties": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://brookfield.wd5.myworkdayjobs.com/wday/cxs/brookfield/brookfieldproperties/jobs"
-    },
-    "City of Irvine": {
-      "since": "2026-12-31",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=irvine&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
-    },
-    "Bentley Systems": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bentleysystems.wd5.myworkdayjobs.com/wday/cxs/bentleysystems/bentley/jobs"
-    },
-    "Essential Utilities (Aqua, Peoples)": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://aquaamerica.wd5.myworkdayjobs.com/wday/cxs/aquaamerica/Essential_Careers/jobs"
-    },
     "Granite Construction": {
       "since": "2026-12-31",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://granite.wd1.myworkdayjobs.com/wday/cxs/granite/careers/jobs"
@@ -76232,22 +76425,6 @@
     "HITT Contracting": {
       "since": "2026-12-31",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hitt.wd503.myworkdayjobs.com/wday/cxs/hitt/HITT/jobs"
-    },
-    "Montrose Environmental": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://onterris.wd1.myworkdayjobs.com/wday/cxs/onterris/ONT/jobs"
-    },
-    "Prologis": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://prologis.wd5.myworkdayjobs.com/wday/cxs/prologis/Prologis_External_Careers/jobs"
-    },
-    "Simpson Strong-Tie": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://strongtie.wd1.myworkdayjobs.com/wday/cxs/strongtie/External/jobs"
-    },
-    "Skidmore, Owings & Merrill": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://som.wd5.myworkdayjobs.com/wday/cxs/som/External/jobs"
     },
     "Swinerton": {
       "since": "2026-12-31",
@@ -76261,255 +76438,12 @@
       "since": "2026-12-31",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://gi.wd1.myworkdayjobs.com/wday/cxs/gi/Global_Infrastructure/jobs"
     },
-    "Webcor": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://webcor.wd503.myworkdayjobs.com/wday/cxs/webcor/webcor/jobs"
-    },
-    "Cumming Group": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cumminggroup.wd1.myworkdayjobs.com/wday/cxs/cumminggroup/CMGI/jobs"
-    },
     "Tipping Structural Engineers": {
       "since": "2027-01-01",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='apply.tippingstructural.com', port=443): Max retries exceeded with url: /apply/openPositions.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='apply.t"
-    },
-    "AES": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://aes.wd1.myworkdayjobs.com/wday/cxs/aes/AES_US/jobs"
-    },
-    "Duke Energy": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://dukeenergy.wd1.myworkdayjobs.com/wday/cxs/dukeenergy/search/jobs"
-    },
-    "Freese and Nichols": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://freese.wd1.myworkdayjobs.com/wday/cxs/freese/Freese_Nichols_External/jobs"
-    },
-    "Metropolitan Washington Airports Authority (MWAA)": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mwaa.wd1.myworkdayjobs.com/wday/cxs/mwaa/MWAA/jobs"
-    },
-    "NYC School Construction Authority": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nycsca.wd1.myworkdayjobs.com/wday/cxs/nycsca/External_Career_Site/jobs"
-    },
-    "Wiss, Janney, Elstner Associates": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://wje.wd1.myworkdayjobs.com/wday/cxs/wje/Careers/jobs"
     }
   },
-  "pending_closures": {
-    "Con Edison": {
-      "since": "2027-01-01T07:32-05:00",
-      "keys": [
-        "oraclehcm:1000326",
-        "oraclehcm:10782",
-        "oraclehcm:10789",
-        "oraclehcm:11149"
-      ]
-    },
-    "New York Power Authority (NYPA)": {
-      "since": "2027-01-01T07:51-05:00",
-      "keys": [
-        "successfactors:1448788600",
-        "successfactors:1448788700",
-        "successfactors:1448788900",
-        "successfactors:1448789000",
-        "successfactors:1448789500",
-        "successfactors:1448789600",
-        "successfactors:1448789700",
-        "successfactors:1448789800",
-        "successfactors:1448789900",
-        "successfactors:1448790000",
-        "successfactors:1448790100",
-        "successfactors:1448790200",
-        "successfactors:1448790300",
-        "successfactors:1448790500",
-        "successfactors:1448790600",
-        "successfactors:1448790800",
-        "successfactors:1448790900",
-        "successfactors:1448791000",
-        "successfactors:1448791200",
-        "successfactors:1448791400",
-        "successfactors:1448791500",
-        "successfactors:1448792000",
-        "successfactors:1448792100",
-        "successfactors:1448792200",
-        "successfactors:1448792400",
-        "successfactors:1448792500",
-        "successfactors:1448792600",
-        "successfactors:1448792800",
-        "successfactors:1448792900",
-        "successfactors:1448793200",
-        "successfactors:1448793300",
-        "successfactors:1448793600",
-        "successfactors:1448793800",
-        "successfactors:1448793900"
-      ]
-    },
-    "NYSDOT (New York State Department of Transportation)": {
-      "since": "2027-01-01T07:52-05:00",
-      "keys": [
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206290",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206291",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206292",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206293",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206295",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206296",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206300",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206301",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206302",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206304",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206305",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206306",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206308",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206309",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206525",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206530",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206555",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206557",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206558",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206560",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206561",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206562",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206563",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206564",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206567",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206568",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206569",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206571",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206578",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206583",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206585",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206592",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206647",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206651",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206655",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206658",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206659",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206661",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206672",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206680",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206682",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206684",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206686",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206688",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206689",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206690",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206705",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206710",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206715",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206717",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206727",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206732",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206743",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206746",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206749",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206752",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206754",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206756",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206757",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206762",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206763",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206765",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206766",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206768",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206774",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206800",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206804",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206807",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206810",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206816",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206823",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206826",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206827",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206831",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206832",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206834",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206835",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206836",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206838",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206850",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=206872",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207210",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207312",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207615",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207617",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207619",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207622",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207625",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207626",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207628",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207629",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207630",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207632",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207634",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207635",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207636",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207637",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207638",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207639",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207640",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207641",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207642",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=207865",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=208093",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=208139",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=208231",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=208286",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=208363",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=208399",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=212442",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=212445",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=212446",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=221293",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=222496",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=222549",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=222638",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=224619",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=227652",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=227673",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=228525",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=228779",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=228782",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=228787",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=228788",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=228919",
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=229783"
-      ]
-    },
-    "Shirley Contracting": {
-      "since": "2027-01-01T08:12-05:00",
-      "keys": [
-        "workday:R5025852",
-        "workday:R5025864",
-        "workday:R5025865",
-        "workday:R5025871",
-        "workday:R5025872",
-        "workday:R5025873",
-        "workday:R5025874",
-        "workday:R5025875",
-        "workday:R5025876",
-        "workday:R5025877",
-        "workday:R5025878",
-        "workday:R5025879",
-        "workday:R5025880",
-        "workday:R5025881",
-        "workday:R5025882",
-        "workday:R5025883",
-        "workday:R5025884",
-        "workday:R5025885",
-        "workday:R5025886",
-        "workday:R5025887"
-      ]
-    },
-    "Battery Park City Authority": {
-      "since": "2027-01-01T08:12-05:00",
-      "keys": [
-        "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=227511"
-      ]
-    }
-  },
+  "pending_closures": {},
   "checked": {
     "Allan Myers": "2026-12-17",
     "American Water": "2027-01-01",
@@ -76597,7 +76531,7 @@
     "Mead & Hunt": "2026-12-17",
     "Metropolitan Water District of Southern California": "2026-12-17",
     "Metropolitan Water Reclamation District of Greater Chicago": "2027-01-01",
-    "Metropolitan Washington Airports Authority (MWAA)": "2026-12-31",
+    "Metropolitan Washington Airports Authority (MWAA)": "2027-01-01",
     "Michels": "2027-01-01",
     "Michael Baker International": "2027-01-01",
     "MBTA": "2027-01-01",
@@ -76628,10 +76562,10 @@
     "Related Companies": "2026-12-17",
     "RK&K": "2027-01-01",
     "RS&H": "2026-12-17",
-    "San Diego County": "2026-12-31",
+    "San Diego County": "2027-01-01",
     "SEPTA": "2027-01-01",
     "Skanska USA": "2026-12-17",
-    "Simpson Strong-Tie": "2026-12-31",
+    "Simpson Strong-Tie": "2027-01-01",
     "Sound Transit": "2027-01-01",
     "Southland Holdings": "2027-01-01",
     "Stanley Consultants": "2027-01-01",
@@ -76659,7 +76593,7 @@
     "Walter P Moore": "2026-12-17",
     "Tishman Speyer": "2027-01-01",
     "Westwood Professional Services": "2027-01-01",
-    "Webcor": "2026-12-31",
+    "Webcor": "2027-01-01",
     "WMATA (Washington Metro)": "2027-01-01",
     "Wood": "2027-01-01",
     "WSSC Water": "2027-01-01",
@@ -76686,9 +76620,9 @@
     "Callahan Construction Managers": "2027-01-01",
     "CBG Building Company": "2027-01-01",
     "City of Cambridge MA": "2027-01-01",
-    "City of Irvine": "2026-12-31",
+    "City of Irvine": "2027-01-01",
     "City of Pasadena": "2027-01-01",
-    "City of Sacramento": "2026-12-31",
+    "City of Sacramento": "2027-01-01",
     "Civil & Environmental Consultants": "2026-12-17",
     "Clark Pacific": "2027-01-01",
     "Clune Construction": "2027-01-01",
@@ -76768,7 +76702,7 @@
     "Moffatt & Nichol": "2027-01-01",
     "Monadnock Construction": "2027-01-01",
     "Morley Builders": "2027-01-01",
-    "Loudoun County VA": "2026-12-30",
+    "Loudoun County VA": "2027-01-01",
     "Nicholson Construction": "2027-01-01",
     "Ninyo & Moore": "2027-01-01",
     "OCTA (Orange County Transportation Authority)": "2027-01-01",
@@ -76877,7 +76811,7 @@
     "Foursquare ITP": "2027-01-01",
     "Freyer & Laureta": "2027-01-01",
     "Fuscoe Engineering": "2027-01-01",
-    "Santa Clara County": "2026-12-31",
+    "Santa Clara County": "2027-01-01",
     "Geo-Logic Associates": "2027-01-01",
     "Gall Zeidler Consultants": "2027-01-01",
     "Gilsanz Murray Steficek": "2027-01-01",
@@ -76976,26 +76910,26 @@
     "Yu & Associates": "2027-01-01",
     "Wallace Montgomery": "2026-12-31",
     "Autodesk": "2027-01-01",
-    "City of Los Angeles (LADWP, LA Sanitation, Engineering, Port, LAWA)": "2026-12-31",
-    "Wiss, Janney, Elstner Associates": "2026-12-31",
-    "Sacramento County": "2026-12-30",
+    "City of Los Angeles (LADWP, LA Sanitation, Engineering, Port, LAWA)": "2027-01-01",
+    "Wiss, Janney, Elstner Associates": "2027-01-01",
+    "Sacramento County": "2027-01-01",
     "Tipping Structural Engineers": "2026-12-31",
     "Geocomp": "2027-01-01",
-    "AES": "2026-12-31",
+    "AES": "2027-01-01",
     "Avangrid (Iberdrola group: NYSEG, RG&E, United Illuminating, Central Maine Power)": "2026-12-29",
-    "Duke Energy": "2026-12-31",
-    "Essential Utilities (Aqua, Peoples)": "2026-12-31",
-    "Freese and Nichols": "2026-12-31",
+    "Duke Energy": "2027-01-01",
+    "Essential Utilities (Aqua, Peoples)": "2027-01-01",
+    "Freese and Nichols": "2027-01-01",
     "HITT Contracting": "2026-12-31",
     "Lendlease": "2026-12-30",
-    "NYC School Construction Authority": "2026-12-31",
-    "Prologis": "2026-12-31",
-    "Braun Intertec": "2026-12-30",
+    "NYC School Construction Authority": "2027-01-01",
+    "Prologis": "2027-01-01",
+    "Braun Intertec": "2027-01-01",
     "Port of Oakland": "2027-01-01",
     "San Mateo County": "2026-12-31",
-    "Bentley Systems": "2026-12-31",
+    "Bentley Systems": "2027-01-01",
     "AtkinsRealis": "2026-12-29",
-    "Brookfield Properties": "2026-12-31",
+    "Brookfield Properties": "2027-01-01",
     "Clark Construction": "2026-12-31",
     "DPR Construction": "2026-12-29",
     "ERM": "2026-12-29",
@@ -77005,8 +76939,8 @@
     "HNTB": "2026-12-29",
     "Martin Marietta": "2026-12-29",
     "JLL": "2026-12-29",
-    "Montrose Environmental": "2026-12-31",
-    "Skidmore, Owings & Merrill": "2026-12-31",
+    "Montrose Environmental": "2027-01-01",
+    "Skidmore, Owings & Merrill": "2027-01-01",
     "Parsons": "2026-12-29",
     "SLR Consulting": "2026-12-29",
     "Swinerton": "2026-12-31",
@@ -77014,7 +76948,7 @@
     "Trimble": "2026-12-31",
     "TYLin": "2026-12-31",
     "Xylem": "2026-12-29",
-    "Cumming Group": "2026-12-31",
+    "Cumming Group": "2027-01-01",
     "Los Angeles County (Public Works)": "2026-12-25"
   },
   "email_threads": {
