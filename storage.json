@@ -4147,7 +4147,8 @@
       {
         "title": "\u2b50\ufe0f Pipefitter Pre-Apprentice",
         "date": "N/A",
-        "id": "html:title:Pipefitter Pre-Apprentice"
+        "id": "html:title:Pipefitter Pre-Apprentice",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Lineworker Apprentice - Transmission",
@@ -22271,7 +22272,8 @@
         "date": "N/A",
         "id": "successfactors:1371446757",
         "url": "https://apply.mottmac.com/job/Austin-Environmental-Engineering-Internship-2027-TX-73301/1371446757/",
-        "location": "Austin, TX"
+        "location": "Austin, TX",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Tunnels Engineering Internship - 2027",
@@ -67846,14 +67848,16 @@
         "date": "N/A",
         "id": "paylocity:4579113",
         "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4579113",
-        "location": "Los Angeles, CA"
+        "location": "Los Angeles, CA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Office Director -Senior Landscape Architect",
         "date": "N/A",
         "id": "paylocity:4579627",
         "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4579627",
-        "location": "Los Angeles, CA"
+        "location": "Los Angeles, CA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Landscape Architect III / Landscape Designer III",
@@ -67882,7 +67886,8 @@
         "date": "N/A",
         "id": "paylocity:4579605",
         "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4579605",
-        "location": "Los Angeles, CA"
+        "location": "Los Angeles, CA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Senior Engineer: Civil/Transportation",
@@ -67890,6 +67895,27 @@
         "id": "paylocity:4478322",
         "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4478322",
         "location": "Minneapolis, MN"
+      },
+      {
+        "title": "Senior Landscape Architect, Office Director",
+        "date": "2027-01-01",
+        "id": "paylocity:4767044",
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4767044",
+        "location": "Los Angeles, CA"
+      },
+      {
+        "title": "Senior Transportation Planner, Office Director",
+        "date": "2027-01-01",
+        "id": "paylocity:4767037",
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4767037",
+        "location": "Los Angeles, CA"
+      },
+      {
+        "title": "Senior Transportation Engineer, Office Director",
+        "date": "2027-01-01",
+        "id": "paylocity:4767031",
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4767031",
+        "location": "Los Angeles, CA"
       }
     ],
     "Van Cleef Engineering Associates": [
@@ -76064,7 +76090,7 @@
   "failing": {
     "Commonwealth of Pennsylvania (PennDOT, DEP)": {
       "since": "2026-12-13",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=pabureau&sort=PositionTitle&isDescendingSort=false&page=11 (Caus"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=pabureau&sort=PositionTitle&isDescendingSort=false&page=8 (Cause"
     },
     "NV5": {
       "since": "2026-12-17",
@@ -76284,7 +76310,7 @@
     },
     "Los Angeles County (Public Works)": {
       "since": "2026-12-26",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=lacounty&sort=PositionTitle&isDescendingSort=false&page=21 (Caus"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=lacounty&sort=PositionTitle&isDescendingSort=false&page=10 (Caus"
     },
     "GeoEngineers": {
       "since": "2026-12-29",
@@ -76342,10 +76368,6 @@
       "since": "2026-12-29",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://xylem.wd5.myworkdayjobs.com/wday/cxs/xylem/xylem-careers/jobs"
     },
-    "Baltimore County MD": {
-      "since": "2026-12-30",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=baltimorecounty&sort=PositionTitle&isDescendingSort=false&page=1"
-    },
     "Lendlease": {
       "since": "2026-12-30",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lendlease.wd3.myworkdayjobs.com/wday/cxs/lendlease/lendleasecareers/jobs"
@@ -76356,7 +76378,7 @@
     },
     "King County (Metro, Wastewater Treatment)": {
       "since": "2026-12-31",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=kingcounty&sort=PositionTitle&isDescendingSort=false&page=2 (Cau"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=kingcounty&sort=PositionTitle&isDescendingSort=false&page=10 (Ca"
     },
     "Wallace Montgomery": {
       "since": "2026-12-31",
@@ -76438,9 +76460,101 @@
       "since": "2026-12-31",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://gi.wd1.myworkdayjobs.com/wday/cxs/gi/Global_Infrastructure/jobs"
     },
-    "Tipping Structural Engineers": {
+    "City of San Diego": {
       "since": "2027-01-01",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='apply.tippingstructural.com', port=443): Max retries exceeded with url: /apply/openPositions.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='apply.t"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sandiego&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
+    },
+    "EBMUD (East Bay Municipal Utility District)": {
+      "since": "2027-01-01",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=ebmud&sort=PositionTitle&isDescendingSort=false&page=1 (Caused b"
+    },
+    "Maryland DOT (SHA, MTA, MDTA, Port)": {
+      "since": "2027-01-01",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=mdotmd&sort=PositionTitle&isDescendingSort=false&page=1 (Caused "
+    },
+    "San Diego County": {
+      "since": "2027-01-01",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sdcounty&sort=PositionTitle&isDescendingSort=false&page=10 (Caus"
+    },
+    "Contra Costa Water District": {
+      "since": "2027-01-01",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=ccwater&sort=PositionTitle&isDescendingSort=false&page=1 (Caused"
+    },
+    "Sacramento County": {
+      "since": "2027-01-01",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sacramento&sort=PositionTitle&isDescendingSort=false&page=1 (Cau"
+    },
+    "AES": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://aes.wd1.myworkdayjobs.com/wday/cxs/aes/AES_US/jobs"
+    },
+    "Autodesk": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs"
+    },
+    "Bentley Systems": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bentleysystems.wd5.myworkdayjobs.com/wday/cxs/bentleysystems/bentley/jobs"
+    },
+    "Brookfield Properties": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://brookfield.wd5.myworkdayjobs.com/wday/cxs/brookfield/brookfieldproperties/jobs"
+    },
+    "Duke Energy": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://dukeenergy.wd1.myworkdayjobs.com/wday/cxs/dukeenergy/search/jobs"
+    },
+    "Essential Utilities (Aqua, Peoples)": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://aquaamerica.wd5.myworkdayjobs.com/wday/cxs/aquaamerica/Essential_Careers/jobs"
+    },
+    "Freese and Nichols": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://freese.wd1.myworkdayjobs.com/wday/cxs/freese/Freese_Nichols_External/jobs"
+    },
+    "Metropolitan Washington Airports Authority (MWAA)": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mwaa.wd1.myworkdayjobs.com/wday/cxs/mwaa/MWAA/jobs"
+    },
+    "Montrose Environmental": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://onterris.wd1.myworkdayjobs.com/wday/cxs/onterris/ONT/jobs"
+    },
+    "NYC School Construction Authority": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nycsca.wd1.myworkdayjobs.com/wday/cxs/nycsca/External_Career_Site/jobs"
+    },
+    "Prologis": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://prologis.wd5.myworkdayjobs.com/wday/cxs/prologis/Prologis_External_Careers/jobs"
+    },
+    "Simpson Strong-Tie": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://strongtie.wd1.myworkdayjobs.com/wday/cxs/strongtie/External/jobs"
+    },
+    "Skidmore, Owings & Merrill": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://som.wd5.myworkdayjobs.com/wday/cxs/som/External/jobs"
+    },
+    "Tishman Speyer": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ts.wd5.myworkdayjobs.com/wday/cxs/ts/tishmanspeyer/jobs"
+    },
+    "Wiss, Janney, Elstner Associates": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://wje.wd1.myworkdayjobs.com/wday/cxs/wje/Careers/jobs"
+    },
+    "Braun Intertec": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://braunintertec.wd5.myworkdayjobs.com/wday/cxs/braunintertec/BraunIntertecCareers/jobs"
+    },
+    "California Water Service (Cal Water)": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://calwatergroup.wd5.myworkdayjobs.com/wday/cxs/calwatergroup/CWSG/jobs"
+    },
+    "Cumming Group": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cumminggroup.wd1.myworkdayjobs.com/wday/cxs/cumminggroup/CMGI/jobs"
     }
   },
   "pending_closures": {},
@@ -76606,7 +76720,7 @@
     "Anchor QEA": "2027-01-01",
     "Apex Companies": "2027-01-01",
     "Barton & Loguidice": "2027-01-01",
-    "Baltimore County MD": "2026-12-30",
+    "Baltimore County MD": "2027-01-01",
     "BL Companies": "2027-01-01",
     "Boston Water and Sewer Commission": "2026-12-17",
     "BKF Engineers": "2027-01-01",
@@ -76913,7 +77027,7 @@
     "City of Los Angeles (LADWP, LA Sanitation, Engineering, Port, LAWA)": "2027-01-01",
     "Wiss, Janney, Elstner Associates": "2027-01-01",
     "Sacramento County": "2027-01-01",
-    "Tipping Structural Engineers": "2026-12-31",
+    "Tipping Structural Engineers": "2027-01-01",
     "Geocomp": "2027-01-01",
     "AES": "2027-01-01",
     "Avangrid (Iberdrola group: NYSEG, RG&E, United Illuminating, Central Maine Power)": "2026-12-29",
