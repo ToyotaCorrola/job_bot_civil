@@ -12,7 +12,7 @@
 <p>
   <a href="https://toyotacorrola.github.io/job_bot_civil/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/ToyotaCorrola/job_bot_civil/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToyotaCorrola/job_bot_civil/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-7.9k-475467?style=flat-square" alt="7,868 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-7.9k-475467?style=flat-square" alt="7,878 roles tracked">
 </p>
 
 <p><a href="https://toyotacorrola.github.io/job_bot_civil/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a> &nbsp;·&nbsp; <a href="SETUP.md"><b>Setup</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 963 most recent of 7,868 roles tracked across 486 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 964 most recent of 7,878 roles tracked across 486 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -34,6 +34,76 @@ Showing the 963 most recent of 7,868 roles tracked across 486 companies. ⭐️ 
   </thead>
   <tbody>
 
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/sandiego">City of San Diego</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/sandiego/jobs/5581940/principal-planner">Principal Planner</a></div></td>
+  <td>2027-01-01</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/sandiego">City of San Diego</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/sandiego/jobs/5592278/roofer">Roofer</a></div></td>
+  <td>2027-01-01</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/sandiego">City of San Diego</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/sandiego/jobs/5584655/supervising-liability-claims-representative">Supervising Liability Claims Representative</a></div></td>
+  <td>2027-01-01</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://kiewitcareers.kiewit.com/search/?q=intern">Kiewit</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://kiewitcareers.kiewit.com/job/Lenexa-Mechanical-Design-Intern-Kiewit-Nuclear-Engineering-%28Summer-2027%29-KS/1461671000/">⭐️ Mechanical Design Intern - Kiewit Nuclear Engineering (Summer 2027)</a></div></td>
+  <td>2027-01-01</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://kiewitcareers.kiewit.com/search/?q=intern">Kiewit</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://kiewitcareers.kiewit.com/job/Lenexa-Electrical-Designer-Intern-Kiewit-Nuclear-Engineering-%28Summer-2027%29-KS/1461673700/">⭐️ Electrical Designer Intern - Kiewit Nuclear Engineering (Summer 2027)</a></div></td>
+  <td>2027-01-01</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cityjobs.nyc.gov/jobs?options=2">NYC City Jobs (DEP, DDC, DOT, Parks, HPD, NYCHA, DOB)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cityjobs.nyc.gov/job/correspondence-intern-in-manhattan-jid-50865">⭐️ Correspondence Intern</a></div></td>
+  <td>2027-01-01</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cityjobs.nyc.gov/jobs?options=2">NYC City Jobs (DEP, DDC, DOT, Parks, HPD, NYCHA, DOB)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cityjobs.nyc.gov/job/adjudications-intern-in-manhattan-jid-50864">⭐️ Adjudications Intern</a></div></td>
+  <td>2027-01-01</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cityjobs.nyc.gov/jobs?options=2">NYC City Jobs (DEP, DDC, DOT, Parks, HPD, NYCHA, DOB)</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cityjobs.nyc.gov/job/census-field-intern-par-in-manhattan-jid-50815">⭐️ Census Field Intern - PAR</a></div></td>
+  <td>2027-01-01</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/berkeley">City of Berkeley</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/berkeley/jobs/5570429/mental-health-field-placement-program">Mental Health Field Placement Program</a></div></td>
+  <td>2027-01-01</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/stamfordct">City of Stamford CT</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.governmentjobs.com/careers/stamfordct/jobs/5552879/advanced-practice-registered-nurse">Advanced Practice Registered Nurse</a></div></td>
+  <td>2027-01-01</td>
+</tr>
   <tr>
   <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.governmentjobs.com/careers/mbtama">MBTA</a></div>
@@ -6710,69 +6780,6 @@ Showing the 963 most recent of 7,868 roles tracked across 486 companies. ⭐️ 
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers-swca.icims.com/jobs/search?ss=1">SWCA Environmental Consultants</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers-swca.icims.com/jobs/16551/ecological-restoration-intern/job">⭐️ Ecological Restoration Intern</a></div></td>
-  <td>2026-12-16</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.lever.co/true-environmental">True Environmental (Matrix New World Engineering)</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.lever.co/true-environmental/4d69af6f-50e1-43e9-9bad-22bd1423a194">Associate Air Quality Permitting Specialist</a></div></td>
-  <td>2026-12-16</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.lever.co/true-environmental">True Environmental (Matrix New World Engineering)</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.lever.co/true-environmental/d526e03f-592d-44c6-8597-38ec58c76162">Civil/Environmental Engineer</a></div></td>
-  <td>2026-12-16</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.lever.co/true-environmental">True Environmental (Matrix New World Engineering)</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.lever.co/true-environmental/e47478d4-0fcf-4bdb-8654-0269099e7987">Quantitative Hydrogeologist (Modelling Specialist)</a></div></td>
-  <td>2026-12-16</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.lever.co/true-environmental">True Environmental (Matrix New World Engineering)</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.lever.co/true-environmental/857170f5-d203-41e0-86ed-b76ea0430334">Archaeology Field Technician - Brownsville and Rio Grande Valley</a></div></td>
-  <td>2026-12-16</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruitingbypaycor.com/career/CareerHome.action?clientId=8a7883c682f6701e01831a1d99210722">Twining</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c682f6701e01831a1d99210722&amp;id=8a7887a1a2397e2501a280217b441f44">Special Inspector - San Jose</a></div></td>
-  <td>2026-12-16</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruitingbypaycor.com/career/CareerHome.action?clientId=8a7883c682f6701e01831a1d99210722">Twining</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c682f6701e01831a1d99210722&amp;id=8a7887a1a2397e2501a2803dec0e2b22">Project Manager - Fountain Valley</a></div></td>
-  <td>2026-12-16</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://woodrodgers.pinpointhq.com">Wood Rodgers</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://woodrodgers.pinpointhq.com/en/postings/e0668960-78ad-409c-af16-2efb6156eb32">Senior Infrastructure Architect</a></div></td>
-  <td>2026-12-16</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://woodrodgers.pinpointhq.com">Wood Rodgers</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://woodrodgers.pinpointhq.com/en/postings/5e0ee976-e19b-47f9-b55a-a43c435df468">Facilities Technician</a></div></td>
-  <td>2026-12-16</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/cahillcontractors">Cahill Contractors</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/cahillcontractors/jobs/6146887003">Project Manager</a></div></td>
   <td>2026-12-16</td>
 </tr>
 
