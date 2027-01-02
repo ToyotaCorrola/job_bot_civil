@@ -620,16 +620,14 @@
         "date": "N/A",
         "id": "directemployers:7FCD5076236146029D72B6CA48D7AC56",
         "url": "https://aecom.jobs/roanoke-va/highway-engineering-intern/7FCD5076236146029D72B6CA48D7AC56/job/",
-        "location": "Roanoke, VA",
-        "closed": "2027-01-01"
+        "location": "Roanoke, VA"
       },
       {
         "title": "\u2b50\ufe0f Highway Engineering Intern",
         "date": "N/A",
         "id": "directemployers:431DB4F7E47C4D9E91CFCA50D679861E",
         "url": "https://aecom.jobs/morgantown-wv/highway-engineering-intern/431DB4F7E47C4D9E91CFCA50D679861E/job/",
-        "location": "Morgantown, WV",
-        "closed": "2027-01-01"
+        "location": "Morgantown, WV"
       },
       {
         "title": "\u2b50\ufe0f Civil Engineering Intern",
@@ -3377,7 +3375,8 @@
         "date": "N/A",
         "id": "successfactors:1463054033",
         "url": "https://careers.bv.com/job/Houston-Power-System-Protection-Intern-Studies-TX-77001/1463054033/",
-        "location": "Houston, TX +2"
+        "location": "Houston, TX +2",
+        "closed": "2027-01-02"
       },
       {
         "title": "\u2b50\ufe0f Civil Engineer Intern - Water (Northwest Region)",
@@ -7488,7 +7487,8 @@
         "date": "N/A",
         "id": "taleoenterprise:260007ZE",
         "url": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007ZE",
-        "location": "Boston, Massachusetts"
+        "location": "Boston, Massachusetts",
+        "closed": "2027-01-02"
       },
       {
         "title": "\u2b50\ufe0f Energy Siting Intern",
@@ -15322,7 +15322,8 @@
         "date": "N/A",
         "id": "directemployers:2435B5F4CDFA49D3BA49107B8CD5A5C9",
         "url": "https://jacobs.jobs/fairbanks-ak/environmental-remediation-intern-fy27/2435B5F4CDFA49D3BA49107B8CD5A5C9/job/",
-        "location": "Fairbanks, AK"
+        "location": "Fairbanks, AK",
+        "closed": "2027-01-02"
       },
       {
         "title": "\u2b50\ufe0f Highways Intern - Summer 2027",
@@ -15434,28 +15435,32 @@
         "date": "N/A",
         "id": "directemployers:6775381F92BE4EBA9A90D8D3B3511DB6",
         "url": "https://jacobs.jobs/moon-township-pa/piping-design-intern-summer-2027/6775381F92BE4EBA9A90D8D3B3511DB6/job/",
-        "location": "Moon Township, PA"
+        "location": "Moon Township, PA",
+        "closed": "2027-01-02"
       },
       {
         "title": "\u2b50\ufe0f Piping Design Intern - Summer 2027",
         "date": "N/A",
         "id": "directemployers:DF5648681B07402DA0839A4EE8564D03",
         "url": "https://jacobs.jobs/houston-tx/piping-design-intern-summer-2027/DF5648681B07402DA0839A4EE8564D03/job/",
-        "location": "Houston, TX"
+        "location": "Houston, TX",
+        "closed": "2027-01-02"
       },
       {
         "title": "\u2b50\ufe0f Piping Design Intern - Summer 2027",
         "date": "N/A",
         "id": "directemployers:AFBEC87EA8B343EDA111B41B504F86EF",
         "url": "https://jacobs.jobs/tempe-az/piping-design-intern-summer-2027/AFBEC87EA8B343EDA111B41B504F86EF/job/",
-        "location": "Tempe, AZ"
+        "location": "Tempe, AZ",
+        "closed": "2027-01-02"
       },
       {
         "title": "\u2b50\ufe0f Piping Design Intern - Summer 2027",
         "date": "N/A",
         "id": "directemployers:168EC7747ABA427387F1DCC5E3614F69",
         "url": "https://jacobs.jobs/portland-or/piping-design-intern-summer-2027/168EC7747ABA427387F1DCC5E3614F69/job/",
-        "location": "Portland, OR"
+        "location": "Portland, OR",
+        "closed": "2027-01-02"
       },
       {
         "title": "\u2b50\ufe0f Mechanical Engineering Intern - Summer 2027",
@@ -15491,14 +15496,16 @@
         "date": "N/A",
         "id": "directemployers:5A5B3EF6958E4C6FAB680BCF2B4A1971",
         "url": "https://jacobs.jobs/tempe-az/piping-engineering-intern-summer-2027/5A5B3EF6958E4C6FAB680BCF2B4A1971/job/",
-        "location": "Tempe, AZ"
+        "location": "Tempe, AZ",
+        "closed": "2027-01-02"
       },
       {
         "title": "\u2b50\ufe0f Piping Engineering Intern - Summer 2027",
         "date": "N/A",
         "id": "directemployers:672A8670C65D4082BB99A305D01FE79B",
         "url": "https://jacobs.jobs/portland-or/piping-engineering-intern-summer-2027/672A8670C65D4082BB99A305D01FE79B/job/",
-        "location": "Portland, OR"
+        "location": "Portland, OR",
+        "closed": "2027-01-02"
       },
       {
         "title": "\u2b50\ufe0f Water Engineering Intern - Summer 2027",
@@ -15519,7 +15526,8 @@
         "date": "N/A",
         "id": "directemployers:1775E4993709498088C85788983671DA",
         "url": "https://jacobs.jobs/moon-township-pa/piping-engineering-intern-summer-2027/1775E4993709498088C85788983671DA/job/",
-        "location": "Moon Township, PA"
+        "location": "Moon Township, PA",
+        "closed": "2027-01-02"
       },
       {
         "title": "\u2b50\ufe0f Electrical Engineering Intern- Semiconductor - Summer 2027",
@@ -16183,35 +16191,40 @@
         "date": "N/A",
         "id": "directemployers:231286166E0C45569EFBFECDC87A8FAD",
         "url": "https://jacobs.jobs/austin-tx/environmental-planning-environmental-science-intern-txco-summer-2027/231286166E0C45569EFBFECDC87A8FAD/job/",
-        "location": "Austin, TX"
+        "location": "Austin, TX",
+        "closed": "2027-01-02"
       },
       {
         "title": "\u2b50\ufe0f Environmental Planning / Environmental Science Intern - TX/CO - Summer 2027",
         "date": "N/A",
         "id": "directemployers:FE355C88E04448F8A91265041BC7895B",
         "url": "https://jacobs.jobs/houston-tx/environmental-planning-environmental-science-intern-txco-summer-2027/FE355C88E04448F8A91265041BC7895B/job/",
-        "location": "Houston, TX"
+        "location": "Houston, TX",
+        "closed": "2027-01-02"
       },
       {
         "title": "\u2b50\ufe0f Environmental Planning / Environmental Science Intern - TX/CO - Summer 2027",
         "date": "N/A",
         "id": "directemployers:ADD18E9493764C1EB2E4BEE5520CE61A",
         "url": "https://jacobs.jobs/denver-co/environmental-planning-environmental-science-intern-txco-summer-2027/ADD18E9493764C1EB2E4BEE5520CE61A/job/",
-        "location": "Denver, CO"
+        "location": "Denver, CO",
+        "closed": "2027-01-02"
       },
       {
         "title": "\u2b50\ufe0f Environmental Planning / Environmental Science Intern - TX/CO - Summer 2027",
         "date": "N/A",
         "id": "directemployers:BA57F4E71F3342CFB11389F66487030D",
         "url": "https://jacobs.jobs/fort-worth-tx/environmental-planning-environmental-science-intern-txco-summer-2027/BA57F4E71F3342CFB11389F66487030D/job/",
-        "location": "Fort Worth, TX"
+        "location": "Fort Worth, TX",
+        "closed": "2027-01-02"
       },
       {
         "title": "\u2b50\ufe0f Environmental Planning / Environmental Science Intern - TX/CO - Summer 2027",
         "date": "N/A",
         "id": "directemployers:74FB0238C5EA43DCBC5A9264F3463AA5",
         "url": "https://jacobs.jobs/tempe-az/environmental-planning-environmental-science-intern-txco-summer-2027/74FB0238C5EA43DCBC5A9264F3463AA5/job/",
-        "location": "Tempe, AZ"
+        "location": "Tempe, AZ",
+        "closed": "2027-01-02"
       },
       {
         "title": "\u2b50\ufe0f Engineering & Construction Management Intern - Summer 2027 - Columbus, OH",
@@ -16239,28 +16252,32 @@
         "date": "N/A",
         "id": "directemployers:FE41757AC79442D4883DBC9AA1BD89A4",
         "url": "https://jacobs.jobs/cincinnati-oh/piping-engineering-intern-summer-2027/FE41757AC79442D4883DBC9AA1BD89A4/job/",
-        "location": "Cincinnati, OH"
+        "location": "Cincinnati, OH",
+        "closed": "2027-01-02"
       },
       {
         "title": "\u2b50\ufe0f Piping Engineering Intern - Summer 2027",
         "date": "N/A",
         "id": "directemployers:55CE7186E1B041709CF903C92A33DD7C",
         "url": "https://jacobs.jobs/cary-nc/piping-engineering-intern-summer-2027/55CE7186E1B041709CF903C92A33DD7C/job/",
-        "location": "Cary, NC"
+        "location": "Cary, NC",
+        "closed": "2027-01-02"
       },
       {
         "title": "\u2b50\ufe0f Piping Engineering Intern - Summer 2027",
         "date": "N/A",
         "id": "directemployers:479CA79DA226411299DF66BCFD13F5AE",
         "url": "https://jacobs.jobs/conshohocken-pa/piping-engineering-intern-summer-2027/479CA79DA226411299DF66BCFD13F5AE/job/",
-        "location": "Conshohocken, PA"
+        "location": "Conshohocken, PA",
+        "closed": "2027-01-02"
       },
       {
         "title": "\u2b50\ufe0f Piping Engineering Intern - Summer 2027",
         "date": "N/A",
         "id": "directemployers:6DFFEC88AC88471B95F5800F08D32415",
         "url": "https://jacobs.jobs/indianapolis-in/piping-engineering-intern-summer-2027/6DFFEC88AC88471B95F5800F08D32415/job/",
-        "location": "Indianapolis, IN"
+        "location": "Indianapolis, IN",
+        "closed": "2027-01-02"
       },
       {
         "title": "\u2b50\ufe0f Chemical/ Process Engineering Intern -Semiconductor- Summer 2027",
@@ -18197,7 +18214,8 @@
         "date": "N/A",
         "id": "successfactors:1454779900",
         "url": "https://kiewitcareers.kiewit.com/job/Dallas-Quality-Intern-Summer-2027-TX-75201/1454779900/",
-        "location": "Dallas, TX +9"
+        "location": "Dallas, TX +9",
+        "closed": "2027-01-02"
       },
       {
         "title": "\u2b50\ufe0f Field Coordinator Intern - MEC Transportation - Canada (Summer 2027)",
@@ -18561,7 +18579,8 @@
         "date": "2026-12-28",
         "id": "successfactors:1440174500",
         "url": "https://kiewitcareers.kiewit.com/job/Vancouver-Equipment-Engineer-Intern-Kiewit-Equipment-Services-%28Summer-2027%29-1-WA-98660/1440174500/",
-        "location": "Vancouver, WA +7"
+        "location": "Vancouver, WA +7",
+        "closed": "2027-01-02"
       },
       {
         "title": "\u2b50\ufe0f Mechanical Design Intern - Kiewit Nuclear Engineering (Summer 2027)",
@@ -20708,7 +20727,8 @@
         "title": "Engineering Technician III",
         "date": "2026-12-18",
         "id": "html:https://www.jobapscloud.com/MWRD/sup/bulpreview.asp?b=&R1=26&R2=20003575&R3=002",
-        "url": "https://www.jobapscloud.com/MWRD/sup/bulpreview.asp?b=&R1=26&R2=20003575&R3=002"
+        "url": "https://www.jobapscloud.com/MWRD/sup/bulpreview.asp?b=&R1=26&R2=20003575&R3=002",
+        "closed": "2027-01-02"
       },
       {
         "title": "Pipefitter",
@@ -20720,13 +20740,15 @@
         "title": "Project Management Office Manager",
         "date": "2026-12-18",
         "id": "html:https://www.jobapscloud.com/MWRD/sup/bulpreview.asp?b=&R1=26&R2=20004360&R3=001",
-        "url": "https://www.jobapscloud.com/MWRD/sup/bulpreview.asp?b=&R1=26&R2=20004360&R3=001"
+        "url": "https://www.jobapscloud.com/MWRD/sup/bulpreview.asp?b=&R1=26&R2=20004360&R3=001",
+        "closed": "2027-01-02"
       },
       {
         "title": "Project Management Office Manager",
         "date": "2026-12-18",
         "id": "html:https://www.jobapscloud.com/MWRD/sup/bulpreview.asp?b=&R1=26&R2=20004360&R3=002",
-        "url": "https://www.jobapscloud.com/MWRD/sup/bulpreview.asp?b=&R1=26&R2=20004360&R3=002"
+        "url": "https://www.jobapscloud.com/MWRD/sup/bulpreview.asp?b=&R1=26&R2=20004360&R3=002",
+        "closed": "2027-01-02"
       }
     ],
     "Metropolitan Washington Airports Authority (MWAA)": [
@@ -20767,7 +20789,8 @@
         "date": "N/A",
         "id": "workday:R0007712",
         "url": "https://mwaa.wd1.myworkdayjobs.com/MWAA/job/MWAA-Headquarters/Enterprise-Architect-II_R0007712",
-        "location": "MWAA Headquarters"
+        "location": "MWAA Headquarters",
+        "closed": "2027-01-02"
       },
       {
         "title": "Emergency Communications Technician Shift Supervisor (MWAA Current Employees Only)",
@@ -21955,7 +21978,8 @@
         "date": "N/A",
         "id": "applicantpro:4224830",
         "url": "https://mwra.applicantpro.com/jobs/4224830",
-        "location": "Chelsea, MA"
+        "location": "Chelsea, MA",
+        "closed": "2027-01-02"
       },
       {
         "title": "Senior Laboratory Technician",
@@ -22417,14 +22441,16 @@
         "date": "N/A",
         "id": "successfactors:1331934257",
         "url": "https://apply.mottmac.com/job/San-Ramon-DoW-SkillBridge-Internship-CA-94582/1331934257/",
-        "location": "San Ramon, CA +8"
+        "location": "San Ramon, CA +8",
+        "closed": "2027-01-02"
       },
       {
         "title": "\u2b50\ufe0f DoW SkillBridge Internship",
         "date": "N/A",
         "id": "successfactors:1331937257",
         "url": "https://apply.mottmac.com/job/Iselin-DoW-SkillBridge-Internship-NJ-08830/1331937257/",
-        "location": "Iselin, NJ +16"
+        "location": "Iselin, NJ +16",
+        "closed": "2027-01-02"
       },
       {
         "title": "\u2b50\ufe0f 2027 UK Advanced Apprenticeship Programme: Civil Engineering Technician",
@@ -23332,7 +23358,8 @@
         "date": "N/A",
         "id": "successfactors:1455294400",
         "url": "https://jobs.nucor.com/job/Memphis-NSMEM-Level-2-Automation-&-Controls-Engineering-Intern-Summer-2027-TN-38109/1455294400/",
-        "location": "Memphis, TN, US, 38109"
+        "location": "Memphis, TN, US, 38109",
+        "closed": "2027-01-02"
       },
       {
         "title": "\u2b50\ufe0f Sales Development Intern (Summer 2027)",
@@ -23367,7 +23394,8 @@
         "date": "N/A",
         "id": "successfactors:1454610000",
         "url": "https://jobs.nucor.com/job/Memphis-NSMEM-Level-1-Automation-&-Controls-Engineering-Intern-Summer-2027-TN-38109/1454610000/",
-        "location": "Memphis, TN, US, 38109"
+        "location": "Memphis, TN, US, 38109",
+        "closed": "2027-01-02"
       },
       {
         "title": "\u2b50\ufe0f Safety and Health Intern (Summer 2027)",
@@ -23388,21 +23416,24 @@
         "date": "N/A",
         "id": "successfactors:1454609800",
         "url": "https://jobs.nucor.com/job/Memphis-NSMEM-2027-Electrical-Summer-Intern-Program-TN-38109/1454609800/",
-        "location": "Memphis, TN, US, 38109"
+        "location": "Memphis, TN, US, 38109",
+        "closed": "2027-01-02"
       },
       {
         "title": "\u2b50\ufe0f NSMEM 2027 Summer Environmental Engineer Intern",
         "date": "N/A",
         "id": "successfactors:1454609300",
         "url": "https://jobs.nucor.com/job/Memphis-NSMEM-2027-Summer-Environmental-Engineer-Intern-TN-38109/1454609300/",
-        "location": "Memphis, TN, US, 38109"
+        "location": "Memphis, TN, US, 38109",
+        "closed": "2027-01-02"
       },
       {
         "title": "\u2b50\ufe0f NSMEM 2027 Mechanical Engineer Summer Intern",
         "date": "N/A",
         "id": "successfactors:1454609500",
         "url": "https://jobs.nucor.com/job/Memphis-NSMEM-2027-Mechanical-Engineer-Summer-Intern-TN-38109/1454609500/",
-        "location": "Memphis, TN, US, 38109"
+        "location": "Memphis, TN, US, 38109",
+        "closed": "2027-01-02"
       },
       {
         "title": "\u2b50\ufe0f NTP-Marseilles Tech Academy Intern/Co-op",
@@ -35013,7 +35044,8 @@
         "date": "2026-12-18",
         "id": "oraclehcm:408",
         "url": "https://ibpbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2011/job/408",
-        "location": "District of Columbia +2"
+        "location": "District of Columbia +2",
+        "closed": "2027-01-02"
       },
       {
         "title": "Management Associate",
@@ -35078,7 +35110,8 @@
         "date": "2026-12-30",
         "id": "oraclehcm:423",
         "url": "https://ibpbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2011/job/423",
-        "location": "Virginia +1"
+        "location": "Virginia +1",
+        "closed": "2027-01-02"
       },
       {
         "title": "Special Projects Coordinator",
@@ -35102,19 +35135,22 @@
         "title": "Facility Construction Manager (General Services)",
         "date": "N/A",
         "id": "html:https://wsscwater.peopleadmin.com/postings/15235",
-        "url": "https://wsscwater.peopleadmin.com/postings/15235"
+        "url": "https://wsscwater.peopleadmin.com/postings/15235",
+        "closed": "2027-01-02"
       },
       {
         "title": "Utility Technician I - Silver Spring",
         "date": "N/A",
         "id": "html:https://wsscwater.peopleadmin.com/postings/15234",
-        "url": "https://wsscwater.peopleadmin.com/postings/15234"
+        "url": "https://wsscwater.peopleadmin.com/postings/15234",
+        "closed": "2027-01-02"
       },
       {
         "title": "Sr. Accountant",
         "date": "N/A",
         "id": "html:https://wsscwater.peopleadmin.com/postings/15230",
-        "url": "https://wsscwater.peopleadmin.com/postings/15230"
+        "url": "https://wsscwater.peopleadmin.com/postings/15230",
+        "closed": "2027-01-02"
       },
       {
         "title": "Sr. Electrical & Mechanical Technician (Germantown)",
@@ -37794,7 +37830,8 @@
         "title": "Career Counselor",
         "date": "2026-12-16",
         "id": "taleo:1958",
-        "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=CAMBRIDGEMA&cws=37&rid=1958"
+        "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=CAMBRIDGEMA&cws=37&rid=1958",
+        "closed": "2027-01-02"
       },
       {
         "title": "Director of Homeownership Programs",
@@ -41845,7 +41882,8 @@
         "title": "Senior Vice President, Community Relations , REDP",
         "date": "N/A",
         "id": "html:https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=226160",
-        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=226160"
+        "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=226160",
+        "closed": "2027-01-02"
       },
       {
         "title": "ConnectALL Deployment Manager",
@@ -62917,14 +62955,16 @@
         "date": "N/A",
         "id": "applicantpro:4246359",
         "url": "https://kleinschmidtgroup.applicantpro.com/jobs/4246359",
-        "location": "Portland, OR"
+        "location": "Portland, OR",
+        "closed": "2027-01-02"
       },
       {
         "title": "Designer - BIM/Revit Specialist",
         "date": "N/A",
         "id": "applicantpro:4246397",
         "url": "https://kleinschmidtgroup.applicantpro.com/jobs/4246397",
-        "location": "Halifax, Canada"
+        "location": "Halifax, Canada",
+        "closed": "2027-01-02"
       },
       {
         "title": "General Inquiries",
@@ -62938,28 +62978,32 @@
         "date": "N/A",
         "id": "applicantpro:4281180",
         "url": "https://kleinschmidtgroup.applicantpro.com/jobs/4281180",
-        "location": "Portland, OR"
+        "location": "Portland, OR",
+        "closed": "2027-01-02"
       },
       {
         "title": "IT Manager",
         "date": "N/A",
         "id": "applicantpro:4281014",
         "url": "https://kleinschmidtgroup.applicantpro.com/jobs/4281014",
-        "location": "Falmouth, ME"
+        "location": "Falmouth, ME",
+        "closed": "2027-01-02"
       },
       {
         "title": "IT Manager",
         "date": "N/A",
         "id": "applicantpro:4281058",
         "url": "https://kleinschmidtgroup.applicantpro.com/jobs/4281058",
-        "location": "Pittsfield, ME"
+        "location": "Pittsfield, ME",
+        "closed": "2027-01-02"
       },
       {
         "title": "IT Manager",
         "date": "N/A",
         "id": "applicantpro:4281073",
         "url": "https://kleinschmidtgroup.applicantpro.com/jobs/4281073",
-        "location": "Redmond, WA"
+        "location": "Redmond, WA",
+        "closed": "2027-01-02"
       },
       {
         "title": "Mid-Level Structural Engineer",
@@ -62990,14 +63034,16 @@
         "date": "N/A",
         "id": "applicantpro:3975100",
         "url": "https://kleinschmidtgroup.applicantpro.com/jobs/3975100",
-        "location": "Lexington, SC"
+        "location": "Lexington, SC",
+        "closed": "2027-01-02"
       },
       {
         "title": "Senior Engineer - Hydropower Lead",
         "date": "N/A",
         "id": "applicantpro:3975104",
         "url": "https://kleinschmidtgroup.applicantpro.com/jobs/3975104",
-        "location": "Redmond, WA"
+        "location": "Redmond, WA",
+        "closed": "2027-01-02"
       },
       {
         "title": "Structural Engineer (Senior Level)",
@@ -68708,112 +68754,98 @@
         "date": "N/A",
         "id": "jazzhr:8NJ77IFQQK",
         "url": "https://yuassociates.applytojob.com/apply/8NJ77IFQQK/Accounting-Assistant",
-        "location": "Elmwood Park, NJ",
-        "closed": "2027-01-01"
+        "location": "Elmwood Park, NJ"
       },
       {
         "title": "Civil Engineer",
         "date": "N/A",
         "id": "jazzhr:X3DxUseD0v",
         "url": "https://yuassociates.applytojob.com/apply/X3DxUseD0v/Civil-Engineer",
-        "location": "Elmwood Park, NJ",
-        "closed": "2027-01-01"
+        "location": "Elmwood Park, NJ"
       },
       {
         "title": "Civil Engineering Project Manager",
         "date": "N/A",
         "id": "jazzhr:AW1bAVVdaj",
         "url": "https://yuassociates.applytojob.com/apply/AW1bAVVdaj/Civil-Engineering-Project-Manager",
-        "location": "Elmwood Park, NJ",
-        "closed": "2027-01-01"
+        "location": "Elmwood Park, NJ"
       },
       {
         "title": "Entry Level Civil Engineer",
         "date": "N/A",
         "id": "jazzhr:vwWY51d22X",
         "url": "https://yuassociates.applytojob.com/apply/vwWY51d22X/Entry-Level-Civil-Engineer",
-        "location": "Elmwood Park, NJ",
-        "closed": "2027-01-01"
+        "location": "Elmwood Park, NJ"
       },
       {
         "title": "Entry Level Environmental Engineer",
         "date": "N/A",
         "id": "jazzhr:OYe7VaqpOe",
         "url": "https://yuassociates.applytojob.com/apply/OYe7VaqpOe/Entry-Level-Environmental-Engineer",
-        "location": "Elmwood Park, NJ",
-        "closed": "2027-01-01"
+        "location": "Elmwood Park, NJ"
       },
       {
         "title": "Entry Level Geotechnical Engineer",
         "date": "N/A",
         "id": "jazzhr:md6PUiOilM",
         "url": "https://yuassociates.applytojob.com/apply/md6PUiOilM/Entry-Level-Geotechnical-Engineer",
-        "location": "Elmwood Park, NJ",
-        "closed": "2027-01-01"
+        "location": "Elmwood Park, NJ"
       },
       {
         "title": "Environmental Supervising Engineer",
         "date": "N/A",
         "id": "jazzhr:pkFgWBWBsP",
         "url": "https://yuassociates.applytojob.com/apply/pkFgWBWBsP/Environmental-Supervising-Engineer",
-        "location": "Elmwood Park, NJ",
-        "closed": "2027-01-01"
+        "location": "Elmwood Park, NJ"
       },
       {
         "title": "Geotechnical Project Manager",
         "date": "N/A",
         "id": "jazzhr:PfGlhljg4P",
         "url": "https://yuassociates.applytojob.com/apply/PfGlhljg4P/Geotechnical-Project-Manager",
-        "location": "Elmwood Park, NJ",
-        "closed": "2027-01-01"
+        "location": "Elmwood Park, NJ"
       },
       {
         "title": "Geotechnical Supervising Project Engineer",
         "date": "N/A",
         "id": "jazzhr:1ud1ZGwSEW",
         "url": "https://yuassociates.applytojob.com/apply/1ud1ZGwSEW/Geotechnical-Supervising-Project-Engineer",
-        "location": "Elmwood Park, NJ",
-        "closed": "2027-01-01"
+        "location": "Elmwood Park, NJ"
       },
       {
         "title": "Senior Transportation Engineer",
         "date": "N/A",
         "id": "jazzhr:ntH4fq1qLB",
         "url": "https://yuassociates.applytojob.com/apply/ntH4fq1qLB/Senior-Transportation-Engineer",
-        "location": "Elmwood Park, NJ",
-        "closed": "2027-01-01"
+        "location": "Elmwood Park, NJ"
       },
       {
         "title": "Senior Utility Engineer",
         "date": "N/A",
         "id": "jazzhr:9whZnLWiGA",
         "url": "https://yuassociates.applytojob.com/apply/9whZnLWiGA/Senior-Utility-Engineer",
-        "location": "Elmwood Park, NJ",
-        "closed": "2027-01-01"
+        "location": "Elmwood Park, NJ"
       },
       {
         "title": "Transportation Engineer Project Manager",
         "date": "N/A",
         "id": "jazzhr:zSyMTsU93n",
         "url": "https://yuassociates.applytojob.com/apply/zSyMTsU93n/Transportation-Engineer-Project-Manager",
-        "location": "Elmwood Park, NJ",
-        "closed": "2027-01-01"
+        "location": "Elmwood Park, NJ"
       },
       {
         "title": "Utilities Engineer Project Manager",
         "date": "N/A",
         "id": "jazzhr:i8eKt9YC6i",
         "url": "https://yuassociates.applytojob.com/apply/i8eKt9YC6i/Utilities-Engineer-Project-Manager",
-        "location": "Elmwood Park, NJ",
-        "closed": "2027-01-01"
+        "location": "Elmwood Park, NJ"
       },
       {
         "title": "Water Resource Engineer Project Manager",
         "date": "N/A",
         "id": "jazzhr:rfXgG7wDyS",
         "url": "https://yuassociates.applytojob.com/apply/rfXgG7wDyS/Water-Resource-Engineer-Project-Manager",
-        "location": "Elmwood Park, NJ",
-        "closed": "2027-01-01"
+        "location": "Elmwood Park, NJ"
       }
     ],
     "Wallace Montgomery": [
@@ -76350,7 +76382,7 @@
     },
     "UES": {
       "since": "2026-12-17",
-      "error": "HTTPError: 404 Client Error: Not Found for url: https://careers.teamues.com/api/jobs?page=1&limit=100"
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
     },
     "OHLA USA (Judlau Contracting)": {
       "since": "2026-12-17",
@@ -76428,57 +76460,9 @@
       "since": "2026-12-31",
       "error": "ValueError: No configsFromHost in Paycom portal page"
     },
-    "MWRA (Massachusetts Water Resources Authority)": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://mwra.applicantpro.com/jobs/"
-    },
-    "Anchor Construction": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://anchorconst.applicantpro.com/jobs/"
-    },
-    "Psomas": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://psomas.applicantpro.com/jobs/"
-    },
-    "S&ME": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://smeinc.applicantpro.com/jobs/"
-    },
     "San Mateo County": {
       "since": "2026-12-31",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=sanmateo&sort=PositionTitle&isDescendingSort=false&page=1 (Cause"
-    },
-    "Triad Engineering": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://triadeng.applicantpool.com/jobs/"
-    },
-    "Albert A. Webb Associates": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://webbassociates.applicantpro.com/jobs/"
-    },
-    "EBA Engineering": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://ebaengineering.applicantpro.com/jobs/"
-    },
-    "Hillis-Carnes Engineering Associates": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://hcea.applicantpro.com/jobs/"
-    },
-    "IEW Construction Group": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://iewconstructiongroup.applicantpro.com/jobs/"
-    },
-    "Keville Enterprises": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://keville.applicantpro.com/jobs/"
-    },
-    "Kleinschmidt Associates": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://kleinschmidtgroup.applicantpro.com/jobs/"
-    },
-    "Lawrence-Lynch": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://lawrencelynch.applicantpro.com/jobs/"
     },
     "Granite Construction": {
       "since": "2026-12-31",
@@ -76544,17 +76528,9 @@
       "since": "2027-01-01",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=santaclara&sort=PositionTitle&isDescendingSort=false&page=1 (Cau"
     },
-    "Thornton Tomasetti": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tt.wd503.myworkdayjobs.com/wday/cxs/tt/ThorntonTomasetti/jobs"
-    },
     "Fugro": {
       "since": "2027-01-01",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://fugro.wd3.myworkdayjobs.com/wday/cxs/fugro/Careers/jobs"
-    },
-    "Lendlease": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lendlease.wd3.myworkdayjobs.com/wday/cxs/lendlease/lendleasecareers/jobs"
     },
     "Martin Marietta": {
       "since": "2027-01-01",
@@ -76736,538 +76712,684 @@
       "since": "2027-01-01",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://freese.wd1.myworkdayjobs.com/wday/cxs/freese/Freese_Nichols_External/jobs"
     },
-    "Metropolitan Washington Airports Authority (MWAA)": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mwaa.wd1.myworkdayjobs.com/wday/cxs/mwaa/MWAA/jobs"
-    },
-    "BKF Engineers": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/bkfengineers/jobs"
-    },
-    "Consigli Construction": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/consigli-construction-1/jobs"
-    },
     "Cumming Group": {
       "since": "2027-01-01",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cumminggroup.wd1.myworkdayjobs.com/wday/cxs/cumminggroup/CMGI/jobs"
     },
-    "DeSilva Gates Construction": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/desilva-gates/jobs"
+    "Autodesk": {
+      "since": "2027-01-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
     },
-    "Dimeo Construction": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/dimeo/jobs"
+    "Bentley Systems": {
+      "since": "2027-01-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bentleysystems.wd5.myworkdayjobs.com/wday/cxs/bentleysystems/bentley/jobs"
     },
-    "Geo-Technology Associates": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/geo-technology-associates-inc/jobs"
+    "NYC School Construction Authority": {
+      "since": "2027-01-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nycsca.wd1.myworkdayjobs.com/wday/cxs/nycsca/External_Career_Site/jobs"
     },
-    "LaBella Associates": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/labella-associates/jobs"
+    "Simpson Strong-Tie": {
+      "since": "2027-01-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://strongtie.wd1.myworkdayjobs.com/wday/cxs/strongtie/External/jobs"
     },
-    "Monadnock Construction": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/monadnock-construction/jobs"
+    "Tishman Speyer": {
+      "since": "2027-01-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ts.wd5.myworkdayjobs.com/wday/cxs/ts/tishmanspeyer/jobs"
     },
-    "CP Engineers": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/cp-engineers/jobs"
+    "Wiss, Janney, Elstner Associates": {
+      "since": "2027-01-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://wje.wd1.myworkdayjobs.com/wday/cxs/wje/Careers/jobs"
     },
-    "Dellbrook JKS": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/dellbrookjks/jobs"
+    "California Water Service (Cal Water)": {
+      "since": "2027-01-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://calwatergroup.wd5.myworkdayjobs.com/wday/cxs/calwatergroup/CWSG/jobs"
     },
-    "InSite Engineering": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/insite-engineering/jobs"
-    },
-    "Morris & Ritchie Associates": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/morrisand-ritchie-associates-inc/jobs"
+    "Braun Intertec": {
+      "since": "2027-01-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://braunintertec.wd5.myworkdayjobs.com/wday/cxs/braunintertec/BraunIntertecCareers/jobs"
     }
   },
-  "pending_closures": {},
+  "pending_closures": {
+    "Harkins Builders": {
+      "since": "2027-01-02T07:50-05:00",
+      "keys": [
+        "html:https://harkinsbuilders.com/careers/current-openings/account-executive/",
+        "html:https://harkinsbuilders.com/careers/current-openings/project-development-manager/",
+        "html:https://harkinsbuilders.com/careers/current-openings/summer-2026-field-intern-2/",
+        "html:https://harkinsbuilders.com/careers/current-openings/summer-2027-field-intern-2/",
+        "html:https://harkinsbuilders.com/careers/current-openings/summer-2027-field-intern-3/",
+        "html:https://harkinsbuilders.com/careers/current-openings/summer-2027-field-intern-4/",
+        "html:https://harkinsbuilders.com/careers/current-openings/summer-2027-field-intern-5/",
+        "html:https://harkinsbuilders.com/careers/current-openings/summer-2027-field-intern/",
+        "html:https://harkinsbuilders.com/careers/current-openings/talent-acquisition-specialist/",
+        "html:https://harkinsbuilders.com/careers/current-openings/winter-2027-field-intern/"
+      ]
+    },
+    "John Moriarty & Associates": {
+      "since": "2027-01-02T07:50-05:00",
+      "keys": [
+        "html:https://www.jm-a.com/careers/job-listing/assistant-project-manager-2/",
+        "html:https://www.jm-a.com/careers/job-listing/assistant-project-manager/",
+        "html:https://www.jm-a.com/careers/job-listing/assistant-superintendent-arlington-va/",
+        "html:https://www.jm-a.com/careers/job-listing/assistant-superintendent/",
+        "html:https://www.jm-a.com/careers/job-listing/field-engineer-raleigh/",
+        "html:https://www.jm-a.com/careers/job-listing/field-engineer/",
+        "html:https://www.jm-a.com/careers/job-listing/office-engineer-raleigh/",
+        "html:https://www.jm-a.com/careers/job-listing/office-engineer-state-college-pa/",
+        "html:https://www.jm-a.com/careers/job-listing/safety-coordinator/",
+        "html:https://www.jm-a.com/careers/job-listing/safety-manager/",
+        "html:https://www.jm-a.com/careers/job-listing/superintendent/"
+      ]
+    },
+    "L.F. Jennings": {
+      "since": "2027-01-02T07:50-05:00",
+      "keys": [
+        "html:title:Concrete Positions Available \u2013 DMV",
+        "html:title:Estimator (Multifamily) \u2013 Falls Church, Virginia",
+        "html:title:Heavy Equipment Mechanic \u2013 Manassas, Virginia",
+        "html:title:Preconstruction Manager (Multifamily) \u2013 Falls Church, Virginia",
+        "html:title:Preconstruction Manager \u2013 Falls Church, Virginia",
+        "html:title:Senior Preconstruction Manager \u2013 Falls Church, Virginia",
+        "html:title:Superintendent \u2013 Richmond, VA"
+      ]
+    },
+    "Level 10 Construction": {
+      "since": "2027-01-02T07:50-05:00",
+      "keys": [
+        "html:https://level10gc.com/jobs/17490",
+        "html:https://level10gc.com/jobs/project-engineer",
+        "html:https://level10gc.com/jobs/senior-superintendent",
+        "html:https://level10gc.com/jobs/sr-project-engineer-2"
+      ]
+    },
+    "Manafort Brothers": {
+      "since": "2027-01-02T07:50-05:00",
+      "keys": [
+        "html:title:Design Build Program Manager",
+        "html:title:Estimator",
+        "html:title:Project Engineer",
+        "html:title:Project Manager",
+        "html:title:Quality Control Technician/Manager",
+        "html:title:Safety Manager",
+        "html:title:Schedule Manager",
+        "html:title:Senior Estimator \u2013 Transportation",
+        "html:title:Superintendent"
+      ]
+    },
+    "Ninyo & Moore": {
+      "since": "2027-01-02T07:51-05:00",
+      "keys": [
+        "html:https://ninyoandmoore.com/careers/jobs/101-construction-services-project-manager-san-diego-ca",
+        "html:https://ninyoandmoore.com/careers/jobs/139-senior-geotechnical-engineer-houston-tx",
+        "html:https://ninyoandmoore.com/careers/jobs/188-construction-services-coordinator-dispatcher-phoenix",
+        "html:https://ninyoandmoore.com/careers/jobs/200-principal-geologist-civil-engineer-irvine-ca-prin-g",
+        "html:https://ninyoandmoore.com/careers/jobs/202-field-technician-tuc-az",
+        "html:https://ninyoandmoore.com/careers/jobs/218-field-technician-phoenix-az-ftech",
+        "html:https://ninyoandmoore.com/careers/jobs/242-field-technician-irvine",
+        "html:https://ninyoandmoore.com/careers/jobs/244-field-technician-san-diego-ca-ft-sd",
+        "html:https://ninyoandmoore.com/careers/jobs/251-special-inspector-las-vegas-si-vegas",
+        "html:https://ninyoandmoore.com/careers/jobs/287-special-inspector-aws-cwi-phoenix",
+        "html:https://ninyoandmoore.com/careers/jobs/293-field-tech-den-col",
+        "html:https://ninyoandmoore.com/careers/jobs/298-special-inspect-icc-certified-denver-col",
+        "html:https://ninyoandmoore.com/careers/jobs/374-principal-geotechnical-engineer-hou-tx",
+        "html:https://ninyoandmoore.com/careers/jobs/378-proposal-coordinator-irvine-ca-pc-irv",
+        "html:https://ninyoandmoore.com/careers/jobs/424-senior-staff-geotechnical-engineer-san-diego-ca-ssge",
+        "html:https://ninyoandmoore.com/careers/jobs/434-staff-geotechnical-engineer-salt-lake-city",
+        "html:https://ninyoandmoore.com/careers/jobs/447-project-environmental-engineer-geologist-las-vegas-nv-peeg",
+        "html:https://ninyoandmoore.com/careers/jobs/458-construction-materials-testing-services-manager-salt-lake-city",
+        "html:https://ninyoandmoore.com/careers/jobs/492-senior-staff-environmental-geologist-irvine-ca-st-es-irv",
+        "html:https://ninyoandmoore.com/careers/jobs/633-special-inspector-icc-certification-salt-lake-city-ut-si-slc",
+        "html:https://ninyoandmoore.com/careers/jobs/646-laboratory-technician-tucson-az",
+        "html:https://ninyoandmoore.com/careers/jobs/658-project-environmental-scientist-engineer-geologist-irvine-ca",
+        "html:https://ninyoandmoore.com/careers/jobs/665-special-inspector-phoenix-az-si-phx-az",
+        "html:https://ninyoandmoore.com/careers/jobs/675-staff-project-environmental-professional-phoenix-az",
+        "html:https://ninyoandmoore.com/careers/jobs/707-senior-geotechnical-engineer-austin",
+        "html:https://ninyoandmoore.com/careers/jobs/72-project-geotechnical-engineer-houston-tx-pge-hou",
+        "html:https://ninyoandmoore.com/careers/jobs/758-field-laboratory-technician-prescott-az-2",
+        "html:https://ninyoandmoore.com/careers/jobs/76-asbestos-and-lead-professional-irvine-ca",
+        "html:https://ninyoandmoore.com/careers/jobs/761-construction-services-project-manager-safford",
+        "html:https://ninyoandmoore.com/careers/jobs/768-construction-services-project-manager-irvine-fontana-ca",
+        "html:https://ninyoandmoore.com/careers/jobs/779-project-environmental-professional-phoenix-az-spep",
+        "html:https://ninyoandmoore.com/careers/jobs/786-special-inspector-firestop-certified-lv",
+        "html:https://ninyoandmoore.com/careers/jobs/787-senior-asphalt-pavement-engineer-phoenix-az",
+        "html:https://ninyoandmoore.com/careers/jobs/813-traveling-laboratory-technician-arizona",
+        "html:https://ninyoandmoore.com/careers/jobs/815-senior-geotechnical-engineer-tucson",
+        "html:https://ninyoandmoore.com/careers/jobs/824-principal-geotechnical-engineer-west-sacramento",
+        "html:https://ninyoandmoore.com/careers/jobs/83-staff-geotechnical-engineer-denver-co-sge-den",
+        "html:https://ninyoandmoore.com/careers/jobs/830-field-technician-fontana-2",
+        "html:https://ninyoandmoore.com/careers/jobs/831-laboratory-technician-phoenix",
+        "html:https://ninyoandmoore.com/careers/jobs/833-field-technician-safford",
+        "html:https://ninyoandmoore.com/careers/jobs/834-project-geotechnical-engineer-austin",
+        "html:https://ninyoandmoore.com/careers/jobs/836-staff-engineer-las-vegas",
+        "html:https://ninyoandmoore.com/careers/jobs/837-laboratory-supervisor-tucson-az-2",
+        "html:https://ninyoandmoore.com/careers/jobs/838-field-operations-manager-tucson",
+        "html:https://ninyoandmoore.com/careers/jobs/839-field-and-laboratory-technician-payson",
+        "html:https://ninyoandmoore.com/careers/jobs/840-cmt-estimator-phoenix"
+      ]
+    },
+    "Hancock Associates": {
+      "since": "2027-01-02T07:57-05:00",
+      "keys": [
+        "html:title:Project Land Surveyor",
+        "html:title:Project Manager, Engineering",
+        "html:title:Project Manager, Surveying",
+        "html:title:Talent Recruiter"
+      ]
+    },
+    "Land Design Consultants (LDC)": {
+      "since": "2027-01-02T07:57-05:00",
+      "keys": [
+        "html:title:Landscape Architect/Planner I, II or III",
+        "html:title:Maryland Licensed Professional Land Surveyor (PLS)",
+        "html:title:Project Engineer, Land Development",
+        "html:title:Project Manager, Land Development",
+        "html:title:Project Manager, Landscape Architecture"
+      ]
+    },
+    "Murphy Burr Curry": {
+      "since": "2027-01-02T07:57-05:00",
+      "keys": [
+        "html:title:CAD/Revit Specialist (Structural Design Focus) Position",
+        "html:title:Junior Engineer Position",
+        "html:title:Project Engineer Position",
+        "html:title:Project Manager/Structural Engineer Job Description",
+        "html:title:Senior Project Engineer or Senior Structural Engineer Job Description"
+      ]
+    },
+    "Najarian Associates": {
+      "since": "2027-01-02T07:57-05:00",
+      "keys": [
+        "html:https://www.najarian.com/jobs/construction-inspector-f-t/",
+        "html:https://www.najarian.com/jobs/licensed-professional-engineer-pe/"
+      ]
+    },
+    "Rockridge Geotechnical": {
+      "since": "2027-01-02T07:58-05:00",
+      "keys": [
+        "html:title:Geotechnical Engineer Intern",
+        "html:title:Geotechnical Field Technician",
+        "html:title:Geotechnical Staff Engineer"
+      ]
+    }
+  },
   "checked": {
     "Allan Myers": "2026-12-17",
-    "American Water": "2027-01-01",
-    "AECOM": "2027-01-01",
-    "Amrize (formerly Holcim US / Lafarge)": "2027-01-01",
-    "Amentum": "2027-01-01",
-    "Arcadis": "2027-01-01",
-    "Arcosa (Stavola Companies)": "2027-01-01",
-    "Ardurra": "2027-01-01",
-    "Amtrak": "2027-01-01",
-    "Atwell": "2027-01-01",
+    "American Water": "2027-01-02",
+    "AECOM": "2027-01-02",
+    "Amrize (formerly Holcim US / Lafarge)": "2027-01-02",
+    "Amentum": "2027-01-02",
+    "Arcadis": "2027-01-02",
+    "Arcosa (Stavola Companies)": "2027-01-02",
+    "Ardurra": "2027-01-02",
+    "Amtrak": "2027-01-02",
+    "Atwell": "2027-01-02",
     "BART (Bay Area Rapid Transit)": "2027-01-01",
-    "Bechtel": "2027-01-01",
-    "Benesch": "2027-01-01",
-    "Barton Malow": "2027-01-01",
-    "Bohler": "2027-01-01",
+    "Bechtel": "2027-01-02",
+    "Benesch": "2027-01-02",
+    "Barton Malow": "2027-01-02",
+    "Bohler": "2027-01-02",
     "Bowman Consulting": "2026-12-17",
     "Brasfield & Gorrie": "2026-12-17",
-    "Brown and Caldwell": "2027-01-01",
-    "Black & Veatch": "2027-01-01",
+    "Brown and Caldwell": "2027-01-02",
+    "Black & Veatch": "2027-01-02",
     "Carollo Engineers": "2026-12-17",
     "CDM Smith": "2026-12-17",
-    "Cemex USA": "2027-01-01",
+    "Cemex USA": "2027-01-02",
     "CHA Consulting": "2026-12-17",
-    "Cianbro": "2027-01-01",
-    "City and County of San Francisco (SFPUC, SFMTA, Public Works, Airport, Port)": "2027-01-01",
-    "Burns & McDonnell": "2027-01-01",
+    "Cianbro": "2027-01-02",
+    "City and County of San Francisco (SFPUC, SFMTA, Public Works, Airport, Port)": "2027-01-02",
+    "Burns & McDonnell": "2027-01-02",
     "City of Boston": "2027-01-01",
     "City of Long Beach (Port, Public Works, Utilities)": "2027-01-01",
-    "City of Philadelphia (Water Department, Streets, exempt and intern roles)": "2027-01-01",
+    "City of Philadelphia (Water Department, Streets, exempt and intern roles)": "2027-01-02",
     "City of Philadelphia civil service (Water Department, Streets)": "2027-01-01",
     "City of San Diego": "2027-01-01",
     "City of San Jose": "2027-01-01",
     "Colliers Engineering & Design": "2026-12-17",
-    "Commonwealth of Massachusetts (MassDOT, MassDEP, DCR)": "2027-01-01",
-    "Con Edison": "2027-01-01",
+    "Commonwealth of Massachusetts (MassDOT, MassDEP, DCR)": "2027-01-02",
+    "Con Edison": "2027-01-02",
     "Consor Engineers": "2026-12-17",
     "County of Orange CA (OC Public Works)": "2027-01-01",
-    "DC Water": "2027-01-01",
+    "DC Water": "2027-01-02",
     "Dewberry": "2026-12-17",
-    "Dominion Energy": "2027-01-01",
-    "CRH Americas": "2027-01-01",
+    "Dominion Energy": "2027-01-02",
+    "CRH Americas": "2027-01-02",
     "EBMUD (East Bay Municipal Utility District)": "2027-01-01",
     "ECS Group of Companies": "2026-12-17",
-    "Esri": "2027-01-01",
+    "Esri": "2027-01-02",
     "Exelon (ComEd, PECO, BGE, Pepco, Delmarva, ACE)": "2026-12-17",
-    "Eversource": "2027-01-01",
+    "Eversource": "2027-01-02",
     "Exponent": "2026-12-17",
     "Fairfax County": "2027-01-01",
-    "EXP": "2027-01-01",
+    "EXP": "2027-01-02",
     "Flatiron Dragados": "2026-12-17",
-    "Garver": "2027-01-01",
+    "Garver": "2027-01-02",
     "Geosyntec Consultants": "2026-12-17",
-    "GFT (Gannett Fleming)": "2027-01-01",
-    "GHD": "2027-01-01",
+    "GFT (Gannett Fleming)": "2027-01-02",
+    "GHD": "2027-01-02",
     "Gilbane Building Company": "2026-12-17",
     "GPI (Greenman-Pedersen)": "2027-01-01",
-    "Fluor": "2027-01-01",
+    "Fluor": "2027-01-02",
     "Halff": "2027-01-01",
-    "Hazen and Sawyer": "2027-01-01",
-    "HDR": "2027-01-01",
-    "Hensel Phelps": "2027-01-01",
-    "Hatch": "2027-01-01",
+    "Hazen and Sawyer": "2027-01-02",
+    "HDR": "2027-01-02",
+    "Hensel Phelps": "2027-01-02",
+    "Hatch": "2027-01-02",
     "Hines": "2026-12-17",
-    "Hill International": "2027-01-01",
-    "Holder Construction": "2027-01-01",
-    "IMEG": "2027-01-01",
-    "Intertek PSI": "2027-01-01",
-    "JE Dunn Construction": "2027-01-01",
+    "Hill International": "2027-01-02",
+    "Holder Construction": "2027-01-02",
+    "IMEG": "2027-01-02",
+    "Intertek PSI": "2027-01-02",
+    "JE Dunn Construction": "2027-01-02",
     "KCI Technologies": "2026-12-17",
     "Keller North America": "2026-12-17",
-    "Jacobs": "2027-01-01",
+    "Jacobs": "2027-01-02",
     "Kimley-Horn": "2026-12-17",
-    "Kiewit": "2027-01-01",
+    "Kiewit": "2027-01-02",
     "Kleinfelder": "2026-12-17",
-    "KPFF": "2027-01-01",
-    "Langan": "2027-01-01",
+    "KPFF": "2027-01-02",
+    "Langan": "2027-01-02",
     "King County (Metro, Wastewater Treatment)": "2026-12-31",
-    "Layton Construction": "2027-01-01",
-    "LJA Engineering": "2027-01-01",
+    "Layton Construction": "2027-01-02",
+    "LJA Engineering": "2027-01-02",
     "LA Metro": "2027-01-01",
-    "Mace": "2027-01-01",
-    "Massport (Massachusetts Port Authority)": "2027-01-01",
+    "Mace": "2027-01-02",
+    "Massport (Massachusetts Port Authority)": "2027-01-02",
     "Maryland DOT (SHA, MTA, MDTA, Port)": "2027-01-01",
     "Mead & Hunt": "2026-12-17",
     "Metropolitan Water District of Southern California": "2026-12-17",
-    "Metropolitan Water Reclamation District of Greater Chicago": "2027-01-01",
-    "Metropolitan Washington Airports Authority (MWAA)": "2027-01-01",
-    "Michels": "2027-01-01",
-    "Michael Baker International": "2027-01-01",
+    "Metropolitan Water Reclamation District of Greater Chicago": "2027-01-02",
+    "Metropolitan Washington Airports Authority (MWAA)": "2027-01-02",
+    "Michels": "2027-01-02",
+    "Michael Baker International": "2027-01-02",
     "MBTA": "2027-01-01",
-    "MTA (NYC Transit, Construction & Development, LIRR, Metro-North)": "2027-01-01",
-    "MWRA (Massachusetts Water Resources Authority)": "2026-12-31",
-    "National Grid US": "2027-01-01",
+    "MTA (NYC Transit, Construction & Development, LIRR, Metro-North)": "2027-01-02",
+    "MWRA (Massachusetts Water Resources Authority)": "2027-01-02",
+    "National Grid US": "2027-01-02",
     "New Jersey Turnpike Authority": "2027-01-01",
-    "Mott MacDonald": "2027-01-01",
-    "New York Power Authority (NYPA)": "2027-01-01",
-    "New York State agencies - internships (StateJobsNY)": "2027-01-01",
-    "New York State Thruway Authority": "2027-01-01",
+    "Mott MacDonald": "2027-01-02",
+    "New York Power Authority (NYPA)": "2027-01-02",
+    "New York State agencies - internships (StateJobsNY)": "2027-01-02",
+    "New York State Thruway Authority": "2027-01-02",
     "Montgomery County MD": "2027-01-01",
-    "Nucor": "2027-01-01",
+    "Nucor": "2027-01-02",
     "NV5": "2026-12-17",
-    "NYC City Jobs (DEP, DDC, DOT, Parks, HPD, NYCHA, DOB)": "2027-01-01",
-    "NYCEDC (NYC Economic Development Corporation)": "2027-01-01",
-    "NYS Department of Environmental Conservation": "2027-01-01",
-    "NYSDOT (New York State Department of Transportation)": "2027-01-01",
-    "Olsson": "2027-01-01",
-    "NextEra Energy (FPL, NextEra Energy Resources)": "2027-01-01",
-    "Pape-Dawson Engineers": "2027-01-01",
-    "PCL Construction": "2027-01-01",
-    "PG&E (Pacific Gas and Electric)": "2027-01-01",
-    "Port Authority of New York and New Jersey (incl. PATH)": "2027-01-01",
-    "Procore": "2027-01-01",
-    "PSEG": "2027-01-01",
-    "Ramboll": "2027-01-01",
+    "NYC City Jobs (DEP, DDC, DOT, Parks, HPD, NYCHA, DOB)": "2027-01-02",
+    "NYCEDC (NYC Economic Development Corporation)": "2027-01-02",
+    "NYS Department of Environmental Conservation": "2027-01-02",
+    "NYSDOT (New York State Department of Transportation)": "2027-01-02",
+    "Olsson": "2027-01-02",
+    "NextEra Energy (FPL, NextEra Energy Resources)": "2027-01-02",
+    "Pape-Dawson Engineers": "2027-01-02",
+    "PCL Construction": "2027-01-02",
+    "PG&E (Pacific Gas and Electric)": "2027-01-02",
+    "Port Authority of New York and New Jersey (incl. PATH)": "2027-01-02",
+    "Procore": "2027-01-02",
+    "PSEG": "2027-01-02",
+    "Ramboll": "2027-01-02",
     "Related Companies": "2026-12-17",
-    "RK&K": "2027-01-01",
+    "RK&K": "2027-01-02",
     "RS&H": "2026-12-17",
     "San Diego County": "2027-01-01",
-    "SEPTA": "2027-01-01",
+    "SEPTA": "2027-01-02",
     "Skanska USA": "2026-12-17",
     "Simpson Strong-Tie": "2027-01-01",
-    "Sound Transit": "2027-01-01",
-    "Southland Holdings": "2027-01-01",
-    "Stanley Consultants": "2027-01-01",
-    "Stantec": "2027-01-01",
-    "STO Building Group (Structure Tone, Pavarini McGovern, Layton, LF Driscoll)": "2027-01-01",
+    "Sound Transit": "2027-01-02",
+    "Southland Holdings": "2027-01-02",
+    "Stanley Consultants": "2027-01-02",
+    "Stantec": "2027-01-02",
+    "STO Building Group (Structure Tone, Pavarini McGovern, Layton, LF Driscoll)": "2027-01-02",
     "Suffolk Construction": "2026-12-17",
-    "Sundt Construction": "2027-01-01",
-    "Tetra Tech": "2027-01-01",
-    "Terracon": "2027-01-01",
-    "Thornton Tomasetti": "2027-01-01",
+    "Sundt Construction": "2027-01-02",
+    "Tetra Tech": "2027-01-02",
+    "Terracon": "2027-01-02",
+    "Thornton Tomasetti": "2027-01-02",
     "Toll Brothers": "2026-12-17",
-    "Traylor Bros": "2027-01-01",
+    "Traylor Bros": "2027-01-02",
     "TRC Companies": "2026-12-17",
-    "Trilon Group (Fuss & O'Neill, CME, Naik)": "2027-01-01",
-    "Turner & Townsend": "2027-01-01",
-    "Tutor Perini": "2027-01-01",
+    "Trilon Group (Fuss & O'Neill, CME, Naik)": "2027-01-02",
+    "Turner & Townsend": "2027-01-02",
+    "Tutor Perini": "2027-01-02",
     "UES": "2026-12-17",
     "Valley Water (Santa Clara Valley Water District)": "2027-01-01",
-    "Veolia North America (incl. former Suez)": "2027-01-01",
+    "Veolia North America (incl. former Suez)": "2027-01-02",
     "VHB": "2026-12-17",
-    "Virginia DOT (VDOT)": "2027-01-01",
-    "Volkert": "2027-01-01",
-    "Vulcan Materials": "2027-01-01",
-    "Walsh Group (Walsh Construction, Archer Western)": "2027-01-01",
+    "Virginia DOT (VDOT)": "2027-01-02",
+    "Volkert": "2027-01-02",
+    "Vulcan Materials": "2027-01-02",
+    "Walsh Group (Walsh Construction, Archer Western)": "2027-01-02",
     "Walter P Moore": "2026-12-17",
     "Tishman Speyer": "2027-01-01",
-    "Westwood Professional Services": "2027-01-01",
-    "Webcor": "2027-01-01",
-    "WMATA (Washington Metro)": "2027-01-01",
-    "Wood": "2027-01-01",
-    "WSSC Water": "2027-01-01",
-    "4LEAF": "2027-01-01",
-    "A. Morton Thomas and Associates": "2027-01-01",
+    "Westwood Professional Services": "2027-01-02",
+    "Webcor": "2027-01-02",
+    "WMATA (Washington Metro)": "2027-01-02",
+    "Wood": "2027-01-02",
+    "WSSC Water": "2027-01-02",
+    "4LEAF": "2027-01-02",
+    "A. Morton Thomas and Associates": "2027-01-02",
     "AC Transit": "2027-01-01",
-    "AKRF": "2027-01-01",
-    "American Bridge": "2027-01-01",
-    "Anchor Construction": "2026-12-31",
-    "Anchor QEA": "2027-01-01",
-    "Apex Companies": "2027-01-01",
+    "AKRF": "2027-01-02",
+    "American Bridge": "2027-01-02",
+    "Anchor Construction": "2027-01-02",
+    "Anchor QEA": "2027-01-02",
+    "Apex Companies": "2027-01-02",
     "Barton & Loguidice": "2027-01-01",
     "Baltimore County MD": "2027-01-01",
-    "BL Companies": "2027-01-01",
+    "BL Companies": "2027-01-02",
     "Boston Water and Sewer Commission": "2026-12-17",
-    "BKF Engineers": "2027-01-01",
-    "Boswell Engineering": "2027-01-01",
-    "Bozzuto": "2027-01-01",
-    "Branch Group": "2027-01-01",
-    "Buchart Horn": "2027-01-01",
-    "Burgess & Niple": "2027-01-01",
-    "C&S Companies": "2027-01-01",
+    "BKF Engineers": "2027-01-02",
+    "Boswell Engineering": "2027-01-02",
+    "Bozzuto": "2027-01-02",
+    "Branch Group": "2027-01-02",
+    "Buchart Horn": "2027-01-02",
+    "Burgess & Niple": "2027-01-02",
+    "C&S Companies": "2027-01-02",
     "C.W. Driver Companies": "2027-01-01",
-    "Callahan Construction Managers": "2027-01-01",
-    "CBG Building Company": "2027-01-01",
-    "City of Cambridge MA": "2027-01-01",
+    "Callahan Construction Managers": "2027-01-02",
+    "CBG Building Company": "2027-01-02",
+    "City of Cambridge MA": "2027-01-02",
     "City of Irvine": "2027-01-01",
     "City of Pasadena": "2027-01-01",
     "City of Sacramento": "2027-01-01",
     "Civil & Environmental Consultants": "2026-12-17",
-    "Clark Pacific": "2027-01-01",
-    "Clune Construction": "2027-01-01",
-    "Coffman Engineers": "2027-01-01",
-    "Collins Engineers": "2027-01-01",
+    "Clark Pacific": "2027-01-02",
+    "Clune Construction": "2027-01-02",
+    "Coffman Engineers": "2027-01-02",
+    "Collins Engineers": "2027-01-02",
     "City of Santa Monica": "2027-01-01",
     "Conti Federal Services": "2027-01-01",
     "Contra Costa Water District": "2027-01-01",
-    "Control Point Associates": "2027-01-01",
+    "Control Point Associates": "2027-01-02",
     "Cordoba Corporation": "2026-12-17",
-    "CSG Consultants": "2027-01-01",
-    "Consigli Construction": "2027-01-01",
-    "D&B Engineers and Architects": "2027-01-01",
-    "Daniel O'Connell's Sons": "2027-01-01",
-    "DASNY": "2027-01-01",
-    "David Evans and Associates": "2027-01-01",
-    "DAVIS Construction": "2027-01-01",
-    "DCI Engineers": "2027-01-01",
-    "Degenkolb Engineers": "2027-01-01",
+    "CSG Consultants": "2027-01-02",
+    "Consigli Construction": "2027-01-02",
+    "D&B Engineers and Architects": "2027-01-02",
+    "Daniel O'Connell's Sons": "2027-01-02",
+    "DASNY": "2027-01-02",
+    "David Evans and Associates": "2027-01-02",
+    "DAVIS Construction": "2027-01-02",
+    "DCI Engineers": "2027-01-02",
+    "Degenkolb Engineers": "2027-01-02",
     "Delve Underground": "2026-12-17",
-    "DeSilva Gates Construction": "2027-01-01",
-    "DeSimone Consulting Engineering": "2027-01-01",
-    "Dimeo Construction": "2027-01-01",
+    "DeSilva Gates Construction": "2027-01-02",
+    "DeSimone Consulting Engineering": "2027-01-02",
+    "Dimeo Construction": "2027-01-02",
     "Dudek": "2026-12-17",
     "Dynamic Engineering Consultants": "2026-12-17",
-    "EA Engineering, Science, and Technology": "2027-01-01",
-    "Empire State Development": "2027-01-01",
-    "ENGEO": "2027-01-01",
-    "Environmental Science Associates": "2027-01-01",
+    "EA Engineering, Science, and Technology": "2027-01-02",
+    "Empire State Development": "2027-01-02",
+    "ENGEO": "2027-01-02",
+    "Environmental Science Associates": "2027-01-02",
     "California Water Service (Cal Water)": "2027-01-01",
-    "Ferreira Construction": "2027-01-01",
-    "Foulger-Pratt": "2027-01-01",
-    "French & Parrello Associates": "2027-01-01",
-    "Froehling & Robertson": "2027-01-01",
-    "Gardiner & Theobald": "2027-01-01",
-    "Garney Construction": "2027-01-01",
-    "GEI Consultants": "2027-01-01",
+    "Ferreira Construction": "2027-01-02",
+    "Foulger-Pratt": "2027-01-02",
+    "French & Parrello Associates": "2027-01-02",
+    "Froehling & Robertson": "2027-01-02",
+    "Gardiner & Theobald": "2027-01-02",
+    "Garney Construction": "2027-01-02",
+    "GEI Consultants": "2027-01-02",
     "GeoEngineers": "2026-12-29",
-    "Graniterock": "2027-01-01",
-    "Gray & Son": "2027-01-01",
-    "Great Lakes Dredge & Dock": "2027-01-01",
-    "Fehr & Peers": "2027-01-01",
+    "Graniterock": "2027-01-02",
+    "Gray & Son": "2027-01-02",
+    "Great Lakes Dredge & Dock": "2027-01-02",
+    "Fehr & Peers": "2027-01-02",
     "Grunley Construction": "2027-01-01",
-    "GZA GeoEnvironmental": "2027-01-01",
-    "Geo-Technology Associates": "2027-01-01",
-    "Hardesty & Hanover": "2027-01-01",
-    "Harkins Builders": "2027-01-01",
-    "Holmes": "2027-01-01",
-    "Harris & Associates": "2027-01-01",
-    "Holt Construction": "2027-01-01",
-    "Huitt-Zollars": "2027-01-01",
-    "John Moriarty & Associates": "2027-01-01",
-    "Kittelson & Associates": "2027-01-01",
-    "Groundwater & Environmental Services": "2027-01-01",
-    "KS Engineers": "2027-01-01",
-    "KPRS Construction": "2027-01-01",
+    "GZA GeoEnvironmental": "2027-01-02",
+    "Geo-Technology Associates": "2027-01-02",
+    "Hardesty & Hanover": "2027-01-02",
+    "Harkins Builders": "2027-01-02",
+    "Holmes": "2027-01-02",
+    "Harris & Associates": "2027-01-02",
+    "Holt Construction": "2027-01-02",
+    "Huitt-Zollars": "2027-01-02",
+    "John Moriarty & Associates": "2027-01-02",
+    "Kittelson & Associates": "2027-01-02",
+    "Groundwater & Environmental Services": "2027-01-02",
+    "KS Engineers": "2027-01-02",
+    "KPRS Construction": "2027-01-02",
     "Irvine Ranch Water District": "2027-01-01",
-    "LeChase Construction": "2027-01-01",
-    "Level 10 Construction": "2027-01-01",
-    "L.F. Jennings": "2027-01-01",
+    "LeChase Construction": "2027-01-02",
+    "Level 10 Construction": "2027-01-02",
+    "L.F. Jennings": "2027-01-02",
     "LJB (Aldea Services)": "2027-01-01",
     "LiRo Group": "2026-12-17",
-    "Lochner": "2027-01-01",
+    "Lochner": "2027-01-02",
     "M&J Engineering": "2026-12-17",
-    "Magnusson Klemencic Associates": "2027-01-01",
-    "Malcolm Drilling": "2027-01-01",
-    "Manafort Brothers": "2027-01-01",
-    "Mark Thomas": "2027-01-01",
+    "Magnusson Klemencic Associates": "2027-01-02",
+    "Malcolm Drilling": "2027-01-02",
+    "Manafort Brothers": "2027-01-02",
+    "Mark Thomas": "2027-01-02",
     "Markon": "2026-12-17",
-    "MATT Construction": "2027-01-01",
+    "MATT Construction": "2027-01-02",
     "MBP": "2026-12-17",
-    "McCormick Taylor": "2027-01-01",
-    "McGuire and Hester": "2027-01-01",
-    "McLean Contracting": "2027-01-01",
-    "LaBella Associates": "2027-01-01",
-    "Milrose Consultants (Howard L. Zimmerman Architects & Engineers)": "2027-01-01",
-    "Moffatt & Nichol": "2027-01-01",
-    "Monadnock Construction": "2027-01-01",
-    "Morley Builders": "2027-01-01",
+    "McCormick Taylor": "2027-01-02",
+    "McGuire and Hester": "2027-01-02",
+    "McLean Contracting": "2027-01-02",
+    "LaBella Associates": "2027-01-02",
+    "Milrose Consultants (Howard L. Zimmerman Architects & Engineers)": "2027-01-02",
+    "Moffatt & Nichol": "2027-01-02",
+    "Monadnock Construction": "2027-01-02",
+    "Morley Builders": "2027-01-02",
     "Loudoun County VA": "2027-01-01",
-    "Nicholson Construction": "2027-01-01",
-    "Ninyo & Moore": "2027-01-01",
-    "OCTA (Orange County Transportation Authority)": "2027-01-01",
+    "Nicholson Construction": "2027-01-02",
+    "Ninyo & Moore": "2027-01-02",
+    "OCTA (Orange County Transportation Authority)": "2027-01-02",
     "OHLA USA (Judlau Contracting)": "2026-12-17",
     "Orange County Sanitation District": "2027-01-01",
-    "Pankow": "2027-01-01",
-    "Partner Engineering and Science": "2027-01-01",
-    "Pennoni": "2027-01-01",
-    "PMA Consultants": "2027-01-01",
+    "Pankow": "2027-01-02",
+    "Partner Engineering and Science": "2027-01-02",
+    "Pennoni": "2027-01-02",
+    "PMA Consultants": "2027-01-02",
     "Metrolink (SCRRA)": "2027-01-01",
     "Posillico": "2026-12-17",
-    "Psomas": "2026-12-31",
+    "Psomas": "2027-01-02",
     "Quiddity": "2026-12-17",
-    "rand* construction": "2027-01-01",
-    "Rick Engineering": "2027-01-01",
-    "Roux": "2027-01-01",
-    "S&ME": "2026-12-31",
+    "rand* construction": "2027-01-02",
+    "Rick Engineering": "2027-01-02",
+    "Roux": "2027-01-02",
+    "S&ME": "2027-01-02",
     "San Diego County Water Authority": "2027-01-01",
     "Nassau County NY": "2027-01-01",
     "SANDAG": "2027-01-01",
-    "Schnabel Engineering": "2027-01-01",
-    "Shannon & Wilson": "2027-01-01",
+    "Schnabel Engineering": "2027-01-02",
+    "Shannon & Wilson": "2027-01-02",
     "Shawmut Design and Construction": "2026-12-17",
     "Shimmick": "2026-12-17",
-    "Shirley Contracting": "2027-01-01",
-    "Simpson Gumpertz & Heger": "2027-01-01",
-    "Skyline Construction": "2027-01-01",
-    "SOCOTEC USA": "2027-01-01",
+    "Shirley Contracting": "2027-01-02",
+    "Simpson Gumpertz & Heger": "2027-01-02",
+    "Skyline Construction": "2027-01-02",
+    "SOCOTEC USA": "2027-01-02",
     "SPC (Schiavone Construction, John P. Picone)": "2026-12-17",
-    "Spiniello Companies": "2027-01-01",
-    "Stacy and Witbeck": "2027-01-01",
-    "STRUCTURAL": "2027-01-01",
+    "Spiniello Companies": "2027-01-02",
+    "Stacy and Witbeck": "2027-01-02",
+    "STRUCTURAL": "2027-01-02",
     "SWCA Environmental Consultants": "2026-12-17",
-    "T&M Associates": "2027-01-01",
-    "Tectonic Engineering": "2027-01-01",
-    "The Dutra Group": "2027-01-01",
+    "T&M Associates": "2027-01-02",
+    "Tectonic Engineering": "2027-01-02",
+    "The Dutra Group": "2027-01-02",
     "Tighe & Bond": "2026-12-17",
-    "Timmons Group": "2027-01-01",
-    "Triad Engineering": "2026-12-31",
-    "True Environmental (Matrix New World Engineering)": "2027-01-01",
-    "Twining": "2027-01-01",
-    "Ulliman Schutte Construction": "2027-01-01",
-    "Urban Engineers": "2027-01-01",
-    "Verdantas": "2027-01-01",
-    "Versar": "2027-01-01",
-    "W.E. O'Neil Construction": "2027-01-01",
-    "Wagman": "2027-01-01",
-    "Walker Consultants": "2027-01-01",
+    "Timmons Group": "2027-01-02",
+    "Triad Engineering": "2027-01-02",
+    "True Environmental (Matrix New World Engineering)": "2027-01-02",
+    "Twining": "2027-01-02",
+    "Ulliman Schutte Construction": "2027-01-02",
+    "Urban Engineers": "2027-01-02",
+    "Verdantas": "2027-01-02",
+    "Versar": "2027-01-02",
+    "W.E. O'Neil Construction": "2027-01-02",
+    "Wagman": "2027-01-02",
+    "Walker Consultants": "2027-01-02",
     "Welsbach Electric": "2026-12-17",
-    "West Yost": "2027-01-01",
-    "Weston & Sampson": "2027-01-01",
-    "Weston Solutions": "2027-01-01",
-    "Wetland Studies and Solutions": "2027-01-01",
-    "Willdan Group": "2027-01-01",
-    "William A. Hazel": "2027-01-01",
-    "Wood Rodgers": "2027-01-01",
-    "Woodard & Curran": "2027-01-01",
-    "Wright-Pierce": "2027-01-01",
-    "XL Construction": "2027-01-01",
-    "Yonkers Contracting": "2027-01-01",
-    "Advanced Infrastructure Design (AID)": "2027-01-01",
-    "Albert A. Webb Associates": "2026-12-31",
-    "Armand Corporation": "2027-01-01",
-    "Battery Park City Authority": "2027-01-01",
-    "Bertin Engineering": "2027-01-01",
-    "BETA Group": "2027-01-01",
-    "WRA (Whitman, Requardt & Associates)": "2027-01-01",
-    "Brandow & Johnston": "2027-01-01",
-    "Blach Construction": "2027-01-01",
-    "Brierley Associates": "2027-01-01",
-    "BSC Group": "2027-01-01",
-    "Cahill Contractors": "2027-01-01",
-    "Bryant Associates": "2027-01-01",
-    "Capitol Paving of DC": "2027-01-01",
-    "Cannon": "2027-01-01",
-    "CDW Consultants": "2027-01-01",
-    "Cauldwell Wingate": "2027-01-01",
-    "Citnalta Construction": "2027-01-01",
-    "Colbert Matz Rosenfelt": "2027-01-01",
-    "Columbia Construction": "2027-01-01",
-    "Concrete General": "2027-01-01",
-    "Condon-Johnson & Associates": "2027-01-01",
-    "Coneco Engineers & Scientists": "2027-01-01",
-    "Converse Consultants": "2027-01-01",
-    "CP Engineers": "2027-01-01",
-    "CWE": "2027-01-01",
-    "Dellbrook JKS": "2027-01-01",
-    "Delon Hampton & Associates": "2027-01-01",
-    "Delphi Construction": "2027-01-01",
-    "Development Facilitators (DFI)": "2027-01-01",
-    "DiPrete Engineering": "2027-01-01",
-    "DMY Engineering Consultants": "2027-01-01",
+    "West Yost": "2027-01-02",
+    "Weston & Sampson": "2027-01-02",
+    "Weston Solutions": "2027-01-02",
+    "Wetland Studies and Solutions": "2027-01-02",
+    "Willdan Group": "2027-01-02",
+    "William A. Hazel": "2027-01-02",
+    "Wood Rodgers": "2027-01-02",
+    "Woodard & Curran": "2027-01-02",
+    "Wright-Pierce": "2027-01-02",
+    "XL Construction": "2027-01-02",
+    "Yonkers Contracting": "2027-01-02",
+    "Advanced Infrastructure Design (AID)": "2027-01-02",
+    "Albert A. Webb Associates": "2027-01-02",
+    "Armand Corporation": "2027-01-02",
+    "Battery Park City Authority": "2027-01-02",
+    "Bertin Engineering": "2027-01-02",
+    "BETA Group": "2027-01-02",
+    "WRA (Whitman, Requardt & Associates)": "2027-01-02",
+    "Brandow & Johnston": "2027-01-02",
+    "Blach Construction": "2027-01-02",
+    "Brierley Associates": "2027-01-02",
+    "BSC Group": "2027-01-02",
+    "Cahill Contractors": "2027-01-02",
+    "Bryant Associates": "2027-01-02",
+    "Capitol Paving of DC": "2027-01-02",
+    "Cannon": "2027-01-02",
+    "CDW Consultants": "2027-01-02",
+    "Cauldwell Wingate": "2027-01-02",
+    "Citnalta Construction": "2027-01-02",
+    "Colbert Matz Rosenfelt": "2027-01-02",
+    "Columbia Construction": "2027-01-02",
+    "Concrete General": "2027-01-02",
+    "Condon-Johnson & Associates": "2027-01-02",
+    "Coneco Engineers & Scientists": "2027-01-02",
+    "Converse Consultants": "2027-01-02",
+    "CP Engineers": "2027-01-02",
+    "CWE": "2027-01-02",
+    "Dellbrook JKS": "2027-01-02",
+    "Delon Hampton & Associates": "2027-01-02",
+    "Delphi Construction": "2027-01-02",
+    "Development Facilitators (DFI)": "2027-01-02",
+    "DiPrete Engineering": "2027-01-02",
+    "DMY Engineering Consultants": "2027-01-02",
     "Donohoe Construction": "2026-12-17",
-    "Dr. Sauer & Partners": "2027-01-01",
-    "Earth Mechanics": "2027-01-01",
-    "EBA Engineering": "2026-12-31",
-    "ECCO III Enterprises": "2027-01-01",
-    "Eckersley O'Callaghan": "2027-01-01",
-    "Ehlert Bryan": "2027-01-01",
-    "EKI Environment & Water": "2027-01-01",
+    "Dr. Sauer & Partners": "2027-01-02",
+    "Earth Mechanics": "2027-01-02",
+    "EBA Engineering": "2027-01-02",
+    "ECCO III Enterprises": "2027-01-02",
+    "Eckersley O'Callaghan": "2027-01-02",
+    "Ehlert Bryan": "2027-01-02",
+    "EKI Environment & Water": "2027-01-02",
     "Entech Engineering": "2027-01-01",
-    "Environmental Resolutions Inc": "2027-01-01",
-    "Epsilon Associates": "2027-01-01",
-    "Feldman Geospatial": "2027-01-01",
-    "First Environment": "2027-01-01",
-    "Foursquare ITP": "2027-01-01",
-    "Freyer & Laureta": "2027-01-01",
-    "Fuscoe Engineering": "2027-01-01",
+    "Environmental Resolutions Inc": "2027-01-02",
+    "Epsilon Associates": "2027-01-02",
+    "Feldman Geospatial": "2027-01-02",
+    "First Environment": "2027-01-02",
+    "Foursquare ITP": "2027-01-02",
+    "Freyer & Laureta": "2027-01-02",
+    "Fuscoe Engineering": "2027-01-02",
     "Santa Clara County": "2027-01-01",
-    "Geo-Logic Associates": "2027-01-01",
-    "Gall Zeidler Consultants": "2027-01-01",
-    "Gilsanz Murray Steficek": "2027-01-01",
-    "Glotman Simpson": "2027-01-01",
-    "GM2 Associates": "2027-01-01",
-    "Gordon": "2027-01-01",
-    "Gorove Slade": "2027-01-01",
-    "Hamel Builders": "2027-01-01",
-    "Hancock Associates": "2027-01-01",
-    "Hillis-Carnes Engineering Associates": "2026-12-31",
-    "Hirani Group": "2027-01-01",
-    "Howard Stein Hudson": "2027-01-01",
-    "HVEA Engineers": "2027-01-01",
-    "IDA Structural Engineers": "2027-01-01",
-    "IEW Construction Group": "2026-12-31",
-    "InSite Engineering": "2027-01-01",
-    "John A. Martin & Associates": "2027-01-01",
-    "Keast & Hood": "2027-01-01",
-    "Keville Enterprises": "2026-12-31",
-    "Kier + Wright": "2027-01-01",
-    "Kleinschmidt Associates": "2026-12-31",
-    "Kumi Construction Management": "2027-01-01",
-    "Labib Funk + Associates": "2027-01-01",
-    "Lahlaf Geotechnical Consulting": "2027-01-01",
-    "Land Design Consultants (LDC)": "2027-01-01",
-    "LandDesign": "2027-01-01",
-    "Larry Walker Associates": "2027-01-01",
-    "Lawrence-Lynch": "2026-12-31",
-    "Lee Kennedy": "2027-01-01",
-    "Lettire Construction": "2027-01-01",
+    "Geo-Logic Associates": "2027-01-02",
+    "Gall Zeidler Consultants": "2027-01-02",
+    "Gilsanz Murray Steficek": "2027-01-02",
+    "Glotman Simpson": "2027-01-02",
+    "GM2 Associates": "2027-01-02",
+    "Gordon": "2027-01-02",
+    "Gorove Slade": "2027-01-02",
+    "Hamel Builders": "2027-01-02",
+    "Hancock Associates": "2027-01-02",
+    "Hillis-Carnes Engineering Associates": "2027-01-02",
+    "Hirani Group": "2027-01-02",
+    "Howard Stein Hudson": "2027-01-02",
+    "HVEA Engineers": "2027-01-02",
+    "IDA Structural Engineers": "2027-01-02",
+    "IEW Construction Group": "2027-01-02",
+    "InSite Engineering": "2027-01-02",
+    "John A. Martin & Associates": "2027-01-02",
+    "Keast & Hood": "2027-01-02",
+    "Keville Enterprises": "2027-01-02",
+    "Kier + Wright": "2027-01-02",
+    "Kleinschmidt Associates": "2027-01-02",
+    "Kumi Construction Management": "2027-01-02",
+    "Labib Funk + Associates": "2027-01-02",
+    "Lahlaf Geotechnical Consulting": "2027-01-02",
+    "Land Design Consultants (LDC)": "2027-01-02",
+    "LandDesign": "2027-01-02",
+    "Larry Walker Associates": "2027-01-02",
+    "Lawrence-Lynch": "2027-01-02",
+    "Lee Kennedy": "2027-01-02",
+    "Lettire Construction": "2027-01-02",
     "LSA Associates": "2027-01-01",
-    "MacKay & Somps": "2027-01-01",
-    "MARRS Services": "2027-01-01",
-    "MCN Build": "2027-01-01",
-    "Meridian Associates": "2027-01-01",
+    "MacKay & Somps": "2027-01-02",
+    "MARRS Services": "2027-01-02",
+    "MCN Build": "2027-01-02",
+    "Meridian Associates": "2027-01-02",
     "City of Berkeley": "2027-01-01",
-    "MGAC": "2027-01-01",
-    "Miller Pacific Engineering Group": "2027-01-01",
-    "MHP Structural Engineers": "2027-01-01",
+    "MGAC": "2027-01-02",
+    "Miller Pacific Engineering Group": "2027-01-02",
+    "MHP Structural Engineers": "2027-01-02",
     "City of Stamford CT": "2027-01-01",
     "Miyamoto International": "2027-01-01",
-    "Morabito Consultants": "2027-01-01",
-    "Mueser Rutledge Consulting Engineers": "2027-01-01",
-    "Modjeski and Masters": "2027-01-01",
-    "Murphy Burr Curry": "2027-01-01",
-    "Morris & Ritchie Associates": "2027-01-01",
-    "Najarian Associates": "2027-01-01",
-    "Nelson + Pope": "2027-01-01",
-    "NCE": "2027-01-01",
-    "Nitsch Engineering": "2027-01-01",
-    "Nelson\\Nygaard": "2027-01-01",
-    "Nobis Group": "2027-01-01",
-    "Northern Construction Service": "2027-01-01",
-    "Overaa Construction": "2027-01-01",
-    "PACO Group": "2027-01-01",
-    "P. Flanigan & Sons": "2027-01-01",
-    "Pinner Construction": "2027-01-01",
-    "PGH Wong Engineering": "2027-01-01",
-    "Northwest Hydraulic Consultants": "2027-01-01",
-    "Popli Design Group": "2027-01-01",
-    "Plano-Coudon Construction": "2027-01-01",
-    "PROCON": "2027-01-01",
+    "Morabito Consultants": "2027-01-02",
+    "Mueser Rutledge Consulting Engineers": "2027-01-02",
+    "Modjeski and Masters": "2027-01-02",
+    "Murphy Burr Curry": "2027-01-02",
+    "Morris & Ritchie Associates": "2027-01-02",
+    "Najarian Associates": "2027-01-02",
+    "Nelson + Pope": "2027-01-02",
+    "NCE": "2027-01-02",
+    "Nitsch Engineering": "2027-01-02",
+    "Nelson\\Nygaard": "2027-01-02",
+    "Nobis Group": "2027-01-02",
+    "Northern Construction Service": "2027-01-02",
+    "Overaa Construction": "2027-01-02",
+    "PACO Group": "2027-01-02",
+    "P. Flanigan & Sons": "2027-01-02",
+    "Pinner Construction": "2027-01-02",
+    "PGH Wong Engineering": "2027-01-02",
+    "Northwest Hydraulic Consultants": "2027-01-02",
+    "Popli Design Group": "2027-01-02",
+    "Plano-Coudon Construction": "2027-01-02",
+    "PROCON": "2027-01-02",
     "RAND Engineering & Architecture": "2026-12-17",
-    "Rutherford + Chekene": "2027-01-01",
+    "Rutherford + Chekene": "2027-01-02",
     "Roebbelen Contracting": "2027-01-01",
-    "Saiful Bouquet": "2027-01-01",
-    "S.J. Amoroso Construction": "2027-01-01",
-    "Samiotes Consultants": "2027-01-01",
-    "SESI Consulting Engineers": "2027-01-01",
-    "Sheladia Associates": "2027-01-01",
-    "Sherwood Design Engineers": "2027-01-01",
-    "Rockridge Geotechnical": "2027-01-01",
-    "SK&A Structural Engineers": "2027-01-01",
-    "Site Resources": "2027-01-01",
-    "Sandis": "2027-01-01",
-    "Snyder Langston": "2027-01-01",
-    "SMMA": "2027-01-01",
-    "South Bay Construction": "2027-01-01",
-    "SPS New England": "2027-01-01",
-    "Stillwater Sciences": "2027-01-01",
-    "Straughan Environmental": "2027-01-01",
-    "Structural Focus": "2027-01-01",
-    "Soltesz": "2027-01-01",
-    "Stonefield Engineering & Design": "2027-01-01",
-    "Tait & Associates": "2027-01-01",
-    "Terraphase Engineering": "2027-01-01",
-    "Tocci": "2027-01-01",
-    "Toole Design": "2027-01-01",
-    "Van Cleef Engineering Associates": "2027-01-01",
+    "Saiful Bouquet": "2027-01-02",
+    "S.J. Amoroso Construction": "2027-01-02",
+    "Samiotes Consultants": "2027-01-02",
+    "SESI Consulting Engineers": "2027-01-02",
+    "Sheladia Associates": "2027-01-02",
+    "Sherwood Design Engineers": "2027-01-02",
+    "Rockridge Geotechnical": "2027-01-02",
+    "SK&A Structural Engineers": "2027-01-02",
+    "Site Resources": "2027-01-02",
+    "Sandis": "2027-01-02",
+    "Snyder Langston": "2027-01-02",
+    "SMMA": "2027-01-02",
+    "South Bay Construction": "2027-01-02",
+    "SPS New England": "2027-01-02",
+    "Stillwater Sciences": "2027-01-02",
+    "Straughan Environmental": "2027-01-02",
+    "Structural Focus": "2027-01-02",
+    "Soltesz": "2027-01-02",
+    "Stonefield Engineering & Design": "2027-01-02",
+    "Tait & Associates": "2027-01-02",
+    "Terraphase Engineering": "2027-01-02",
+    "Tocci": "2027-01-02",
+    "Toole Design": "2027-01-02",
+    "Van Cleef Engineering Associates": "2027-01-02",
     "Vanir Construction Management": "2026-12-17",
-    "VIKA": "2027-01-01",
-    "W.L. Butler": "2027-01-01",
-    "W.M. Schlosser": "2027-01-01",
-    "Tata & Howard": "2027-01-01",
-    "Whitestone Associates": "2027-01-01",
-    "Yu & Associates": "2027-01-01",
+    "VIKA": "2027-01-02",
+    "W.L. Butler": "2027-01-02",
+    "W.M. Schlosser": "2027-01-02",
+    "Tata & Howard": "2027-01-02",
+    "Whitestone Associates": "2027-01-02",
+    "Yu & Associates": "2027-01-02",
     "Wallace Montgomery": "2026-12-31",
     "Autodesk": "2027-01-01",
     "City of Los Angeles (LADWP, LA Sanitation, Engineering, Port, LAWA)": "2027-01-01",
     "Wiss, Janney, Elstner Associates": "2027-01-01",
     "Sacramento County": "2027-01-01",
-    "Tipping Structural Engineers": "2027-01-01",
-    "Geocomp": "2027-01-01",
+    "Tipping Structural Engineers": "2027-01-02",
+    "Geocomp": "2027-01-02",
     "AES": "2027-01-01",
     "Avangrid (Iberdrola group: NYSEG, RG&E, United Illuminating, Central Maine Power)": "2026-12-29",
     "Duke Energy": "2027-01-01",
     "Essential Utilities (Aqua, Peoples)": "2027-01-01",
     "Freese and Nichols": "2027-01-01",
     "HITT Contracting": "2026-12-31",
-    "Lendlease": "2027-01-01",
+    "Lendlease": "2027-01-02",
     "NYC School Construction Authority": "2027-01-01",
     "Prologis": "2027-01-01",
     "Braun Intertec": "2027-01-01",
